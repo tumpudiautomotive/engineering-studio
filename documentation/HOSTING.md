@@ -1,0 +1,2 @@
+# Static documentation preview
+This bundle contains only user-facing documentation. Serve the extracted public root on a local test machine with `python -m http.server 8000 --bind 127.0.0.1`. Browse http://127.0.0.1:8000/. The static site may be reviewed independently from the simulator. Do not combine it with the private archive or Studio backend. External publication requires separate approval; no live deployment performed.

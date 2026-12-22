@@ -1,0 +1,122 @@
+[
+  {
+    "title": "Blank canvas and component placement",
+    "html": "gui/canvas.html",
+    "markdown": "gui/canvas.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Current measurement",
+    "html": "gui/current.html",
+    "markdown": "gui/current.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Firmware debugging",
+    "html": "gui/debug.html",
+    "markdown": "gui/debug.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Diagnostics and corrections",
+    "html": "gui/diagnostics.html",
+    "markdown": "gui/diagnostics.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "LCD and OLED interaction",
+    "html": "gui/display.html",
+    "markdown": "gui/display.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Firmware editor and compilation",
+    "html": "gui/firmware.html",
+    "markdown": "gui/firmware.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Keypad interaction",
+    "html": "gui/keypad.html",
+    "markdown": "gui/keypad.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Multimeter workflow",
+    "html": "gui/multimeter.html",
+    "markdown": "gui/multimeter.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Potentiometer",
+    "html": "gui/pot.html",
+    "markdown": "gui/pot.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Component properties",
+    "html": "gui/properties.html",
+    "markdown": "gui/properties.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Pulse generator",
+    "html": "gui/pulse.html",
+    "markdown": "gui/pulse.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Relay interaction",
+    "html": "gui/relay.html",
+    "markdown": "gui/relay.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Simulation start, stop and reset",
+    "html": "gui/run-stop.html",
+    "markdown": "gui/run-stop.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Oscilloscope",
+    "html": "gui/scope.html",
+    "markdown": "gui/scope.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Signal generator sine",
+    "html": "gui/sine.html",
+    "markdown": "gui/sine.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Physical stimulus controls",
+    "html": "gui/stimulus.html",
+    "markdown": "gui/stimulus.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Interactive switch",
+    "html": "gui/switch.html",
+    "markdown": "gui/switch.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Voltage probe",
+    "html": "gui/voltage.html",
+    "markdown": "gui/voltage.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Waveform inspection",
+    "html": "gui/waveforms.html",
+    "markdown": "gui/waveforms.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Wiring and junctions",
+    "html": "gui/wiring.html",
+    "markdown": "gui/wiring.md",
+    "status": "instructional_draft"
+  }
+]

@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tested examples and current limitations | Engineering Studio</title><link rel="stylesheet" href="assets/style.css"></head><body><main><nav><a href="index.html">Engineering Studio</a> · <a href="getting-started.html">Getting started</a> · <a href="real-parts-first.html">Real parts first</a> · <a href="tested-examples.html">Tested examples</a> · <a href="ai-access.html">AI access</a></nav><h1>Tested examples and current limitations</h1>
+<p>These are bounded software checks from the candidate 05 Linux verification and the separate MCP add-on 06. They do not establish universal model accuracy.</p>
+<h2>First example — RC step response</h2>
+<p>Place a 5 V DC source, a 1 kΩ resistor and a 1 µF capacitor. Connect source negative and capacitor negative to ground; source positive to resistor input; resistor output to capacitor positive. Set capacitor initial voltage to 0 V and ESR to 1 mΩ if using the same fixture. Run 4 ms with 4 µs maximum step, then inspect output voltage. The ideal voltage at four time constants is approximately 4.9084 V; the automated conserving-solver check observed 4.9077 V. The separate ngspice RC fixture also executed.</p>
+<h2>Bounded examples actually exercised</h2>
+<table><thead><tr><th>Example</th><th>Evidence / scope</th></tr></thead><tbody>
+<tr><td>Charger, 3 ms and 30 ms</td><td>Finite cell voltage/current; bounded voltage, not full CC–CV qualification</td></tr>
+<tr><td>Induction field weakening</td><td>241 recorded samples; finite trace / intended time horizon</td></tr>
+<tr><td>Sensorless PMSM FOC</td><td>801 recorded samples; finite trace / intended time horizon</td></tr>
+<tr><td>Hierarchical RC</td><td>RC voltage and current-balance comparison</td></tr>
+<tr><td>DC motor system</td><td>Target tracking near 100 rad/s in the tested graph</td></tr>
+<tr><td>Temperature stimulus, live demo and programmed demo</td><td>Ambient profile, sensor transfer and RTD response checks</td></tr>
+<tr><td>STM32F103 native PWM/ADC fixture</td><td>Actual bounded native firmware feedback execution</td></tr>
+<tr><td>RP2040 PWM/ADC fixture</td><td>Actual bounded native firmware feedback execution</td></tr>
+<tr><td>Draft PCB</td><td>KiCad DRC completed; five violations and seven unconnected items remained</td></tr>
+</tbody></table>
+<p>Some examples require optional locally configured tools. Results and model limitations must be recorded for every new design. Other tutorial pages are teaching drafts unless expressly listed with evidence here.</p>
+<h2>Readiness</h2>
+<p>Candidate 05 passed 164 selected Python tests, 84 JavaScript checks and nine bundled example checks; add-on 06 passed seven MCP test groups. The Windows server package has since passed browser checks of the RC example, live run, pause, resume and stop. Complete GUI acceptance, broader engineering validation and commercial distribution gates remain pending. No public hosted service has been started.</p><footer>Phase 1 candidate 05 + MCP add-on 06 · Documentation updated 19 December 2026 · Private test candidate; not a production release.</footer></main></body></html>

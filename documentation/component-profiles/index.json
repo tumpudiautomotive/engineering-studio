@@ -1,0 +1,908 @@
+[
+  {
+    "title": "Pmsm",
+    "html": "component-profiles/profile-001.html",
+    "markdown": "component-profiles/profile-001.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Vehicle",
+    "html": "component-profiles/profile-002.html",
+    "markdown": "component-profiles/profile-002.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Alternator",
+    "html": "component-profiles/profile-003.html",
+    "markdown": "component-profiles/profile-003.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "State space2",
+    "html": "component-profiles/profile-004.html",
+    "markdown": "component-profiles/profile-004.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Bldc",
+    "html": "component-profiles/profile-005.html",
+    "markdown": "component-profiles/profile-005.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Induction",
+    "html": "component-profiles/profile-006.html",
+    "markdown": "component-profiles/profile-006.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Svpwm a",
+    "html": "component-profiles/profile-007.html",
+    "markdown": "component-profiles/profile-007.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Svpwm b",
+    "html": "component-profiles/profile-008.html",
+    "markdown": "component-profiles/profile-008.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Svpwm c",
+    "html": "component-profiles/profile-009.html",
+    "markdown": "component-profiles/profile-009.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Half bridge",
+    "html": "component-profiles/profile-010.html",
+    "markdown": "component-profiles/profile-010.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Pmsm thermal",
+    "html": "component-profiles/profile-011.html",
+    "markdown": "component-profiles/profile-011.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Pmsm coupled",
+    "html": "component-profiles/profile-012.html",
+    "markdown": "component-profiles/profile-012.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Bldc coupled",
+    "html": "component-profiles/profile-013.html",
+    "markdown": "component-profiles/profile-013.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Induction coupled",
+    "html": "component-profiles/profile-014.html",
+    "markdown": "component-profiles/profile-014.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Alternator coupled",
+    "html": "component-profiles/profile-015.html",
+    "markdown": "component-profiles/profile-015.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "DC cascaded speed and current PI",
+    "html": "component-profiles/profile-016.html",
+    "markdown": "component-profiles/profile-016.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Stepper full-step / half-step / microstep references",
+    "html": "component-profiles/profile-017.html",
+    "markdown": "component-profiles/profile-017.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "SRM rotor-position current references",
+    "html": "component-profiles/profile-018.html",
+    "markdown": "component-profiles/profile-018.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Phase current PI voltage command",
+    "html": "component-profiles/profile-019.html",
+    "markdown": "component-profiles/profile-019.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Back emf observer",
+    "html": "component-profiles/profile-020.html",
+    "markdown": "component-profiles/profile-020.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Emf pll",
+    "html": "component-profiles/profile-021.html",
+    "markdown": "component-profiles/profile-021.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Induction flux observer",
+    "html": "component-profiles/profile-022.html",
+    "markdown": "component-profiles/profile-022.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Regen guard",
+    "html": "component-profiles/profile-023.html",
+    "markdown": "component-profiles/profile-023.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Stator flux observer",
+    "html": "component-profiles/profile-024.html",
+    "markdown": "component-profiles/profile-024.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Dtc vector",
+    "html": "component-profiles/profile-025.html",
+    "markdown": "component-profiles/profile-025.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Sensorless open-loop angle ramp / observer handover supervisor",
+    "html": "component-profiles/profile-026.html",
+    "markdown": "component-profiles/profile-026.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Dpwm",
+    "html": "component-profiles/profile-027.html",
+    "markdown": "component-profiles/profile-027.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Hysteresis leg",
+    "html": "component-profiles/profile-028.html",
+    "markdown": "component-profiles/profile-028.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Latched drive fault",
+    "html": "component-profiles/profile-029.html",
+    "markdown": "component-profiles/profile-029.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Brake chopper",
+    "html": "component-profiles/profile-030.html",
+    "markdown": "component-profiles/profile-030.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Bldc zero cross",
+    "html": "component-profiles/profile-031.html",
+    "markdown": "component-profiles/profile-031.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Rotor startup",
+    "html": "component-profiles/profile-032.html",
+    "markdown": "component-profiles/profile-032.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Npc three level",
+    "html": "component-profiles/profile-033.html",
+    "markdown": "component-profiles/profile-033.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Third harmonic pwm",
+    "html": "component-profiles/profile-034.html",
+    "markdown": "component-profiles/profile-034.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Bridge pwm",
+    "html": "component-profiles/profile-035.html",
+    "markdown": "component-profiles/profile-035.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Overmodulation pwm",
+    "html": "component-profiles/profile-036.html",
+    "markdown": "component-profiles/profile-036.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "She pwm",
+    "html": "component-profiles/profile-037.html",
+    "markdown": "component-profiles/profile-037.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Multilevel carrier",
+    "html": "component-profiles/profile-038.html",
+    "markdown": "component-profiles/profile-038.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Chb pwm",
+    "html": "component-profiles/profile-039.html",
+    "markdown": "component-profiles/profile-039.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Converter cccv",
+    "html": "component-profiles/profile-040.html",
+    "markdown": "component-profiles/profile-040.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Converter phase shift",
+    "html": "component-profiles/profile-041.html",
+    "markdown": "component-profiles/profile-041.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Converter frequency control",
+    "html": "component-profiles/profile-042.html",
+    "markdown": "component-profiles/profile-042.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Grid pfc reference",
+    "html": "component-profiles/profile-043.html",
+    "markdown": "component-profiles/profile-043.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Device loss estimator",
+    "html": "component-profiles/profile-044.html",
+    "markdown": "component-profiles/profile-044.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Fuse i2t monitor",
+    "html": "component-profiles/profile-045.html",
+    "markdown": "component-profiles/profile-045.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Drive speed ramp",
+    "html": "component-profiles/profile-046.html",
+    "markdown": "component-profiles/profile-046.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Induction rotor flux reference",
+    "html": "component-profiles/profile-047.html",
+    "markdown": "component-profiles/profile-047.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Motor torque limit",
+    "html": "component-profiles/profile-048.html",
+    "markdown": "component-profiles/profile-048.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Synrm mtpa",
+    "html": "component-profiles/profile-049.html",
+    "markdown": "component-profiles/profile-049.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Alternator avr",
+    "html": "component-profiles/profile-050.html",
+    "markdown": "component-profiles/profile-050.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Wound rotor resistance",
+    "html": "component-profiles/profile-051.html",
+    "markdown": "component-profiles/profile-051.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Universal speed control",
+    "html": "component-profiles/profile-052.html",
+    "markdown": "component-profiles/profile-052.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Srm angle reference",
+    "html": "component-profiles/profile-053.html",
+    "markdown": "component-profiles/profile-053.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Universal phase gate",
+    "html": "component-profiles/profile-054.html",
+    "markdown": "component-profiles/profile-054.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Field current pi",
+    "html": "component-profiles/profile-055.html",
+    "markdown": "component-profiles/profile-055.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Rotor vector reference",
+    "html": "component-profiles/profile-056.html",
+    "markdown": "component-profiles/profile-056.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Machine resistance identification",
+    "html": "component-profiles/profile-057.html",
+    "markdown": "component-profiles/profile-057.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Filter highpass",
+    "html": "component-profiles/profile-058.html",
+    "markdown": "component-profiles/profile-058.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Filtered derivative",
+    "html": "component-profiles/profile-059.html",
+    "markdown": "component-profiles/profile-059.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Signal rms",
+    "html": "component-profiles/profile-060.html",
+    "markdown": "component-profiles/profile-060.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Signal mixer",
+    "html": "component-profiles/profile-061.html",
+    "markdown": "component-profiles/profile-061.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Signal chirp",
+    "html": "component-profiles/profile-062.html",
+    "markdown": "component-profiles/profile-062.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Transfer lead lag",
+    "html": "component-profiles/profile-063.html",
+    "markdown": "component-profiles/profile-063.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Math abs",
+    "html": "component-profiles/profile-064.html",
+    "markdown": "component-profiles/profile-064.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Math sqrt",
+    "html": "component-profiles/profile-065.html",
+    "markdown": "component-profiles/profile-065.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Math exp",
+    "html": "component-profiles/profile-066.html",
+    "markdown": "component-profiles/profile-066.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Math log",
+    "html": "component-profiles/profile-067.html",
+    "markdown": "component-profiles/profile-067.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Math floor",
+    "html": "component-profiles/profile-068.html",
+    "markdown": "component-profiles/profile-068.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Math ceil",
+    "html": "component-profiles/profile-069.html",
+    "markdown": "component-profiles/profile-069.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Math sign",
+    "html": "component-profiles/profile-070.html",
+    "markdown": "component-profiles/profile-070.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Math min",
+    "html": "component-profiles/profile-071.html",
+    "markdown": "component-profiles/profile-071.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Math max",
+    "html": "component-profiles/profile-072.html",
+    "markdown": "component-profiles/profile-072.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Math power",
+    "html": "component-profiles/profile-073.html",
+    "markdown": "component-profiles/profile-073.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Math atan2",
+    "html": "component-profiles/profile-074.html",
+    "markdown": "component-profiles/profile-074.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Dsp fir",
+    "html": "component-profiles/profile-075.html",
+    "markdown": "component-profiles/profile-075.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Dsp iir",
+    "html": "component-profiles/profile-076.html",
+    "markdown": "component-profiles/profile-076.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Dsp difference",
+    "html": "component-profiles/profile-077.html",
+    "markdown": "component-profiles/profile-077.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Dsp accumulator",
+    "html": "component-profiles/profile-078.html",
+    "markdown": "component-profiles/profile-078.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Dsp moving average",
+    "html": "component-profiles/profile-079.html",
+    "markdown": "component-profiles/profile-079.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Controlled circuit voltage source",
+    "html": "component-profiles/profile-080.html",
+    "markdown": "component-profiles/profile-080.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Controlled circuit current source",
+    "html": "component-profiles/profile-081.html",
+    "markdown": "component-profiles/profile-081.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Electrical controlled effort (V)",
+    "html": "component-profiles/profile-082.html",
+    "markdown": "component-profiles/profile-082.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Electrical controlled flow (A)",
+    "html": "component-profiles/profile-083.html",
+    "markdown": "component-profiles/profile-083.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Rotational controlled effort (rad/s)",
+    "html": "component-profiles/profile-084.html",
+    "markdown": "component-profiles/profile-084.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Rotational controlled flow (N*m)",
+    "html": "component-profiles/profile-085.html",
+    "markdown": "component-profiles/profile-085.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Thermal controlled effort (K)",
+    "html": "component-profiles/profile-086.html",
+    "markdown": "component-profiles/profile-086.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Thermal controlled flow (W)",
+    "html": "component-profiles/profile-087.html",
+    "markdown": "component-profiles/profile-087.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Translational controlled effort (m/s)",
+    "html": "component-profiles/profile-088.html",
+    "markdown": "component-profiles/profile-088.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Translational controlled flow (N)",
+    "html": "component-profiles/profile-089.html",
+    "markdown": "component-profiles/profile-089.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Resistance (ohm)",
+    "html": "component-profiles/profile-090.html",
+    "markdown": "component-profiles/profile-090.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Capacitance (F)",
+    "html": "component-profiles/profile-091.html",
+    "markdown": "component-profiles/profile-091.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Inductance (H)",
+    "html": "component-profiles/profile-092.html",
+    "markdown": "component-profiles/profile-092.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Current source (A)",
+    "html": "component-profiles/profile-093.html",
+    "markdown": "component-profiles/profile-093.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Electrical reference (V)",
+    "html": "component-profiles/profile-094.html",
+    "markdown": "component-profiles/profile-094.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Mechanical frame (rad/s)",
+    "html": "component-profiles/profile-095.html",
+    "markdown": "component-profiles/profile-095.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Fixed temperature (K)",
+    "html": "component-profiles/profile-096.html",
+    "markdown": "component-profiles/profile-096.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Mechanical frame (m/s)",
+    "html": "component-profiles/profile-097.html",
+    "markdown": "component-profiles/profile-097.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Wound-field DC machine (separate / series / shunt)",
+    "html": "component-profiles/profile-098.html",
+    "markdown": "component-profiles/profile-098.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Compound DC machine (two field windings)",
+    "html": "component-profiles/profile-099.html",
+    "markdown": "component-profiles/profile-099.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Three-phase synchronous reluctance motor",
+    "html": "component-profiles/profile-100.html",
+    "markdown": "component-profiles/profile-100.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Three-phase switched reluctance motor (independent coils)",
+    "html": "component-profiles/profile-101.html",
+    "markdown": "component-profiles/profile-101.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Wound-field synchronous motor / alternator",
+    "html": "component-profiles/profile-102.html",
+    "markdown": "component-profiles/profile-102.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Wound-rotor induction / doubly-fed generator (referred rotor terminals)",
+    "html": "component-profiles/profile-103.html",
+    "markdown": "component-profiles/profile-103.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Single-phase induction motor (main and auxiliary winding terminals)",
+    "html": "component-profiles/profile-104.html",
+    "markdown": "component-profiles/profile-104.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Linear induction machine (ideal traveling field)",
+    "html": "component-profiles/profile-105.html",
+    "markdown": "component-profiles/profile-105.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Linear permanent-magnet synchronous machine",
+    "html": "component-profiles/profile-106.html",
+    "markdown": "component-profiles/profile-106.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Universal motor (series-connected field; AC/DC)",
+    "html": "component-profiles/profile-107.html",
+    "markdown": "component-profiles/profile-107.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Power diode — switching network",
+    "html": "component-profiles/profile-108.html",
+    "markdown": "component-profiles/profile-108.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Physical latching I2t fuse",
+    "html": "component-profiles/profile-109.html",
+    "markdown": "component-profiles/profile-109.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Controlled contactor",
+    "html": "component-profiles/profile-110.html",
+    "markdown": "component-profiles/profile-110.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Bidirectional TVS",
+    "html": "component-profiles/profile-111.html",
+    "markdown": "component-profiles/profile-111.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Resettable overcurrent breaker",
+    "html": "component-profiles/profile-112.html",
+    "markdown": "component-profiles/profile-112.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "HF transformer / coupled inductors (2 windings)",
+    "html": "component-profiles/profile-113.html",
+    "markdown": "component-profiles/profile-113.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "HF transformer / coupled inductors (3 windings)",
+    "html": "component-profiles/profile-114.html",
+    "markdown": "component-profiles/profile-114.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "HF transformer with parasitics (3 windings)",
+    "html": "component-profiles/profile-115.html",
+    "markdown": "component-profiles/profile-115.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "HF transformer / coupled inductors (4 windings)",
+    "html": "component-profiles/profile-116.html",
+    "markdown": "component-profiles/profile-116.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "HF transformer with parasitics (4 windings)",
+    "html": "component-profiles/profile-117.html",
+    "markdown": "component-profiles/profile-117.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Python model",
+    "html": "component-profiles/profile-118.html",
+    "markdown": "component-profiles/profile-118.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "C model",
+    "html": "component-profiles/profile-119.html",
+    "markdown": "component-profiles/profile-119.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "C++ model",
+    "html": "component-profiles/profile-120.html",
+    "markdown": "component-profiles/profile-120.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "LM5109B candidate (draft model)",
+    "html": "component-profiles/profile-121.html",
+    "markdown": "component-profiles/profile-121.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "INA180A1 candidate (draft model)",
+    "html": "component-profiles/profile-122.html",
+    "markdown": "component-profiles/profile-122.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Virtual MCU (C SIL)",
+    "html": "component-profiles/profile-123.html",
+    "markdown": "component-profiles/profile-123.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Python Li-ion cell",
+    "html": "component-profiles/profile-124.html",
+    "markdown": "component-profiles/profile-124.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "NTC 10k beta model",
+    "html": "component-profiles/profile-125.html",
+    "markdown": "component-profiles/profile-125.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Independent overvoltage inhibit (draft)",
+    "html": "component-profiles/profile-126.html",
+    "markdown": "component-profiles/profile-126.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Imported SPICE subcircuit",
+    "html": "component-profiles/profile-127.html",
+    "markdown": "component-profiles/profile-127.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Triangle voltage generator",
+    "html": "component-profiles/profile-128.html",
+    "markdown": "component-profiles/profile-128.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Piecewise-linear voltage ramp",
+    "html": "component-profiles/profile-129.html",
+    "markdown": "component-profiles/profile-129.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Waveform current generator",
+    "html": "component-profiles/profile-130.html",
+    "markdown": "component-profiles/profile-130.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Voltage-controlled voltage source",
+    "html": "component-profiles/profile-131.html",
+    "markdown": "component-profiles/profile-131.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Voltage-controlled current source",
+    "html": "component-profiles/profile-132.html",
+    "markdown": "component-profiles/profile-132.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "DC battery with internal resistance",
+    "html": "component-profiles/profile-133.html",
+    "markdown": "component-profiles/profile-133.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Brushed motor electrical model",
+    "html": "component-profiles/profile-134.html",
+    "markdown": "component-profiles/profile-134.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Loudspeaker electrical load",
+    "html": "component-profiles/profile-135.html",
+    "markdown": "component-profiles/profile-135.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Thermistor, NTC input",
+    "html": "component-profiles/profile-136.html",
+    "markdown": "component-profiles/profile-136.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "LDR / photoresistor",
+    "html": "component-profiles/profile-137.html",
+    "markdown": "component-profiles/profile-137.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Photodiode, light-driven",
+    "html": "component-profiles/profile-138.html",
+    "markdown": "component-profiles/profile-138.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Hall sensor, linear output",
+    "html": "component-profiles/profile-139.html",
+    "markdown": "component-profiles/profile-139.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Strain-gauge bridge",
+    "html": "component-profiles/profile-140.html",
+    "markdown": "component-profiles/profile-140.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Piezo sensor electrical equivalent",
+    "html": "component-profiles/profile-141.html",
+    "markdown": "component-profiles/profile-141.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "RGB LED, common cathode",
+    "html": "component-profiles/profile-142.html",
+    "markdown": "component-profiles/profile-142.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Seven-segment LED, common cathode",
+    "html": "component-profiles/profile-143.html",
+    "markdown": "component-profiles/profile-143.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Seven-segment LED, common anode",
+    "html": "component-profiles/profile-144.html",
+    "markdown": "component-profiles/profile-144.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "AND logic gate",
+    "html": "component-profiles/profile-145.html",
+    "markdown": "component-profiles/profile-145.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "OR logic gate",
+    "html": "component-profiles/profile-146.html",
+    "markdown": "component-profiles/profile-146.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "XNOR logic gate",
+    "html": "component-profiles/profile-147.html",
+    "markdown": "component-profiles/profile-147.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Inverter logic gate",
+    "html": "component-profiles/profile-148.html",
+    "markdown": "component-profiles/profile-148.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Buffer logic gate",
+    "html": "component-profiles/profile-149.html",
+    "markdown": "component-profiles/profile-149.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Coaxial transmission line",
+    "html": "component-profiles/profile-150.html",
+    "markdown": "component-profiles/profile-150.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Connector / jumper",
+    "html": "component-profiles/profile-151.html",
+    "markdown": "component-profiles/profile-151.md",
+    "status": "instructional_draft"
+  }
+]

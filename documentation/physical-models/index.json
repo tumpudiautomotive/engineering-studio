@@ -1,0 +1,122 @@
+[
+  {
+    "title": "CC-CV converter stability",
+    "html": "physical-models/converter-cccv.html",
+    "markdown": "physical-models/converter-cccv.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Converter fault latch",
+    "html": "physical-models/converter-fault-latch.html",
+    "markdown": "physical-models/converter-fault-latch.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Resonant converter control",
+    "html": "physical-models/converter-frequency-control.html",
+    "markdown": "physical-models/converter-frequency-control.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Phase-shift converter control",
+    "html": "physical-models/converter-phase-shift.html",
+    "markdown": "physical-models/converter-phase-shift.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Switching loss estimation",
+    "html": "physical-models/device-loss-estimator.html",
+    "markdown": "physical-models/device-loss-estimator.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Active PFC reference",
+    "html": "physical-models/grid-pfc-reference.html",
+    "markdown": "physical-models/grid-pfc-reference.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Two-winding HF transformer",
+    "html": "physical-models/hf-transformer-2.html",
+    "markdown": "physical-models/hf-transformer-2.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Three-winding transformer",
+    "html": "physical-models/hf-transformer-3.html",
+    "markdown": "physical-models/hf-transformer-3.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "HF transformer parasitics and snubber",
+    "html": "physical-models/hf-transformer-parasitic-2.html",
+    "markdown": "physical-models/hf-transformer-parasitic-2.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Junction thermal model",
+    "html": "physical-models/junction-thermal-rc.html",
+    "markdown": "physical-models/junction-thermal-rc.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "NPC neutral balancing",
+    "html": "physical-models/npc-balance-pwm.html",
+    "markdown": "physical-models/npc-balance-pwm.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Three-level NPC inverter",
+    "html": "physical-models/npc-three-level.html",
+    "markdown": "physical-models/npc-three-level.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Power diode",
+    "html": "physical-models/switch-diode.html",
+    "markdown": "physical-models/switch-diode.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "GaN FET",
+    "html": "physical-models/switch-gan.html",
+    "markdown": "physical-models/switch-gan.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Half bridge driver",
+    "html": "physical-models/switch-gate-driver.html",
+    "markdown": "physical-models/switch-gate-driver.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "IGBT switching",
+    "html": "physical-models/switch-igbt.html",
+    "markdown": "physical-models/switch-igbt.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Isolated gate driver",
+    "html": "physical-models/switch-isolated-driver.html",
+    "markdown": "physical-models/switch-isolated-driver.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "MOSFET switching",
+    "html": "physical-models/switch-mosfet.html",
+    "markdown": "physical-models/switch-mosfet.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "SiC MOSFET",
+    "html": "physical-models/switch-sic.html",
+    "markdown": "physical-models/switch-sic.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "TVS clamp",
+    "html": "physical-models/switch-tvs.html",
+    "markdown": "physical-models/switch-tvs.md",
+    "status": "instructional_draft"
+  }
+]

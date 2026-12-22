@@ -1,0 +1,56 @@
+[
+  {
+    "title": "Feature availability and evidence",
+    "html": "ai/availability.html",
+    "markdown": "ai/availability.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Public and private knowledge separation",
+    "html": "ai/boundaries.html",
+    "markdown": "ai/boundaries.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Circuit construction guidance",
+    "html": "ai/construction.html",
+    "markdown": "ai/construction.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Fault diagnosis",
+    "html": "ai/diagnosis.html",
+    "markdown": "ai/diagnosis.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Worked AI teaching scenario",
+    "html": "ai/example.html",
+    "markdown": "ai/example.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Firmware and closed-loop guidance",
+    "html": "ai/firmware.html",
+    "markdown": "ai/firmware.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Student-specific teaching",
+    "html": "ai/pedagogy.html",
+    "markdown": "ai/pedagogy.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Knowledge retrieval",
+    "html": "ai/retrieval.html",
+    "markdown": "ai/retrieval.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Simulation and interpretation",
+    "html": "ai/simulation.html",
+    "markdown": "ai/simulation.md",
+    "status": "instructional_draft"
+  }
+]

@@ -1,0 +1,128 @@
+[
+  {
+    "title": "Custom footprint",
+    "html": "engineering/custom-footprint.html",
+    "markdown": "engineering/custom-footprint.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Datasheet to component",
+    "html": "engineering/datasheet.html",
+    "markdown": "engineering/datasheet.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Automated design corrections",
+    "html": "engineering/diagnostics.html",
+    "markdown": "engineering/diagnostics.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Design rule checks",
+    "html": "engineering/drc.html",
+    "markdown": "engineering/drc.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "EMI filter screening",
+    "html": "engineering/emi-filter.html",
+    "markdown": "engineering/emi-filter.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Footprint selection",
+    "html": "engineering/footprint.html",
+    "markdown": "engineering/footprint.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "GaN FET losses",
+    "html": "engineering/gan.html",
+    "markdown": "engineering/gan.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Manufacturing output checks",
+    "html": "engineering/gerber.html",
+    "markdown": "engineering/gerber.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Heatsink thermal screening",
+    "html": "engineering/heatsink.html",
+    "markdown": "engineering/heatsink.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "IGBT losses",
+    "html": "engineering/igbt.html",
+    "markdown": "engineering/igbt.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Galvanic isolation and grounding",
+    "html": "engineering/isolation.html",
+    "markdown": "engineering/isolation.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Conducted EMI screening",
+    "html": "engineering/lisn.html",
+    "markdown": "engineering/lisn.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Electrothermal silicon MOSFET",
+    "html": "engineering/mosfet-thermal.html",
+    "markdown": "engineering/mosfet-thermal.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Symbol to model to footprint mapping",
+    "html": "engineering/pin-mapping.html",
+    "markdown": "engineering/pin-mapping.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Radiated EMI screening",
+    "html": "engineering/radiated.html",
+    "markdown": "engineering/radiated.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "PCB routing and return paths",
+    "html": "engineering/routing.html",
+    "markdown": "engineering/routing.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Schematic to PCB",
+    "html": "engineering/schematic-pcb.html",
+    "markdown": "engineering/schematic-pcb.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "SiC MOSFET losses",
+    "html": "engineering/sic.html",
+    "markdown": "engineering/sic.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Thermal transient network",
+    "html": "engineering/thermal-network.html",
+    "markdown": "engineering/thermal-network.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Trace resistance and sizing",
+    "html": "engineering/trace.html",
+    "markdown": "engineering/trace.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Transformer parasitics",
+    "html": "engineering/transformer.html",
+    "markdown": "engineering/transformer.md",
+    "status": "instructional_draft"
+  }
+]

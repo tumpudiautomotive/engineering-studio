@@ -1,0 +1,74 @@
+[
+  {
+    "title": "BLDC six-step drive",
+    "html": "projects/bldc.html",
+    "markdown": "projects/bldc.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Vehicle CAN network",
+    "html": "projects/can.html",
+    "markdown": "projects/can.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Lithium-ion CC-CV charger",
+    "html": "projects/charger.html",
+    "markdown": "projects/charger.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "DC motor speed controller",
+    "html": "projects/dc-speed.html",
+    "markdown": "projects/dc-speed.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "EV traction system",
+    "html": "projects/ev.html",
+    "markdown": "projects/ev.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Industrial conveyor interlock",
+    "html": "projects/industrial.html",
+    "markdown": "projects/industrial.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Smart irrigation",
+    "html": "projects/irrigation.html",
+    "markdown": "projects/irrigation.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Obstacle detection",
+    "html": "projects/obstacle.html",
+    "markdown": "projects/obstacle.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Solar MPPT controller",
+    "html": "projects/solar.html",
+    "markdown": "projects/solar.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Automatic streetlight",
+    "html": "projects/streetlight.html",
+    "markdown": "projects/streetlight.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Water tank controller",
+    "html": "projects/tank.html",
+    "markdown": "projects/tank.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Temperature PID controller",
+    "html": "projects/temperature.html",
+    "markdown": "projects/temperature.md",
+    "status": "instructional_draft"
+  }
+]

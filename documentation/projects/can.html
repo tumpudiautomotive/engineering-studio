@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Vehicle CAN network | Engineering Studio</title><link rel="stylesheet" href="../assets/style.css"></head><body><main><nav><a href="../index.html">Engineering Studio</a> · <a href="../getting-started.html">Getting started</a> · <a href="../real-parts-first.html">Real parts first</a> · <a href="../tested-examples.html">Tested examples</a> · <a href="../ai-access.html">AI access</a></nav><h1>Vehicle CAN network</h1>
+<p class="status">Instructional material from the earlier guide collection. No individual execution is claimed; check the current candidate reference and tested examples.</p>
+<p>Status: conceptual application; Alpha V2 execution not verified.</p>
+<h2>Components</h2>
+<p>Two MCU targets, CAN controllers/transceivers, dashboard, two 120 Ω terminations</p>
+<h2>Connections</h2>
+<p>Connect CANH/CANL bus and reference; terminate physical bus at both ends.</p>
+<h2>Control logic</h2>
+<p>Node A sends ID 0x123 every 100 ms, payload speed in 0.1 km/h units little endian; node B decodes and times out after 300 ms.</p>
+<h2>GUI and simulation procedure</h2>
+<p>Create a blank project, select compatible models, verify pin maps, place and wire components, configure parameters, and compile firmware if required. Associate binary with MCU and select compatible solver. Send 50 km/h as F4 01; stop transmitter. Stop simulation before rewiring. Exact GUI labels and screenshots pending.</p>
+<h2>Acceptance criteria</h2>
+<p>Dashboard 50 km/h; stale indication after timeout; unpowered bus resistance near 60 Ω if electrical model supports it.</p>
+<h2>Troubleshooting</h2>
+<p>Check bitrate, termination, byte order and distinction between frame and electrical models.</p>
+<h2>Evidence required</h2>
+<p>Record build, model IDs, project file, firmware source/binary if applicable, solver settings, screenshots and measured traces. No runnable project or execution claimed.</p><footer>Phase 1 candidate 05 + MCP add-on 06 · Documentation updated 19 December 2026 · Private test candidate; not a production release.</footer></main></body></html>

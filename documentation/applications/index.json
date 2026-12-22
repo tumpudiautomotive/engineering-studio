@@ -1,0 +1,122 @@
+[
+  {
+    "title": "CAN physical layer",
+    "html": "applications/can-transceiver.html",
+    "markdown": "applications/can-transceiver.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "CC-CV battery charger",
+    "html": "applications/cc-cv.html",
+    "markdown": "applications/cc-cv.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Compare eq",
+    "html": "applications/compare_eq.html",
+    "markdown": "applications/compare_eq.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Compare gt",
+    "html": "applications/compare_gt.html",
+    "markdown": "applications/compare_gt.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "4-bit counter",
+    "html": "applications/counter.html",
+    "markdown": "applications/counter.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "D flip-flop",
+    "html": "applications/d-flip-flop.html",
+    "markdown": "applications/d-flip-flop.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Converter protection latch",
+    "html": "applications/fault-latch.html",
+    "markdown": "applications/fault-latch.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Half adder",
+    "html": "applications/half-adder.html",
+    "markdown": "applications/half-adder.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Isolated flyback converter",
+    "html": "applications/isolated-flyback.html",
+    "markdown": "applications/isolated-flyback.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Logic and",
+    "html": "applications/logic_and.html",
+    "markdown": "applications/logic_and.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Logic not",
+    "html": "applications/logic_not.html",
+    "markdown": "applications/logic_not.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Logic or",
+    "html": "applications/logic_or.html",
+    "markdown": "applications/logic_or.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Logic xor",
+    "html": "applications/logic_xor.html",
+    "markdown": "applications/logic_xor.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Memory read/write",
+    "html": "applications/memory.html",
+    "markdown": "applications/memory.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Synchronous MOSFET buck converter",
+    "html": "applications/mosfet-buck.html",
+    "markdown": "applications/mosfet-buck.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "2-to-1 multiplexer",
+    "html": "applications/mux.html",
+    "markdown": "applications/mux.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "4-bit register",
+    "html": "applications/register.html",
+    "markdown": "applications/register.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "RS-485 interface",
+    "html": "applications/rs485.html",
+    "markdown": "applications/rs485.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "BLDC Hall six-step",
+    "html": "applications/six-step.html",
+    "markdown": "applications/six-step.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "PMSM voltage constraint",
+    "html": "applications/voltage-limit.html",
+    "markdown": "applications/voltage-limit.md",
+    "status": "instructional_draft"
+  }
+]

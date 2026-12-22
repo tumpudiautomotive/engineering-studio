@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lithium-ion CC-CV charger | Engineering Studio</title><link rel="stylesheet" href="../assets/style.css"></head><body><main><nav><a href="../index.html">Engineering Studio</a> · <a href="../getting-started.html">Getting started</a> · <a href="../real-parts-first.html">Real parts first</a> · <a href="../tested-examples.html">Tested examples</a> · <a href="../ai-access.html">AI access</a></nav><h1>Lithium-ion CC-CV charger</h1>
+<p class="status">Instructional material from the earlier guide collection. No individual execution is claimed; check the current candidate reference and tested examples.</p>
+<p>Status: conceptual application; Alpha V2 execution not verified.</p>
+<h2>Components</h2>
+<p>12 V source, synchronous buck, gate driver, bootstrap, 100 µH, 220 µF, single-cell model</p>
+<h2>Connections</h2>
+<p>Wire high/low NMOS half bridge, switch node to inductor and cell; sense cell voltage and current; bootstrap diode/capacitor per driver.</p>
+<h2>Control logic</h2>
+<p>For illustrative 4.2 V-rated cell, limit current to 1 A if permitted by cell; transition to 4.2 V CV, terminate at 0.1 A; independent fault cutoff.</p>
+<h2>GUI and simulation procedure</h2>
+<p>Create a blank project, select compatible models, verify pin maps, place and wire components, configure parameters, and compile firmware if required. Associate binary with MCU and select compatible solver. Start with 3.6 V cell model; run switching test at 50 kHz, then averaged long-duration charge. Stop simulation before rewiring. Exact GUI labels and screenshots pending.</p>
+<h2>Acceptance criteria</h2>
+<p>CC near 1 A, CV near 4.2 V, current tapers; no overvoltage.</p>
+<h2>Troubleshooting</h2>
+<p>Verify cell chemistry, temperature limits, reverse current and model validity; not hardware charging instructions.</p>
+<h2>Evidence required</h2>
+<p>Record build, model IDs, project file, firmware source/binary if applicable, solver settings, screenshots and measured traces. No runnable project or execution claimed.</p><footer>Phase 1 candidate 05 + MCP add-on 06 · Documentation updated 19 December 2026 · Private test candidate; not a production release.</footer></main></body></html>

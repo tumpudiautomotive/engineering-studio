@@ -1,0 +1,27 @@
+{
+  "documentation_version": "0.26-phase1-test",
+  "as_of": "20 December 2026",
+  "software_baseline": "candidate 05",
+  "optional_ai_access": "MCP add-on 06",
+  "release_stage": "private_local_test_candidate_not_production",
+  "current_registry_entries": {
+    "unified_component": 671,
+    "primitive": 13,
+    "spice_part": 183,
+    "board_target": 61,
+    "workspace": 24,
+    "analysis_example": 33,
+    "schematic_example": 81
+  },
+  "historical_only_entries": 0,
+  "instructional_guides": 584,
+  "selected_python_tests_passed": 164,
+  "javascript_checks_passed": 84,
+  "bundled_reference_example_checks_passed": 9,
+  "mcp_test_groups_passed": 7,
+  "full_regression_and_pc_acceptance": "pending",
+  "browser_automation": "RC example, live run, pause, resume and stop passed on Windows; complete GUI acceptance pending",
+  "public_hosting": "not performed",
+  "individual_catalogue_validation": "not established",
+  "distribution_review": "pending"
+}

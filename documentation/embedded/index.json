@@ -1,0 +1,434 @@
+[
+  {
+    "title": "ADC and analog sensor input",
+    "html": "embedded/adc.html",
+    "markdown": "embedded/adc.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "TI C2000 F280049C — target configuration",
+    "html": "embedded/board-012.html",
+    "markdown": "embedded/board-012.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "TI C2000 F28379D — target configuration",
+    "html": "embedded/board-013.html",
+    "markdown": "embedded/board-013.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "NXP S32K144 — target configuration",
+    "html": "embedded/board-014.html",
+    "markdown": "embedded/board-014.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Infineon AURIX TC397 — target configuration",
+    "html": "embedded/board-015.html",
+    "markdown": "embedded/board-015.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Microchip dsPIC33CK256MP508 — target configuration",
+    "html": "embedded/board-016.html",
+    "markdown": "embedded/board-016.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Generic C SIL MCU — target configuration",
+    "html": "embedded/board-017.html",
+    "markdown": "embedded/board-017.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Arduino Uno / ATmega328P — target configuration",
+    "html": "embedded/board-018.html",
+    "markdown": "embedded/board-018.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Arduino Nano / ATmega328P — target configuration",
+    "html": "embedded/board-019.html",
+    "markdown": "embedded/board-019.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Arduino Pro Mini 5V / ATmega328P — target configuration",
+    "html": "embedded/board-020.html",
+    "markdown": "embedded/board-020.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Arduino Mega ADK — target configuration",
+    "html": "embedded/board-021.html",
+    "markdown": "embedded/board-021.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "STM32 Black Pill F401 — target configuration",
+    "html": "embedded/board-022.html",
+    "markdown": "embedded/board-022.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Arduino Mega 2560 — target configuration",
+    "html": "embedded/board-023.html",
+    "markdown": "embedded/board-023.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "ATtiny85 — target configuration",
+    "html": "embedded/board-024.html",
+    "markdown": "embedded/board-024.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "STM32F103 — target configuration",
+    "html": "embedded/board-025.html",
+    "markdown": "embedded/board-025.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "STM32 Blue Pill — target configuration",
+    "html": "embedded/board-026.html",
+    "markdown": "embedded/board-026.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "NUCLEO-F401RE — target configuration",
+    "html": "embedded/board-027.html",
+    "markdown": "embedded/board-027.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "NUCLEO-F446RE — target configuration",
+    "html": "embedded/board-028.html",
+    "markdown": "embedded/board-028.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "STM32F4DISCOVERY — target configuration",
+    "html": "embedded/board-029.html",
+    "markdown": "embedded/board-029.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "STM32F407VG — target configuration",
+    "html": "embedded/board-030.html",
+    "markdown": "embedded/board-030.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "STM32F030 — target configuration",
+    "html": "embedded/board-031.html",
+    "markdown": "embedded/board-031.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "STM32F207 — target configuration",
+    "html": "embedded/board-032.html",
+    "markdown": "embedded/board-032.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "STM32F303 — target configuration",
+    "html": "embedded/board-033.html",
+    "markdown": "embedded/board-033.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "STM32F746 — target configuration",
+    "html": "embedded/board-034.html",
+    "markdown": "embedded/board-034.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "STM32G031 — target configuration",
+    "html": "embedded/board-035.html",
+    "markdown": "embedded/board-035.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "STM32G474 — target configuration",
+    "html": "embedded/board-036.html",
+    "markdown": "embedded/board-036.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "STM32H563 — target configuration",
+    "html": "embedded/board-037.html",
+    "markdown": "embedded/board-037.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "STM32H743 — target configuration",
+    "html": "embedded/board-038.html",
+    "markdown": "embedded/board-038.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "STM32L073 — target configuration",
+    "html": "embedded/board-039.html",
+    "markdown": "embedded/board-039.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "STM32L152 — target configuration",
+    "html": "embedded/board-040.html",
+    "markdown": "embedded/board-040.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "STM32L476 — target configuration",
+    "html": "embedded/board-041.html",
+    "markdown": "embedded/board-041.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "STM32L552 — target configuration",
+    "html": "embedded/board-042.html",
+    "markdown": "embedded/board-042.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "STM32U083 — target configuration",
+    "html": "embedded/board-043.html",
+    "markdown": "embedded/board-043.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "STM32U575 — target configuration",
+    "html": "embedded/board-044.html",
+    "markdown": "embedded/board-044.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "STM32WB55 — target configuration",
+    "html": "embedded/board-045.html",
+    "markdown": "embedded/board-045.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "STM32WL55 — target configuration",
+    "html": "embedded/board-046.html",
+    "markdown": "embedded/board-046.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "NUCLEO-G474RE — target configuration",
+    "html": "embedded/board-047.html",
+    "markdown": "embedded/board-047.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "NUCLEO-H743ZI2 — target configuration",
+    "html": "embedded/board-048.html",
+    "markdown": "embedded/board-048.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "NUCLEO-L476RG — target configuration",
+    "html": "embedded/board-049.html",
+    "markdown": "embedded/board-049.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "ESP32 — target configuration",
+    "html": "embedded/board-050.html",
+    "markdown": "embedded/board-050.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "ESP32-DevKitC — target configuration",
+    "html": "embedded/board-051.html",
+    "markdown": "embedded/board-051.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "ESP32-S3-DevKitC-1 — target configuration",
+    "html": "embedded/board-052.html",
+    "markdown": "embedded/board-052.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "ESP32-C3-DevKitM-1 — target configuration",
+    "html": "embedded/board-053.html",
+    "markdown": "embedded/board-053.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "ESP32-C6-DevKitC-1 — target configuration",
+    "html": "embedded/board-054.html",
+    "markdown": "embedded/board-054.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "ESP8266 — target configuration",
+    "html": "embedded/board-055.html",
+    "markdown": "embedded/board-055.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "ESP32-S2 — target configuration",
+    "html": "embedded/board-056.html",
+    "markdown": "embedded/board-056.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "ESP32-C2 — target configuration",
+    "html": "embedded/board-057.html",
+    "markdown": "embedded/board-057.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "ESP32-C5 — target configuration",
+    "html": "embedded/board-058.html",
+    "markdown": "embedded/board-058.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "ESP32-H2 — target configuration",
+    "html": "embedded/board-059.html",
+    "markdown": "embedded/board-059.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "ESP32-P4 — target configuration",
+    "html": "embedded/board-060.html",
+    "markdown": "embedded/board-060.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Raspberry Pi Pico — target configuration",
+    "html": "embedded/board-061.html",
+    "markdown": "embedded/board-061.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Raspberry Pi Pico 2 — target configuration",
+    "html": "embedded/board-062.html",
+    "markdown": "embedded/board-062.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Raspberry Pi Pico W — target configuration",
+    "html": "embedded/board-063.html",
+    "markdown": "embedded/board-063.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Raspberry Pi Pico 2 W — target configuration",
+    "html": "embedded/board-064.html",
+    "markdown": "embedded/board-064.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "RP2040 — target configuration",
+    "html": "embedded/board-065.html",
+    "markdown": "embedded/board-065.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "RP2350 — target configuration",
+    "html": "embedded/board-066.html",
+    "markdown": "embedded/board-066.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Raspberry Pi Zero 2 W — target configuration",
+    "html": "embedded/board-067.html",
+    "markdown": "embedded/board-067.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Raspberry Pi 3 Model B+ — target configuration",
+    "html": "embedded/board-068.html",
+    "markdown": "embedded/board-068.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Raspberry Pi 4 Model B — target configuration",
+    "html": "embedded/board-069.html",
+    "markdown": "embedded/board-069.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Raspberry Pi 5 — target configuration",
+    "html": "embedded/board-070.html",
+    "markdown": "embedded/board-070.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Raspberry Pi Compute Module 4 — target configuration",
+    "html": "embedded/board-071.html",
+    "markdown": "embedded/board-071.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Raspberry Pi Compute Module 5 — target configuration",
+    "html": "embedded/board-072.html",
+    "markdown": "embedded/board-072.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "CAN and CAN-FD communication",
+    "html": "embedded/can.html",
+    "markdown": "embedded/can.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Firmware debugging and closed-loop acceptance",
+    "html": "embedded/debug.html",
+    "markdown": "embedded/debug.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Environment and firmware compilation",
+    "html": "embedded/environment.html",
+    "markdown": "embedded/environment.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "GPIO output and input",
+    "html": "embedded/gpio.html",
+    "markdown": "embedded/gpio.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "I²C addressing and display",
+    "html": "embedded/i2c.html",
+    "markdown": "embedded/i2c.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "External interrupts and debounce",
+    "html": "embedded/interrupts.html",
+    "markdown": "embedded/interrupts.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "PWM duty cycle and filtering",
+    "html": "embedded/pwm.html",
+    "markdown": "embedded/pwm.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "SPI transfer",
+    "html": "embedded/spi.html",
+    "markdown": "embedded/spi.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Timers and periodic interrupts",
+    "html": "embedded/timers.html",
+    "markdown": "embedded/timers.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "UART serial communication",
+    "html": "embedded/uart.html",
+    "markdown": "embedded/uart.md",
+    "status": "instructional_draft"
+  }
+]

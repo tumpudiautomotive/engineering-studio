@@ -1,0 +1,152 @@
+[
+  {
+    "title": "24 V to 12 V buck",
+    "html": "power/01-buck_average.html",
+    "markdown": "power/01-buck_average.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "12 V to 24 V boost",
+    "html": "power/02-boost_average.html",
+    "markdown": "power/02-boost_average.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Averaged inverter",
+    "html": "power/03-inverter_average.html",
+    "markdown": "power/03-inverter_average.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Complementary PWM",
+    "html": "power/04-pwm_source.html",
+    "markdown": "power/04-pwm_source.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Three-phase modulation",
+    "html": "power/05-pwm_three_phase.html",
+    "markdown": "power/05-pwm_three_phase.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Clarke alpha",
+    "html": "power/06-clarke_alpha.html",
+    "markdown": "power/06-clarke_alpha.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Clarke beta",
+    "html": "power/07-clarke_beta.html",
+    "markdown": "power/07-clarke_beta.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Park d",
+    "html": "power/08-park_d.html",
+    "markdown": "power/08-park_d.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Park q",
+    "html": "power/09-park_q.html",
+    "markdown": "power/09-park_q.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Inverse Park alpha",
+    "html": "power/10-inv_park_alpha.html",
+    "markdown": "power/10-inv_park_alpha.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Inverse Park beta",
+    "html": "power/11-inv_park_beta.html",
+    "markdown": "power/11-inv_park_beta.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Open-loop V/f",
+    "html": "power/12-vf_open.html",
+    "markdown": "power/12-vf_open.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Slip-compensated V/f",
+    "html": "power/13-vf_closed.html",
+    "markdown": "power/13-vf_closed.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Sensored PMSM FOC",
+    "html": "power/14-pmsm_foc.html",
+    "markdown": "power/14-pmsm_foc.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Induction motor FOC",
+    "html": "power/15-induction_foc.html",
+    "markdown": "power/15-induction_foc.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "IPMSM MTPA",
+    "html": "power/16-pmsm_mtpa.html",
+    "markdown": "power/16-pmsm_mtpa.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Voltage-constrained torque",
+    "html": "power/17-pmsm_mtpv.html",
+    "markdown": "power/17-pmsm_mtpv.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Drive protection",
+    "html": "power/18-drive_protection.html",
+    "markdown": "power/18-drive_protection.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Battery discharge",
+    "html": "power/19-battery.html",
+    "markdown": "power/19-battery.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Battery ECM pulse",
+    "html": "power/20-battery_ecm.html",
+    "markdown": "power/20-battery_ecm.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Half-bridge gate driver",
+    "html": "power/21-switch_gate_driver.html",
+    "markdown": "power/21-switch_gate_driver.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Isolated driver",
+    "html": "power/22-switch_isolated_driver.html",
+    "markdown": "power/22-switch_isolated_driver.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "NPC balancing",
+    "html": "power/23-npc_balance_pwm.html",
+    "markdown": "power/23-npc_balance_pwm.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Interleaved PWM",
+    "html": "power/24-converter_pwm_bank.html",
+    "markdown": "power/24-converter_pwm_bank.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Second-order filter",
+    "html": "power/25-filter_lowpass2.html",
+    "markdown": "power/25-filter_lowpass2.md",
+    "status": "instructional_draft"
+  }
+]

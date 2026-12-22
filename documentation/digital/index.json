@@ -1,0 +1,158 @@
+[
+  {
+    "title": "NE555 astable timer",
+    "html": "digital/555.html",
+    "markdown": "digital/555.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "NE556 dual timer",
+    "html": "digital/556.html",
+    "markdown": "digital/556.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "74HC00 NAND package",
+    "html": "digital/74hc00.html",
+    "markdown": "digital/74hc00.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "74HC02 NOR package",
+    "html": "digital/74hc02.html",
+    "markdown": "digital/74hc02.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "74HC86 XOR package",
+    "html": "digital/74hc86.html",
+    "markdown": "digital/74hc86.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "CAN physical layer",
+    "html": "digital/can.html",
+    "markdown": "digital/can.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "CD4011B CMOS NAND",
+    "html": "digital/cd4011.html",
+    "markdown": "digital/cd4011.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "74HC161 synchronous counter",
+    "html": "digital/counter.html",
+    "markdown": "digital/counter.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Quartz crystal equivalent",
+    "html": "digital/crystal.html",
+    "markdown": "digital/crystal.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "74HC138 decoder",
+    "html": "digital/decoder.html",
+    "markdown": "digital/decoder.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "74HC74 D flip-flop",
+    "html": "digital/dff.html",
+    "markdown": "digital/dff.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Digital potentiometer",
+    "html": "digital/digipot.html",
+    "markdown": "digital/digipot.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "I2C EEPROM 24LC256",
+    "html": "digital/eeprom.html",
+    "markdown": "digital/eeprom.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Ethernet PHY interface",
+    "html": "digital/ethernet.html",
+    "markdown": "digital/ethernet.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "SPI NOR flash",
+    "html": "digital/flash.html",
+    "markdown": "digital/flash.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Digital isolation",
+    "html": "digital/isolation.html",
+    "markdown": "digital/isolation.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Logic-level translation",
+    "html": "digital/level.html",
+    "markdown": "digital/level.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "LIN transceiver",
+    "html": "digital/lin.html",
+    "markdown": "digital/lin.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "74HC151 multiplexer",
+    "html": "digital/mux.html",
+    "markdown": "digital/mux.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "PLL lock and tracking",
+    "html": "digital/pll.html",
+    "markdown": "digital/pll.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "SRAM read/write",
+    "html": "digital/ram.html",
+    "markdown": "digital/ram.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Parallel ROM",
+    "html": "digital/rom.html",
+    "markdown": "digital/rom.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "RS232 transceiver",
+    "html": "digital/rs232.html",
+    "markdown": "digital/rs232.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "RS485 half duplex",
+    "html": "digital/rs485.html",
+    "markdown": "digital/rs485.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "74HC595 shift register",
+    "html": "digital/shift.html",
+    "markdown": "digital/shift.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "UART framing",
+    "html": "digital/uart.html",
+    "markdown": "digital/uart.md",
+    "status": "instructional_draft"
+  }
+]

@@ -1,0 +1,464 @@
+[
+  {
+    "title": "Constant — practical example",
+    "html": "tutorials/0001.html",
+    "markdown": "tutorials/0001.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Step — practical example",
+    "html": "tutorials/0002.html",
+    "markdown": "tutorials/0002.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Sine — practical example",
+    "html": "tutorials/0003.html",
+    "markdown": "tutorials/0003.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Ramp — practical example",
+    "html": "tutorials/0004.html",
+    "markdown": "tutorials/0004.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Gain — practical example",
+    "html": "tutorials/0005.html",
+    "markdown": "tutorials/0005.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Sum — practical example",
+    "html": "tutorials/0006.html",
+    "markdown": "tutorials/0006.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Product — practical example",
+    "html": "tutorials/0007.html",
+    "markdown": "tutorials/0007.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Divide — practical example",
+    "html": "tutorials/0008.html",
+    "markdown": "tutorials/0008.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Saturation — practical example",
+    "html": "tutorials/0009.html",
+    "markdown": "tutorials/0009.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Switch — practical example",
+    "html": "tutorials/0010.html",
+    "markdown": "tutorials/0010.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Sin — practical example",
+    "html": "tutorials/0011.html",
+    "markdown": "tutorials/0011.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Cos — practical example",
+    "html": "tutorials/0012.html",
+    "markdown": "tutorials/0012.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Integrator — practical example",
+    "html": "tutorials/0013.html",
+    "markdown": "tutorials/0013.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Lag — practical example",
+    "html": "tutorials/0014.html",
+    "markdown": "tutorials/0014.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Pi — practical example",
+    "html": "tutorials/0015.html",
+    "markdown": "tutorials/0015.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Pid — practical example",
+    "html": "tutorials/0016.html",
+    "markdown": "tutorials/0016.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Unit delay — practical example",
+    "html": "tutorials/0017.html",
+    "markdown": "tutorials/0017.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Delay — practical example",
+    "html": "tutorials/0018.html",
+    "markdown": "tutorials/0018.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Hold — practical example",
+    "html": "tutorials/0019.html",
+    "markdown": "tutorials/0019.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "DC test supply — practical example",
+    "html": "tutorials/0020.html",
+    "markdown": "tutorials/0020.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Resistor — practical example",
+    "html": "tutorials/0021.html",
+    "markdown": "tutorials/0021.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Series resistor — practical example",
+    "html": "tutorials/0022.html",
+    "markdown": "tutorials/0022.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Capacitor + ESR — practical example",
+    "html": "tutorials/0023.html",
+    "markdown": "tutorials/0023.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Capacitor with ESR and ESL — practical example",
+    "html": "tutorials/0024.html",
+    "markdown": "tutorials/0024.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Inductor + DCR — practical example",
+    "html": "tutorials/0025.html",
+    "markdown": "tutorials/0025.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Shielded inductor equivalent — practical example",
+    "html": "tutorials/0026.html",
+    "markdown": "tutorials/0026.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "DC current source — practical example",
+    "html": "tutorials/0027.html",
+    "markdown": "tutorials/0027.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Sine voltage generator — practical example",
+    "html": "tutorials/0028.html",
+    "markdown": "tutorials/0028.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Pulse voltage generator — practical example",
+    "html": "tutorials/0029.html",
+    "markdown": "tutorials/0029.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Potentiometer — practical example",
+    "html": "tutorials/0030.html",
+    "markdown": "tutorials/0030.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Transformer, coupled inductors — practical example",
+    "html": "tutorials/0031.html",
+    "markdown": "tutorials/0031.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Schottky diode model — practical example",
+    "html": "tutorials/0032.html",
+    "markdown": "tutorials/0032.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "IRLZ44N candidate (draft model) — practical example",
+    "html": "tutorials/0033.html",
+    "markdown": "tutorials/0033.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Signal relay, changeover — practical example",
+    "html": "tutorials/0034.html",
+    "markdown": "tutorials/0034.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Voltage-controlled SPST switch — practical example",
+    "html": "tutorials/0035.html",
+    "markdown": "tutorials/0035.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Zero-volt current sense — practical example",
+    "html": "tutorials/0036.html",
+    "markdown": "tutorials/0036.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Voltage probe, high impedance — practical example",
+    "html": "tutorials/0037.html",
+    "markdown": "tutorials/0037.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Red LED — practical example",
+    "html": "tutorials/0038.html",
+    "markdown": "tutorials/0038.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Green LED — practical example",
+    "html": "tutorials/0039.html",
+    "markdown": "tutorials/0039.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Blue LED — practical example",
+    "html": "tutorials/0040.html",
+    "markdown": "tutorials/0040.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Bridge rectifier — practical example",
+    "html": "tutorials/0041.html",
+    "markdown": "tutorials/0041.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Circuit voltage sensor",
+    "html": "tutorials/0042.html",
+    "markdown": "tutorials/0042.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Electrical effort sensor (V)",
+    "html": "tutorials/0043.html",
+    "markdown": "tutorials/0043.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Rotational effort sensor (rad/s)",
+    "html": "tutorials/0044.html",
+    "markdown": "tutorials/0044.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Thermal effort sensor (K)",
+    "html": "tutorials/0045.html",
+    "markdown": "tutorials/0045.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Translational effort sensor (m/s)",
+    "html": "tutorials/0046.html",
+    "markdown": "tutorials/0046.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Electrical current sensor (A)",
+    "html": "tutorials/0047.html",
+    "markdown": "tutorials/0047.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "BLDC Hall sensor (electrical sectors)",
+    "html": "tutorials/0048.html",
+    "markdown": "tutorials/0048.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Voltage source (V)",
+    "html": "tutorials/0049.html",
+    "markdown": "tutorials/0049.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Speed source (rad/s)",
+    "html": "tutorials/0050.html",
+    "markdown": "tutorials/0050.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Temperature difference source (K)",
+    "html": "tutorials/0051.html",
+    "markdown": "tutorials/0051.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Velocity source (m/s)",
+    "html": "tutorials/0052.html",
+    "markdown": "tutorials/0052.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Dc motor — practical tutorial",
+    "html": "tutorials/0053.html",
+    "markdown": "tutorials/0053.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Inertia — practical tutorial",
+    "html": "tutorials/0054.html",
+    "markdown": "tutorials/0054.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Thermal — practical tutorial",
+    "html": "tutorials/0055.html",
+    "markdown": "tutorials/0055.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Junction thermal rc — practical tutorial",
+    "html": "tutorials/0056.html",
+    "markdown": "tutorials/0056.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Rotational inertia (kg*m²) — practical tutorial",
+    "html": "tutorials/0057.html",
+    "markdown": "tutorials/0057.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Inverse viscous damping (rad/s per N*m) — practical tutorial",
+    "html": "tutorials/0058.html",
+    "markdown": "tutorials/0058.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Torsional compliance (rad per N*m) — practical tutorial",
+    "html": "tutorials/0059.html",
+    "markdown": "tutorials/0059.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Mass (kg) — practical tutorial",
+    "html": "tutorials/0060.html",
+    "markdown": "tutorials/0060.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Inverse viscous damping (m/s per N) — practical tutorial",
+    "html": "tutorials/0061.html",
+    "markdown": "tutorials/0061.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Spring compliance (m per N) — practical tutorial",
+    "html": "tutorials/0062.html",
+    "markdown": "tutorials/0062.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Thermal resistance (K/W) — practical tutorial",
+    "html": "tutorials/0063.html",
+    "markdown": "tutorials/0063.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Thermal capacitance (J/K) — practical tutorial",
+    "html": "tutorials/0064.html",
+    "markdown": "tutorials/0064.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Heat-flow sink/source (W) — practical tutorial",
+    "html": "tutorials/0065.html",
+    "markdown": "tutorials/0065.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Torque sink/source (N*m) — practical tutorial",
+    "html": "tutorials/0066.html",
+    "markdown": "tutorials/0066.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Force sink/source (N) — practical tutorial",
+    "html": "tutorials/0067.html",
+    "markdown": "tutorials/0067.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Electromechanical gyrator / ideal motor coupling — practical tutorial",
+    "html": "tutorials/0068.html",
+    "markdown": "tutorials/0068.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Ideal linear motor coupling — practical tutorial",
+    "html": "tutorials/0069.html",
+    "markdown": "tutorials/0069.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "PM DC motor / generator — practical tutorial",
+    "html": "tutorials/0070.html",
+    "markdown": "tutorials/0070.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Three-phase BLDC motor — practical tutorial",
+    "html": "tutorials/0071.html",
+    "markdown": "tutorials/0071.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Three-phase salient / interior PMSM or PM alternator — practical tutorial",
+    "html": "tutorials/0072.html",
+    "markdown": "tutorials/0072.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Three-phase surface PMSM (equal d/q inductances) — practical tutorial",
+    "html": "tutorials/0073.html",
+    "markdown": "tutorials/0073.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Three-phase squirrel-cage induction motor / generator — practical tutorial",
+    "html": "tutorials/0074.html",
+    "markdown": "tutorials/0074.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Two-phase permanent-magnet stepper — practical tutorial",
+    "html": "tutorials/0075.html",
+    "markdown": "tutorials/0075.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Two-phase hybrid stepper — practical tutorial",
+    "html": "tutorials/0076.html",
+    "markdown": "tutorials/0076.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Two-phase variable-reluctance stepper — practical tutorial",
+    "html": "tutorials/0077.html",
+    "markdown": "tutorials/0077.md",
+    "status": "instructional_draft"
+  }
+]

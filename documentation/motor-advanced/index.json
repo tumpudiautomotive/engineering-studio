@@ -1,0 +1,98 @@
+[
+  {
+    "title": "Compound DC machine",
+    "html": "motor-advanced/machine-dc-compound.html",
+    "markdown": "motor-advanced/machine-dc-compound.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Wound-field DC machine",
+    "html": "motor-advanced/machine-dc-field.html",
+    "markdown": "motor-advanced/machine-dc-field.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Single-phase induction machine",
+    "html": "motor-advanced/machine-induction-single.html",
+    "markdown": "motor-advanced/machine-induction-single.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Three-phase induction machine",
+    "html": "motor-advanced/machine-induction.html",
+    "markdown": "motor-advanced/machine-induction.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Linear induction machine",
+    "html": "motor-advanced/machine-linear-induction.html",
+    "markdown": "motor-advanced/machine-linear-induction.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Linear PM synchronous machine",
+    "html": "motor-advanced/machine-linear-pm.html",
+    "markdown": "motor-advanced/machine-linear-pm.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Surface PMSM",
+    "html": "motor-advanced/machine-pmsm-surface.html",
+    "markdown": "motor-advanced/machine-pmsm-surface.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Machine resistance identification",
+    "html": "motor-advanced/machine-resistance-identification.html",
+    "markdown": "motor-advanced/machine-resistance-identification.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Switched reluctance machine",
+    "html": "motor-advanced/machine-srm.html",
+    "markdown": "motor-advanced/machine-srm.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Variable reluctance stepper",
+    "html": "motor-advanced/machine-stepper-vr.html",
+    "markdown": "motor-advanced/machine-stepper-vr.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Wound-field synchronous machine",
+    "html": "motor-advanced/machine-sync-field.html",
+    "markdown": "motor-advanced/machine-sync-field.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Synchronous reluctance machine",
+    "html": "motor-advanced/machine-synrm.html",
+    "markdown": "motor-advanced/machine-synrm.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Universal motor",
+    "html": "motor-advanced/machine-universal.html",
+    "markdown": "motor-advanced/machine-universal.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "PMSM maximum torque per ampere",
+    "html": "motor-advanced/pmsm-mtpa.html",
+    "markdown": "motor-advanced/pmsm-mtpa.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "PMSM maximum torque per voltage",
+    "html": "motor-advanced/pmsm-mtpv.html",
+    "markdown": "motor-advanced/pmsm-mtpv.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "SynRM maximum torque per ampere",
+    "html": "motor-advanced/synrm-mtpa.html",
+    "markdown": "motor-advanced/synrm-mtpa.md",
+    "status": "instructional_draft"
+  }
+]

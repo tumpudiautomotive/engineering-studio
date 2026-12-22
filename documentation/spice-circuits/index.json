@@ -1,0 +1,116 @@
+[
+  {
+    "title": "Series resistor",
+    "html": "spice-circuits/p00f7762c3c470ddda0.html",
+    "markdown": "spice-circuits/p00f7762c3c470ddda0.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Voltage-controlled SPST switch",
+    "html": "spice-circuits/p01126555bf805fe92a.html",
+    "markdown": "spice-circuits/p01126555bf805fe92a.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Connector / jumper",
+    "html": "spice-circuits/p159e78754a808e0674.html",
+    "markdown": "spice-circuits/p159e78754a808e0674.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Sine voltage generator",
+    "html": "spice-circuits/p172369801adeccec50.html",
+    "markdown": "spice-circuits/p172369801adeccec50.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Capacitor with ESR and ESL",
+    "html": "spice-circuits/p21d0beec7fd55a3914.html",
+    "markdown": "spice-circuits/p21d0beec7fd55a3914.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "DC current source",
+    "html": "spice-circuits/p2a9f5145fc49e19596.html",
+    "markdown": "spice-circuits/p2a9f5145fc49e19596.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Voltage-controlled current source",
+    "html": "spice-circuits/p3ac25243a66fad00b4.html",
+    "markdown": "spice-circuits/p3ac25243a66fad00b4.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Shielded inductor equivalent",
+    "html": "spice-circuits/p3f734882a93e8ab86a.html",
+    "markdown": "spice-circuits/p3f734882a93e8ab86a.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "DC battery with internal resistance",
+    "html": "spice-circuits/p417366586b26a2c921.html",
+    "markdown": "spice-circuits/p417366586b26a2c921.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Voltage-controlled voltage source",
+    "html": "spice-circuits/p5a3701d054c28218c7.html",
+    "markdown": "spice-circuits/p5a3701d054c28218c7.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Triangle voltage generator",
+    "html": "spice-circuits/p6a2644e29f7af091d0.html",
+    "markdown": "spice-circuits/p6a2644e29f7af091d0.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Ideal reference 2.5 V",
+    "html": "spice-circuits/p6ec24c37682a4e8c81.html",
+    "markdown": "spice-circuits/p6ec24c37682a4e8c81.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Piecewise-linear voltage ramp",
+    "html": "spice-circuits/p720a2c319d16425133.html",
+    "markdown": "spice-circuits/p720a2c319d16425133.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Zero-volt current sense",
+    "html": "spice-circuits/p7a3c15f9a8d0725505.html",
+    "markdown": "spice-circuits/p7a3c15f9a8d0725505.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Coaxial transmission line",
+    "html": "spice-circuits/p8bc102338a0ab0589a.html",
+    "markdown": "spice-circuits/p8bc102338a0ab0589a.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Voltage probe, high impedance",
+    "html": "spice-circuits/pc46fc5629ff5883bc1.html",
+    "markdown": "spice-circuits/pc46fc5629ff5883bc1.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Transformer, coupled inductors",
+    "html": "spice-circuits/pea6159ee0407e67961.html",
+    "markdown": "spice-circuits/pea6159ee0407e67961.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Pulse voltage generator",
+    "html": "spice-circuits/pec00448ac57abe7ef6.html",
+    "markdown": "spice-circuits/pec00448ac57abe7ef6.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Quartz crystal equivalent",
+    "html": "spice-circuits/peee04705606c0bd65e.html",
+    "markdown": "spice-circuits/peee04705606c0bd65e.md",
+    "status": "instructional_draft"
+  }
+]

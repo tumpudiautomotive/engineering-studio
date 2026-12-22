@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Half bridge shoot-through | Engineering Studio</title><link rel="stylesheet" href="../assets/style.css"></head><body><main><nav><a href="../index.html">Engineering Studio</a> · <a href="../getting-started.html">Getting started</a> · <a href="../real-parts-first.html">Real parts first</a> · <a href="../tested-examples.html">Tested examples</a> · <a href="../ai-access.html">AI access</a></nav><h1>Half bridge shoot-through</h1>
+<p class="status">Instructional material from the earlier guide collection. No individual execution is claimed; check the current candidate reference and tested examples.</p>
+<p>Status: conceptual diagnostic exercise; Individual workflow not verified in candidate 05.</p>
+<h2>Reproduce</h2>
+<p>Complementary PWM, gate driver, two MOSFETs. Begin with a known-good configuration, save a copy, then introduce one fault at a time.</p>
+<h2>Diagnose</h2>
+<p>Observe both gate-source voltages and DC link current. Record configuration, solver, time step and measured signals.</p>
+<h2>Expected benchmark</h2>
+<p>No simultaneous commanded on-state; actual dead time must exceed switching overlap.</p>
+<h2>Correction</h2>
+<p>Add interlock and validate turn-off delays.</p>
+<h2>Retest</h2>
+<p>Restore the baseline and repeat with identical settings. Record actual versus expected, tolerance justified by model fidelity, and pass/fail. If the required component or engine is unavailable, mark blocked rather than passed.</p><footer>Phase 1 candidate 05 + MCP add-on 06 · Documentation updated 19 December 2026 · Private test candidate; not a production release.</footer></main></body></html>

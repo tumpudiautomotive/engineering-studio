@@ -1,0 +1,122 @@
+[
+  {
+    "title": "Common-emitter amplifier",
+    "html": "analog/bjt-amplifier.html",
+    "markdown": "analog/bjt-amplifier.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "NPN BJT low-side switch",
+    "html": "analog/bjt-switch.html",
+    "markdown": "analog/bjt-switch.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Open-collector comparator",
+    "html": "analog/comparator.html",
+    "markdown": "analog/comparator.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "DIAC breakover",
+    "html": "analog/diac.html",
+    "markdown": "analog/diac.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "IGBT switching",
+    "html": "analog/igbt.html",
+    "markdown": "analog/igbt.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "N-channel JFET self-bias",
+    "html": "analog/jfet.html",
+    "markdown": "analog/jfet.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "NMOS resistive switching",
+    "html": "analog/mosfet.html",
+    "markdown": "analog/mosfet.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Analog multiplier",
+    "html": "analog/multiplier.html",
+    "markdown": "analog/multiplier.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Inverting operational amplifier",
+    "html": "analog/opamp.html",
+    "markdown": "analog/opamp.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Phototransistor optocoupler",
+    "html": "analog/opto.html",
+    "markdown": "analog/opto.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Precision half-wave rectifier",
+    "html": "analog/precision.html",
+    "markdown": "analog/precision.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "RC high-pass filter",
+    "html": "analog/rc-high.html",
+    "markdown": "analog/rc-high.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "RC low-pass filter",
+    "html": "analog/rc-low.html",
+    "markdown": "analog/rc-low.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Voltage reference",
+    "html": "analog/reference.html",
+    "markdown": "analog/reference.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Linear 5 V regulator",
+    "html": "analog/regulator.html",
+    "markdown": "analog/regulator.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "SCR latching",
+    "html": "analog/scr.html",
+    "markdown": "analog/scr.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "TRIAC phase control",
+    "html": "analog/triac.html",
+    "markdown": "analog/triac.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Bidirectional TVS clamp",
+    "html": "analog/tvs.html",
+    "markdown": "analog/tvs.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "UJT relaxation oscillator",
+    "html": "analog/ujt.html",
+    "markdown": "analog/ujt.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Zener shunt regulator",
+    "html": "analog/zener.html",
+    "markdown": "analog/zener.md",
+    "status": "instructional_draft"
+  }
+]

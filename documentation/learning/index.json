@@ -1,0 +1,62 @@
+[
+  {
+    "title": "Analog circuits and instruments",
+    "html": "learning/analog.html",
+    "markdown": "learning/analog.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Digital logic and ICs",
+    "html": "learning/digital.html",
+    "markdown": "learning/digital.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Basic electronics",
+    "html": "learning/electronics.html",
+    "markdown": "learning/electronics.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Embedded firmware",
+    "html": "learning/embedded.html",
+    "markdown": "learning/embedded.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "EV systems and battery charging",
+    "html": "learning/ev.html",
+    "markdown": "learning/ev.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Sensors and embedded applications",
+    "html": "learning/iot.html",
+    "markdown": "learning/iot.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Electric machines and drives",
+    "html": "learning/motors.html",
+    "markdown": "learning/motors.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "PCB and engineering analysis",
+    "html": "learning/pcb.html",
+    "markdown": "learning/pcb.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Physical systems and automation",
+    "html": "learning/physical.html",
+    "markdown": "learning/physical.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Power electronics",
+    "html": "learning/power.html",
+    "markdown": "learning/power.md",
+    "status": "instructional_draft"
+  }
+]

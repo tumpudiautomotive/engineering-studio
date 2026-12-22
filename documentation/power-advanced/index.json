@@ -1,0 +1,122 @@
+[
+  {
+    "title": "CC-CV converter stability",
+    "html": "power-advanced/converter-cccv.html",
+    "markdown": "power-advanced/converter-cccv.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Converter fault latch",
+    "html": "power-advanced/converter-fault-latch.html",
+    "markdown": "power-advanced/converter-fault-latch.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Resonant converter control",
+    "html": "power-advanced/converter-frequency-control.html",
+    "markdown": "power-advanced/converter-frequency-control.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Phase-shift converter control",
+    "html": "power-advanced/converter-phase-shift.html",
+    "markdown": "power-advanced/converter-phase-shift.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Switching loss estimation",
+    "html": "power-advanced/device-loss-estimator.html",
+    "markdown": "power-advanced/device-loss-estimator.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Active PFC reference",
+    "html": "power-advanced/grid-pfc-reference.html",
+    "markdown": "power-advanced/grid-pfc-reference.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Two-winding HF transformer",
+    "html": "power-advanced/hf-transformer-2.html",
+    "markdown": "power-advanced/hf-transformer-2.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Three-winding transformer",
+    "html": "power-advanced/hf-transformer-3.html",
+    "markdown": "power-advanced/hf-transformer-3.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "HF transformer parasitics and snubber",
+    "html": "power-advanced/hf-transformer-parasitic-2.html",
+    "markdown": "power-advanced/hf-transformer-parasitic-2.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Junction thermal model",
+    "html": "power-advanced/junction-thermal-rc.html",
+    "markdown": "power-advanced/junction-thermal-rc.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "NPC neutral balancing",
+    "html": "power-advanced/npc-balance-pwm.html",
+    "markdown": "power-advanced/npc-balance-pwm.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Three-level NPC inverter",
+    "html": "power-advanced/npc-three-level.html",
+    "markdown": "power-advanced/npc-three-level.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Power diode",
+    "html": "power-advanced/switch-diode.html",
+    "markdown": "power-advanced/switch-diode.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "GaN FET",
+    "html": "power-advanced/switch-gan.html",
+    "markdown": "power-advanced/switch-gan.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Half bridge driver",
+    "html": "power-advanced/switch-gate-driver.html",
+    "markdown": "power-advanced/switch-gate-driver.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "IGBT switching",
+    "html": "power-advanced/switch-igbt.html",
+    "markdown": "power-advanced/switch-igbt.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Isolated gate driver",
+    "html": "power-advanced/switch-isolated-driver.html",
+    "markdown": "power-advanced/switch-isolated-driver.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "MOSFET switching",
+    "html": "power-advanced/switch-mosfet.html",
+    "markdown": "power-advanced/switch-mosfet.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "SiC MOSFET",
+    "html": "power-advanced/switch-sic.html",
+    "markdown": "power-advanced/switch-sic.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "TVS clamp",
+    "html": "power-advanced/switch-tvs.html",
+    "markdown": "power-advanced/switch-tvs.md",
+    "status": "instructional_draft"
+  }
+]

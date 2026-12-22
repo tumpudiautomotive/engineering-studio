@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0d1514">
+<title>Engineering Studio | Tumpudi Automotive</title>
+<meta name="description" content="An integrated engineering workspace for circuit simulation, embedded systems, PCB design, electromagnetic and thermal analysis.">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Engineering Studio","applicationCategory":"EngineeringApplication","operatingSystem":"Web browser","url":"https://es.tumpudi.in/","description":"Browser-based engineering workspace: circuit simulation with real parts, microcontroller firmware, schematic and PCB, EMI/EMC and thermal checks, and AI access through MCP. Beta.","publisher":{"@type":"Organization","name":"Tumpudi Automotive Private Limited","email":"info@tumpudi.in"},"softwareHelp":"https://es.tumpudi.in/documentation/","releaseNotes":"https://es.tumpudi.in/documentation/release-notes.html"}</script>
+<link rel="alternate" type="text/plain" title="LLM summary" href="llms.txt">
+</head>
+<body>
+<header class="header">
+ <div class="nav wrap">
+  <a class="brand" href="#top" aria-label="Engineering Studio home"><span class="brand-mark"><i></i><i></i><i></i></span><span class="brand-text"><strong>TUMPUDI</strong><small>ENGINEERING STUDIO</small></span></a>
+  <button class="mobile-menu" aria-expanded="false" aria-controls="navigation">Menu <span>☰</span></button>
+  <nav id="navigation" aria-label="Main navigation"><a href="#why">Why Studio</a><a href="#features">Capabilities</a><a href="#workflow">Workflow</a><a href="#applications">Applications</a><a href="#mcp">AI Integration</a><a href="documentation/">Documentation</a><a href="ai.html">For AI</a><a href="contact.html">Contact</a></nav>
+  <button class="button primary login" data-login>Login</button>
+ </div>
+</header>
+<main id="top">
+ <section class="hero">
+  <div class="wrap hero-grid">
+   <div class="hero-copy">
+    <div class="eyebrow"><span class="status"></span> TUMPUDI AUTOMOTIVE · ENGINEERING SOFTWARE</div>
+    <div class="beta-tag" role="note"><span class="beta-dot"></span><strong>Under Beta Testing</strong><span>Open to selected individuals only</span></div>
+    <h1>Build what<br> your library <em>cannot.</em></h1>
+    <p>Create your own components and systems. Connect real firmware to circuits, turn designs into PCBs, and evaluate electrical, electromagnetic and thermal behaviour in one engineering workspace.</p>
+    <div class="actions"><a class="button primary" href="#why">Discover what makes it different</a><button class="button outline" data-login>Access Engineering Studio</button></div>
+    <div class="hero-note"><span></span> Built for engineers, researchers and technical institutions.</div>
+   </div>
+   <div class="hero-visual">
+    <div class="hero-photo" aria-label="Illustrative power electronics laboratory prototype" role="img"></div>
+    <div class="visual-overlay"><span class="visual-label">THE ENGINEERING WORKFLOW</span><strong>Design. Simulate. Validate.</strong><div class="visual-tags"><span>Circuit</span><span>Firmware</span><span>PCB</span><span>Thermal</span></div></div>
+    <div class="image-caption">Illustrative engineering prototype</div>
+   </div>
+  </div>
+ </section>
+ <section class="strip"><div class="wrap strip-inner"><span>One connected workspace</span><div>Circuit &amp; System Design</div><div>Embedded Systems</div><div>PCB Engineering</div><div>Engineering Validation</div></div></section>
+ <section class="section wrap" id="why">
+  <div class="section-head"><div class="eyebrow dark">WHY ENGINEERING STUDIO</div><h2>Not just a simulator.<br><em>An environment you can extend.</em></h2><p>A growing library is only the starting point. Engineering Studio lets you model the parts and systems you need, then carry those designs into simulation and engineering validation.</p></div>
+  <div class="difference-hero">
+   <div class="difference-copy"><div class="eyebrow dark">CUSTOM COMPONENTS</div><h3>Missing a component?<br>Create it.</h3><p>Define electrical behaviour from datasheet parameters, import a manufacturer's SPICE model, or develop a supported custom code model. Assign the pins, configure its properties and use the component in your circuit.</p><div class="difference-tags"><span>Datasheet-based models</span><span>Manufacturer SPICE</span><span>Python · C · C++ models</span></div></div>
+   <div class="model-flow" aria-label="Custom component creation workflow"><div class="model-source"><span>DATASHEET</span><span>SPICE MODEL</span><span>CUSTOM CODE</span></div><div class="model-connector"></div><div class="model-part"><div class="pins left"><i></i><i></i><i></i></div><strong>Custom component</strong><small>Parameters · pins · behaviour</small><div class="pins right"><i></i><i></i><i></i></div></div><div class="model-connector"></div><div class="model-out">Use in your engineering design</div></div>
+  </div>
+  <div class="difference-grid">
+   <article><h3>Build your own systems</h3><p>Group connected components into reusable subsystems with defined external pins. Make converters, controllers, sensing circuits and larger systems from the building blocks you create.</p><div class="mini-system"><span>Power</span><span>Control</span><span>Sensing</span></div></article>
+   <article><h3>Run code inside the design</h3><p>Connect MCU firmware, PWM signals, sensors and feedback to the electrical simulation. Work with supported target builds and debugging, or test control logic through SIL.</p><div class="mini-system"><span>Firmware</span><span>Feedback</span><span>Circuit</span></div></article>
+   <article><h3>Design beyond the circuit</h3><p>Bring schematic, PCB, switching losses, magnetics, EMI/EMC screening and cooling decisions into the same workflow instead of treating them as isolated tasks.</p><div class="mini-system"><span>PCB</span><span>EMI</span><span>Thermal</span></div></article>
+   <article><h3>Let AI work with the tools</h3><p>Give an authorized assistant access to the engineering operations through MCP. Build designs from scratch, run supported analysis, follow the work in the GUI and record demonstrations.</p><div class="mini-system"><span>MCP</span><span>Live GUI</span><span>Recording</span></div></article>
+  </div>
+ </section>
+ <section class="section wrap" id="features">
+  <div class="section-head"><div class="eyebrow dark">CAPABILITIES</div><h2>One platform.<br><em>Multiple engineering disciplines.</em></h2><p>Move between disciplines without losing the relationship between the circuit, its controller, the board and its physical behaviour.</p></div>
+  <div class="features">
+   <article class="feature"><div class="feature-symbol"><span class="sym circuit">⌁</span></div><h3>Component &amp; system design</h3><p>Select real components, create models from datasheets, define reusable subsystems and assemble electrical and multi-domain systems.</p><ul><li>Component libraries and custom parts</li><li>Hierarchical system creation</li><li>Power electronics and magnetics</li></ul></article>
+   <article class="feature"><div class="feature-symbol"><span class="sym">∿</span></div><h3>Circuit simulation</h3><p>Study switching behaviour, sensor response, feedback and electrical performance with connected simulation tools.</p><ul><li>Transient, DC and AC analysis</li><li>Waveforms and measurements</li><li>Parameter sweeps and fault analysis</li></ul></article>
+   <article class="feature"><div class="feature-symbol code-symbol">[&nbsp;]</div><h3>Microcontrollers &amp; firmware</h3><p>Write controller logic, connect sensors and actuators and explore supported firmware compilation, debugging and co-simulation.</p><ul><li>MCU source and feedback workflows</li><li>Native emulation where supported</li><li>SIL and local HIL interfaces</li></ul></article>
+   <article class="feature"><div class="feature-symbol"><span class="pcb-symbol">▦</span></div><h3>Schematic &amp; PCB</h3><p>Turn a circuit concept into an organized schematic and board design with placement, routing and engineering checks.</p><ul><li>Footprints and board constraints</li><li>Component placement and routing</li><li>Electrical and design-rule checks</li></ul></article>
+   <article class="feature"><div class="feature-symbol"><span class="sym">≋</span></div><h3>EMI &amp; EMC</h3><p>Investigate switching noise, harmonics and layout effects early, then explore filtering and grounding improvements.</p><ul><li>Frequency-domain screening</li><li>Conducted noise estimates</li><li>Design refinement</li></ul></article>
+   <article class="feature"><div class="feature-symbol"><span class="sym">♨</span></div><h3>Thermal &amp; cooling</h3><p>Use component loss estimates to evaluate temperatures, thermal paths and cooling requirements.</p><ul><li>Electrothermal analysis</li><li>Heatsink and cooling selection</li><li>Temperature comparison</li></ul></article>
+   <article class="feature"><div class="feature-symbol"><span class="sym">⊙</span></div><h3>Magnetics &amp; field analysis</h3><p>Explore inductors, transformers and electromagnetic field models as part of power conversion and electrical machine design.</p><ul><li>Magnetic sizing and winding losses</li><li>Nonlinear magnetic models</li><li>Supported field solver workflows</li></ul></article>
+   <article class="feature"><div class="feature-symbol"><span class="sym">⌁</span></div><h3>Sensors &amp; system feedback</h3><p>Model the relationship between electrical signals, control logic, actuators and their environment.</p><ul><li>Sensor and actuator integration</li><li>Closed-loop control response</li><li>Functional and sampled co-simulation</li></ul></article>
+   <article class="feature"><div class="feature-symbol"><span class="sym">✓</span></div><h3>Diagnostics &amp; optimization</h3><p>Investigate where designs fail, compare alternatives and refine operating conditions using results rather than assumptions.</p><ul><li>Fault injection and tolerance analysis</li><li>Component stress and loss estimates</li><li>Design iterations and validation</li></ul></article>
+  </div>
+  <p class="subtle">Beta capabilities vary by installed solver, MCU target and provisioned toolchain. Simulation-based screening is not certification or physical hardware validation.</p>
+ </section>
+ <section class="workflow dark-section" id="workflow">
+  <div class="wrap workflow-grid">
+   <div><div class="eyebrow">CONNECTED WORKFLOW</div><h2>Follow the design.<br><em>Not the tools.</em></h2><p>Explore how an MCU-controlled battery charger moves from specifications to an engineering design, combining electrical, firmware and physical considerations.</p><div class="step-list" role="tablist" aria-label="Charger design stages">
+   <button role="tab" id="step-0" aria-selected="true" aria-controls="stage" data-step="0" class="selected"><span>01</span> Requirements &amp; components<span class="step-indicator">＋</span></button>
+   <button role="tab" id="step-1" aria-selected="false" aria-controls="stage" data-step="1"><span>02</span> Circuit &amp; embedded control<span class="step-indicator">＋</span></button>
+   <button role="tab" id="step-2" aria-selected="false" aria-controls="stage" data-step="2"><span>03</span> Schematic &amp; board<span class="step-indicator">＋</span></button>
+   <button role="tab" id="step-3" aria-selected="false" aria-controls="stage" data-step="3"><span>04</span> EMI, thermal &amp; cooling<span class="step-indicator">＋</span></button>
+   </div></div>
+   <div class="stage" id="stage" role="tabpanel" aria-labelledby="step-0" tabindex="0">
+    <div class="stage-top"><span class="stage-dot"></span><span>DESIGN WALKTHROUGH</span><span id="stage-category">SYSTEM DESIGN</span></div>
+    <div id="stage-diagram" class="stage-diagram"></div>
+    <div class="stage-content"><h3 id="stage-title"></h3><p id="stage-description"></p><ul id="stage-items"></ul></div>
+   </div>
+  </div>
+ </section>
+ <section class="section wrap" id="applications">
+  <div class="section-head"><div class="eyebrow dark">APPLICATIONS</div><h2>Made for real<br><em>engineering challenges.</em></h2></div>
+  <div class="applications-grid">
+    <article><span class="app-icon">⚡</span><h3>Power electronics</h3><p>Converters, inverters, chargers, power supplies and magnetic components.</p></article>
+    <article><span class="app-icon">◉</span><h3>Automotive &amp; EV</h3><p>Motor control, battery systems, embedded ECUs and vehicle electronics.</p></article>
+    <article><span class="app-icon">⌘</span><h3>Embedded &amp; automation</h3><p>Sensor networks, control algorithms, microcontroller projects and actuators.</p></article>
+    <article><span class="app-icon">▤</span><h3>Education &amp; research</h3><p>Hands-on circuit development, virtual experiments and institutional engineering labs.</p></article>
+  </div>
+ </section>
+ <section class="mcp-section" id="mcp">
+  <div class="wrap mcp-grid"><div><div class="eyebrow dark">AI INTEGRATION</div><h2>Engineer with<br><em>an AI collaborator.</em></h2><p>Engineering Studio exposes supported engineering operations via MCP. Authorized AI tools can help build designs, run analyses, explain results and guide live demonstrations — while the project stays in your workspace.</p><div class="mcp-shields"><span>Account-specific access</span><span>User-controlled permissions</span><span>Demonstration recording</span></div></div>
+  <div class="mcp-flow"><div class="flow-box"><b>AI assistant</b><small>Engineering instructions</small></div><div class="flow-link">⇅</div><div class="flow-box main"><b>Engineering Studio MCP</b><small>Authorized engineering operations</small></div><div class="flow-link">⇅</div><div class="flow-bottom"><div class="flow-box"><b>Project</b><small>Design &amp; results</small></div><div class="flow-box"><b>Studio UI</b><small>Live demonstration</small></div></div></div>
+  </div>
+ </section>
+ <section class="cta"><div class="wrap cta-inner"><div><div class="eyebrow">ENGINEERING STUDIO</div><h2>Your next design<br>starts here.</h2><p>Currently under beta testing. Access is open to selected individuals only.</p></div><button class="button primary" data-login>Login to Engineering Studio</button></div></section>
+</main>
+<footer><div class="wrap footer-top"><a class="brand" href="#top"><span class="brand-mark"><i></i><i></i><i></i></span><span class="brand-text"><strong>TUMPUDI</strong><small>ENGINEERING STUDIO</small></span></a><div class="footer-links"><a href="documentation/">Documentation</a><a href="ai.html">For AI</a><a href="llms.txt">llms.txt</a><a href="https://mobility.tumpudi.in/">Mobility</a><a href="https://skills.tumpudi.in/">Skills</a><a href="#features">Capabilities</a><a href="contact.html">Contact</a><button data-login>Login</button></div></div><div class="wrap footer-bottom"><span>© 2026 Tumpudi Automotive Private Limited.</span><span>Engineering Studio · Beta</span></div></footer>
+<dialog id="login-modal"><form method="dialog"><button class="close" aria-label="Close">×</button></form><div class="eyebrow dark">ENGINEERING STUDIO BETA</div><h2>Access your workspace</h2><p>Engineering Studio is under beta testing and open to selected individuals only. It uses administrator-created accounts. The secure login portal will be linked here when its deployment address is configured.</p><p class="subtle">Existing beta users can sign in using their assigned Engineering Studio portal. No passwords are collected on this landing page.</p><form method="dialog"><button class="button primary">Close</button></form></dialog>
+<script src="app.js"></script>
+</body></html>

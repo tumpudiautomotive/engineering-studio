@@ -1,0 +1,158 @@
+[
+  {
+    "title": "Accelerometer",
+    "html": "embedded-applications/accel.html",
+    "markdown": "embedded-applications/accel.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Piezo buzzer",
+    "html": "embedded-applications/buzzer.html",
+    "markdown": "embedded-applications/buzzer.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Quadrature rotary encoder",
+    "html": "embedded-applications/encoder.html",
+    "markdown": "embedded-applications/encoder.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Temperature-controlled fan",
+    "html": "embedded-applications/fan.html",
+    "markdown": "embedded-applications/fan.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Gyroscope",
+    "html": "embedded-applications/gyro.html",
+    "markdown": "embedded-applications/gyro.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "DC motor H-bridge",
+    "html": "embedded-applications/hbridge.html",
+    "markdown": "embedded-applications/hbridge.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Digital humidity sensor",
+    "html": "embedded-applications/humidity.html",
+    "markdown": "embedded-applications/humidity.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "IMU attitude estimation",
+    "html": "embedded-applications/imu.html",
+    "markdown": "embedded-applications/imu.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Infrared distance sensing",
+    "html": "embedded-applications/ir.html",
+    "markdown": "embedded-applications/ir.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Analog joystick",
+    "html": "embedded-applications/joystick.html",
+    "markdown": "embedded-applications/joystick.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "4×4 matrix keypad",
+    "html": "embedded-applications/keypad.html",
+    "markdown": "embedded-applications/keypad.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "16×2 HD44780 LCD",
+    "html": "embedded-applications/lcd16.html",
+    "markdown": "embedded-applications/lcd16.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "20×4 character LCD",
+    "html": "embedded-applications/lcd20.html",
+    "markdown": "embedded-applications/lcd20.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "8×8 LED matrix",
+    "html": "embedded-applications/matrix.html",
+    "markdown": "embedded-applications/matrix.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "SSD1306 I2C OLED",
+    "html": "embedded-applications/oled.html",
+    "markdown": "embedded-applications/oled.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Pressure measurement",
+    "html": "embedded-applications/pressure.html",
+    "markdown": "embedded-applications/pressure.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Inductive proximity switch",
+    "html": "embedded-applications/proximity.html",
+    "markdown": "embedded-applications/proximity.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Hobby servo",
+    "html": "embedded-applications/servo.html",
+    "markdown": "embedded-applications/servo.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Seven-segment display",
+    "html": "embedded-applications/sevenseg.html",
+    "markdown": "embedded-applications/sevenseg.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Solenoid switching",
+    "html": "embedded-applications/solenoid.html",
+    "markdown": "embedded-applications/solenoid.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Speaker driver",
+    "html": "embedded-applications/speaker.html",
+    "markdown": "embedded-applications/speaker.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Stepper motor positioning",
+    "html": "embedded-applications/stepper.html",
+    "markdown": "embedded-applications/stepper.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Temperature feedback",
+    "html": "embedded-applications/temp.html",
+    "markdown": "embedded-applications/temp.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "SPI TFT display",
+    "html": "embedded-applications/tft.html",
+    "markdown": "embedded-applications/tft.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Ultrasonic ranging",
+    "html": "embedded-applications/ultrasonic.html",
+    "markdown": "embedded-applications/ultrasonic.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Addressable RGB LEDs",
+    "html": "embedded-applications/ws2812.html",
+    "markdown": "embedded-applications/ws2812.md",
+    "status": "instructional_draft"
+  }
+]

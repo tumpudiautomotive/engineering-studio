@@ -1,0 +1,695 @@
+[
+  {
+    "id": "unified:constant",
+    "title": "Constant",
+    "setup": "Set value=3. Observe O_out.",
+    "expected": "3 at all times.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0001.html",
+    "markdown": "tutorials/0001.md"
+  },
+  {
+    "id": "unified:step",
+    "title": "Step",
+    "setup": "Set before=0, after=5, at=0.1. Observe before and after transition.",
+    "expected": "0 before 0.1 s; 5 after.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0002.html",
+    "markdown": "tutorials/0002.md"
+  },
+  {
+    "id": "unified:sine",
+    "title": "Sine",
+    "setup": "Set amplitude=2, frequency=1, phase=0. Observe one second.",
+    "expected": "2 sin(2πt), peak magnitude 2.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0003.html",
+    "markdown": "tutorials/0003.md"
+  },
+  {
+    "id": "unified:ramp",
+    "title": "Ramp",
+    "setup": "Set slope=2, offset=1. Observe at t=0 and 1 s.",
+    "expected": "1 and 3.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0004.html",
+    "markdown": "tutorials/0004.md"
+  },
+  {
+    "id": "unified:gain",
+    "title": "Gain",
+    "setup": "Connect Constant(value=3) to I_u; set k=2.",
+    "expected": "6.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0005.html",
+    "markdown": "tutorials/0005.md"
+  },
+  {
+    "id": "unified:sum",
+    "title": "Sum",
+    "setup": "Connect constants 3 and 4 to I_a and I_b; set ka=kb=1.",
+    "expected": "7.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0006.html",
+    "markdown": "tutorials/0006.md"
+  },
+  {
+    "id": "unified:product",
+    "title": "Product",
+    "setup": "Connect constants 3 and 4 to I_a and I_b.",
+    "expected": "12.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0007.html",
+    "markdown": "tutorials/0007.md"
+  },
+  {
+    "id": "unified:divide",
+    "title": "Divide",
+    "setup": "Connect constants 6 and 2 to I_a and I_b.",
+    "expected": "3; avoid zero denominator.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0008.html",
+    "markdown": "tutorials/0008.md"
+  },
+  {
+    "id": "unified:saturation",
+    "title": "Saturation",
+    "setup": "Connect Constant(value=3) to I_u; set lo=-1, hi=1.",
+    "expected": "1.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0009.html",
+    "markdown": "tutorials/0009.md"
+  },
+  {
+    "id": "unified:switch",
+    "title": "Switch",
+    "setup": "Connect constants 2 and 7 to I_a and I_b; sweep I_control from -1 to 1 with threshold=0.",
+    "expected": "Output selects one of 2 or 7; branch polarity requires source verification.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0010.html",
+    "markdown": "tutorials/0010.md"
+  },
+  {
+    "id": "unified:sin",
+    "title": "Sin",
+    "setup": "Connect Constant(value=0) to I_u.",
+    "expected": "0.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0011.html",
+    "markdown": "tutorials/0011.md"
+  },
+  {
+    "id": "unified:cos",
+    "title": "Cos",
+    "setup": "Connect Constant(value=0) to I_u.",
+    "expected": "1.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0012.html",
+    "markdown": "tutorials/0012.md"
+  },
+  {
+    "id": "unified:integrator",
+    "title": "Integrator",
+    "setup": "Connect Constant(value=2) to I_u; initial=0.",
+    "expected": "2t; 2 at 1 s.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0013.html",
+    "markdown": "tutorials/0013.md"
+  },
+  {
+    "id": "unified:lag",
+    "title": "Lag",
+    "setup": "Connect Constant(value=1) to I_u; tau=0.1, initial=0, k=1.",
+    "expected": "1-exp(-t/0.1); about 0.632 at 0.1 s.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0014.html",
+    "markdown": "tutorials/0014.md"
+  },
+  {
+    "id": "unified:pi",
+    "title": "Pi",
+    "setup": "Connect Constant(value=1) to I_error; kp=1, ki=1, initial=0; retain output limits.",
+    "expected": "Ideal PI: 1+t before saturation.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0015.html",
+    "markdown": "tutorials/0015.md"
+  },
+  {
+    "id": "unified:pid",
+    "title": "Pid",
+    "setup": "Connect Constant(value=1) to I_error; kp=1, ki=1, kd=0, initial=0.",
+    "expected": "Ideal PI-equivalent: 1+t before saturation.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0016.html",
+    "markdown": "tutorials/0016.md"
+  },
+  {
+    "id": "unified:unit_delay",
+    "title": "Unit delay",
+    "setup": "Connect Constant(value=2) to I_u; initial=0, period=0.01.",
+    "expected": "Initial 0 then 2 after a sample delay; exact boundary convention unverified.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0017.html",
+    "markdown": "tutorials/0017.md"
+  },
+  {
+    "id": "unified:delay",
+    "title": "Delay",
+    "setup": "Connect a step source to I_u; initial=0, period=0.01.",
+    "expected": "Delayed transition; exact delay semantics require source verification.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0018.html",
+    "markdown": "tutorials/0018.md"
+  },
+  {
+    "id": "unified:hold",
+    "title": "Hold",
+    "setup": "Connect Ramp(slope=1, offset=0) to I_u; initial=0, period=0.01.",
+    "expected": "Piecewise constant samples; exact sampling phase unverified.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0019.html",
+    "markdown": "tutorials/0019.md"
+  },
+  {
+    "id": "primitive:V",
+    "title": "DC test supply",
+    "setup": "Set v=5; connect P to a 1 kΩ resistor and return resistor to N; reference N to ground.",
+    "expected": "5 V across load; 5 mA.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0020.html",
+    "markdown": "tutorials/0020.md"
+  },
+  {
+    "id": "primitive:R",
+    "title": "Resistor",
+    "setup": "Set r=1000, w=0.25; connect P to 5 V and N to ground.",
+    "expected": "5 mA; 25 mW.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0021.html",
+    "markdown": "tutorials/0021.md"
+  },
+  {
+    "id": "spice:p00f7762c3c470ddda0",
+    "title": "Series resistor",
+    "setup": "Set resistance=1000; apply 10 V between P and N.",
+    "expected": "10 mA; 0.1 W.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0022.html",
+    "markdown": "tutorials/0022.md"
+  },
+  {
+    "id": "primitive:C",
+    "title": "Capacitor + ESR",
+    "setup": "Set c=0.0001, esr=0.02, ic=0; feed P through 1 kΩ from a 5 V step; N to ground.",
+    "expected": "Approximately 3.16 V at 0.1 s and 4.97 V at 0.5 s.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0023.html",
+    "markdown": "tutorials/0023.md"
+  },
+  {
+    "id": "spice:p21d0beec7fd55a3914",
+    "title": "Capacitor with ESR and ESL",
+    "setup": "Set capacitance=1e-6; feed P through 1 kΩ from a 5 V step; N to ground. Keep default parasitics.",
+    "expected": "Approximately 3.16 V at 1 ms.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0024.html",
+    "markdown": "tutorials/0024.md"
+  },
+  {
+    "id": "primitive:L",
+    "title": "Inductor + DCR",
+    "setup": "Set l=0.01, dcr=0.05; apply a 5 V step through 10 Ω to P; N grounded.",
+    "expected": "Steady current 0.4975 A; time constant 0.995 ms.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0025.html",
+    "markdown": "tutorials/0025.md"
+  },
+  {
+    "id": "spice:p3f734882a93e8ab86a",
+    "title": "Shielded inductor equivalent",
+    "setup": "Set inductance=0.01, dcr=0.1; apply a 5 V step through 10 Ω; N grounded.",
+    "expected": "Steady current 0.495 A; dominant time constant 0.990 ms.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0026.html",
+    "markdown": "tutorials/0026.md"
+  },
+  {
+    "id": "spice:p2a9f5145fc49e19596",
+    "title": "DC current source",
+    "setup": "Set amps=0.001; connect a 1 kΩ load across P and N; ground N.",
+    "expected": "Magnitude of load voltage 1 V; sign depends on model current orientation.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0027.html",
+    "markdown": "tutorials/0027.md"
+  },
+  {
+    "id": "spice:p172369801adeccec50",
+    "title": "Sine voltage generator",
+    "setup": "Set offset=0, amplitude=2, frequency=1000; connect 1 kΩ across P/N; ground N.",
+    "expected": "2 V peak, 4 V peak-to-peak, 1 ms period.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0028.html",
+    "markdown": "tutorials/0028.md"
+  },
+  {
+    "id": "spice:pec00448ac57abe7ef6",
+    "title": "Pulse voltage generator",
+    "setup": "Set low=0, high=5, width=0.0005, period=0.001; connect 1 kΩ across P/N; ground N.",
+    "expected": "Approximately 50% duty and 2.5 V average, ignoring finite edges.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0029.html",
+    "markdown": "tutorials/0029.md"
+  },
+  {
+    "id": "spice:p59fb5e178affaab952",
+    "title": "Potentiometer",
+    "setup": "Set resistance=10000, position=0.5; A=5 V, B=ground; observe W with high impedance.",
+    "expected": "2.5 V at W.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0030.html",
+    "markdown": "tutorials/0030.md"
+  },
+  {
+    "id": "spice:pea6159ee0407e67961",
+    "title": "Transformer, coupled inductors",
+    "setup": "Keep primary=0.01, secondary=0.0025, coupling=0.995. Apply 1 V peak sine at 1 kHz across PRI1/PRI2; observe SEC1/SEC2 with 100 kΩ load and reference secondary for numerical stability.",
+    "expected": "Approximately 0.4975 V peak secondary under light load.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0031.html",
+    "markdown": "tutorials/0031.md"
+  },
+  {
+    "id": "primitive:D",
+    "title": "Schottky diode model",
+    "setup": "Connect 5 V through 1 kΩ to A, K grounded; keep default model; reverse stimulus in a separate run.",
+    "expected": "Forward current positive and below 5 mA; reverse current much smaller away from breakdown.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0032.html",
+    "markdown": "tutorials/0032.md"
+  },
+  {
+    "id": "primitive:FET",
+    "title": "IRLZ44N candidate (draft model)",
+    "setup": "Connect D through 100 Ω to 5 V, S to ground; drive G relative to S with 0 then 5 V.",
+    "expected": "Off current small; on current approaches 50 mA if model is fully enhanced.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0033.html",
+    "markdown": "tutorials/0033.md"
+  },
+  {
+    "id": "spice:p55c3ea8e4209b852ff",
+    "title": "Signal relay, changeover",
+    "setup": "Keep coilr=80; drive COILP relative to COILN from 0 V to a voltage above the model pickup threshold after inspecting model. Connect COM to 5 V and separate 1 kΩ loads from NO and NC to ground.",
+    "expected": "NC load active when released; NO load active when energised.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0034.html",
+    "markdown": "tutorials/0034.md"
+  },
+  {
+    "id": "spice:p01126555bf805fe92a",
+    "title": "Voltage-controlled SPST switch",
+    "setup": "Connect P to 5 V through 1 kΩ, N to ground. Sweep CP relative to CN across model threshold after inspecting model.",
+    "expected": "Current changes from leakage to approximately 5 mA if on resistance is small.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0035.html",
+    "markdown": "tutorials/0035.md"
+  },
+  {
+    "id": "spice:p7a3c15f9a8d0725505",
+    "title": "Zero-volt current sense",
+    "setup": "Insert P/N in series with a 1 kΩ load and 5 V supply.",
+    "expected": "Branch current magnitude 5 mA; voltage drop 0 V.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0036.html",
+    "markdown": "tutorials/0036.md"
+  },
+  {
+    "id": "spice:pc46fc5629ff5883bc1",
+    "title": "Voltage probe, high impedance",
+    "setup": "Connect P to a 5 V node and N to ground. Inspect net voltage.",
+    "expected": "5 V; 5 nA shunt current for 1 GΩ.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0037.html",
+    "markdown": "tutorials/0037.md"
+  },
+  {
+    "id": "spice:pbae8e1c6951d57fd04",
+    "title": "Red LED",
+    "setup": "Connect 5 V through 330 Ω to A; K grounded.",
+    "expected": "About 9.1 mA if forward drop is 2 V; actual model determines current.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0038.html",
+    "markdown": "tutorials/0038.md"
+  },
+  {
+    "id": "spice:p9288f55fd8f786dcc8",
+    "title": "Green LED",
+    "setup": "Connect 5 V through 330 Ω to A; K grounded.",
+    "expected": "About 8.5 mA if forward drop is 2.2 V.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0039.html",
+    "markdown": "tutorials/0039.md"
+  },
+  {
+    "id": "spice:pa7f65e5f1f8e2a34aa",
+    "title": "Blue LED",
+    "setup": "Connect 5 V through 330 Ω to A; K grounded.",
+    "expected": "About 6.1 mA if forward drop is 3 V.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0040.html",
+    "markdown": "tutorials/0040.md"
+  },
+  {
+    "id": "spice:p69f2e289f4bff29a0a",
+    "title": "Bridge rectifier",
+    "setup": "Apply 5 V peak sine to the two AC terminals; connect 1 kΩ across DC output terminals using recovered pin labels.",
+    "expected": "Full-wave pulsating DC; peak below 5 V due to two diode drops.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0041.html",
+    "markdown": "tutorials/0041.md"
+  },
+  {
+    "id": "unified:voltage_sensor",
+    "title": "Circuit voltage sensor",
+    "setup": "Connect P and N across a 5 V electrical source with N referenced. Set gain=1, offset=0. Observe O_out.",
+    "expected": "5 V for a unity-gain differential measurement.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0042.html",
+    "markdown": "tutorials/0042.md"
+  },
+  {
+    "id": "unified:physical_electrical_sensor",
+    "title": "Electrical effort sensor (V)",
+    "setup": "Connect P and N across electrical_effort_source(value=12), with N tied to electrical_reference. Set gain=1, offset=0.",
+    "expected": "12 V differential.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0043.html",
+    "markdown": "tutorials/0043.md"
+  },
+  {
+    "id": "unified:physical_rotational_sensor",
+    "title": "Rotational effort sensor (rad/s)",
+    "setup": "Connect P and N across rotational_effort_source(value=10), N at rotational_reference. Set gain=1, offset=0.",
+    "expected": "10 rad/s differential, approximately 95.49 rpm.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0044.html",
+    "markdown": "tutorials/0044.md"
+  },
+  {
+    "id": "unified:physical_thermal_sensor",
+    "title": "Thermal effort sensor (K)",
+    "setup": "Connect P and N across thermal_effort_source(value=20), N at thermal_reference(value=298.15). Set gain=1, offset=0.",
+    "expected": "20 K differential; P is 318.15 K if the source imposes the stated difference.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0045.html",
+    "markdown": "tutorials/0045.md"
+  },
+  {
+    "id": "unified:physical_translational_sensor",
+    "title": "Translational effort sensor (m/s)",
+    "setup": "Connect P and N across translational_effort_source(value=2), N at translational_reference. Set gain=1, offset=0.",
+    "expected": "2 m/s differential.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0046.html",
+    "markdown": "tutorials/0046.md"
+  },
+  {
+    "id": "unified:physical_electrical_flow_sensor",
+    "title": "Electrical current sensor (A)",
+    "setup": "Insert P and N in series with a 5 V source and 1 kΩ resistive load, with return reference. Set gain=1, offset=0. Check that the model supports series insertion before running.",
+    "expected": "Ideal current magnitude 5 mA; sign depends on orientation. Sensor loading must be checked.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0047.html",
+    "markdown": "tutorials/0047.md"
+  },
+  {
+    "id": "unified:bldc_hall_sensor",
+    "title": "BLDC Hall sensor (electrical sectors)",
+    "setup": "Set poles=4, offset=0. Feed I_angle from Ramp with slope=1 rad/s and offset=0. Observe O_hall_a/b/c and O_sector over 2π seconds.",
+    "expected": "For a conventional four-pole six-sector model, two electrical revolutions per mechanical revolution; six sectors per electrical revolution. Confirm code ordering and edge convention against implementation.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0048.html",
+    "markdown": "tutorials/0048.md"
+  },
+  {
+    "id": "unified:electrical_effort_source",
+    "title": "Voltage source (V)",
+    "setup": "Set value=5. Connect N to electrical_reference and P to a compatible effort sensor. Observe the differential.",
+    "expected": "5 V across P and N, subject to model sign convention.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0049.html",
+    "markdown": "tutorials/0049.md"
+  },
+  {
+    "id": "unified:rotational_effort_source",
+    "title": "Speed source (rad/s)",
+    "setup": "Set value=10. Connect N to rotational_reference and P to a compatible effort sensor. Observe the differential.",
+    "expected": "10 rad/s across P and N, subject to model sign convention.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0050.html",
+    "markdown": "tutorials/0050.md"
+  },
+  {
+    "id": "unified:thermal_effort_source",
+    "title": "Temperature difference source (K)",
+    "setup": "Set value=20. Connect N to thermal_reference and P to a compatible effort sensor. Observe the differential.",
+    "expected": "20 K across P and N, subject to model sign convention.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0051.html",
+    "markdown": "tutorials/0051.md"
+  },
+  {
+    "id": "unified:translational_effort_source",
+    "title": "Velocity source (m/s)",
+    "setup": "Set value=2. Connect N to translational_reference and P to a compatible effort sensor. Observe the differential.",
+    "expected": "2 m/s across P and N, subject to model sign convention.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0052.html",
+    "markdown": "tutorials/0052.md"
+  },
+  {
+    "id": "unified:dc_motor",
+    "title": "Dc motor",
+    "setup": "Set R=0.5, L=0.005, ke=kt=0.1, J=0.01, B=0.001. Feed I_voltage=12 and I_load=0.2. Observe O_out, O_current, O_torque and O_angle.",
+    "expected": "Linear steady state: speed 104.76 rad/s, current 3.048 A, torque 0.3048 Nm.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0053.html",
+    "markdown": "tutorials/0053.md"
+  },
+  {
+    "id": "unified:inertia",
+    "title": "Inertia",
+    "setup": "Set J=0.01, B=0, w0=0, theta0=0. Feed I_torque=0.2 and I_load=0.1 for 1 s.",
+    "expected": "O_out=10 rad/s and O_angle=5 rad at 1 s.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0054.html",
+    "markdown": "tutorials/0054.md"
+  },
+  {
+    "id": "unified:thermal",
+    "title": "Thermal",
+    "setup": "Set Rth=2, Cth=100, T0=25; I_power=10, I_ambient=25. Run for 200 s.",
+    "expected": "O_out=37.64 °C at 200 s; asymptote 45 °C.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0055.html",
+    "markdown": "tutorials/0055.md"
+  },
+  {
+    "id": "unified:junction_thermal_rc",
+    "title": "Junction thermal rc",
+    "setup": "Set rjc=0.5, rca=2, cj=0.1, cc=10; apply I_power=10 and I_ambient=25. Run to steady state.",
+    "expected": "Case 45 °C, junction 50 °C in the ideal two-node network.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0056.html",
+    "markdown": "tutorials/0056.md"
+  },
+  {
+    "id": "unified:rotational_capacity",
+    "title": "Rotational inertia (kg*m²)",
+    "setup": "Set value=0.02, initial_effort=0. Connect P/N across shaft and frame, with torque source across same nodes; orient for +0.2 Nm net torque.",
+    "expected": "Speed increases 10 rad/s per second, absent other loads.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0057.html",
+    "markdown": "tutorials/0057.md"
+  },
+  {
+    "id": "unified:rotational_resistance",
+    "title": "Inverse viscous damping (rad/s per N*m)",
+    "setup": "Set value=2 (inverse damping). Connect P/N across shaft/frame and impose 4 rad/s difference.",
+    "expected": "Resisting torque magnitude 2 Nm; dissipated power 8 W.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0058.html",
+    "markdown": "tutorials/0058.md"
+  },
+  {
+    "id": "unified:rotational_inductance",
+    "title": "Torsional compliance (rad per N*m)",
+    "setup": "Set value=0.1 rad/Nm, initial_flow=0. Impose relative speed 1 rad/s for 0.2 s across P/N.",
+    "expected": "Twist 0.2 rad; restoring torque magnitude 2 Nm.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0059.html",
+    "markdown": "tutorials/0059.md"
+  },
+  {
+    "id": "unified:translational_capacity",
+    "title": "Mass (kg)",
+    "setup": "Set value=2 kg, initial_effort=0. Apply net 4 N across P/N with frame reference.",
+    "expected": "Acceleration 2 m/s²; speed 2 m/s at 1 s.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0060.html",
+    "markdown": "tutorials/0060.md"
+  },
+  {
+    "id": "unified:translational_resistance",
+    "title": "Inverse viscous damping (m/s per N)",
+    "setup": "Set value=0.5 m/s per N; impose 1 m/s relative speed across P/N.",
+    "expected": "Damping force magnitude 2 N; dissipated power 2 W.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0061.html",
+    "markdown": "tutorials/0061.md"
+  },
+  {
+    "id": "unified:translational_inductance",
+    "title": "Spring compliance (m per N)",
+    "setup": "Set value=0.01 m/N, initial_flow=0. Impose 0.1 m/s across P/N for 0.5 s.",
+    "expected": "Extension 0.05 m; restoring force magnitude 5 N.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0062.html",
+    "markdown": "tutorials/0062.md"
+  },
+  {
+    "id": "unified:thermal_resistance",
+    "title": "Thermal resistance (K/W)",
+    "setup": "Set value=2 K/W; impose 20 K across P/N.",
+    "expected": "Heat flow magnitude 10 W.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0063.html",
+    "markdown": "tutorials/0063.md"
+  },
+  {
+    "id": "unified:thermal_capacity",
+    "title": "Thermal capacitance (J/K)",
+    "setup": "Set value=100 J/K, initial_effort=0. Apply net 10 W across P/N with thermal reference.",
+    "expected": "Temperature difference increases 1 K in 10 s.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0064.html",
+    "markdown": "tutorials/0064.md"
+  },
+  {
+    "id": "unified:thermal_flow_source",
+    "title": "Heat-flow sink/source (W)",
+    "setup": "Set value=10 W; connect P/N across thermal resistance 2 K/W and reference, orient to inject heat.",
+    "expected": "Steady temperature difference magnitude 20 K.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0065.html",
+    "markdown": "tutorials/0065.md"
+  },
+  {
+    "id": "unified:rotational_flow_source",
+    "title": "Torque sink/source (N*m)",
+    "setup": "Set value=2 Nm; connect P/N across rotational damping with inverse damping 3 rad/s per Nm.",
+    "expected": "Steady speed magnitude 6 rad/s.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0066.html",
+    "markdown": "tutorials/0066.md"
+  },
+  {
+    "id": "unified:translational_flow_source",
+    "title": "Force sink/source (N)",
+    "setup": "Set value=4 N; connect P/N across inverse damping 0.5 m/s per N.",
+    "expected": "Steady velocity magnitude 2 m/s.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0067.html",
+    "markdown": "tutorials/0067.md"
+  },
+  {
+    "id": "unified:gyrator_rotational",
+    "title": "Electromechanical gyrator / ideal motor coupling",
+    "setup": "Set value=0.1. Connect P/N to a current-limited electrical source and S/F to shaft/frame. For ideal reference impose 2 A and 10 rad/s with compatible orientation.",
+    "expected": "Torque magnitude 0.2 Nm, back EMF 1 V; converted power 2 W.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0068.html",
+    "markdown": "tutorials/0068.md"
+  },
+  {
+    "id": "unified:gyrator_translational",
+    "title": "Ideal linear motor coupling",
+    "setup": "Set value=0.1. Connect P/N to electrical source and S/F to moving node/frame. Use 2 A and 3 m/s ideal reference.",
+    "expected": "Force magnitude 0.2 N, back EMF 0.3 V; converted power 0.6 W.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0069.html",
+    "markdown": "tutorials/0069.md"
+  },
+  {
+    "id": "unified:machine_dc_pm",
+    "title": "PM DC motor / generator",
+    "setup": "Use R=0.5, ke=0.1; connect P/N to current-limited DC source, S/F to shaft/frame and speed fixture. Open electrical circuit and impose 100 rad/s.",
+    "expected": "Ideal open-circuit back EMF magnitude 10 V at reference temperature.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0070.html",
+    "markdown": "tutorials/0070.md"
+  },
+  {
+    "id": "unified:machine_bldc",
+    "title": "Three-phase BLDC motor",
+    "setup": "Connect U/V/W to a compatible three-phase inverter and S/F to shaft/frame; use rotor feedback and current limit. For initial acceptance use zero applied voltage and zero speed/load.",
+    "expected": "Zero current and torque at zero initial state; powered commutation needs separate waveform verification.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0071.html",
+    "markdown": "tutorials/0071.md"
+  },
+  {
+    "id": "unified:machine_pmsm",
+    "title": "Three-phase salient / interior PMSM or PM alternator",
+    "setup": "Connect U/V/W to a compatible three-phase inverter and S/F to shaft/frame. Start at zero speed, zero currents and zero applied voltage/load.",
+    "expected": "Zero electromagnetic torque at zero currents; verify d/q response in a separate powered test.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0072.html",
+    "markdown": "tutorials/0072.md"
+  },
+  {
+    "id": "unified:machine_pmsm_surface",
+    "title": "Three-phase surface PMSM (equal d/q inductances)",
+    "setup": "Connect U/V/W to a three-phase inverter and S/F to shaft/frame. Keep equal d/q inductances; initialize zero currents and speed, apply zero voltage/load.",
+    "expected": "Zero torque at rest with zero current; no ideal reluctance torque when Ld=Lq.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0073.html",
+    "markdown": "tutorials/0073.md"
+  },
+  {
+    "id": "unified:machine_induction",
+    "title": "Three-phase squirrel-cage induction motor / generator",
+    "setup": "Connect U/V/W to balanced three-phase supply, S/F to shaft/frame and load. For a four-pole reference use 50 Hz; ramp voltage within model limits.",
+    "expected": "Synchronous speed 1500 rpm if four physical poles; positive motoring slip under load. Confirm pole convention before numerical acceptance.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0074.html",
+    "markdown": "tutorials/0074.md"
+  },
+  {
+    "id": "unified:machine_stepper_pm",
+    "title": "Two-phase permanent-magnet stepper",
+    "setup": "Use catalogue winding ports with independent current-limited phase drivers and shaft/frame load. Begin with zero current, zero speed and zero load; then energize one phase.",
+    "expected": "Zero electromagnetic torque before energization; energized equilibrium and step angle depend on model pole convention.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0075.html",
+    "markdown": "tutorials/0075.md"
+  },
+  {
+    "id": "unified:machine_stepper_hybrid",
+    "title": "Two-phase hybrid stepper",
+    "setup": "Use catalogue winding ports with two current-limited phase drivers and shaft/frame load. Compare zero-current rest with sequential phase excitation.",
+    "expected": "Zero-current electromagnetic torque ideally zero except modeled detent torque; step angle requires model audit.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0076.html",
+    "markdown": "tutorials/0076.md"
+  },
+  {
+    "id": "unified:machine_stepper_vr",
+    "title": "Two-phase variable-reluctance stepper",
+    "setup": "Use catalogue winding ports with current-limited phase drivers and shaft/frame. Energize one phase from an off-alignment rotor position.",
+    "expected": "Reluctance torque tends toward higher inductance; ideal torque proportional to i² dL/dθ / 2.",
+    "status": "instructional_draft_not_run",
+    "html": "tutorials/0077.html",
+    "markdown": "tutorials/0077.md"
+  }
+]

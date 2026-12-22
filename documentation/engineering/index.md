@@ -1,0 +1,25 @@
+# Engineering workflows
+
+> Instructional drafts and learning material. Candidate 05 individual execution has not been established.
+
+- [Custom footprint](custom-footprint.html)
+- [Datasheet to component](datasheet.html)
+- [Automated design corrections](diagnostics.html)
+- [Design rule checks](drc.html)
+- [EMI filter screening](emi-filter.html)
+- [Footprint selection](footprint.html)
+- [GaN FET losses](gan.html)
+- [Manufacturing output checks](gerber.html)
+- [Heatsink thermal screening](heatsink.html)
+- [IGBT losses](igbt.html)
+- [Galvanic isolation and grounding](isolation.html)
+- [Conducted EMI screening](lisn.html)
+- [Electrothermal silicon MOSFET](mosfet-thermal.html)
+- [Symbol to model to footprint mapping](pin-mapping.html)
+- [Radiated EMI screening](radiated.html)
+- [PCB routing and return paths](routing.html)
+- [Schematic to PCB](schematic-pcb.html)
+- [SiC MOSFET losses](sic.html)
+- [Thermal transient network](thermal-network.html)
+- [Trace resistance and sizing](trace.html)
+- [Transformer parasitics](transformer.html)

@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Compare eq | Engineering Studio</title><link rel="stylesheet" href="../assets/style.css"></head><body><main><nav><a href="../index.html">Engineering Studio</a> · <a href="../getting-started.html">Getting started</a> · <a href="../real-parts-first.html">Real parts first</a> · <a href="../tested-examples.html">Tested examples</a> · <a href="../ai-access.html">AI access</a></nav><h1>Compare eq</h1>
+<p class="status">Instructional material from the earlier guide collection. No individual execution is claimed; check the current candidate reference and tested examples.</p>
+<p>Status: historical registration only; simulation not run.</p>
+<p>Connect Constant blocks to I_a, I_b. Observe O_out. Run each input combination separately. Expected ideal results: (2,2)→1; (2,3)→0. Check scalar output against expected 0 or 1. If incorrect, inspect input values and port direction. Thresholds, propagation delay and physical voltage levels are not established by this model.</p>
+<h2>Historical definition</h2>
+<p>{</p>
+<p>  &quot;key&quot;: &quot;compare_eq&quot;,</p>
+<p>  &quot;label&quot;: &quot;Compare eq&quot;,</p>
+<p>  &quot;category&quot;: &quot;Mathematical / dynamic model&quot;,</p>
+<p>  &quot;model&quot;: {</p>
+<p>    &quot;type&quot;: &quot;compare_eq&quot;,</p>
+<p>    &quot;label&quot;: &quot;Compare eq&quot;,</p>
+<p>    &quot;params&quot;: {}</p>
+<p>  },</p>
+<p>  &quot;ports&quot;: {</p>
+<p>    &quot;I_a&quot;: &quot;input&quot;,</p>
+<p>    &quot;I_b&quot;: &quot;input&quot;,</p>
+<p>    &quot;O_out&quot;: &quot;output&quot;</p>
+<p>  },</p>
+<p>  &quot;units&quot;: {},</p>
+<p>  &quot;fidelity&quot;: &quot;Scalar signal-flow&quot;</p>
+<p>}</p><footer>Phase 1 candidate 05 + MCP add-on 06 · Documentation updated 19 December 2026 · Private test candidate; not a production release.</footer></main></body></html>

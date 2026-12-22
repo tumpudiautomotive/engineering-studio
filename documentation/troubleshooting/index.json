@@ -1,0 +1,122 @@
+[
+  {
+    "title": "LED does not light",
+    "html": "troubleshooting/fault-01.html",
+    "markdown": "troubleshooting/fault-01.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Voltage divider reads incorrectly",
+    "html": "troubleshooting/fault-02.html",
+    "markdown": "troubleshooting/fault-02.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "RC waveform does not settle",
+    "html": "troubleshooting/fault-03.html",
+    "markdown": "troubleshooting/fault-03.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Op amp output saturates",
+    "html": "troubleshooting/fault-04.html",
+    "markdown": "troubleshooting/fault-04.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "MOSFET overheats",
+    "html": "troubleshooting/fault-05.html",
+    "markdown": "troubleshooting/fault-05.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Buck converter ripple too high",
+    "html": "troubleshooting/fault-06.html",
+    "markdown": "troubleshooting/fault-06.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Half bridge shoot-through",
+    "html": "troubleshooting/fault-07.html",
+    "markdown": "troubleshooting/fault-07.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Relay chatters",
+    "html": "troubleshooting/fault-08.html",
+    "markdown": "troubleshooting/fault-08.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "ADC readings stuck",
+    "html": "troubleshooting/fault-09.html",
+    "markdown": "troubleshooting/fault-09.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "PWM output absent",
+    "html": "troubleshooting/fault-10.html",
+    "markdown": "troubleshooting/fault-10.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "I2C display blank",
+    "html": "troubleshooting/fault-11.html",
+    "markdown": "troubleshooting/fault-11.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "UART text corrupted",
+    "html": "troubleshooting/fault-12.html",
+    "markdown": "troubleshooting/fault-12.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "CAN messages missing",
+    "html": "troubleshooting/fault-13.html",
+    "markdown": "troubleshooting/fault-13.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "DC motor runs backwards",
+    "html": "troubleshooting/fault-14.html",
+    "markdown": "troubleshooting/fault-14.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Speed controller oscillates",
+    "html": "troubleshooting/fault-15.html",
+    "markdown": "troubleshooting/fault-15.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "BLDC motor fails to start",
+    "html": "troubleshooting/fault-16.html",
+    "markdown": "troubleshooting/fault-16.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "PMSM FOC produces wrong torque",
+    "html": "troubleshooting/fault-17.html",
+    "markdown": "troubleshooting/fault-17.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Battery charger never enters CV",
+    "html": "troubleshooting/fault-18.html",
+    "markdown": "troubleshooting/fault-18.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Solver fails to converge",
+    "html": "troubleshooting/fault-19.html",
+    "markdown": "troubleshooting/fault-19.md",
+    "status": "instructional_draft"
+  },
+  {
+    "title": "Mechanical model unstable",
+    "html": "troubleshooting/fault-20.html",
+    "markdown": "troubleshooting/fault-20.md",
+    "status": "instructional_draft"
+  }
+]

@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Solenoid switching | Engineering Studio</title><link rel="stylesheet" href="../assets/style.css"></head><body><main><nav><a href="../index.html">Engineering Studio</a> · <a href="../getting-started.html">Getting started</a> · <a href="../real-parts-first.html">Real parts first</a> · <a href="../tested-examples.html">Tested examples</a> · <a href="../ai-access.html">AI access</a></nav><h1>Solenoid switching</h1>
+<p class="status">Instructional material from the earlier guide collection. No individual execution is claimed; check the current candidate reference and tested examples.</p>
+<p>Status: Related historical model; full application unverified.</p>
+<h2>Circuit and configuration</h2>
+<p>Use 12 V supply, low-side NMOS, flyback diode cathode to supply; configure coil 24 Ω and 48 mH.</p>
+<h2>GUI procedure</h2>
+<p>Start a blank project. Select the required models, check their pin maps and supply ratings, place and wire them. Configure stimulus or firmware as specified above; compile and associate firmware with the selected MCU if applicable. Run transient or co-simulation, observe the display or actuator and probe the relevant signals. Stop, change stimulus and repeat. Exact GUI labels and screenshots pending Alpha V2.</p>
+<h2>Expected result</h2>
+<p>Steady current 0.5 A; electrical time constant 2 ms.</p>
+<h2>Diagnostics</h2>
+<p>Check diode orientation; coil model alone does not establish mechanical force.</p>
+<h2>Acceptance evidence</h2>
+<p>Record build, model IDs, wiring, stimulus, firmware, traces and observed response. No execution claimed.</p>
+<h2>Historical model definition</h2>
+<p>See the current public component entry for pins and exposed settings.</p><footer>Phase 1 candidate 05 + MCP add-on 06 · Documentation updated 19 December 2026 · Private test candidate; not a production release.</footer></main></body></html>

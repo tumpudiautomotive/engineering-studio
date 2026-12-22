@@ -1,0 +1,47 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>BLDC Hall six-step | Engineering Studio</title><link rel="stylesheet" href="../assets/style.css"></head><body><main><nav><a href="../index.html">Engineering Studio</a> · <a href="../getting-started.html">Getting started</a> · <a href="../real-parts-first.html">Real parts first</a> · <a href="../tested-examples.html">Tested examples</a> · <a href="../ai-access.html">AI access</a></nav><h1>BLDC Hall six-step</h1>
+<p class="status">Instructional material from the earlier guide collection. No individual execution is claimed; check the current candidate reference and tested examples.</p>
+<p>Status: historical registration only; simulation not run.</p>
+<p>Set period=0.00005 s, deadtime=0.0000002 s, logic_high=3.3. Apply Hall inputs 001, 101, 100, 110, 010, 011 in sequence; duty=0.5, enable=1. Observe six gate outputs, sector, valid and inhibit. Expected: one active high-side and one active low-side phase per sector during active conduction; no same-leg overlap. Test 000 and 111 for invalid-state inhibition. Exact phase mapping and PWM strategy require source verification. Do not connect outputs directly to power MOSFET gates.</p>
+<h2>Historical definition</h2>
+<p>{</p>
+<p>  &quot;key&quot;: &quot;bldc_six_step&quot;,</p>
+<p>  &quot;label&quot;: &quot;BLDC Hall six-step gate commands&quot;,</p>
+<p>  &quot;category&quot;: &quot;Motor control&quot;,</p>
+<p>  &quot;model&quot;: {</p>
+<p>    &quot;type&quot;: &quot;bldc_six_step&quot;,</p>
+<p>    &quot;label&quot;: &quot;BLDC Hall six-step gate commands&quot;,</p>
+<p>    &quot;params&quot;: {</p>
+<p>      &quot;period&quot;: 0.002,</p>
+<p>      &quot;deadtime&quot;: 0.0001,</p>
+<p>      &quot;logic_high&quot;: 3.3</p>
+<p>    }</p>
+<p>  },</p>
+<p>  &quot;ports&quot;: {</p>
+<p>    &quot;I_hall_a&quot;: &quot;input&quot;,</p>
+<p>    &quot;I_hall_b&quot;: &quot;input&quot;,</p>
+<p>    &quot;I_hall_c&quot;: &quot;input&quot;,</p>
+<p>    &quot;I_duty&quot;: &quot;input&quot;,</p>
+<p>    &quot;I_enable&quot;: &quot;input&quot;,</p>
+<p>    &quot;O_out&quot;: &quot;output&quot;,</p>
+<p>    &quot;O_ha&quot;: &quot;output&quot;,</p>
+<p>    &quot;O_la&quot;: &quot;output&quot;,</p>
+<p>    &quot;O_hb&quot;: &quot;output&quot;,</p>
+<p>    &quot;O_lb&quot;: &quot;output&quot;,</p>
+<p>    &quot;O_hc&quot;: &quot;output&quot;,</p>
+<p>    &quot;O_lc&quot;: &quot;output&quot;,</p>
+<p>    &quot;O_valid&quot;: &quot;output&quot;,</p>
+<p>    &quot;O_sector&quot;: &quot;output&quot;,</p>
+<p>    &quot;O_clipped&quot;: &quot;output&quot;,</p>
+<p>    &quot;O_inhibit&quot;: &quot;output&quot;</p>
+<p>  },</p>
+<p>  &quot;units&quot;: {</p>
+<p>    &quot;O_out&quot;: &quot;V&quot;,</p>
+<p>    &quot;O_ha&quot;: &quot;V&quot;,</p>
+<p>    &quot;O_la&quot;: &quot;V&quot;,</p>
+<p>    &quot;O_hb&quot;: &quot;V&quot;,</p>
+<p>    &quot;O_lb&quot;: &quot;V&quot;,</p>
+<p>    &quot;O_hc&quot;: &quot;V&quot;,</p>
+<p>    &quot;O_lc&quot;: &quot;V&quot;</p>
+<p>  },</p>
+<p>  &quot;fidelity&quot;: &quot;Scalar signal-flow&quot;</p>
+<p>}</p><footer>Phase 1 candidate 05 + MCP add-on 06 · Documentation updated 19 December 2026 · Private test candidate; not a production release.</footer></main></body></html>
