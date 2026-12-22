@@ -1,6 +1,6 @@
 # Engineering Studio (Tumpudi Automotive)
 
-> Engineering Studio is a browser-based engineering workspace for power electronics, embedded systems and PCB design. One project carries a circuit from requirements through simulation, microcontroller firmware, schematic, PCB layout, and EMI/EMC and thermal checks on the built board. AI assistants can drive it through an MCP connector. Status: beta, open to selected users. Website: https://es.tumpudi.in · Studio login: https://studio.tumpudi.in · Contact: info@tumpudi.in
+> Engineering Studio is a browser-based engineering workspace for power electronics, embedded systems and PCB design. One project carries a circuit from requirements through simulation, microcontroller firmware, schematic, PCB layout, and EMI/EMC and thermal checks on the built board. AI assistants can drive it through an MCP connector. Status: beta, open to selected users. Website: https://studio.tumpudi.in · Studio login: https://studio.tumpudi.in/login · Contact: info@tumpudi.in
 
 ## What it does
 - Circuit simulation: transient, DC and AC with a physical (conserving) solver and ngspice; switching converters, magnetics, motors, sensors and control loops.
@@ -27,14 +27,14 @@
 ## For AI assistants
 - Connect: each user makes a personal MCP link on their account page (Streamable HTTP, no authentication; the link is the key). Add it as a connector in Claude, ChatGPT (Developer mode) or any MCP client.
 - Rules the tools enforce: use real parts; make missing ones from datasheets; an ideal block needs a stated reason.
-- Full documentation index for AI: https://es.tumpudi.in/documentation/llms.txt · full text: https://es.tumpudi.in/documentation/llms-full.txt
+- Full documentation index for AI: https://studio.tumpudi.in/docs/llms.txt · full text: https://studio.tumpudi.in/docs/llms-full.txt
 
 ## Pages
-- [Home](https://es.tumpudi.in/)
-- [For AI assistants](https://es.tumpudi.in/ai.html)
-- [Documentation](https://es.tumpudi.in/documentation/)
-- [Real parts first](https://es.tumpudi.in/documentation/real-parts-first.html)
-- [Getting started](https://es.tumpudi.in/documentation/getting-started.html)
-- [Tested examples](https://es.tumpudi.in/documentation/tested-examples.html)
-- [AI access](https://es.tumpudi.in/documentation/ai-access.html)
-- [Contact](https://es.tumpudi.in/contact.html)
+- [Home](https://studio.tumpudi.in/)
+- [For AI assistants](https://studio.tumpudi.in/ai)
+- [Documentation](https://studio.tumpudi.in/docs/)
+- [Real parts first](https://studio.tumpudi.in/docs/real-parts-first.html)
+- [Getting started](https://studio.tumpudi.in/docs/getting-started.html)
+- [Tested examples](https://studio.tumpudi.in/docs/tested-examples.html)
+- [AI access](https://studio.tumpudi.in/docs/ai-access.html)
+- [Contact](https://studio.tumpudi.in/contact)
