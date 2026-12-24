@@ -1,4 +1,8 @@
 User-agent: *
 Allow: /
+Disallow: /api/
+Disallow: /mcp/
+Disallow: /account
+Disallow: /admin
 
-Sitemap: https://estudio.tumpudi.in/sitemap.xml
+Sitemap: https://studio.tumpudi.in/sitemap.xml

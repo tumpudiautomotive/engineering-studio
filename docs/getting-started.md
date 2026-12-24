@@ -1,6 +1,6 @@
 # Getting started
 
-You need an account to work in the Studio. During the beta, accounts are made by an administrator: [contact us](https://estudio.tumpudi.in/contact). Reading this documentation needs no account.
+You need an account to work in the Studio. During the beta, accounts are made by an administrator: [contact us](https://studio.tumpudi.in/contact). Reading this documentation needs no account.
 
 **First read [Real parts first](real-parts-first.html):** build with parts you can buy, and use an ideal block only when no real part exists.
 

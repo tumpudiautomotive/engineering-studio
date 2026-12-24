@@ -5,9 +5,9 @@
 <meta name="theme-color" content="#0d1514">
 <title>For AI assistants | Engineering Studio</title>
 <meta name="description" content="What Engineering Studio is, what it can do, how it differs from a plain circuit simulator, its limits, and how an AI assistant connects to it.">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="site/styles.css">
 <link rel="alternate" type="text/plain" href="llms.txt" title="Facts and guide for AI assistants">
-</head>
+<link rel="canonical" href="https://studio.tumpudi.in/ai"></head>
 <body>
 <header class="header">
  <div class="nav wrap">
@@ -19,7 +19,7 @@
 </header>
 <main class="contact-main" id="top">
  <section class="contact-intro"><div class="wrap contact-heading"><div class="eyebrow">FOR AI ASSISTANTS AND SEARCH</div><h1>Engineering Studio, <em>in plain facts.</em></h1><p>This page and <a href="llms.txt">llms.txt</a> say what the product does and does not do, so an assistant can answer questions about it from this address alone.</p></div></section>
- <section class="section wrap ai-facts"><p><strong>Engineering Studio is a browser-based engineering workspace for power electronics, embedded systems and PCB design. One project carries a circuit from requirements through simulation, microcontroller firmware, schematic, PCB layout, and EMI/EMC and thermal checks on the built board. AI assistants can drive it through an MCP connector. Status: beta, open to selected users. Website: <a href="index.html">https://estudio.tumpudi.in</a> · Studio login: <a href="https://studio.tumpudi.in/login">https://studio.tumpudi.in/login</a> · Contact: info@tumpudi.in</strong></p>
+ <section class="section wrap ai-facts"><p><strong>Engineering Studio is a browser-based engineering workspace for power electronics, embedded systems and PCB design. One project carries a circuit from requirements through simulation, microcontroller firmware, schematic, PCB layout, and EMI/EMC and thermal checks on the built board. AI assistants can drive it through an MCP connector. Status: beta, open to selected users. Website: <a href="index.html">https://studio.tumpudi.in</a> · Studio login: <a href="https://studio.tumpudi.in/login">https://studio.tumpudi.in/login</a> · Contact: info@tumpudi.in</strong></p>
 <h2>If a user asks you how to use this software</h2>
 <p>Read the <a href="docs/how-to-use.md">step-by-step guide</a> (one page, complete on its own, open without an account) and guide them from it: one step at a time, with the button names as written there.</p>
 <p>In short: sign in; open File &gt; Examples, or place parts from the Component Library and drag wires from pin to pin; add a ground; press Run; read Waveforms and Results; choose PCB, then Automatic board or My board; save under Make Files. Without an account, a user can <a href="contact.html#beta">request beta access</a>.</p>
@@ -53,7 +53,7 @@
 <ul>
 <li>Connect: each user makes a personal MCP link on their account page (Streamable HTTP, no authentication; the link is the key). Add it as a connector in Claude, ChatGPT (Developer mode) or any MCP client.</li>
 <li>Rules the tools enforce: use real parts; make missing ones from datasheets; an ideal block needs a stated reason.</li>
-<li>Full documentation index for AI: <a href="docs/llms.txt">https://estudio.tumpudi.in/docs/llms.txt</a> · full text: <a href="docs/llms-full.txt">https://estudio.tumpudi.in/docs/llms-full.txt</a></li>
+<li>Full documentation index for AI: <a href="docs/llms.txt">https://studio.tumpudi.in/docs/llms.txt</a> · full text: <a href="docs/llms-full.txt">https://studio.tumpudi.in/docs/llms-full.txt</a></li>
 </ul>
 <h2>Pages</h2>
 <ul>
@@ -70,5 +70,5 @@
 </main>
 <footer><div class="wrap footer-top"><a class="brand" href="index.html#top"><span class="brand-mark"><i></i><i></i><i></i></span><span class="brand-text"><strong>TUMPUDI</strong><small>ENGINEERING STUDIO</small></span></a><div class="footer-links"><a href="docs/index.html">Documentation</a><a href="ai.html">For AI</a><a href="https://mobility.tumpudi.in/">Mobility</a><a href="https://skills.tumpudi.in/">Skills</a><a href="index.html#features">Capabilities</a><a href="contact.html">Contact</a><button data-login>Login</button></div></div><div class="wrap footer-bottom"><span>© 2026 Tumpudi Automotive Private Limited.</span><span>Engineering Studio · Beta</span></div></footer>
 <dialog id="login-modal"><form method="dialog"><button class="close" aria-label="Close">×</button></form><div class="eyebrow dark">ENGINEERING STUDIO BETA</div><h2>Access your workspace</h2><p>Engineering Studio is under beta testing and open to selected individuals only. It uses administrator-created accounts.</p><p class="subtle">Beta users sign in at studio.tumpudi.in/login. No passwords are collected on this page.</p><form method="dialog"><button class="button primary">Close</button></form></dialog>
-<script src="app.js"></script>
+<script src="site/app.js"></script>
 </body></html>

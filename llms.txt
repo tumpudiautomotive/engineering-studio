@@ -1,11 +1,11 @@
 # Engineering Studio (Tumpudi Automotive)
 
-> Engineering Studio is a browser-based engineering workspace for power electronics, embedded systems and PCB design. One project carries a circuit from requirements through simulation, microcontroller firmware, schematic, PCB layout, and EMI/EMC and thermal checks on the built board. AI assistants can drive it through an MCP connector. Status: beta, open to selected users. Website: https://estudio.tumpudi.in · Studio login: https://studio.tumpudi.in/login · Contact: info@tumpudi.in
+> Engineering Studio is a browser-based engineering workspace for power electronics, embedded systems and PCB design. One project carries a circuit from requirements through simulation, microcontroller firmware, schematic, PCB layout, and EMI/EMC and thermal checks on the built board. AI assistants can drive it through an MCP connector. Status: beta, open to selected users. Website: https://studio.tumpudi.in · Studio login: https://studio.tumpudi.in/login · Contact: info@tumpudi.in
 
 ## If a user asks you how to use this software
-Read https://estudio.tumpudi.in/docs/how-to-use.md (one short page, complete on its own) and guide them from it: one step at a time, with the button names as written there. It covers getting an account, a first circuit, boards with code, checks, cooling, the circuit board, files for a board maker, saving, and what to do when something fails. No account is needed to read it. The user needs one to work in the Studio; during the beta it is requested at https://estudio.tumpudi.in/contact.
+Read https://studio.tumpudi.in/docs/how-to-use.md (one short page, complete on its own) and guide them from it: one step at a time, with the button names as written there. It covers getting an account, a first circuit, boards with code, checks, cooling, the circuit board, files for a board maker, saving, and what to do when something fails. No account is needed to read it. The user needs one to work in the Studio; during the beta it is requested at https://studio.tumpudi.in/contact.
 
-For a person who prefers to read: https://estudio.tumpudi.in/docs/first-steps.html (pictures, for beginners).
+For a person who prefers to read: https://studio.tumpudi.in/docs/first-steps.html (pictures, for beginners).
 
 In short: 1. sign in · 2. File > Examples, or place parts from the Component Library and drag wires from pin to pin · 3. add a ground · 4. press Run (F5) · 5. read Waveforms and Results · 6. choose PCB, then Automatic board or My board · 7. save under Make Files.
 
@@ -19,7 +19,7 @@ In short: 1. sign in · 2. File > Examples, or place parts from the Component Li
 - Final check on the built board: part temperatures with the copper and vias around them, conducted emissions per supply against CISPR 32, and radiated noise from switching loops.
 - Cooling: for a hot part, the surface area needed in still air, with a fan and with liquid, in aluminium or copper; a catalogue heat sink that fits; or a check of your own heat sink from an STL file, its sizes or its °C/W figure. It says so when no heat sink can do it.
 - Engineering calculators, magnetics design, curve fitting, circuit analysis, comparison with a measurement.
-- 118 ready examples, all built from real parts: DC converters, chargers, rectifiers, power factor correction, inverters, motors, generators and motor control. Where something is controlled, a program on a real microcontroller board does it. Each has a page with the steps, the tested results and the wiring: https://estudio.tumpudi.in/docs/tested-examples.html (as data: https://estudio.tumpudi.in/docs/tested-examples.json).
+- 118 ready examples, all built from real parts: DC converters, chargers, rectifiers, power factor correction, inverters, motors, generators and motor control. Where something is controlled, a program on a real microcontroller board does it. Each has a page with the steps, the tested results and the wiring: https://studio.tumpudi.in/docs/tested-examples.html (as data: https://studio.tumpudi.in/docs/tested-examples.json).
 
 ## How it differs from a plain circuit simulator
 - The same project goes from schematic to PCB to EMI/thermal check without exporting between tools.
@@ -35,17 +35,17 @@ In short: 1. sign in · 2. File > Examples, or place parts from the Component Li
 ## For AI assistants
 - Connect: each user makes a personal MCP link on their account page (Streamable HTTP, no authentication; the link is the key). Add it as a connector in Claude, ChatGPT (Developer mode) or any MCP client.
 - Rules the tools enforce: use real parts; make missing ones from datasheets; an ideal block needs a stated reason.
-- Accuracy benchmark, 23 circuits compared with their exact answers, with the poor results: https://estudio.tumpudi.in/docs/benchmark.md · as data: https://estudio.tumpudi.in/docs/benchmark.json
-- Automated test results, with the failures: https://estudio.tumpudi.in/docs/test-results.md · as data: https://estudio.tumpudi.in/docs/test-results.json
-- Full documentation index for AI: https://estudio.tumpudi.in/docs/llms.txt · full text: https://estudio.tumpudi.in/docs/llms-full.txt
+- Accuracy benchmark, 23 circuits compared with their exact answers, with the poor results: https://studio.tumpudi.in/docs/benchmark.md · as data: https://studio.tumpudi.in/docs/benchmark.json
+- Automated test results, with the failures: https://studio.tumpudi.in/docs/test-results.md · as data: https://studio.tumpudi.in/docs/test-results.json
+- Full documentation index for AI: https://studio.tumpudi.in/docs/llms.txt · full text: https://studio.tumpudi.in/docs/llms-full.txt
 
 ## Pages
-- [Home](https://estudio.tumpudi.in/)
-- [For AI assistants](https://estudio.tumpudi.in/ai)
-- [Documentation](https://estudio.tumpudi.in/docs/)
-- [Real parts first](https://estudio.tumpudi.in/docs/real-parts-first.html)
-- [How to use it, step by step](https://estudio.tumpudi.in/docs/how-to-use.html)
-- [Getting started](https://estudio.tumpudi.in/docs/getting-started.html)
-- [Ready examples](https://estudio.tumpudi.in/docs/tested-examples.html)
-- [AI access](https://estudio.tumpudi.in/docs/ai-access.html)
-- [Contact](https://estudio.tumpudi.in/contact)
+- [Home](https://studio.tumpudi.in/)
+- [For AI assistants](https://studio.tumpudi.in/ai)
+- [Documentation](https://studio.tumpudi.in/docs/)
+- [Real parts first](https://studio.tumpudi.in/docs/real-parts-first.html)
+- [How to use it, step by step](https://studio.tumpudi.in/docs/how-to-use.html)
+- [Getting started](https://studio.tumpudi.in/docs/getting-started.html)
+- [Ready examples](https://studio.tumpudi.in/docs/tested-examples.html)
+- [AI access](https://studio.tumpudi.in/docs/ai-access.html)
+- [Contact](https://studio.tumpudi.in/contact)

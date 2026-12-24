@@ -37,7 +37,7 @@
 - **2D / 3D switch** at the top right of the PCB screen, instead of a separate window.
 - **Tidier drawings.** Tools > Schematic layout places parts, draws wires, locks what you like and gives the result a score.
 - **19 converter examples from real parts**, each controlled by a program on a NUCLEO-F401RE board.
-- **Documentation** is open to everyone at estudio.tumpudi.in/docs, with a current user guide.
+- **Documentation** is open to everyone at studio.tumpudi.in/docs, with a current user guide.
 
 ## Earlier: Phase 1 test documentation
 

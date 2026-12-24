@@ -21,7 +21,7 @@ An AI assistant that guides a user: read the notes at the end of this page first
 ## Step 1: get in
 
 1. The Studio runs in a web browser on a computer. Nothing has to be installed.
-2. **No account yet?** The beta is open to selected people. Open https://estudio.tumpudi.in/contact and choose **Request beta access**. It starts an email to info@tumpudi.in. Say who you are and what you want to design. An administrator makes the account; you cannot sign up by yourself.
+2. **No account yet?** The beta is open to selected people. Open https://studio.tumpudi.in/contact and choose **Request beta access**. It starts an email to info@tumpudi.in. Say who you are and what you want to design. An administrator makes the account; you cannot sign up by yourself.
 3. **With an account:** open https://studio.tumpudi.in/login, enter the username and password, and press **Sign in**.
 4. Forgot the password? Only the administrator can reset it.
 
@@ -285,19 +285,19 @@ Historical teaching guidance retained; candidate 05 acceptance remains limited t
 <!-- ai-access.md -->
 # AI access
 
-There are three ways to use Engineering Studio with an AI assistant. They all start at https://estudio.tumpudi.in.
+There are three ways to use Engineering Studio with an AI assistant. They all start at https://studio.tumpudi.in.
 
 ## Ask any AI to guide you, without an account
 Paste this into the AI chat you use:
 
 ```
-Read https://estudio.tumpudi.in/docs/how-to-use.md and guide me through Engineering Studio, one step at a time.
+Read https://studio.tumpudi.in/docs/how-to-use.md and guide me through Engineering Studio, one step at a time.
 ```
 
 If your AI cannot open web pages, open that address yourself, copy the text and paste it into the chat.
 
 ## Read the documentation, without an account
-All pages under https://estudio.tumpudi.in/docs/ are open. An assistant can start with the [index for AI](llms.txt), the [full text](llms-full.txt) or the [catalogue](catalog.json). Ask it to explain a part, its pins and units, or how to wire a circuit.
+All pages under https://studio.tumpudi.in/docs/ are open. An assistant can start with the [index for AI](llms.txt), the [full text](llms-full.txt) or the [catalogue](catalog.json). Ask it to explain a part, its pins and units, or how to wire a circuit.
 
 ## Work in the Studio, with your account
 Accounts are made by an administrator during the beta. With an account, an assistant can build a circuit, run it, check it and lay out the board, while you watch in the Studio.
@@ -9909,7 +9909,7 @@ See the current public component entry for pins and exposed settings.
 <!-- getting-started.md -->
 # Getting started
 
-You need an account to work in the Studio. During the beta, accounts are made by an administrator: [contact us](https://estudio.tumpudi.in/contact). Reading this documentation needs no account.
+You need an account to work in the Studio. During the beta, accounts are made by an administrator: [contact us](https://studio.tumpudi.in/contact). Reading this documentation needs no account.
 
 **First read [Real parts first](real-parts-first.html):** build with parts you can buy, and use an ideal block only when no real part exists.
 
@@ -53961,7 +53961,7 @@ Verify compatible solver and parameter ranges; validate results against independ
 - **2D / 3D switch** at the top right of the PCB screen, instead of a separate window.
 - **Tidier drawings.** Tools > Schematic layout places parts, draws wires, locks what you like and gives the result a score.
 - **19 converter examples from real parts**, each controlled by a program on a NUCLEO-F401RE board.
-- **Documentation** is open to everyone at estudio.tumpudi.in/docs, with a current user guide.
+- **Documentation** is open to everyone at studio.tumpudi.in/docs, with a current user guide.
 
 ## Earlier: Phase 1 test documentation
 
@@ -57387,7 +57387,7 @@ Circuit, Schematic and PCB show the same project. A change in one appears in the
 
 Try it: a 5 V source, a 1 kΩ resistor and a 1 µF capacitor. After 1 ms the capacitor is at about 3.16 V, and after 5 ms at 4.97 V.
 
-**File > Examples** has 118 ready circuits: converters, motors and control loops. 19 converters are built fully from real parts, with a program on a NUCLEO-F401RE board that controls the output. [See what each one should show](https://estudio.tumpudi.in/docs/tested-examples.html).
+**File > Examples** has 118 ready circuits: converters, motors and control loops. 19 converters are built fully from real parts, with a program on a NUCLEO-F401RE board that controls the output. [See what each one should show](https://studio.tumpudi.in/docs/tested-examples.html).
 
 ## Real parts first
 
@@ -57578,7 +57578,7 @@ Circuit, Schematic and PCB show the same project. A change in one appears in the
 
 Try it: a 5 V source, a 1 kΩ resistor and a 1 µF capacitor. After 1 ms the capacitor is at about 3.16 V, and after 5 ms at 4.97 V.
 
-**File > Examples** has 118 ready circuits: converters, rectifiers, AC controllers, motors and control loops. All are built from real parts. Where something is controlled, a program on a real microcontroller board does it (Arduino Uno, NUCLEO-F401RE or STM32F4 Discovery); plain rectifiers and motors straight on a supply need none. [See what each one should show](https://estudio.tumpudi.in/docs/tested-examples.html).
+**File > Examples** has 118 ready circuits: converters, rectifiers, AC controllers, motors and control loops. All are built from real parts. Where something is controlled, a program on a real microcontroller board does it (Arduino Uno, NUCLEO-F401RE or STM32F4 Discovery); plain rectifiers and motors straight on a supply need none. [See what each one should show](https://studio.tumpudi.in/docs/tested-examples.html).
 
 Large examples (over 40 parts) open with labels for the control signals, and with ground and supply symbols at each pin, so fewer wires cross. A label shows the name of its connection; click it to see every pin it joins. To see every connection as a wire, use **Organise** and switch off **Tools > Schematic layout > Use distributed power and ground symbols**.
 
