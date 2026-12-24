@@ -1,5 +1,10 @@
 # Release notes
 
+## 25 December 2026
+
+- **True peaks and averages.** The lowest, highest, average and RMS value of every signal now come from every calculated point of the run, not only from the points of the drawn curve. Short voltage spikes and fast ripple show in full. Waveforms has a [shaded area](user-guide.md) for how far a signal went between the points of the line. The design check, Compare, Measure and the answers to your AI assistant use these values too. A part that is close to its limit may now get a warning it did not get before.
+- **Small ripple is readable:** the two numbers beside a curve now have enough digits to tell them apart.
+
 ## 24 December 2026
 
 - **All 118 examples are built from real parts.** Where something is controlled, a program on a real microcontroller board does it. No ideal blocks are left in them. Every diode now has a part number too. Each example was run again, and has [its own page](tested-examples.md) with the steps, the results to expect, the parts and the wiring.

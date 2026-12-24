@@ -173,6 +173,17 @@ Block diagrams (gains, sums, transfer functions, state space, PID and more than 
 
 **Tools > Engineering calculators…** has quick sums with example values: converter output and switch stress, switch losses, soft switching, snubber, control loop margins, heatsink, transformer and inductor design, sharing losses between heat points, and **Compare with a measurement** (a number, or a signal of the last run against a measured CSV file).
 
+## Reading the waveforms
+
+Tick a signal on the left to draw it. Drag across the curves to zoom in; double-click to see the whole run again. Move the pointer over the curves to read the values at that moment.
+
+**The line and the shaded area.** A run calculates far more points than a screen can show, often hundreds of thousands. The **line** joins about 5,000 of them. The **shaded area** shows the lowest and highest value the signal really reached between them, so a short voltage spike or a fast ripple is not lost. If the shaded area goes higher than the line, the true peak is up there.
+
+- The numbers beside each curve are its lowest and highest value in the range you see, the shaded area included.
+- The average beside a signal's name, **Compare two versions**, **Measure a signal** and the **Design check** use every calculated point. If you zoom in to less than about 1 % of the run, the average uses the points of the line.
+- No shaded area usually means that the line already holds every calculated point.
+- While a run is still going, and in **Measure a signal** with a current added for power, only the points of the line are used.
+
 ## Design check after each run
 
 After every run, **Results** has a **Design check** of the whole circuit:

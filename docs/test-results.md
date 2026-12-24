@@ -1,15 +1,15 @@
 # Test results
 
-Automated software tests of Engineering Studio, version 1.1.0-rc4, run on 2026-12-24 on a Windows computer. They check the software against known answers and expected behaviour. They are not measurements on hardware. Every file is listed in [test-results.json](test-results.json), including the failures.
+Automated software tests of Engineering Studio, version 1.1.0-rc4, run on 2026-12-25 on a Windows computer. They check the software against known answers and expected behaviour. They are not measurements on hardware. Every file is listed in [test-results.json](test-results.json), including the failures.
 
 ## Summary
 
 | Group | Passed | Failed | Skipped |
 |---|---|---|---|
-| Python tests | 1221 | 38 | 48 |
-| Window test files | 24 | 0 | 0 |
+| Python tests | 1229 | 38 | 48 |
+| Window test files | 25 | 0 | 0 |
 
-0 test files did not finish within 240 s and are not counted as passed. Skipped tests need tools or hardware that this computer does not have, or were switched off. 4 files were run again on their own with a longer limit, because the computer was busy in the full run: `app/tests/test_board_languages.py`, `app/tests/test_diagnostic_cycle_loop.py`, `app/tests/test_field3d.py`, `app/tests/test_switching_machines.py`.
+0 test files did not finish within 900 s and are not counted as passed. Skipped tests need tools or hardware that this computer does not have, or were switched off.
 
 ## What failed
 
