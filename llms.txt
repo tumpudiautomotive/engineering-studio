@@ -19,7 +19,7 @@ In short: 1. sign in · 2. File > Examples, or place parts from the Component Li
 - Final check on the built board: part temperatures with the copper and vias around them, conducted emissions per supply against CISPR 32, and radiated noise from switching loops.
 - Cooling: for a hot part, the surface area needed in still air, with a fan and with liquid, in aluminium or copper; a catalogue heat sink that fits; or a check of your own heat sink from an STL file, its sizes or its °C/W figure. It says so when no heat sink can do it.
 - Engineering calculators, magnetics design, curve fitting, circuit analysis, comparison with a measurement.
-- 118 ready examples: 21 DC converters, rectifiers, inverters, motor drives, embedded projects. 32 are built fully from real parts: 19 converters with microcontroller feedback, and 13 motor and generator circuits. The others still contain some ideal blocks and are being converted.
+- 118 ready examples, all built from real parts: DC converters, chargers, rectifiers, power factor correction, inverters, motors, generators and motor control. Where something is controlled, a program on a real microcontroller board does it. Each has a page with the steps, the tested results and the wiring: https://estudio.tumpudi.in/docs/tested-examples.html (as data: https://estudio.tumpudi.in/docs/tested-examples.json).
 
 ## How it differs from a plain circuit simulator
 - The same project goes from schematic to PCB to EMI/thermal check without exporting between tools.

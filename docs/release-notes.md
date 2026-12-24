@@ -1,5 +1,20 @@
 # Release notes
 
+## 24 December 2026
+
+- **All 118 examples are built from real parts.** Where something is controlled, a program on a real microcontroller board does it. No ideal blocks are left in them. Every diode now has a part number too. Each example was run again, and has [its own page](tested-examples.md) with the steps, the results to expect, the parts and the wiring.
+- **Motors from datasheets and published measurements:** brushed, brushless, stepper, induction, reluctance, universal, slip-ring, wound-field and linear, with a gearbox. Custom motors and a custom gearbox take your own values.
+- **Instruments:** tachometer, torque sensor, load cell, power meter, isolated current and voltage sensors, encoder.
+- **New example: Cooling controller.** An Arduino Uno reads a temperature sensor and sets the speed of a real fan.
+- **More accurate runs.** The solver no longer damps ringing in circuits with coils and capacitors, or with motors and loads. See [how accurate it is](benchmark.md).
+- **Clearer examples.** Plain names, a description each, and large ones open with labels and ground symbols instead of many crossing wires. A part in the library shows the datasheet values it is built from before you place it.
+- **Boards miss no pulses.** A program that waits with `delay()` still counts every pulse on an interrupt pin.
+- **Move the drawing** by dragging an empty place in Circuit or Schematic. Hold Shift to select several parts with a frame.
+- **Longer runs.** A run may take up to 7 minutes instead of 4, and very large circuits give their result with shorter curves instead of stopping.
+- **Better heat check.** The heat of transistors and resistors is now added up at every calculation step, and voltage regulators are counted in full: before, a hot regulator could show as fine and a cool transistor as too hot. If the heat of a part cannot be worked out, the Studio says nothing instead of showing a wrong number.
+- **Safer examples.** The examples were checked for overloaded parts. Resistors, chokes, capacitors, diodes and transistors that were rated too low got higher ratings; the bridge converters and three-phase inverters now have a real pause between their two switches; the three-phase matrix converter has a mains filter with a path to neutral.
+- **Fewer stopped runs.** If the calculation gets stuck at a fast switching edge, the Studio repeats the run once with a smaller time step and says so in the results.
+
 ## 23 December 2026
 
 - **12 mains and inverter examples from real parts:** the four diode rectifiers, an SCR rectifier and a triac dimmer fired by an Arduino Uno, an AC heater controller, four PFC stages (boost with and without a current loop, interleaved, totem pole) and a three-phase inverter in overmodulation, each controlled by a NUCLEO-F401RE or Arduino Uno and powered from its own supply.

@@ -1,49 +1,159 @@
 # Ready examples
 
-Open one in the Studio with **File > Examples**, or let an AI assistant copy it with `get_example`. Change it, run it again, and see what happens.
+118 examples, all from real parts. 106 of them run a program on a real microcontroller board; the other 12 have nothing to control, such as plain rectifiers and motors on the mains. Open one with **File > Examples**, or let an AI assistant copy it with `get_example`. Change it, run it again, and see what happens.
 
-## Start here: an RC circuit
+Every example was run on 2026-12-24 with the limits every visitor has. The table shows the first measured value: the average over the last quarter of the run. Click a name for the steps, all results with their curves, the parts and the wiring.
+
+## The first circuit: RC
 Place a 5 V DC source, a 1 kΩ resistor and a 1 µF capacitor. Source negative and capacitor negative go to ground, source positive to the resistor, and the other end of the resistor to the capacitor. Run 4 ms. The capacitor reaches about 3.16 V after 1 ms, 4.32 V after 2 ms and 4.91 V after 4 ms.
 
-## Converters built from real parts
-These 31 examples use real part numbers, one input supply and a NUCLEO-F401RE board that measures the output and controls the switches. The output is the mean over the last 2 ms of a 12 ms run, then the peak-to-peak ripple. Simulated on 2026-12-23.
+## Start here
+Small circuits to learn the Studio with.
 
-| Example | Output | Parts |
-|---|---|---|
-| [LLC frequency feedback](reference/1215.html) | 8.12 V, 0.11 V p-p | 45 |
-| [Buck converter](reference/0411.html) | 12.00 V, 0.13 V p-p | 24 |
-| [Boost converter](reference/0410.html) | 23.95 V, 0.43 V p-p | 18 |
-| [Inverting buck-boost converter](reference/0412.html) | −12.01 V, 0.31 V p-p | 25 |
-| [Sync buck converter](reference/0429.html) | 12.00 V, 0.13 V p-p | 25 |
-| [Sync boost converter](reference/0428.html) | 24.06 V, 0.32 V p-p | 22 |
-| [Four switch converter](reference/0419.html) | 30.02 V, 0.87 V p-p | 35 |
-| [SEPIC converter](reference/0426.html) | 11.80 V, 0.52 V p-p | 23 |
-| [Ćuk converter](reference/0415.html) | −12.12 V, 0.49 V p-p | 23 |
-| [Zeta converter](reference/0430.html) | 11.88 V, 0.27 V p-p | 27 |
-| [Interleaved buck converter](reference/0423.html) | 12.00 V, 0.15 V p-p | 34 |
-| [Interleaved boost converter](reference/0422.html) | 23.93 V, 0.12 V p-p | 25 |
-| [Flyback converter](reference/0417.html) | 12.01 V, 0.80 V p-p, Vds 74 V | 33 |
-| [Forward converter](reference/0418.html) | 12.05 V, 0.45 V p-p, Vds 57 V | 38 |
-| [Push pull converter](reference/0425.html) | 12.03 V, 0.40 V p-p, Vds 61 V | 40 |
-| [Half bridge converter](reference/0421.html) | 12.04 V, 0.35 V p-p | 43 |
-| [Full bridge converter](reference/0420.html) | 12.03 V, 0.44 V p-p | 53 |
-| [LLC converter](reference/0424.html) | 12.09 V, 0.09 V p-p | 45 |
-| [Series resonant converter](reference/0427.html) | 12.12 V, 0.03 V p-p | 54 |
-| [Rectifier half single](reference/0458.html) | 20.36 V mean (16.63–24.31 V) | 5 |
-| [Rectifier single phase](reference/0460.html) | 21.94 V mean (20.07–23.75 V) | 8 |
-| [Rectifier half three](reference/0459.html) | 22.48 V mean | 9 |
-| [Rectifier three phase](reference/0461.html) | 40.54 V mean (39.05–41.75 V) | 12 |
-| [SCR full-wave rectifier](reference/1217.html) | 11.02 V mean, 14.75 V RMS at 60° | 26 |
-| [TRIAC phase controller](reference/1214.html) | 19.51 V RMS at 60°, mean −0.16 V | 17 |
-| [AC voltage controller](reference/0397.html) | 16.55 V RMS (one cycle on, one off), mean 0.13 V | 20 |
-| [Overmodulation switching inverter](reference/0452.html) | fundamental 14.75 V peak, 5th 1.92 V, 7th 0.87 V | 41 |
-| [Closed-loop boost PFC](reference/1216.html) | 37.14 V at 50 ms (rising to 40 V), PF 0.996, 22.1 W in | 35 |
-| [PFC boost](reference/0453.html) | 35.07 V at 50 ms (rising to 40 V), PF 0.830, 23.9 W in | 32 |
-| [PFC interleaved](reference/0454.html) | 37.16 V at 50 ms (rising to 40 V), PF 0.994, 22.1 W in | 42 |
-| [PFC totem pole](reference/0455.html) | 30.31 V at 50 ms (rising to 32 V), PF 0.985, 14.9 W in | 49 |
+| Example | Result | Board | Parts |
+|---|---|---|---|
+| [Cooling controller](examples/cooling_fan.html) | Speed of Fan: 4910 rpm | Arduino Uno | 6 |
 
-## The other examples
-The Studio has 118 examples in all. The rest cover rectifiers, inverters, power factor correction, motors and motor control. They still use some ideal blocks and are being changed to real parts one by one.
+## DC converters
+One input supply and a program on a microcontroller board that measures the output and controls the switches.
+
+| Example | Result | Board | Parts |
+|---|---|---|---|
+| [Battery charger, 24 V to 2 cells (buck)](examples/converter_cccv_buck.html) | Voltage at Rsh, pin N: 7.42 V | NUCLEO-F401RE | 30 |
+| [Battery charger, 12 V to 4 cells (boost)](examples/converter_cccv_boost.html) | Voltage at Rsh, pin N: 16.8 V | NUCLEO-F401RE | 25 |
+| [LLC converter, 8 V output](examples/converter_llc_frequency.html) | Output voltage (Cout, pin P): 8.26 V | NUCLEO-F401RE | 45 |
+| [Buck converter](examples/converter_buck.html) | Output voltage (Cout, pin P): 12 V | NUCLEO-F401RE | 24 |
+| [Boost converter](examples/converter_boost.html) | Output voltage (Cout, pin P): 24 V | NUCLEO-F401RE | 18 |
+| [Inverting buck-boost converter](examples/converter_buck_boost.html) | Voltage at Cout, pin N: -12 V | NUCLEO-F401RE | 25 |
+| [Synchronous buck converter](examples/converter_sync_buck.html) | Output voltage (Cout, pin P): 12 V | NUCLEO-F401RE | 25 |
+| [Synchronous boost converter](examples/converter_sync_boost.html) | Output voltage (Cout, pin P): 24.1 V | NUCLEO-F401RE | 22 |
+| [Four-switch buck-boost converter](examples/converter_four_switch.html) | Output voltage (Cout, pin P): 30 V | NUCLEO-F401RE | 35 |
+| [SEPIC converter](examples/converter_sepic.html) | Output voltage (Cout, pin P): 11.7 V | NUCLEO-F401RE | 23 |
+| [Ćuk converter](examples/converter_cuk.html) | Voltage at Cout, pin N: -12.2 V | NUCLEO-F401RE | 23 |
+| [Zeta converter](examples/converter_zeta.html) | Output voltage (Cout, pin P): 11.9 V | NUCLEO-F401RE | 27 |
+| [Interleaved buck converter](examples/converter_interleaved_buck.html) | Output voltage (Cout, pin P): 12 V | NUCLEO-F401RE | 34 |
+| [Interleaved boost converter](examples/converter_interleaved_boost.html) | Output voltage (Cout, pin P): 23.9 V | NUCLEO-F401RE | 25 |
+| [Flyback converter](examples/converter_flyback.html) | Output voltage (Cout, pin P): 12 V | NUCLEO-F401RE | 33 |
+| [Forward converter](examples/converter_forward.html) | Output voltage (Cout, pin P): 12 V | NUCLEO-F401RE | 38 |
+| [Push-pull converter](examples/converter_push_pull.html) | Output voltage (Cout, pin P): 12 V | NUCLEO-F401RE | 40 |
+| [Half-bridge converter](examples/converter_half_bridge.html) | Output voltage (Cout, pin P): 12 V | NUCLEO-F401RE | 43 |
+| [Full-bridge converter](examples/converter_full_bridge.html) | Output voltage (Cout, pin P): 12 V | NUCLEO-F401RE | 53 |
+| [LLC converter](examples/converter_llc.html) | Output voltage (Cout, pin P): 12.1 V | NUCLEO-F401RE | 45 |
+| [Series resonant converter](examples/converter_series_resonant.html) | Output voltage (Cout, pin P): 12.1 V | NUCLEO-F401RE | 54 |
+| [Dual active bridge converter](examples/converter_dab.html) | Output voltage (Cout, pin P): 12 V | NUCLEO-F401RE | 56 |
+
+## Mains, rectifiers and inverters
+Circuits on an AC source. The plain diode rectifiers need no control; the others run a program on an Arduino Uno or an STM32 board.
+
+| Example | Result | Board | Parts |
+|---|---|---|---|
+| [Bridge rectifier, single-phase](examples/rectifier_single_phase.html) | Voltage at Cfilter, pin P: 9.44 V | none needed | 8 |
+| [SCR full-wave rectifier](examples/rectifier_scr_center.html) | Voltage at Load, pin N: -11.7 V | Arduino Uno | 26 |
+| [TRIAC lamp dimmer](examples/ac_triac_phase.html) | Voltage at Load, pin P: -4.24 V | Arduino Uno | 17 |
+| [Cycloconverter](examples/ac_cyclo_resistive.html) | Voltage at Load, pin P: -3.92 V | Arduino Uno | 78 |
+| [Matrix switching, three-phase](examples/ac_matrix_resistive.html) | Voltage at LoadX, pin P: 9.19 V | Arduino Uno | 199 |
+| [Boost PFC with current loop](examples/pfc_boost_feedback.html) | Output voltage (Cout, pin P): 37.4 V | NUCLEO-F401RE | 35 |
+| [Series resonant load, frequency control](examples/resonant_series_frequency.html) | Voltage at Load, pin P: 11.9 V | NUCLEO-F401RE | 28 |
+| [Half-wave rectifier, single-phase](examples/rectifier_half_single.html) | Voltage at Cfilter, pin P: 20 V | none needed | 5 |
+| [Half-wave rectifier, three-phase](examples/rectifier_half_three.html) | Voltage at Cfilter, pin P: 22.5 V | none needed | 9 |
+| [Boost PFC, voltage loop only](examples/pfc_boost.html) | Output voltage (Cout, pin P): 35.4 V | NUCLEO-F401RE | 32 |
+| [Interleaved boost PFC](examples/pfc_interleaved.html) | Output voltage (Cout, pin P): 37.5 V | NUCLEO-F401RE | 42 |
+| [Totem-pole PFC](examples/pfc_totem_pole.html) | Output voltage (Cout, pin P): 30.3 V | NUCLEO-F401RE | 49 |
+| [Active rectifier, three-phase](examples/rectifier_active_three.html) | Output voltage (Cout, pin P): 34 V | STM32F4 Discovery | 76 |
+| [Vienna rectifier, three-phase](examples/rectifier_vienna.html) | Voltage at Cup, pin P: 41.7 V | NUCLEO-F401RE | 105 |
+| [AC heater controller](examples/ac_voltage_controller.html) | Voltage at Heater, pin P: -0.116 V | Arduino Uno | 20 |
+| [Matrix converter, three-phase in, one out](examples/ac_matrix_three.html) | Voltage at LoadX, pin P: 14.4 V | NUCLEO-F401RE | 95 |
+| [Bridge rectifier, three-phase](examples/rectifier_three_phase.html) | Voltage at Cfilter, pin P: 40.5 V | none needed | 12 |
+| [Three-level (NPC) inverter leg](examples/npc_switching.html) | Voltage at LoadA, pin P: 5.13 V | NUCLEO-F401RE | 89 |
+| [Three-phase inverter in overmodulation](examples/overmod_switching.html) | Voltage at LoadA, pin P: 1.93 V | STM32F4 Discovery | 41 |
+
+## Motors and drives
+Real motors and generators on a supply, a bridge or an inverter.
+
+| Example | Result | Board | Parts |
+|---|---|---|---|
+| [DC motor with a switched load](examples/motor.html) | Speed of Motor: 356 rad/s | STM32F4 Discovery | 22 |
+| [DC motor straight on a supply](examples/machine_dc.html) | Speed of Motor: 363 rad/s | none needed | 15 |
+| [Induction motor, open-loop V/f](examples/machine_vf.html) | Speed of Motor: 41.6 rad/s | STM32F4 Discovery | 26 |
+| [Induction motor, closed-loop V/f](examples/machine_vf_closed.html) | Speed of Motor: 48.5 rad/s | STM32F4 Discovery | 28 |
+| [V/f drive on a DC supply](examples/vfd_dc.html) | Speed of Motor: 41.8 rad/s | STM32F4 Discovery | 26 |
+| [V/f drive on single-phase mains](examples/vfd_single.html) | Speed of Motor: 30.7 rad/s | STM32F4 Discovery | 35 |
+| [V/f drive on three-phase mains](examples/vfd_three.html) | Speed of Motor: 30.6 rad/s | STM32F4 Discovery | 41 |
+| [V/f drive: bootstrap supply](examples/vfd_bootstrap.html) | Voltage at Inverter, pin VBOOTU: 218 V | STM32F4 Discovery | 26 |
+| [V/f drive set by a potentiometer](examples/vfd_c.html) | Speed of Motor: 40.7 rad/s | STM32F4 Discovery | 28 |
+| [Alternator with a resistive load](examples/machine_generator.html) | Voltage at Alternator, pin U: -0.0544 V | none needed | 27 |
+| [Universal motor on AC](examples/machine_universal_ac.html) | Speed of Motor: 259 rad/s | none needed | 6 |
+| [Single-phase motor with run capacitor](examples/machine_capacitor_run.html) | Speed of Motor: 188 rad/s | none needed | 7 |
+| [Slip-ring motor with rotor resistors](examples/machine_wound_rotor.html) | Speed of Motor: 86.7 rad/s | none needed | 7 |
+| [Slip-ring motor with a rotor supply](examples/machine_dfig.html) | Speed of Motor: 94.1 rad/s | STM32F4 Discovery | 73 |
+| [Stepper motor, full steps](examples/machine_stepper.html) | Speed of Motor: 0.0364 rad/s | STM32F4 Discovery | 68 |
+| [Reluctance motor, one phase](examples/machine_srm_coils.html) | Speed of Motor: -0.0346 rad/s | none needed | 5 |
+| [Alternator with a field winding](examples/machine_sync_alternator.html) | Voltage at Alternator, pin U: 48.2 V | none needed | 7 |
+| [Linear motor with magnets](examples/machine_linear_pm_example.html) | Speed of Motor: 0.567 m/s | STM32F4 Discovery | 65 |
+| [Linear induction motor on the mains](examples/machine_linear_induction_example.html) | Speed of Motor: 4.09 m/s | none needed | 3 |
+| [DC motor on an H-bridge](examples/machine_dc_hbridge.html) | Speed of Motor: 31 rad/s | STM32F4 Discovery | 49 |
+
+## Motor control
+Real motors with sensors, power stage and a control program on a microcontroller board.
+
+| Example | Result | Board | Parts |
+|---|---|---|---|
+| [Stepper switching](examples/control_stepper_switching.html) | Speed of Motor: 5.53 rad/s | STM32F4 Discovery | 79 |
+| [SRM switching](examples/control_srm_switching.html) | Speed of Motor: 40.6 rad/s | STM32F4 Discovery | 41 |
+| [BLDC sinusoidal](examples/control_bldc_sinusoidal.html) | Speed of Motor: 70.2 rad/s | STM32F4 Discovery | 71 |
+| [IPMSM FOC](examples/control_ipmsm_foc.html) | Speed of Motor: 9.9 rad/s | STM32F4 Discovery | 71 |
+| [SynRM FOC](examples/control_synrm_foc.html) | Speed of Motor: 14.6 rad/s | STM32F4 Discovery | 35 |
+| [Induction FOC](examples/control_induction_foc.html) | Speed of Motor: 27.1 rad/s | STM32F4 Discovery | 35 |
+| [DC position servo](examples/control_dc_position_servo.html) | Speed of Motor: 3.38 rad/s | STM32F4 Discovery | 45 |
+| [SRM torque sharing (hard chop)](examples/control_srm_torque_switching.html) | Speed of Motor: 11.3 rad/s | STM32F4 Discovery | 41 |
+| [SRM torque sharing (soft chop)](examples/control_srm_torque_soft_switching.html) | Speed of Motor: 12.8 rad/s | STM32F4 Discovery | 41 |
+| [SRM saturation and protection](examples/control_srm_saturated_protected.html) | Speed of Motor: 8.32 rad/s | STM32F4 Discovery | 41 |
+| [Universal motor AC (TRIAC)](examples/control_universal_ac.html) | Speed of Motor: 413 rad/s | STM32F4 Discovery | 25 |
+| [Universal motor DC (PWM)](examples/control_universal_dc.html) | Speed of Motor: 148 rad/s | STM32F4 Discovery | 22 |
+| [BLDC sensorless start](examples/control_bldc_sensorless_start.html) | Speed of Motor: 176 rad/s | STM32F4 Discovery | 71 |
+| [BLDC hall to BEMF](examples/control_bldc_hall_transfer.html) | Speed of Motor: 176 rad/s | STM32F4 Discovery | 77 |
+| [BLDC sine current](examples/control_bldc_sine_switching.html) | Speed of Motor: 69.9 rad/s | STM32F4 Discovery | 71 |
+| [Closed-loop PM stepper](examples/control_stepper_closed_pm.html) | Speed of Motor: 1.27 rad/s | STM32F4 Discovery | 81 |
+| [Closed-loop hybrid stepper](examples/control_stepper_closed_hybrid.html) | Speed of Motor: 6.37 rad/s | STM32F4 Discovery | 82 |
+| [Closed-loop VR stepper](examples/control_stepper_closed_vr.html) | Speed of Motor: 1.86 rad/s | STM32F4 Discovery | 41 |
+| [DC cascaded PI H-bridge](examples/control_dc_pi.html) | Speed of Motor: 97.3 rad/s | STM32F4 Discovery | 49 |
+| [Induction motor torque and flux control](examples/control_im_flux_torque.html) | Speed of Motor: 10 rad/s | STM32F4 Discovery | 35 |
+| [Induction motor terminal voltage observer](examples/control_im_voltage_observer.html) | Speed of Motor: 27 rad/s | STM32F4 Discovery | 35 |
+| [Induction motor field weakening](examples/control_im_field_weakening.html) | Speed of Motor: 54.3 rad/s | STM32F4 Discovery | 35 |
+| [Induction motor switching / regeneration](examples/control_im_switching_regen.html) | Speed of Motor: 20.9 rad/s | STM32F4 Discovery | 36 |
+| [Induction motor switched start capacitor](examples/control_im_start_capacitor.html) | Speed of Motor: 187 rad/s | STM32F4 Discovery | 24 |
+| [Induction motor direct torque control](examples/control_im_dtc_switching.html) | Speed of Motor: 11.5 rad/s | STM32F4 Discovery | 35 |
+| [Linear PM position](examples/control_linear_pm_position.html) | Speed of Motor: -0.012 m/s | STM32F4 Discovery | 65 |
+| [Linear PM force](examples/control_linear_pm_force.html) | Voltage at Rforce, pin N: 1.95 V | STM32F4 Discovery | 70 |
+| [Linear PM measured force](examples/control_linear_pm_force_feedback.html) | Voltage at Rforce, pin N: 2 V | STM32F4 Discovery | 70 |
+| [Linear induction measured force](examples/control_linear_induction_force_feedback.html) | Speed of Motor: 0 m/s | STM32F4 Discovery | 36 |
+| [Linear induction position](examples/control_linear_induction_position.html) | Speed of Motor: 0.0469 m/s | STM32F4 Discovery | 31 |
+| [Linear induction force](examples/control_linear_induction_force.html) | Speed of Motor: -0.000918 m/s | STM32F4 Discovery | 36 |
+| [Induction motor battery regen](examples/control_im_battery_regen.html) | Speed of Motor: 148 rad/s | STM32F4 Discovery | 33 |
+| [Induction protected battery regeneration](examples/control_im_battery_protected.html) | Speed of Motor: 135 rad/s | STM32F4 Discovery | 40 |
+| [Induction full SOC brake chopper](examples/control_im_battery_full_soc.html) | Speed of Motor: 143 rad/s | STM32F4 Discovery | 40 |
+| [Induction field weakening torque feedback](examples/control_im_field_weakening_feedback.html) | Speed of Motor: 54.2 rad/s | STM32F4 Discovery | 35 |
+| [BLDC loaded sensorless startup](examples/control_bldc_sensorless_loaded.html) | Speed of Motor: 156 rad/s | STM32F4 Discovery | 71 |
+| [PMSM I/f startup and flux handover](examples/control_pmsm_if_startup.html) | Speed of Motor: 55.3 rad/s | STM32F4 Discovery | 68 |
+| [PMSM thermal feedback](examples/control_pmsm_thermal_feedback.html) | Speed of Motor: 40.2 rad/s | STM32F4 Discovery | 72 |
+| [Linear PM](examples/control_linear_pm.html) | Speed of Motor: 0.503 m/s | STM32F4 Discovery | 65 |
+| [Linear induction](examples/control_linear_induction.html) | Speed of Motor: 0.0753 m/s | STM32F4 Discovery | 31 |
+| [DFIG power](examples/control_dfig_power.html) | Speed of Motor: 108 rad/s | STM32F4 Discovery | 77 |
+| [Wound field weakening](examples/control_wound_field_weakening.html) | Speed of Motor: 129 rad/s | STM32F4 Discovery | 43 |
+| [Wound rotor starter](examples/control_wound_rotor_starter.html) | Speed of Motor: 88.2 rad/s | STM32F4 Discovery | 29 |
+| [Field discharge](examples/control_field_discharge.html) | Voltage at Alternator, pin U: 2.41 V | STM32F4 Discovery | 21 |
+| [Wound-field AVR](examples/control_wound_alternator_avr.html) | Voltage at Alternator, pin U: 6.32 V | STM32F4 Discovery | 33 |
+| [Wound-field synchronous motor dq](examples/control_wound_sync_motor.html) | Speed of Motor: 0.522 rad/s | STM32F4 Discovery | 42 |
+| [DFIG rotor current control](examples/control_dfig_rotor_current.html) | Speed of Motor: 108 rad/s | STM32F4 Discovery | 73 |
+| [IPMSM torque / field weakening](examples/control_pmsm_ip_torque.html) | Speed of Motor: 44.3 rad/s | STM32F4 Discovery | 71 |
+| [SPMSM switching / regeneration](examples/control_pmsm_sp_regen.html) | Speed of Motor: 92.7 rad/s | STM32F4 Discovery | 71 |
+| [IPMSM HFI rotor axis](examples/control_pmsm_hfi_axis.html) | Speed of Motor: -0.00678 rad/s | STM32F4 Discovery | 71 |
+| [SPMSM active flux observer](examples/control_pmsm_flux_observer.html) | Speed of Motor: 93.2 rad/s | STM32F4 Discovery | 71 |
+| [SPMSM sensorless FOC](examples/control_pmsm_sensorless_foc.html) | Speed of Motor: 104 rad/s | STM32F4 Discovery | 68 |
+| [Sensored PMSM FOC switching](examples/control_pmsm_foc.html) | Speed of Motor: 97.2 rad/s | STM32F4 Discovery | 71 |
+| [Hall six-step BLDC switching](examples/control_bldc_hall.html) | Speed of Motor: 189 rad/s | STM32F4 Discovery | 68 |
+| [Stepper phase current control](examples/control_stepper.html) | Speed of Motor: 20.2 rad/s | STM32F4 Discovery | 79 |
+| [SRM position current control](examples/control_srm.html) | Speed of Motor: 40.1 rad/s | STM32F4 Discovery | 41 |
 
 ## Before you build one
 Simulation uses approximate models. Check each part against its datasheet and measure a prototype.

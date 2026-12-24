@@ -16,7 +16,7 @@
      "engine": "conserving solver",
      "step": "automatic",
      "step_s": 1e-06,
-     "seconds": 2.69,
+     "seconds": 3.06,
      "measures": [
       {
        "name": "Output voltage",
@@ -33,7 +33,7 @@
      "engine": "conserving solver",
      "step": "small",
      "step_s": 5e-08,
-     "seconds": 4.18,
+     "seconds": 5.27,
      "measures": [
       {
        "name": "Output voltage",
@@ -50,7 +50,7 @@
      "engine": "ngspice",
      "step": "automatic",
      "step_s": 1e-06,
-     "seconds": 2.58,
+     "seconds": 3.05,
      "measures": [
       {
        "name": "Output voltage",
@@ -67,7 +67,7 @@
      "engine": "ngspice",
      "step": "small",
      "step_s": 5e-08,
-     "seconds": 3.04,
+     "seconds": 3.84,
      "measures": [
       {
        "name": "Output voltage",
@@ -94,14 +94,14 @@
      "engine": "conserving solver",
      "step": "automatic",
      "step_s": 5e-06,
-     "seconds": 2.83,
+     "seconds": 3.27,
      "measures": [
       {
        "name": "Voltage after 1 ms",
        "unit": "V",
        "expected": 3.1606027941427883,
-       "simulated": 3.1558891214127,
-       "error_percent": -0.14913840925609576,
+       "simulated": 3.160517811984985,
+       "error_percent": -0.0026887958828856993,
        "curve": false,
        "scale": 3.1606027941427883
       },
@@ -109,8 +109,8 @@
        "name": "Largest difference anywhere on the curve",
        "unit": "V",
        "expected": null,
-       "simulated": 0.004717253786052034,
-       "error_percent": 0.09434507572104067,
+       "simulated": 0.0003151802024525807,
+       "error_percent": 0.006303604049051614,
        "curve": true,
        "scale": 5
       }
@@ -120,14 +120,14 @@
      "engine": "conserving solver",
      "step": "small",
      "step_s": 2.5e-07,
-     "seconds": 4.45,
+     "seconds": 7.31,
      "measures": [
       {
        "name": "Voltage after 1 ms",
        "unit": "V",
        "expected": 3.1606027941427883,
-       "simulated": 3.160311154324238,
-       "error_percent": -0.009227347994846731,
+       "simulated": 3.1605114705266315,
+       "error_percent": -0.0028894366709434254,
        "curve": false,
        "scale": 3.1606027941427883
       },
@@ -135,8 +135,8 @@
        "name": "Largest difference anywhere on the curve",
        "unit": "V",
        "expected": null,
-       "simulated": 0.0003128753434373799,
-       "error_percent": 0.006257506868747598,
+       "simulated": 0.00033163755699661124,
+       "error_percent": 0.006632751139932225,
        "curve": true,
        "scale": 5
       }
@@ -146,7 +146,7 @@
      "engine": "ngspice",
      "step": "automatic",
      "step_s": 5e-06,
-     "seconds": 2.58,
+     "seconds": 2.85,
      "measures": [
       {
        "name": "Voltage after 1 ms",
@@ -172,7 +172,7 @@
      "engine": "ngspice",
      "step": "small",
      "step_s": 2.5e-07,
-     "seconds": 3.18,
+     "seconds": 3.53,
      "measures": [
       {
        "name": "Voltage after 1 ms",
@@ -208,14 +208,14 @@
      "engine": "conserving solver",
      "step": "automatic",
      "step_s": 5e-06,
-     "seconds": 2.74,
+     "seconds": 3.1,
      "measures": [
       {
        "name": "Current after 1 ms",
        "unit": "A",
        "expected": 0.7585446705942692,
-       "simulated": 0.7574433257535309,
-       "error_percent": -0.14519182368989372,
+       "simulated": 0.7585451170788856,
+       "error_percent": 5.8860688592019487e-05,
        "curve": false,
        "scale": 0.7585446705942692
       },
@@ -223,8 +223,8 @@
        "name": "Largest difference anywhere on the curve",
        "unit": "A",
        "expected": null,
-       "simulated": 0.0011013448407383164,
-       "error_percent": 0.09177873672819303,
+       "simulated": 4.464846163898528e-07,
+       "error_percent": 3.720705136582107e-05,
        "curve": true,
        "scale": 1.2
       }
@@ -234,14 +234,14 @@
      "engine": "conserving solver",
      "step": "small",
      "step_s": 2.5e-07,
-     "seconds": 4.61,
+     "seconds": 7.43,
      "measures": [
       {
        "name": "Current after 1 ms",
        "unit": "A",
        "expected": 0.7585446705942692,
-       "simulated": 0.7584894943938845,
-       "error_percent": -0.007273955315186327,
+       "simulated": 0.7585446716786979,
+       "error_percent": 1.4296173976582688e-07,
        "curve": false,
        "scale": 0.7585446705942692
       },
@@ -249,8 +249,8 @@
        "name": "Largest difference anywhere on the curve",
        "unit": "A",
        "expected": null,
-       "simulated": 5.517620038475446e-05,
-       "error_percent": 0.0045980166987295385,
+       "simulated": 1.0852647669423732e-09,
+       "error_percent": 9.04387305785311e-08,
        "curve": true,
        "scale": 1.2
       }
@@ -260,7 +260,7 @@
      "engine": "ngspice",
      "step": "automatic",
      "step_s": 5e-06,
-     "seconds": 2.62,
+     "seconds": 2.86,
      "measures": [
       {
        "name": "Current after 1 ms",
@@ -286,7 +286,7 @@
      "engine": "ngspice",
      "step": "small",
      "step_s": 2.5e-07,
-     "seconds": 3.16,
+     "seconds": 3.71,
      "measures": [
       {
        "name": "Current after 1 ms",
@@ -322,14 +322,14 @@
      "engine": "conserving solver",
      "step": "automatic",
      "step_s": 1e-06,
-     "seconds": 2.74,
+     "seconds": 3.22,
      "measures": [
       {
        "name": "Highest voltage",
        "unit": "V",
        "expected": 16.046790656943383,
-       "simulated": 15.751012645295905,
-       "error_percent": -1.8432222241242737,
+       "simulated": 16.046599462177237,
+       "error_percent": -0.001191482896692223,
        "curve": false,
        "scale": 16.046790656943383
       },
@@ -337,8 +337,8 @@
        "name": "Largest difference anywhere on the curve",
        "unit": "V",
        "expected": null,
-       "simulated": 0.3545570813762051,
-       "error_percent": 3.545570813762051,
+       "simulated": 0.0009381628072144821,
+       "error_percent": 0.00938162807214482,
        "curve": true,
        "scale": 10
       }
@@ -348,14 +348,14 @@
      "engine": "conserving solver",
      "step": "small",
      "step_s": 5e-08,
-     "seconds": 5.18,
+     "seconds": 9.15,
      "measures": [
       {
        "name": "Highest voltage",
        "unit": "V",
        "expected": 16.046790656943383,
-       "simulated": 16.03160309398524,
-       "error_percent": -0.09464548571007671,
+       "simulated": 16.046794172994876,
+       "error_percent": 2.1911244234393385e-05,
        "curve": false,
        "scale": 16.046790656943383
       },
@@ -363,8 +363,8 @@
        "name": "Largest difference anywhere on the curve",
        "unit": "V",
        "expected": null,
-       "simulated": 0.018578434528821575,
-       "error_percent": 0.18578434528821575,
+       "simulated": 4.788927727261694e-06,
+       "error_percent": 4.788927727261694e-05,
        "curve": true,
        "scale": 10
       }
@@ -374,7 +374,7 @@
      "engine": "ngspice",
      "step": "automatic",
      "step_s": 1e-06,
-     "seconds": 2.56,
+     "seconds": 2.85,
      "measures": [
       {
        "name": "Highest voltage",
@@ -400,7 +400,7 @@
      "engine": "ngspice",
      "step": "small",
      "step_s": 5e-08,
-     "seconds": 3.29,
+     "seconds": 3.79,
      "measures": [
       {
        "name": "Highest voltage",
@@ -436,14 +436,14 @@
      "engine": "conserving solver",
      "step": "automatic",
      "step_s": 5.96075295947766e-06,
-     "seconds": 2.68,
+     "seconds": 3.17,
      "measures": [
       {
        "name": "Peak in the last swing",
        "unit": "V",
        "expected": 7.496840560264035,
-       "simulated": 2.899960370727421e-07,
-       "error_percent": -99.99999613175663,
+       "simulated": 7.468816375319368,
+       "error_percent": -0.37381327132932873,
        "curve": false,
        "scale": 7.496840560264035
       }
@@ -453,14 +453,14 @@
      "engine": "conserving solver",
      "step": "small",
      "step_s": 2.98037647973883e-07,
-     "seconds": 4.65,
+     "seconds": 7.89,
      "measures": [
       {
        "name": "Peak in the last swing",
        "unit": "V",
        "expected": 7.496840560264035,
-       "simulated": 3.176773551191156,
-       "error_percent": -57.625168553947866,
+       "simulated": 7.496889103234521,
+       "error_percent": 0.0006475123766570336,
        "curve": false,
        "scale": 7.496840560264035
       }
@@ -470,7 +470,7 @@
      "engine": "ngspice",
      "step": "automatic",
      "step_s": 5.96075295947766e-06,
-     "seconds": 2.53,
+     "seconds": 2.84,
      "measures": [
       {
        "name": "Peak in the last swing",
@@ -487,7 +487,7 @@
      "engine": "ngspice",
      "step": "small",
      "step_s": 2.98037647973883e-07,
-     "seconds": 3.15,
+     "seconds": 3.67,
      "measures": [
       {
        "name": "Peak in the last swing",
@@ -504,7 +504,7 @@
      "engine": "ngspice, trapezoidal method",
      "step": "automatic",
      "step_s": 5.96075295947766e-06,
-     "seconds": 2.58,
+     "seconds": 2.83,
      "measures": [
       {
        "name": "Peak in the last swing",
@@ -521,7 +521,7 @@
      "engine": "ngspice, trapezoidal method",
      "step": "small",
      "step_s": 2.98037647973883e-07,
-     "seconds": 3.15,
+     "seconds": 3.71,
      "measures": [
       {
        "name": "Peak in the last swing",
@@ -548,14 +548,14 @@
      "engine": "conserving solver",
      "step": "automatic",
      "step_s": 0.00012566370614359174,
-     "seconds": 0.76,
+     "seconds": 1.11,
      "measures": [
       {
        "name": "Amplitude",
        "unit": "V",
        "expected": 7.071067811865475,
-       "simulated": 6.861274280754102,
-       "error_percent": -2.9669285699584558,
+       "simulated": 7.0719065467392515,
+       "error_percent": 0.01186150233730488,
        "curve": false,
        "scale": 7.071067811865475
       },
@@ -563,8 +563,8 @@
        "name": "Phase",
        "unit": "°",
        "expected": -45,
-       "simulated": -50.38239118350516,
-       "error_percent": -11.960869296678139,
+       "simulated": -45.01724492497875,
+       "error_percent": -0.038322055508328075,
        "curve": false,
        "scale": 45
       }
@@ -574,14 +574,14 @@
      "engine": "conserving solver",
      "step": "small",
      "step_s": 6.283185307179587e-06,
-     "seconds": 6.19,
+     "seconds": 10.67,
      "measures": [
       {
        "name": "Amplitude",
        "unit": "V",
        "expected": 7.071067811865475,
-       "simulated": 7.060008042847414,
-       "error_percent": -0.15640875342054608,
+       "simulated": 7.07091417153467,
+       "error_percent": -0.002172802395511418,
        "curve": false,
        "scale": 7.071067811865475
       },
@@ -589,8 +589,8 @@
        "name": "Phase",
        "unit": "°",
        "expected": -45,
-       "simulated": -45.27007851040833,
-       "error_percent": -0.6001744675740718,
+       "simulated": -44.998778117979946,
+       "error_percent": 0.002715293377898812,
        "curve": false,
        "scale": 45
       }
@@ -600,7 +600,7 @@
      "engine": "ngspice",
      "step": "automatic",
      "step_s": 0.00012566370614359174,
-     "seconds": 2.56,
+     "seconds": 2.84,
      "measures": [
       {
        "name": "Amplitude",
@@ -626,7 +626,7 @@
      "engine": "ngspice",
      "step": "small",
      "step_s": 6.283185307179587e-06,
-     "seconds": 3.15,
+     "seconds": 3.69,
      "measures": [
       {
        "name": "Amplitude",
@@ -662,7 +662,7 @@
      "engine": "frequency analysis",
      "step": "automatic",
      "step_s": null,
-     "seconds": 2.29,
+     "seconds": 2.44,
      "measures": [
       {
        "name": "Highest gain",
@@ -698,14 +698,14 @@
      "engine": "conserving solver",
      "step": "automatic",
      "step_s": 2e-05,
-     "seconds": 0.76,
+     "seconds": 1.16,
      "measures": [
       {
        "name": "Output amplitude",
        "unit": "V",
        "expected": 19.41054805537972,
-       "simulated": 19.290294023732102,
-       "error_percent": -0.6195292956413453,
+       "simulated": 19.418718547053,
+       "error_percent": 0.04209304987148556,
        "curve": false,
        "scale": 19.41054805537972
       }
@@ -715,14 +715,14 @@
      "engine": "conserving solver",
      "step": "small",
      "step_s": 1e-06,
-     "seconds": 6.85,
+     "seconds": 12.79,
      "measures": [
       {
        "name": "Output amplitude",
        "unit": "V",
        "expected": 19.41054805537972,
-       "simulated": 19.404391404492785,
-       "error_percent": -0.03171806828622664,
+       "simulated": 19.410488879180498,
+       "error_percent": -0.00030486619467798103,
        "curve": false,
        "scale": 19.41054805537972
       }
@@ -732,7 +732,7 @@
      "engine": "ngspice",
      "step": "automatic",
      "step_s": 2e-05,
-     "seconds": 2.52,
+     "seconds": 2.84,
      "measures": [
       {
        "name": "Output amplitude",
@@ -749,7 +749,7 @@
      "engine": "ngspice",
      "step": "small",
      "step_s": 1e-06,
-     "seconds": 2.98,
+     "seconds": 3.7,
      "measures": [
       {
        "name": "Output amplitude",
@@ -776,7 +776,7 @@
      "engine": "conserving solver",
      "step": "automatic",
      "step_s": 0.0001,
-     "seconds": 0.52,
+     "seconds": 0.73,
      "measures": [
       {
        "name": "Line voltage",
@@ -802,7 +802,7 @@
      "engine": "conserving solver",
      "step": "small",
      "step_s": 5e-06,
-     "seconds": 2.68,
+     "seconds": 3.72,
      "measures": [
       {
        "name": "Line voltage",
@@ -828,7 +828,7 @@
      "engine": "ngspice",
      "step": "automatic",
      "step_s": 0.0001,
-     "seconds": 2.52,
+     "seconds": 2.85,
      "measures": [
       {
        "name": "Line voltage",
@@ -854,7 +854,7 @@
      "engine": "ngspice",
      "step": "small",
      "step_s": 5e-06,
-     "seconds": 2.96,
+     "seconds": 3.45,
      "measures": [
       {
        "name": "Line voltage",
@@ -890,7 +890,7 @@
      "engine": "ngspice",
      "step": "automatic",
      "step_s": 1e-06,
-     "seconds": 2.51,
+     "seconds": 2.76,
      "measures": [
       {
        "name": "Diode voltage",
@@ -916,7 +916,7 @@
      "engine": "ngspice",
      "step": "small",
      "step_s": 5e-08,
-     "seconds": 2.98,
+     "seconds": 3.62,
      "measures": [
       {
        "name": "Diode voltage",
@@ -952,7 +952,7 @@
      "engine": "ngspice",
      "step": "automatic",
      "step_s": 1e-06,
-     "seconds": 2.58,
+     "seconds": 3.34,
      "measures": [
       {
        "name": "Drain current",
@@ -969,7 +969,7 @@
      "engine": "ngspice",
      "step": "small",
      "step_s": 5e-08,
-     "seconds": 3.17,
+     "seconds": 4.13,
      "measures": [
       {
        "name": "Drain current",
@@ -996,7 +996,7 @@
      "engine": "ngspice",
      "step": "automatic",
      "step_s": 1e-06,
-     "seconds": 2.61,
+     "seconds": 3.29,
      "measures": [
       {
        "name": "Collector voltage",
@@ -1013,7 +1013,7 @@
      "engine": "ngspice",
      "step": "small",
      "step_s": 5e-08,
-     "seconds": 3.11,
+     "seconds": 3.99,
      "measures": [
       {
        "name": "Collector voltage",
@@ -1040,7 +1040,7 @@
      "engine": "ngspice",
      "step": "automatic",
      "step_s": 2.5000000000000002e-08,
-     "seconds": 2.6,
+     "seconds": 3.12,
      "measures": [
       {
        "name": "Final output",
@@ -1066,7 +1066,7 @@
      "engine": "ngspice",
      "step": "small",
      "step_s": 1.25e-09,
-     "seconds": 3.35,
+     "seconds": 3.84,
      "measures": [
       {
        "name": "Final output",
@@ -1102,7 +1102,7 @@
      "engine": "ngspice",
      "step": "automatic",
      "step_s": 0.0001,
-     "seconds": 2.65,
+     "seconds": 2.86,
      "measures": [
       {
        "name": "Average output",
@@ -1119,7 +1119,7 @@
      "engine": "ngspice",
      "step": "small",
      "step_s": 5e-06,
-     "seconds": 3.18,
+     "seconds": 3.54,
      "measures": [
       {
        "name": "Average output",
@@ -1146,7 +1146,7 @@
      "engine": "ngspice",
      "step": "automatic",
      "step_s": 0.0001,
-     "seconds": 2.61,
+     "seconds": 2.89,
      "measures": [
       {
        "name": "Average output",
@@ -1163,7 +1163,7 @@
      "engine": "ngspice",
      "step": "small",
      "step_s": 5e-06,
-     "seconds": 3.18,
+     "seconds": 3.7,
      "measures": [
       {
        "name": "Average output",
@@ -1190,7 +1190,7 @@
      "engine": "ngspice",
      "step": "automatic",
      "step_s": 0.0001,
-     "seconds": 2.71,
+     "seconds": 2.97,
      "measures": [
       {
        "name": "Average output",
@@ -1207,7 +1207,7 @@
      "engine": "ngspice",
      "step": "small",
      "step_s": 5e-06,
-     "seconds": 3.33,
+     "seconds": 3.97,
      "measures": [
       {
        "name": "Average output",
@@ -1234,7 +1234,7 @@
      "engine": "ngspice",
      "step": "automatic",
      "step_s": 3e-06,
-     "seconds": 3.43,
+     "seconds": 3.98,
      "measures": [
       {
        "name": "Average output",
@@ -1260,7 +1260,7 @@
      "engine": "ngspice",
      "step": "small",
      "step_s": 1.5e-07,
-     "seconds": 3.94,
+     "seconds": 4.8,
      "measures": [
       {
        "name": "Average output",
@@ -1296,7 +1296,7 @@
      "engine": "ngspice",
      "step": "automatic",
      "step_s": 8e-06,
-     "seconds": 15.45,
+     "seconds": 22.59,
      "measures": [
       {
        "name": "Average output",
@@ -1313,7 +1313,7 @@
      "engine": "ngspice",
      "step": "small",
      "step_s": 4e-07,
-     "seconds": 16.82,
+     "seconds": 23.08,
      "measures": [
       {
        "name": "Average output",
@@ -1340,7 +1340,7 @@
      "engine": "ngspice",
      "step": "automatic",
      "step_s": 1.2e-05,
-     "seconds": 5.17,
+     "seconds": 6.87,
      "measures": [
       {
        "name": "Average output",
@@ -1357,7 +1357,7 @@
      "engine": "ngspice",
      "step": "small",
      "step_s": 6e-07,
-     "seconds": 5.49,
+     "seconds": 7.45,
      "measures": [
       {
        "name": "Average output",
@@ -1384,7 +1384,7 @@
      "engine": "conserving solver",
      "step": "automatic",
      "step_s": 0.005,
-     "seconds": 1.34,
+     "seconds": 1.94,
      "measures": [
       {
        "name": "Final speed",
@@ -1410,7 +1410,7 @@
      "engine": "conserving solver",
      "step": "small",
      "step_s": 0.00025,
-     "seconds": 16.49,
+     "seconds": 23.09,
      "measures": [
       {
        "name": "Final speed",
@@ -1446,7 +1446,7 @@
      "engine": "conserving solver",
      "step": "automatic",
      "step_s": 0.0001,
-     "seconds": 5.32,
+     "seconds": 7.08,
      "measures": [
       {
        "name": "Line voltage",
@@ -1478,14 +1478,14 @@
      "engine": "conserving solver",
      "step": "automatic",
      "step_s": 0.005,
-     "seconds": 0.45,
+     "seconds": 0.68,
      "measures": [
       {
        "name": "Highest speed",
        "unit": "m/s",
        "expected": 0.8626003690390669,
-       "simulated": 0.8315742823966544,
-       "error_percent": -3.596808876510845,
+       "simulated": 0.8624209698111256,
+       "error_percent": -0.020797490284075747,
        "curve": false,
        "scale": 0.8626003690390669
       },
@@ -1493,8 +1493,8 @@
        "name": "Largest difference anywhere on the curve",
        "unit": "m/s",
        "expected": null,
-       "simulated": 0.08137180124573351,
-       "error_percent": 8.096391997424165,
+       "simulated": 0.0003725754163347722,
+       "error_percent": 0.03707078586278669,
        "curve": true,
        "scale": 1.005037815259212
       }
@@ -1504,14 +1504,14 @@
      "engine": "conserving solver",
      "step": "small",
      "step_s": 0.00025,
-     "seconds": 1.76,
+     "seconds": 3.97,
      "measures": [
       {
        "name": "Highest speed",
        "unit": "m/s",
        "expected": 0.8626003690390669,
-       "simulated": 0.8610054825194107,
-       "error_percent": -0.18489286312651607,
+       "simulated": 0.8625987741031491,
+       "error_percent": -0.0001848985897789636,
        "curve": false,
        "scale": 0.8626003690390669
       },
@@ -1519,8 +1519,8 @@
        "name": "Largest difference anywhere on the curve",
        "unit": "m/s",
        "expected": null,
-       "simulated": 0.004574837782980179,
-       "error_percent": 0.45519061208659795,
+       "simulated": 9.311624888513892e-07,
+       "error_percent": 9.264949783120653e-05,
        "curve": true,
        "scale": 1.005037815259212
       }
@@ -1540,14 +1540,14 @@
      "engine": "conserving solver",
      "step": "automatic",
      "step_s": 1.0,
-     "seconds": 0.43,
+     "seconds": 0.71,
      "measures": [
       {
        "name": "Temperature rise after 200 s",
        "unit": "K",
        "expected": 12.642411176571159,
-       "simulated": 12.624055429753014,
-       "error_percent": -0.14519181951747892,
+       "simulated": 12.642418618507861,
+       "error_percent": 5.886485258623855e-05,
        "curve": false,
        "scale": 12.642411176571159
       },
@@ -1555,8 +1555,8 @@
        "name": "Largest difference anywhere on the curve",
        "unit": "K",
        "expected": null,
-       "simulated": 0.01835574681814478,
-       "error_percent": 0.0917787340907239,
+       "simulated": 7.441936702434759e-06,
+       "error_percent": 3.72096835121738e-05,
        "curve": true,
        "scale": 20
       }
@@ -1566,14 +1566,14 @@
      "engine": "conserving solver",
      "step": "small",
      "step_s": 0.05,
-     "seconds": 1.15,
+     "seconds": 2.5,
      "measures": [
       {
        "name": "Temperature rise after 200 s",
        "unit": "K",
        "expected": 12.642411176571159,
-       "simulated": 12.64149157375806,
-       "error_percent": -0.007273951149467958,
+       "simulated": 12.642411195109844,
+       "error_percent": 1.466388412357942e-07,
        "curve": false,
        "scale": 12.642411176571159
       },
@@ -1581,8 +1581,8 @@
        "name": "Largest difference anywhere on the curve",
        "unit": "K",
        "expected": null,
-       "simulated": 0.0009196028130986633,
-       "error_percent": 0.004598014065493317,
+       "simulated": 1.8538798940426204e-08,
+       "error_percent": 9.269399470213102e-08,
        "curve": true,
        "scale": 20
       }

@@ -33,7 +33,7 @@ An AI assistant that guides a user: read the notes at the end of this page first
 3. Press **Run** (or F5). Wait until the bottom line says **Finished**. If the server is busy, it shows your place in line.
 4. Look at **Waveforms** for the voltages and currents, and at **Results** for the checks.
 
-There are 118 examples. The [ready examples](tested-examples.md) page lists those built fully from real parts.
+There are 118 examples, all built from real parts. The [ready examples](tested-examples.md) page has a page for each one: what it is, how to use it, the results you should see, its parts and its wiring.
 
 ## Step 3: draw your own circuit
 
@@ -138,7 +138,7 @@ An AI assistant can build, run and check a design in the user's own account whil
 | An error about ground, or no voltage reference | Add **Place > Ground** on the minus side |
 | A pin is not connected | **Design > Check the wiring**, then **Show** |
 | "The drawing changed after this run" | Press **Run** again |
-| The run takes long, or stops at the time limit | Make **Run time** shorter in **Simulation > Settings…**. A run on the server may take up to 4 minutes |
+| The run takes long, or stops at the time limit | Make **Run time** shorter in **Simulation > Settings…**. A run on the server may take up to 7 minutes |
 | No emissions plot | Set a smaller **Largest time step**, such as 0.5 µs, in **Simulation > Settings…** |
 | A part is too hot | Step 6. For a part soldered flat: vias under it, or more copper |
 | Net still needs a link, on the board | Move a part to make room, then **Connect this net for me** in the right-click menu, or draw it |
@@ -148,7 +148,7 @@ An AI assistant can build, run and check a design in the user's own account whil
 
 ## What the results mean
 
-The models are approximate. A good result is a reason to build a prototype and measure it, not proof that it is safe. Take special care with mains voltage, batteries, motors and high power.
+The models are approximate. A good result is the first step to building your product safely: next, build a prototype and measure it. Take special care with mains voltage, batteries, motors and high power.
 
 ## For an AI assistant that guides a user
 

@@ -1,0 +1,4066 @@
+[
+ {
+  "key": "cooling_fan",
+  "name": "Cooling controller",
+  "group": "Start here",
+  "board": "Arduino Uno",
+  "parts": 6,
+  "run_seconds": 0.15,
+  "result": [
+   {
+    "label": "Speed of Fan",
+    "unit": "rpm",
+    "mean": 4910.1,
+    "low": 4800.9,
+    "high": 4969.4,
+    "end": 4969.4
+   },
+   {
+    "label": "Temperature sensor signal (Sensor, pin VOUT)",
+    "unit": "V",
+    "mean": 0.55,
+    "low": 0.55,
+    "high": 0.55,
+    "end": 0.55
+   },
+   {
+    "label": "Voltage at U1, pin D9",
+    "unit": "V",
+    "mean": 5.0,
+    "low": 5.0,
+    "high": 5.0,
+    "end": 5.0
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/cooling_fan.html"
+ },
+ {
+  "key": "converter_cccv_buck",
+  "name": "Battery charger, 24 V to 2 cells (buck)",
+  "group": "DC converters",
+  "board": "NUCLEO-F401RE",
+  "parts": 30,
+  "run_seconds": 0.015,
+  "result": [
+   {
+    "label": "Voltage at Rsh, pin N",
+    "unit": "V",
+    "mean": 7.4162,
+    "low": 7.4133,
+    "high": 7.4189,
+    "end": 7.4178
+   },
+   {
+    "label": "Voltage at Q2, pin D",
+    "unit": "V",
+    "mean": 7.7113,
+    "low": -0.72284,
+    "high": 24.364,
+    "end": -0.012083
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/converter_cccv_buck.html"
+ },
+ {
+  "key": "converter_cccv_boost",
+  "name": "Battery charger, 12 V to 4 cells (boost)",
+  "group": "DC converters",
+  "board": "NUCLEO-F401RE",
+  "parts": 25,
+  "run_seconds": 0.015,
+  "result": [
+   {
+    "label": "Voltage at Rsh, pin N",
+    "unit": "V",
+    "mean": 16.803,
+    "low": 16.783,
+    "high": 16.824,
+    "end": 16.801
+   },
+   {
+    "label": "Voltage at Q2, pin D",
+    "unit": "V",
+    "mean": 12.161,
+    "low": 0.016634,
+    "high": 17.382,
+    "end": 17.222
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/converter_cccv_boost.html"
+ },
+ {
+  "key": "converter_llc_frequency",
+  "name": "LLC converter, 8 V output",
+  "group": "DC converters",
+  "board": "NUCLEO-F401RE",
+  "parts": 45,
+  "run_seconds": 0.012,
+  "result": [
+   {
+    "label": "Output voltage (Cout, pin P)",
+    "unit": "V",
+    "mean": 8.2556,
+    "low": 8.1138,
+    "high": 8.4551,
+    "end": 8.1227
+   },
+   {
+    "label": "Voltage at Lr, pin P",
+    "unit": "V",
+    "mean": 11.984,
+    "low": -0.64191,
+    "high": 24.632,
+    "end": 23.769
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/converter_llc_frequency.html"
+ },
+ {
+  "key": "converter_buck",
+  "name": "Buck converter",
+  "group": "DC converters",
+  "board": "NUCLEO-F401RE",
+  "parts": 24,
+  "run_seconds": 0.012,
+  "result": [
+   {
+    "label": "Output voltage (Cout, pin P)",
+    "unit": "V",
+    "mean": 11.998,
+    "low": 11.928,
+    "high": 12.067,
+    "end": 11.968
+   },
+   {
+    "label": "Voltage at Q1, pin S",
+    "unit": "V",
+    "mean": 11.474,
+    "low": -0.4372,
+    "high": 24.006,
+    "end": 23.964
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/converter_buck.html"
+ },
+ {
+  "key": "converter_boost",
+  "name": "Boost converter",
+  "group": "DC converters",
+  "board": "NUCLEO-F401RE",
+  "parts": 18,
+  "run_seconds": 0.012,
+  "result": [
+   {
+    "label": "Output voltage (Cout, pin P)",
+    "unit": "V",
+    "mean": 24.042,
+    "low": 23.897,
+    "high": 24.186,
+    "end": 23.971
+   },
+   {
+    "label": "Voltage at Q2, pin D",
+    "unit": "V",
+    "mean": 12.302,
+    "low": -0.0066722,
+    "high": 24.639,
+    "end": 0.042151
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/converter_boost.html"
+ },
+ {
+  "key": "converter_buck_boost",
+  "name": "Inverting buck-boost converter",
+  "group": "DC converters",
+  "board": "NUCLEO-F401RE",
+  "parts": 25,
+  "run_seconds": 0.012,
+  "result": [
+   {
+    "label": "Voltage at Cout, pin N",
+    "unit": "V",
+    "mean": -11.999,
+    "low": -12.117,
+    "high": -11.875,
+    "end": -11.934
+   },
+   {
+    "label": "Voltage at Q1, pin D",
+    "unit": "V",
+    "mean": -1.6368,
+    "low": -12.752,
+    "high": 23.946,
+    "end": 23.886
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/converter_buck_boost.html"
+ },
+ {
+  "key": "converter_sync_buck",
+  "name": "Synchronous buck converter",
+  "group": "DC converters",
+  "board": "NUCLEO-F401RE",
+  "parts": 25,
+  "run_seconds": 0.012,
+  "result": [
+   {
+    "label": "Output voltage (Cout, pin P)",
+    "unit": "V",
+    "mean": 11.997,
+    "low": 11.923,
+    "high": 12.068,
+    "end": 12.048
+   },
+   {
+    "label": "Voltage at Q2, pin D",
+    "unit": "V",
+    "mean": 11.579,
+    "low": -0.67263,
+    "high": 24.139,
+    "end": 23.89
+   },
+   {
+    "label": "Voltage at Driver, pin HI",
+    "unit": "V",
+    "mean": 1.5877,
+    "low": -0.093255,
+    "high": 3.3943,
+    "end": 3.3378
+   },
+   {
+    "label": "Voltage at Driver, pin LI",
+    "unit": "V",
+    "mean": 1.6443,
+    "low": -0.045052,
+    "high": 3.3531,
+    "end": -2.5505e-08
+   },
+   {
+    "label": "Voltage at C12, pin P",
+    "unit": "V",
+    "mean": 12.0,
+    "low": 11.99,
+    "high": 12.0,
+    "end": 12.0
+   },
+   {
+    "label": "Voltage at C33, pin P",
+    "unit": "V",
+    "mean": 3.3,
+    "low": 3.3,
+    "high": 3.3,
+    "end": 3.3
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/converter_sync_buck.html"
+ },
+ {
+  "key": "converter_sync_boost",
+  "name": "Synchronous boost converter",
+  "group": "DC converters",
+  "board": "NUCLEO-F401RE",
+  "parts": 22,
+  "run_seconds": 0.012,
+  "result": [
+   {
+    "label": "Output voltage (Cout, pin P)",
+    "unit": "V",
+    "mean": 24.057,
+    "low": 23.736,
+    "high": 24.337,
+    "end": 23.968
+   },
+   {
+    "label": "Voltage at Q2, pin D",
+    "unit": "V",
+    "mean": 12.254,
+    "low": -0.073649,
+    "high": 24.862,
+    "end": 24.149
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/converter_sync_boost.html"
+ },
+ {
+  "key": "converter_four_switch",
+  "name": "Four-switch buck-boost converter",
+  "group": "DC converters",
+  "board": "NUCLEO-F401RE",
+  "parts": 35,
+  "run_seconds": 0.012,
+  "result": [
+   {
+    "label": "Output voltage (Cout, pin P)",
+    "unit": "V",
+    "mean": 29.969,
+    "low": 29.203,
+    "high": 30.573,
+    "end": 29.733
+   },
+   {
+    "label": "Voltage at L1, pin P",
+    "unit": "V",
+    "mean": 12.705,
+    "low": -0.79403,
+    "high": 24.239,
+    "end": 23.914
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/converter_four_switch.html"
+ },
+ {
+  "key": "converter_sepic",
+  "name": "SEPIC converter",
+  "group": "DC converters",
+  "board": "NUCLEO-F401RE",
+  "parts": 23,
+  "run_seconds": 0.012,
+  "result": [
+   {
+    "label": "Output voltage (Cout, pin P)",
+    "unit": "V",
+    "mean": 11.702,
+    "low": 11.486,
+    "high": 12.14,
+    "end": 11.988
+   },
+   {
+    "label": "Voltage at Q2, pin D",
+    "unit": "V",
+    "mean": 22.17,
+    "low": -0.48219,
+    "high": 37.85,
+    "end": 0.066448
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/converter_sepic.html"
+ },
+ {
+  "key": "converter_cuk",
+  "name": "Ćuk converter",
+  "group": "DC converters",
+  "board": "NUCLEO-F401RE",
+  "parts": 23,
+  "run_seconds": 0.012,
+  "result": [
+   {
+    "label": "Voltage at Cout, pin N",
+    "unit": "V",
+    "mean": -12.205,
+    "low": -12.486,
+    "high": -11.991,
+    "end": -12.04
+   },
+   {
+    "label": "Voltage at Q2, pin D",
+    "unit": "V",
+    "mean": 22.29,
+    "low": -0.50838,
+    "high": 37.776,
+    "end": 0.054496
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/converter_cuk.html"
+ },
+ {
+  "key": "converter_zeta",
+  "name": "Zeta converter",
+  "group": "DC converters",
+  "board": "NUCLEO-F401RE",
+  "parts": 27,
+  "run_seconds": 0.012,
+  "result": [
+   {
+    "label": "Output voltage (Cout, pin P)",
+    "unit": "V",
+    "mean": 11.883,
+    "low": 11.809,
+    "high": 11.975,
+    "end": 11.941
+   },
+   {
+    "label": "Voltage at Q1, pin D",
+    "unit": "V",
+    "mean": -0.84198,
+    "low": -12.806,
+    "high": 23.995,
+    "end": 23.878
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/converter_zeta.html"
+ },
+ {
+  "key": "converter_interleaved_buck",
+  "name": "Interleaved buck converter",
+  "group": "DC converters",
+  "board": "NUCLEO-F401RE",
+  "parts": 34,
+  "run_seconds": 0.012,
+  "result": [
+   {
+    "label": "Output voltage (Cout, pin P)",
+    "unit": "V",
+    "mean": 11.998,
+    "low": 11.921,
+    "high": 12.082,
+    "end": 12.041
+   },
+   {
+    "label": "Voltage at LA, pin P",
+    "unit": "V",
+    "mean": 11.945,
+    "low": -0.43132,
+    "high": 24.009,
+    "end": 23.994
+   },
+   {
+    "label": "Voltage at LB, pin P",
+    "unit": "V",
+    "mean": 12.257,
+    "low": -0.42507,
+    "high": 24.01,
+    "end": -0.41872
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/converter_interleaved_buck.html"
+ },
+ {
+  "key": "converter_interleaved_boost",
+  "name": "Interleaved boost converter",
+  "group": "DC converters",
+  "board": "NUCLEO-F401RE",
+  "parts": 25,
+  "run_seconds": 0.012,
+  "result": [
+   {
+    "label": "Output voltage (Cout, pin P)",
+    "unit": "V",
+    "mean": 23.933,
+    "low": 23.868,
+    "high": 23.989,
+    "end": 23.915
+   },
+   {
+    "label": "Voltage at Q2A, pin D",
+    "unit": "V",
+    "mean": 11.84,
+    "low": -0.016847,
+    "high": 24.434,
+    "end": 0.044846
+   },
+   {
+    "label": "Voltage at Q2B, pin D",
+    "unit": "V",
+    "mean": 12.252,
+    "low": -0.0063043,
+    "high": 24.436,
+    "end": 24.261
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/converter_interleaved_boost.html"
+ },
+ {
+  "key": "converter_flyback",
+  "name": "Flyback converter",
+  "group": "DC converters",
+  "board": "NUCLEO-F401RE",
+  "parts": 33,
+  "run_seconds": 0.012,
+  "result": [
+   {
+    "label": "Output voltage (Cout, pin P)",
+    "unit": "V",
+    "mean": 12.006,
+    "low": 11.651,
+    "high": 12.5,
+    "end": 11.902
+   },
+   {
+    "label": "Voltage at Q1, pin D",
+    "unit": "V",
+    "mean": 23.84,
+    "low": -0.022767,
+    "high": 84.626,
+    "end": 0.081183
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/converter_flyback.html"
+ },
+ {
+  "key": "converter_forward",
+  "name": "Forward converter",
+  "group": "DC converters",
+  "board": "NUCLEO-F401RE",
+  "parts": 38,
+  "run_seconds": 0.012,
+  "result": [
+   {
+    "label": "Output voltage (Cout, pin P)",
+    "unit": "V",
+    "mean": 12.035,
+    "low": 11.825,
+    "high": 12.305,
+    "end": 12.223
+   },
+   {
+    "label": "Voltage at Q1, pin D",
+    "unit": "V",
+    "mean": 23.579,
+    "low": -0.0082738,
+    "high": 73.675,
+    "end": 0.30515
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/converter_forward.html"
+ },
+ {
+  "key": "converter_push_pull",
+  "name": "Push-pull converter",
+  "group": "DC converters",
+  "board": "NUCLEO-F401RE",
+  "parts": 40,
+  "run_seconds": 0.012,
+  "result": [
+   {
+    "label": "Output voltage (Cout, pin P)",
+    "unit": "V",
+    "mean": 12.015,
+    "low": 11.826,
+    "high": 12.255,
+    "end": 12.151
+   },
+   {
+    "label": "Voltage at Q1, pin D",
+    "unit": "V",
+    "mean": 23.999,
+    "low": -0.034198,
+    "high": 64.344,
+    "end": 24.039
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/converter_push_pull.html"
+ },
+ {
+  "key": "converter_half_bridge",
+  "name": "Half-bridge converter",
+  "group": "DC converters",
+  "board": "NUCLEO-F401RE",
+  "parts": 43,
+  "run_seconds": 0.012,
+  "result": [
+   {
+    "label": "Output voltage (Cout, pin P)",
+    "unit": "V",
+    "mean": 12.009,
+    "low": 11.81,
+    "high": 12.252,
+    "end": 11.972
+   },
+   {
+    "label": "Voltage at Q1, pin S",
+    "unit": "V",
+    "mean": 12.173,
+    "low": -0.6566,
+    "high": 24.644,
+    "end": 9.7544
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/converter_half_bridge.html"
+ },
+ {
+  "key": "converter_full_bridge",
+  "name": "Full-bridge converter",
+  "group": "DC converters",
+  "board": "NUCLEO-F401RE",
+  "parts": 53,
+  "run_seconds": 0.012,
+  "result": [
+   {
+    "label": "Output voltage (Cout, pin P)",
+    "unit": "V",
+    "mean": 12.004,
+    "low": 11.793,
+    "high": 12.27,
+    "end": 12.019
+   },
+   {
+    "label": "Voltage at Q1A, pin S",
+    "unit": "V",
+    "mean": 11.974,
+    "low": -0.57994,
+    "high": 24.495,
+    "end": 10.43
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/converter_full_bridge.html"
+ },
+ {
+  "key": "converter_llc",
+  "name": "LLC converter",
+  "group": "DC converters",
+  "board": "NUCLEO-F401RE",
+  "parts": 45,
+  "run_seconds": 0.012,
+  "result": [
+   {
+    "label": "Output voltage (Cout, pin P)",
+    "unit": "V",
+    "mean": 12.097,
+    "low": 12.026,
+    "high": 12.165,
+    "end": 12.036
+   },
+   {
+    "label": "Voltage at Lr, pin P",
+    "unit": "V",
+    "mean": 12.137,
+    "low": -0.66578,
+    "high": 24.667,
+    "end": 0.08326
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/converter_llc.html"
+ },
+ {
+  "key": "converter_series_resonant",
+  "name": "Series resonant converter",
+  "group": "DC converters",
+  "board": "NUCLEO-F401RE",
+  "parts": 54,
+  "run_seconds": 0.012,
+  "result": [
+   {
+    "label": "Output voltage (Cout, pin P)",
+    "unit": "V",
+    "mean": 12.106,
+    "low": 12.072,
+    "high": 12.135,
+    "end": 12.082
+   },
+   {
+    "label": "Voltage at Lr, pin P",
+    "unit": "V",
+    "mean": 11.999,
+    "low": -0.5798,
+    "high": 24.634,
+    "end": -0.031972
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/converter_series_resonant.html"
+ },
+ {
+  "key": "converter_dab",
+  "name": "Dual active bridge converter",
+  "group": "DC converters",
+  "board": "NUCLEO-F401RE",
+  "parts": 56,
+  "run_seconds": 0.01,
+  "result": [
+   {
+    "label": "Output voltage (Cout, pin P)",
+    "unit": "V",
+    "mean": 11.992,
+    "low": 11.508,
+    "high": 12.787,
+    "end": 11.918
+   },
+   {
+    "label": "Voltage at T1, pin P1",
+    "unit": "V",
+    "mean": 11.958,
+    "low": -0.63764,
+    "high": 24.628,
+    "end": 23.985
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/converter_dab.html"
+ },
+ {
+  "key": "rectifier_single_phase",
+  "name": "Bridge rectifier, single-phase",
+  "group": "Mains, rectifiers and inverters",
+  "board": null,
+  "parts": 8,
+  "run_seconds": 0.1,
+  "result": [
+   {
+    "label": "Voltage at Cfilter, pin P",
+    "unit": "V",
+    "mean": 9.4401,
+    "low": -0.67064,
+    "high": 24.298,
+    "end": 10.758
+   },
+   {
+    "label": "Voltage at Cfilter, pin N",
+    "unit": "V",
+    "mean": -12.665,
+    "low": -24.298,
+    "high": 0.67064,
+    "end": -10.758
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/rectifier_single_phase.html"
+ },
+ {
+  "key": "rectifier_scr_center",
+  "name": "SCR full-wave rectifier",
+  "group": "Mains, rectifiers and inverters",
+  "board": "Arduino Uno",
+  "parts": 26,
+  "run_seconds": 0.1,
+  "result": [
+   {
+    "label": "Voltage at Load, pin N",
+    "unit": "V",
+    "mean": -11.728,
+    "low": -23.847,
+    "high": 0.00049741,
+    "end": -3.6001e-09
+   },
+   {
+    "label": "Voltage at SCR1, pin A",
+    "unit": "V",
+    "mean": -15.047,
+    "low": -49.302,
+    "high": 19.058,
+    "end": -2.011e-08
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/rectifier_scr_center.html"
+ },
+ {
+  "key": "ac_triac_phase",
+  "name": "TRIAC lamp dimmer",
+  "group": "Mains, rectifiers and inverters",
+  "board": "Arduino Uno",
+  "parts": 17,
+  "run_seconds": 0.1,
+  "result": [
+   {
+    "label": "Voltage at Load, pin P",
+    "unit": "V",
+    "mean": -4.2418,
+    "low": -33.409,
+    "high": 33.365,
+    "end": 1.1196e-06
+   },
+   {
+    "label": "Voltage at Load, pin N",
+    "unit": "V",
+    "mean": -0.14857,
+    "low": -30.497,
+    "high": 31.002,
+    "end": 1.1196e-06
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/ac_triac_phase.html"
+ },
+ {
+  "key": "ac_cyclo_resistive",
+  "name": "Cycloconverter",
+  "group": "Mains, rectifiers and inverters",
+  "board": "Arduino Uno",
+  "parts": 78,
+  "run_seconds": 0.13,
+  "result": [
+   {
+    "label": "Voltage at Load, pin P",
+    "unit": "V",
+    "mean": -3.9249,
+    "low": -23.847,
+    "high": 23.781,
+    "end": -2.2474e-09
+   },
+   {
+    "label": "Voltage at P1, pin A",
+    "unit": "V",
+    "mean": 4.2581,
+    "low": -24.978,
+    "high": 25.387,
+    "end": 2.0399e-08
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/ac_cyclo_resistive.html"
+ },
+ {
+  "key": "ac_matrix_resistive",
+  "name": "Matrix switching, three-phase",
+  "group": "Mains, rectifiers and inverters",
+  "board": "Arduino Uno",
+  "parts": 199,
+  "run_seconds": 0.03,
+  "result": [
+   {
+    "label": "Voltage at LoadX, pin P",
+    "unit": "V",
+    "mean": 9.1902,
+    "low": -0.87467,
+    "high": 22.082,
+    "end": 22.082
+   },
+   {
+    "label": "Voltage at LoadX, pin N",
+    "unit": "V",
+    "mean": 10.75,
+    "low": 6.4085,
+    "high": 14.065,
+    "end": 10.636
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/ac_matrix_resistive.html"
+ },
+ {
+  "key": "pfc_boost_feedback",
+  "name": "Boost PFC with current loop",
+  "group": "Mains, rectifiers and inverters",
+  "board": "NUCLEO-F401RE",
+  "parts": 35,
+  "run_seconds": 0.05,
+  "result": [
+   {
+    "label": "Output voltage (Cout, pin P)",
+    "unit": "V",
+    "mean": 37.439,
+    "low": 35.468,
+    "high": 39.199,
+    "end": 37.615
+   },
+   {
+    "label": "Voltage at Rshunt, pin N",
+    "unit": "V",
+    "mean": -0.050593,
+    "low": -0.097781,
+    "high": 1.2769e-06,
+    "end": 1.2731e-06
+   },
+   {
+    "label": "Voltage at D1, pin K",
+    "unit": "V",
+    "mean": 13.614,
+    "low": 0.069729,
+    "high": 23.953,
+    "end": 0.16419
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/pfc_boost_feedback.html"
+ },
+ {
+  "key": "resonant_series_frequency",
+  "name": "Series resonant load, frequency control",
+  "group": "Mains, rectifiers and inverters",
+  "board": "NUCLEO-F401RE",
+  "parts": 28,
+  "run_seconds": 0.02,
+  "result": [
+   {
+    "label": "Voltage at Load, pin P",
+    "unit": "V",
+    "mean": 11.908,
+    "low": 1.0811,
+    "high": 22.92,
+    "end": 5.3982
+   },
+   {
+    "label": "Voltage at Load, pin N",
+    "unit": "V",
+    "mean": 11.999,
+    "low": 11.828,
+    "high": 12.173,
+    "end": 11.831
+   },
+   {
+    "label": "Voltage at Cr, pin P",
+    "unit": "V",
+    "mean": 11.898,
+    "low": -8.0041,
+    "high": 31.824,
+    "end": -6.7208
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/resonant_series_frequency.html"
+ },
+ {
+  "key": "rectifier_half_single",
+  "name": "Half-wave rectifier, single-phase",
+  "group": "Mains, rectifiers and inverters",
+  "board": null,
+  "parts": 5,
+  "run_seconds": 0.1,
+  "result": [
+   {
+    "label": "Voltage at Cfilter, pin P",
+    "unit": "V",
+    "mean": 20.02,
+    "low": 16.632,
+    "high": 24.31,
+    "end": 17.535
+   },
+   {
+    "label": "Voltage at Rline, pin P",
+    "unit": "V",
+    "mean": -3.2292,
+    "low": -25.456,
+    "high": 25.456,
+    "end": -1.7495e-12
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/rectifier_half_single.html"
+ },
+ {
+  "key": "rectifier_half_three",
+  "name": "Half-wave rectifier, three-phase",
+  "group": "Mains, rectifiers and inverters",
+  "board": null,
+  "parts": 9,
+  "run_seconds": 0.1,
+  "result": [
+   {
+    "label": "Voltage at Cfilter, pin P",
+    "unit": "V",
+    "mean": 22.495,
+    "low": 19.999,
+    "high": 24.595,
+    "end": 23.2
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/rectifier_half_three.html"
+ },
+ {
+  "key": "pfc_boost",
+  "name": "Boost PFC, voltage loop only",
+  "group": "Mains, rectifiers and inverters",
+  "board": "NUCLEO-F401RE",
+  "parts": 32,
+  "run_seconds": 0.05,
+  "result": [
+   {
+    "label": "Output voltage (Cout, pin P)",
+    "unit": "V",
+    "mean": 35.447,
+    "low": 34.117,
+    "high": 36.851,
+    "end": 35.658
+   },
+   {
+    "label": "Voltage at Rshunt, pin N",
+    "unit": "V",
+    "mean": -0.045702,
+    "low": -0.22221,
+    "high": 0.0065611,
+    "end": 1.7424e-08
+   },
+   {
+    "label": "Voltage at D1, pin K",
+    "unit": "V",
+    "mean": 13.661,
+    "low": 0.0043994,
+    "high": 24.187,
+    "end": 0.012199
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/pfc_boost.html"
+ },
+ {
+  "key": "pfc_interleaved",
+  "name": "Interleaved boost PFC",
+  "group": "Mains, rectifiers and inverters",
+  "board": "NUCLEO-F401RE",
+  "parts": 42,
+  "run_seconds": 0.05,
+  "result": [
+   {
+    "label": "Output voltage (Cout, pin P)",
+    "unit": "V",
+    "mean": 37.481,
+    "low": 35.616,
+    "high": 39.116,
+    "end": 37.593
+   },
+   {
+    "label": "Voltage at Rshunt, pin N",
+    "unit": "V",
+    "mean": -0.050467,
+    "low": -0.10107,
+    "high": 1.2222e-06,
+    "end": -2.7106e-08
+   },
+   {
+    "label": "Voltage at D1, pin K",
+    "unit": "V",
+    "mean": 13.604,
+    "low": -0.022504,
+    "high": 23.917,
+    "end": 0.008057
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/pfc_interleaved.html"
+ },
+ {
+  "key": "pfc_totem_pole",
+  "name": "Totem-pole PFC",
+  "group": "Mains, rectifiers and inverters",
+  "board": "NUCLEO-F401RE",
+  "parts": 49,
+  "run_seconds": 0.04,
+  "result": [
+   {
+    "label": "Output voltage (Cout, pin P)",
+    "unit": "V",
+    "mean": 30.33,
+    "low": 28.792,
+    "high": 31.604,
+    "end": 30.163
+   },
+   {
+    "label": "Voltage at L1, pin N",
+    "unit": "V",
+    "mean": 14.711,
+    "low": -0.63157,
+    "high": 31.703,
+    "end": 30.162
+   },
+   {
+    "label": "Voltage at Mains, pin N",
+    "unit": "V",
+    "mean": 30.279,
+    "low": 0.010066,
+    "high": 31.595,
+    "end": 30.098
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/pfc_totem_pole.html"
+ },
+ {
+  "key": "rectifier_active_three",
+  "name": "Active rectifier, three-phase",
+  "group": "Mains, rectifiers and inverters",
+  "board": "STM32F4 Discovery",
+  "parts": 76,
+  "run_seconds": 0.035,
+  "result": [
+   {
+    "label": "Output voltage (Cout, pin P)",
+    "unit": "V",
+    "mean": 33.985,
+    "low": 31.475,
+    "high": 34.297,
+    "end": 34.121
+   },
+   {
+    "label": "Voltage at LA, pin P",
+    "unit": "V",
+    "mean": 15.153,
+    "low": -16.936,
+    "high": 35.402,
+    "end": -12.846
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/rectifier_active_three.html"
+ },
+ {
+  "key": "rectifier_vienna",
+  "name": "Vienna rectifier, three-phase",
+  "group": "Mains, rectifiers and inverters",
+  "board": "NUCLEO-F401RE",
+  "parts": 105,
+  "run_seconds": 0.025,
+  "result": [
+   {
+    "label": "Voltage at Cup, pin P",
+    "unit": "V",
+    "mean": 41.724,
+    "low": 37.809,
+    "high": 43.199,
+    "end": 42.523
+   },
+   {
+    "label": "Voltage at Cup, pin N",
+    "unit": "V",
+    "mean": 20.557,
+    "low": 18.803,
+    "high": 21.768,
+    "end": 20.936
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/rectifier_vienna.html"
+ },
+ {
+  "key": "ac_voltage_controller",
+  "name": "AC heater controller",
+  "group": "Mains, rectifiers and inverters",
+  "board": "Arduino Uno",
+  "parts": 20,
+  "run_seconds": 0.1,
+  "result": [
+   {
+    "label": "Voltage at Heater, pin P",
+    "unit": "V",
+    "mean": -0.11555,
+    "low": -33.189,
+    "high": 33.19,
+    "end": 3.2707e-05
+   },
+   {
+    "label": "Voltage at Heater, pin N",
+    "unit": "V",
+    "mean": 0.0087893,
+    "low": -0.58622,
+    "high": 2.4514,
+    "end": -0.00038378
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/ac_voltage_controller.html"
+ },
+ {
+  "key": "ac_matrix_three",
+  "name": "Matrix converter, three-phase in, one out",
+  "group": "Mains, rectifiers and inverters",
+  "board": "NUCLEO-F401RE",
+  "parts": 95,
+  "run_seconds": 0.024,
+  "result": [
+   {
+    "label": "Voltage at LoadX, pin P",
+    "unit": "V",
+    "mean": 14.38,
+    "low": -0.8032,
+    "high": 23.155,
+    "end": -0.78628
+   },
+   {
+    "label": "Voltage at LoadX, pin N",
+    "unit": "V",
+    "mean": 11.198,
+    "low": 6.5009,
+    "high": 14.315,
+    "end": 10.195
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/ac_matrix_three.html"
+ },
+ {
+  "key": "rectifier_three_phase",
+  "name": "Bridge rectifier, three-phase",
+  "group": "Mains, rectifiers and inverters",
+  "board": null,
+  "parts": 12,
+  "run_seconds": 0.1,
+  "result": [
+   {
+    "label": "Voltage at Cfilter, pin P",
+    "unit": "V",
+    "mean": 40.499,
+    "low": 39.052,
+    "high": 41.751,
+    "end": 41.48
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/rectifier_three_phase.html"
+ },
+ {
+  "key": "npc_switching",
+  "name": "Three-level (NPC) inverter leg",
+  "group": "Mains, rectifiers and inverters",
+  "board": "NUCLEO-F401RE",
+  "parts": 89,
+  "run_seconds": 0.024,
+  "result": [
+   {
+    "label": "Voltage at LoadA, pin P",
+    "unit": "V",
+    "mean": 5.1345,
+    "low": 0.089122,
+    "high": 23.906,
+    "end": 11.684
+   },
+   {
+    "label": "Voltage at Cup, pin N",
+    "unit": "V",
+    "mean": 11.985,
+    "low": 11.67,
+    "high": 12.605,
+    "end": 11.684
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/npc_switching.html"
+ },
+ {
+  "key": "overmod_switching",
+  "name": "Three-phase inverter in overmodulation",
+  "group": "Mains, rectifiers and inverters",
+  "board": "STM32F4 Discovery",
+  "parts": 41,
+  "run_seconds": 0.04,
+  "result": [
+   {
+    "label": "Voltage at LoadA, pin P",
+    "unit": "V",
+    "mean": 1.9296,
+    "low": 0.021548,
+    "high": 23.978,
+    "end": 0.021564
+   },
+   {
+    "label": "Voltage at LoadA, pin N",
+    "unit": "V",
+    "mean": 11.336,
+    "low": 7.9996,
+    "high": 16.0,
+    "end": 7.9996
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/overmod_switching.html"
+ },
+ {
+  "key": "motor",
+  "name": "DC motor with a switched load",
+  "group": "Motors and drives",
+  "board": "STM32F4 Discovery",
+  "parts": 22,
+  "run_seconds": 0.08,
+  "result": [
+   {
+    "label": "Speed of Motor",
+    "unit": "rad/s",
+    "mean": 356.04,
+    "low": 355.1,
+    "high": 357.6,
+    "end": 356.19
+   },
+   {
+    "label": "Torque sensor signal (Torque, pin OUT)",
+    "unit": "V",
+    "mean": 1.2449,
+    "low": 0.70836,
+    "high": 1.7774,
+    "end": 0.96003
+   },
+   {
+    "label": "Voltage at Q1, pin G",
+    "unit": "V",
+    "mean": 3.2959,
+    "low": 3.2959,
+    "high": 3.2959,
+    "end": 3.2959
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/motor.html"
+ },
+ {
+  "key": "machine_dc",
+  "name": "DC motor straight on a supply",
+  "group": "Motors and drives",
+  "board": null,
+  "parts": 15,
+  "run_seconds": 0.08,
+  "result": [
+   {
+    "label": "Speed of Motor",
+    "unit": "rad/s",
+    "mean": 362.87,
+    "low": 361.54,
+    "high": 363.75,
+    "end": 363.18
+   },
+   {
+    "label": "Current sensor signal (Amp, pin OUT)",
+    "unit": "V",
+    "mean": 1.7194,
+    "low": 1.7181,
+    "high": 1.7215,
+    "end": 1.7195
+   },
+   {
+    "label": "Torque sensor signal (Torque, pin OUT)",
+    "unit": "V",
+    "mean": 1.0307,
+    "low": 0.5615,
+    "high": 1.5065,
+    "end": 0.79323
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/machine_dc.html"
+ },
+ {
+  "key": "machine_vf",
+  "name": "Induction motor, open-loop V/f",
+  "group": "Motors and drives",
+  "board": "STM32F4 Discovery",
+  "parts": 26,
+  "run_seconds": 0.065,
+  "result": [
+   {
+    "label": "Speed of Motor",
+    "unit": "rad/s",
+    "mean": 41.571,
+    "low": 36.808,
+    "high": 44.761,
+    "end": 44.761
+   },
+   {
+    "label": "Voltage at Motor, pin U",
+    "unit": "V",
+    "mean": 139.18,
+    "low": -2.4995,
+    "high": 323.1,
+    "end": 323.05
+   },
+   {
+    "label": "Voltage at Rs, pin P",
+    "unit": "V",
+    "mean": 0.024238,
+    "low": -0.14031,
+    "high": 0.16286,
+    "end": -0.0021211
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/machine_vf.html"
+ },
+ {
+  "key": "machine_vf_closed",
+  "name": "Induction motor, closed-loop V/f",
+  "group": "Motors and drives",
+  "board": "STM32F4 Discovery",
+  "parts": 28,
+  "run_seconds": 0.065,
+  "result": [
+   {
+    "label": "Speed of Motor",
+    "unit": "rad/s",
+    "mean": 48.535,
+    "low": 43.268,
+    "high": 52.372,
+    "end": 52.372
+   },
+   {
+    "label": "Voltage at Motor, pin U",
+    "unit": "V",
+    "mean": 113.82,
+    "low": -2.1435,
+    "high": 326.43,
+    "end": 326.38
+   },
+   {
+    "label": "Voltage at Rs, pin P",
+    "unit": "V",
+    "mean": 0.021604,
+    "low": -0.081418,
+    "high": 0.16939,
+    "end": 0.043752
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/machine_vf_closed.html"
+ },
+ {
+  "key": "vfd_dc",
+  "name": "V/f drive on a DC supply",
+  "group": "Motors and drives",
+  "board": "STM32F4 Discovery",
+  "parts": 26,
+  "run_seconds": 0.065,
+  "result": [
+   {
+    "label": "Speed of Motor",
+    "unit": "rad/s",
+    "mean": 41.833,
+    "low": 37.016,
+    "high": 45.046,
+    "end": 45.046
+   },
+   {
+    "label": "Voltage at Motor, pin U",
+    "unit": "V",
+    "mean": 138.69,
+    "low": -2.4347,
+    "high": 323.08,
+    "end": 323.04
+   },
+   {
+    "label": "Voltage at Rs, pin P",
+    "unit": "V",
+    "mean": 0.022847,
+    "low": -0.11703,
+    "high": 0.1674,
+    "end": -0.0023161
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/vfd_dc.html"
+ },
+ {
+  "key": "vfd_single",
+  "name": "V/f drive on single-phase mains",
+  "group": "Motors and drives",
+  "board": "STM32F4 Discovery",
+  "parts": 35,
+  "run_seconds": 0.05,
+  "result": [
+   {
+    "label": "Speed of Motor",
+    "unit": "rad/s",
+    "mean": 30.693,
+    "low": 20.383,
+    "high": 38.228,
+    "end": 38.228
+   },
+   {
+    "label": "Voltage at Motor, pin U",
+    "unit": "V",
+    "mean": 189.24,
+    "low": -2.6771,
+    "high": 300.95,
+    "end": 281.49
+   },
+   {
+    "label": "Voltage at Rs, pin P",
+    "unit": "V",
+    "mean": 0.083441,
+    "low": -0.27595,
+    "high": 0.34726,
+    "end": 1.4207e-05
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/vfd_single.html"
+ },
+ {
+  "key": "vfd_three",
+  "name": "V/f drive on three-phase mains",
+  "group": "Motors and drives",
+  "board": "STM32F4 Discovery",
+  "parts": 41,
+  "run_seconds": 0.05,
+  "result": [
+   {
+    "label": "Speed of Motor",
+    "unit": "rad/s",
+    "mean": 30.62,
+    "low": 20.274,
+    "high": 38.126,
+    "end": 38.126
+   },
+   {
+    "label": "Voltage at Motor, pin U",
+    "unit": "V",
+    "mean": 207.04,
+    "low": -2.7774,
+    "high": 310.23,
+    "end": 309.69
+   },
+   {
+    "label": "Voltage at Rs, pin P",
+    "unit": "V",
+    "mean": 0.072796,
+    "low": -0.29715,
+    "high": 0.35208,
+    "end": 1.5939e-05
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/vfd_three.html"
+ },
+ {
+  "key": "vfd_bootstrap",
+  "name": "V/f drive: bootstrap supply",
+  "group": "Motors and drives",
+  "board": "STM32F4 Discovery",
+  "parts": 26,
+  "run_seconds": 0.03,
+  "result": [
+   {
+    "label": "Voltage at Inverter, pin VBOOTU",
+    "unit": "V",
+    "mean": 217.52,
+    "low": 14.355,
+    "high": 339.84,
+    "end": 339.84
+   },
+   {
+    "label": "Voltage at Inverter, pin U",
+    "unit": "V",
+    "mean": 200.81,
+    "low": -2.4311,
+    "high": 323.03,
+    "end": 322.67
+   },
+   {
+    "label": "Speed of Motor",
+    "unit": "rad/s",
+    "mean": 2.4036,
+    "low": 0.37045,
+    "high": 5.8908,
+    "end": 5.8908
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/vfd_bootstrap.html"
+ },
+ {
+  "key": "vfd_c",
+  "name": "V/f drive set by a potentiometer",
+  "group": "Motors and drives",
+  "board": "STM32F4 Discovery",
+  "parts": 28,
+  "run_seconds": 0.065,
+  "result": [
+   {
+    "label": "Speed of Motor",
+    "unit": "rad/s",
+    "mean": 40.73,
+    "low": 36.125,
+    "high": 43.7,
+    "end": 43.7
+   },
+   {
+    "label": "Voltage at Motor, pin U",
+    "unit": "V",
+    "mean": 143.66,
+    "low": -2.4687,
+    "high": 323.02,
+    "end": 323.0
+   },
+   {
+    "label": "Voltage at Rs, pin P",
+    "unit": "V",
+    "mean": 0.023574,
+    "low": -0.12706,
+    "high": 0.16326,
+    "end": 0.0020792
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/vfd_c.html"
+ },
+ {
+  "key": "machine_generator",
+  "name": "Alternator with a resistive load",
+  "group": "Motors and drives",
+  "board": null,
+  "parts": 27,
+  "run_seconds": 0.1,
+  "result": [
+   {
+    "label": "Voltage at Alternator, pin U",
+    "unit": "V",
+    "mean": -0.05441,
+    "low": -7.5539,
+    "high": 7.5556,
+    "end": -5.4499
+   },
+   {
+    "label": "Speed of Motor",
+    "unit": "rad/s",
+    "mean": 387.53,
+    "low": 387.42,
+    "high": 387.63,
+    "end": 387.54
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/machine_generator.html"
+ },
+ {
+  "key": "machine_universal_ac",
+  "name": "Universal motor on AC",
+  "group": "Motors and drives",
+  "board": null,
+  "parts": 6,
+  "run_seconds": 0.6,
+  "result": [
+   {
+    "label": "Speed of Motor",
+    "unit": "rad/s",
+    "mean": 259.41,
+    "low": 249.12,
+    "high": 269.68,
+    "end": 269.22
+   },
+   {
+    "label": "Voltage at Motor, pin A1",
+    "unit": "V",
+    "mean": 0.011947,
+    "low": -65.885,
+    "high": 65.885,
+    "end": -20.03
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/machine_universal_ac.html"
+ },
+ {
+  "key": "machine_capacitor_run",
+  "name": "Single-phase motor with run capacitor",
+  "group": "Motors and drives",
+  "board": null,
+  "parts": 7,
+  "run_seconds": 0.7,
+  "result": [
+   {
+    "label": "Speed of Motor",
+    "unit": "rad/s",
+    "mean": 187.85,
+    "low": 186.72,
+    "high": 188.97,
+    "end": 188.85
+   },
+   {
+    "label": "Voltage at Crun, pin P",
+    "unit": "V",
+    "mean": -5.6223,
+    "low": -259.23,
+    "high": 259.23,
+    "end": -188.06
+   },
+   {
+    "label": "Voltage at Tacho, pin P",
+    "unit": "V",
+    "mean": 0.92933,
+    "low": 0.89564,
+    "high": 0.9638,
+    "end": 0.90555
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/machine_capacitor_run.html"
+ },
+ {
+  "key": "machine_wound_rotor",
+  "name": "Slip-ring motor with rotor resistors",
+  "group": "Motors and drives",
+  "board": null,
+  "parts": 7,
+  "run_seconds": 0.5,
+  "result": [
+   {
+    "label": "Speed of Motor",
+    "unit": "rad/s",
+    "mean": 86.708,
+    "low": 81.837,
+    "high": 90.728,
+    "end": 90.728
+   },
+   {
+    "label": "Voltage at Motor, pin RU",
+    "unit": "V",
+    "mean": -0.27224,
+    "low": -5.4843,
+    "high": 5.0072,
+    "end": -2.3517
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/machine_wound_rotor.html"
+ },
+ {
+  "key": "machine_dfig",
+  "name": "Slip-ring motor with a rotor supply",
+  "group": "Motors and drives",
+  "board": "STM32F4 Discovery",
+  "parts": 73,
+  "run_seconds": 0.04,
+  "result": [
+   {
+    "label": "Speed of Motor",
+    "unit": "rad/s",
+    "mean": 94.108,
+    "low": 94.083,
+    "high": 94.132,
+    "end": 94.083
+   },
+   {
+    "label": "Current sensor signal (AmpU, pin OUT)",
+    "unit": "V",
+    "mean": 1.7037,
+    "low": 1.6535,
+    "high": 1.7652,
+    "end": 1.7424
+   },
+   {
+    "label": "Current sensor signal (AmpV, pin OUT)",
+    "unit": "V",
+    "mean": 1.5183,
+    "low": 1.4952,
+    "high": 1.5472,
+    "end": 1.5129
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/machine_dfig.html"
+ },
+ {
+  "key": "machine_stepper",
+  "name": "Stepper motor, full steps",
+  "group": "Motors and drives",
+  "board": "STM32F4 Discovery",
+  "parts": 68,
+  "run_seconds": 0.16,
+  "result": [
+   {
+    "label": "Speed of Motor",
+    "unit": "rad/s",
+    "mean": 0.036434,
+    "low": -2.4876,
+    "high": 2.3625,
+    "end": -0.023424
+   },
+   {
+    "label": "Voltage at Motor, pin AP",
+    "unit": "V",
+    "mean": 8.9,
+    "low": 8.6173,
+    "high": 9.0911,
+    "end": 8.9085
+   },
+   {
+    "label": "Voltage at Motor, pin BP",
+    "unit": "V",
+    "mean": 8.8995,
+    "low": 8.5965,
+    "high": 9.2079,
+    "end": 8.9121
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/machine_stepper.html"
+ },
+ {
+  "key": "machine_srm_coils",
+  "name": "Reluctance motor, one phase",
+  "group": "Motors and drives",
+  "board": null,
+  "parts": 5,
+  "run_seconds": 0.6,
+  "result": [
+   {
+    "label": "Speed of Motor",
+    "unit": "rad/s",
+    "mean": -0.034618,
+    "low": -2.0783,
+    "high": 2.3,
+    "end": -0.38988
+   },
+   {
+    "label": "Voltage at Motor, pin AP",
+    "unit": "V",
+    "mean": 23.422,
+    "low": 23.421,
+    "high": 23.423,
+    "end": 23.422
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/machine_srm_coils.html"
+ },
+ {
+  "key": "machine_sync_alternator",
+  "name": "Alternator with a field winding",
+  "group": "Motors and drives",
+  "board": null,
+  "parts": 7,
+  "run_seconds": 0.1,
+  "result": [
+   {
+    "label": "Voltage at Alternator, pin U",
+    "unit": "V",
+    "mean": 48.159,
+    "low": -323.59,
+    "high": 325.25,
+    "end": 257.45
+   },
+   {
+    "label": "Speed of Alternator",
+    "unit": "rad/s",
+    "mean": 149.44,
+    "low": 148.37,
+    "high": 150.52,
+    "end": 148.37
+   },
+   {
+    "label": "Voltage at Alternator, pin V",
+    "unit": "V",
+    "mean": -21.925,
+    "low": -322.51,
+    "high": 324.14,
+    "end": 38.231
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/machine_sync_alternator.html"
+ },
+ {
+  "key": "machine_linear_pm_example",
+  "name": "Linear motor with magnets",
+  "group": "Motors and drives",
+  "board": "STM32F4 Discovery",
+  "parts": 65,
+  "run_seconds": 0.008,
+  "result": [
+   {
+    "label": "Speed of Motor",
+    "unit": "m/s",
+    "mean": 0.56704,
+    "low": 0.47343,
+    "high": 0.66067,
+    "end": 0.66067
+   },
+   {
+    "label": "Current sensor signal (AmpU, pin OUT)",
+    "unit": "V",
+    "mean": 1.5794,
+    "low": 1.5465,
+    "high": 1.6125,
+    "end": 1.5516
+   },
+   {
+    "label": "Current sensor signal (AmpV, pin OUT)",
+    "unit": "V",
+    "mean": 1.8497,
+    "low": 1.8311,
+    "high": 1.8711,
+    "end": 1.8585
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/machine_linear_pm_example.html"
+ },
+ {
+  "key": "machine_linear_induction_example",
+  "name": "Linear induction motor on the mains",
+  "group": "Motors and drives",
+  "board": null,
+  "parts": 3,
+  "run_seconds": 1.5,
+  "result": [
+   {
+    "label": "Speed of Motor",
+    "unit": "m/s",
+    "mean": 4.093,
+    "low": 3.9634,
+    "high": 4.1851,
+    "end": 4.1851
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/machine_linear_induction_example.html"
+ },
+ {
+  "key": "machine_dc_hbridge",
+  "name": "DC motor on an H-bridge",
+  "group": "Motors and drives",
+  "board": "STM32F4 Discovery",
+  "parts": 49,
+  "run_seconds": 0.012,
+  "result": [
+   {
+    "label": "Speed of Motor",
+    "unit": "rad/s",
+    "mean": 31.038,
+    "low": 19.964,
+    "high": 39.266,
+    "end": 19.964
+   },
+   {
+    "label": "Current sensor signal (Amp, pin OUT)",
+    "unit": "V",
+    "mean": 1.0574,
+    "low": 0.98609,
+    "high": 1.1951,
+    "end": 1.0595
+   },
+   {
+    "label": "Voltage at Motor, pin P",
+    "unit": "V",
+    "mean": 11.571,
+    "low": 0.15923,
+    "high": 24.783,
+    "end": 24.192
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/machine_dc_hbridge.html"
+ },
+ {
+  "key": "control_stepper_switching",
+  "name": "Stepper switching",
+  "group": "Motor control",
+  "board": "STM32F4 Discovery",
+  "parts": 79,
+  "run_seconds": 0.014,
+  "result": [
+   {
+    "label": "Speed of Motor",
+    "unit": "rad/s",
+    "mean": 5.5308,
+    "low": -3.4879,
+    "high": 13.419,
+    "end": 13.419
+   },
+   {
+    "label": "Current sensor signal (AmpA, pin OUT)",
+    "unit": "V",
+    "mean": 1.5958,
+    "low": 1.4853,
+    "high": 1.8266,
+    "end": 1.8169
+   },
+   {
+    "label": "Current sensor signal (AmpB, pin OUT)",
+    "unit": "V",
+    "mean": 1.4889,
+    "low": 1.4837,
+    "high": 1.4972,
+    "end": 1.4954
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/control_stepper_switching.html"
+ },
+ {
+  "key": "control_srm_switching",
+  "name": "SRM switching",
+  "group": "Motor control",
+  "board": "STM32F4 Discovery",
+  "parts": 41,
+  "run_seconds": 0.04,
+  "result": [
+   {
+    "label": "Speed of Motor",
+    "unit": "rad/s",
+    "mean": 40.609,
+    "low": 34.527,
+    "high": 46.73,
+    "end": 46.73
+   },
+   {
+    "label": "Voltage at RsA, pin P",
+    "unit": "V",
+    "mean": 0.11662,
+    "low": -9.0752e-05,
+    "high": 0.21977,
+    "end": 8.8197e-05
+   },
+   {
+    "label": "Voltage at RsB, pin P",
+    "unit": "V",
+    "mean": 0.085998,
+    "low": 0.00022767,
+    "high": 0.21687,
+    "end": 0.20252
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/control_srm_switching.html"
+ },
+ {
+  "key": "control_bldc_sinusoidal",
+  "name": "BLDC sinusoidal",
+  "group": "Motor control",
+  "board": "STM32F4 Discovery",
+  "parts": 71,
+  "run_seconds": 0.008,
+  "result": [
+   {
+    "label": "Speed of Motor",
+    "unit": "rad/s",
+    "mean": 70.167,
+    "low": 58.797,
+    "high": 81.44,
+    "end": 81.44
+   },
+   {
+    "label": "Current sensor signal (AmpU, pin OUT)",
+    "unit": "V",
+    "mean": 1.4985,
+    "low": 1.4605,
+    "high": 1.5391,
+    "end": 1.4605
+   },
+   {
+    "label": "Current sensor signal (AmpV, pin OUT)",
+    "unit": "V",
+    "mean": 1.8359,
+    "low": 1.8087,
+    "high": 1.8542,
+    "end": 1.8163
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/control_bldc_sinusoidal.html"
+ },
+ {
+  "key": "control_ipmsm_foc",
+  "name": "IPMSM FOC",
+  "group": "Motor control",
+  "board": "STM32F4 Discovery",
+  "parts": 71,
+  "run_seconds": 0.016,
+  "result": [
+   {
+    "label": "Speed of Motor",
+    "unit": "rad/s",
+    "mean": 9.9036,
+    "low": 9.4783,
+    "high": 10.179,
+    "end": 10.179
+   },
+   {
+    "label": "Current sensor signal (AmpU, pin OUT)",
+    "unit": "V",
+    "mean": 1.6367,
+    "low": 1.6297,
+    "high": 1.6416,
+    "end": 1.6414
+   },
+   {
+    "label": "Current sensor signal (AmpV, pin OUT)",
+    "unit": "V",
+    "mean": 1.6978,
+    "low": 1.6752,
+    "high": 1.734,
+    "end": 1.6753
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/control_ipmsm_foc.html"
+ },
+ {
+  "key": "control_synrm_foc",
+  "name": "SynRM FOC",
+  "group": "Motor control",
+  "board": "STM32F4 Discovery",
+  "parts": 35,
+  "run_seconds": 0.055,
+  "result": [
+   {
+    "label": "Speed of Motor",
+    "unit": "rad/s",
+    "mean": 14.579,
+    "low": 13.55,
+    "high": 15.059,
+    "end": 15.059
+   },
+   {
+    "label": "Current sensor signal (SenseU, pin VIOUT)",
+    "unit": "V",
+    "mean": 2.668,
+    "low": 2.6513,
+    "high": 2.6799,
+    "end": 2.6621
+   },
+   {
+    "label": "Current sensor signal (SenseV, pin VIOUT)",
+    "unit": "V",
+    "mean": 2.6129,
+    "low": 2.5839,
+    "high": 2.6827,
+    "end": 2.6045
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/control_synrm_foc.html"
+ },
+ {
+  "key": "control_induction_foc",
+  "name": "Induction FOC",
+  "group": "Motor control",
+  "board": "STM32F4 Discovery",
+  "parts": 35,
+  "run_seconds": 0.045,
+  "result": [
+   {
+    "label": "Speed of Motor",
+    "unit": "rad/s",
+    "mean": 27.117,
+    "low": 19.515,
+    "high": 30.02,
+    "end": 30.02
+   },
+   {
+    "label": "Current sensor signal (SenseU, pin VIOUT)",
+    "unit": "V",
+    "mean": 2.4642,
+    "low": 2.3978,
+    "high": 2.5074,
+    "end": 2.5026
+   },
+   {
+    "label": "Current sensor signal (SenseV, pin VIOUT)",
+    "unit": "V",
+    "mean": 2.6607,
+    "low": 2.5789,
+    "high": 2.8266,
+    "end": 2.5837
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/control_induction_foc.html"
+ },
+ {
+  "key": "control_dc_position_servo",
+  "name": "DC position servo",
+  "group": "Motor control",
+  "board": "STM32F4 Discovery",
+  "parts": 45,
+  "run_seconds": 0.012,
+  "result": [
+   {
+    "label": "Speed of Motor",
+    "unit": "rad/s",
+    "mean": 3.3772,
+    "low": 1.5893,
+    "high": 5.2662,
+    "end": 1.5893
+   },
+   {
+    "label": "Current sensor signal (Amp, pin OUT)",
+    "unit": "V",
+    "mean": 1.5912,
+    "low": 1.5112,
+    "high": 1.6295,
+    "end": 1.5975
+   },
+   {
+    "label": "Voltage at Motor, pin P",
+    "unit": "V",
+    "mean": 11.991,
+    "low": 0.0085375,
+    "high": 24.627,
+    "end": 24.017
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/control_dc_position_servo.html"
+ },
+ {
+  "key": "control_srm_torque_switching",
+  "name": "SRM torque sharing (hard chop)",
+  "group": "Motor control",
+  "board": "STM32F4 Discovery",
+  "parts": 41,
+  "run_seconds": 0.05,
+  "result": [
+   {
+    "label": "Speed of Motor",
+    "unit": "rad/s",
+    "mean": 11.264,
+    "low": 9.5038,
+    "high": 13.034,
+    "end": 13.034
+   },
+   {
+    "label": "Voltage at RsA, pin P",
+    "unit": "V",
+    "mean": 0.00024076,
+    "low": 0.00023147,
+    "high": 0.0002504,
+    "end": 0.00023637
+   },
+   {
+    "label": "Voltage at RsB, pin P",
+    "unit": "V",
+    "mean": 0.063885,
+    "low": -0.00012233,
+    "high": 0.22717,
+    "end": 0.00012566
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/control_srm_torque_switching.html"
+ },
+ {
+  "key": "control_srm_torque_soft_switching",
+  "name": "SRM torque sharing (soft chop)",
+  "group": "Motor control",
+  "board": "STM32F4 Discovery",
+  "parts": 41,
+  "run_seconds": 0.06,
+  "result": [
+   {
+    "label": "Speed of Motor",
+    "unit": "rad/s",
+    "mean": 12.787,
+    "low": 10.806,
+    "high": 14.68,
+    "end": 14.68
+   },
+   {
+    "label": "Voltage at RsA, pin P",
+    "unit": "V",
+    "mean": 0.00023567,
+    "low": 0.00021912,
+    "high": 0.00024896,
+    "end": 0.00021912
+   },
+   {
+    "label": "Voltage at RsB, pin P",
+    "unit": "V",
+    "mean": 0.012477,
+    "low": -4.739e-05,
+    "high": 0.17506,
+    "end": 0.00023366
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/control_srm_torque_soft_switching.html"
+ },
+ {
+  "key": "control_srm_saturated_protected",
+  "name": "SRM saturation and protection",
+  "group": "Motor control",
+  "board": "STM32F4 Discovery",
+  "parts": 41,
+  "run_seconds": 0.04,
+  "result": [
+   {
+    "label": "Speed of Motor",
+    "unit": "rad/s",
+    "mean": 8.3166,
+    "low": 8.2835,
+    "high": 8.3497,
+    "end": 8.2835
+   },
+   {
+    "label": "Voltage at RsA, pin P",
+    "unit": "V",
+    "mean": 0.00023152,
+    "low": 0.00022982,
+    "high": 0.0002321,
+    "end": 0.00022982
+   },
+   {
+    "label": "Voltage at RsB, pin P",
+    "unit": "V",
+    "mean": 0.00020852,
+    "low": 0.0002022,
+    "high": 0.00021368,
+    "end": 0.00021368
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/control_srm_saturated_protected.html"
+ },
+ {
+  "key": "control_universal_ac",
+  "name": "Universal motor AC (TRIAC)",
+  "group": "Motor control",
+  "board": "STM32F4 Discovery",
+  "parts": 25,
+  "run_seconds": 0.5,
+  "result": [
+   {
+    "label": "Speed of Motor",
+    "unit": "rad/s",
+    "mean": 413.01,
+    "low": 402.7,
+    "high": 423.47,
+    "end": 419.05
+   },
+   {
+    "label": "Voltage at Triac, pin T2",
+    "unit": "V",
+    "mean": 10.218,
+    "low": -154.74,
+    "high": 184.71,
+    "end": 13.989
+   },
+   {
+    "label": "Voltage at Q1, pin B",
+    "unit": "V",
+    "mean": 0.23752,
+    "low": 7.4232e-09,
+    "high": 0.77962,
+    "end": 7.4291e-09
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/control_universal_ac.html"
+ },
+ {
+  "key": "control_universal_dc",
+  "name": "Universal motor DC (PWM)",
+  "group": "Motor control",
+  "board": "STM32F4 Discovery",
+  "parts": 22,
+  "run_seconds": 0.15,
+  "result": [
+   {
+    "label": "Speed of Motor",
+    "unit": "rad/s",
+    "mean": 147.79,
+    "low": 147.17,
+    "high": 148.35,
+    "end": 148.3
+   },
+   {
+    "label": "Current sensor signal (Amp, pin OUT)",
+    "unit": "V",
+    "mean": 1.891,
+    "low": 1.8717,
+    "high": 1.911,
+    "end": 1.8956
+   },
+   {
+    "label": "Voltage at Q1, pin D",
+    "unit": "V",
+    "mean": 10.827,
+    "low": 0.13269,
+    "high": 24.668,
+    "end": 0.15605
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/control_universal_dc.html"
+ },
+ {
+  "key": "control_bldc_sensorless_start",
+  "name": "BLDC sensorless start",
+  "group": "Motor control",
+  "board": "STM32F4 Discovery",
+  "parts": 71,
+  "run_seconds": 0.012,
+  "result": [
+   {
+    "label": "Speed of Motor",
+    "unit": "rad/s",
+    "mean": 175.74,
+    "low": 158.72,
+    "high": 183.36,
+    "end": 183.36
+   },
+   {
+    "label": "Current sensor signal (Amp, pin OUT)",
+    "unit": "V",
+    "mean": 1.7131,
+    "low": 1.5573,
+    "high": 1.9547,
+    "end": 1.6502
+   },
+   {
+    "label": "Voltage at Motor, pin U",
+    "unit": "V",
+    "mean": 8.4557,
+    "low": -0.68682,
+    "high": 24.444,
+    "end": -0.63688
+   },
+   {
+    "label": "Voltage at CvU, pin P",
+    "unit": "V",
+    "mean": 1.0764,
+    "low": 0.23352,
+    "high": 2.5244,
+    "end": 1.7197
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/control_bldc_sensorless_start.html"
+ },
+ {
+  "key": "control_bldc_hall_transfer",
+  "name": "BLDC hall to BEMF",
+  "group": "Motor control",
+  "board": "STM32F4 Discovery",
+  "parts": 77,
+  "run_seconds": 0.012,
+  "result": [
+   {
+    "label": "Speed of Motor",
+    "unit": "rad/s",
+    "mean": 176.0,
+    "low": 159.8,
+    "high": 182.28,
+    "end": 182.28
+   },
+   {
+    "label": "Current sensor signal (Amp, pin OUT)",
+    "unit": "V",
+    "mean": 1.7095,
+    "low": 1.5715,
+    "high": 1.9526,
+    "end": 1.6593
+   },
+   {
+    "label": "Voltage at Motor, pin U",
+    "unit": "V",
+    "mean": 8.3168,
+    "low": -0.6864,
+    "high": 24.442,
+    "end": -0.63952
+   },
+   {
+    "label": "Voltage at Motor, pin H1",
+    "unit": "V",
+    "mean": 0.70284,
+    "low": -1.0377e-20,
+    "high": 4.8386,
+    "end": 0.0
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/control_bldc_hall_transfer.html"
+ },
+ {
+  "key": "control_bldc_sine_switching",
+  "name": "BLDC sine current",
+  "group": "Motor control",
+  "board": "STM32F4 Discovery",
+  "parts": 71,
+  "run_seconds": 0.008,
+  "result": [
+   {
+    "label": "Speed of Motor",
+    "unit": "rad/s",
+    "mean": 69.938,
+    "low": 58.697,
+    "high": 81.032,
+    "end": 81.032
+   },
+   {
+    "label": "Current sensor signal (AmpU, pin OUT)",
+    "unit": "V",
+    "mean": 1.516,
+    "low": 1.4748,
+    "high": 1.5566,
+    "end": 1.4748
+   },
+   {
+    "label": "Current sensor signal (AmpV, pin OUT)",
+    "unit": "V",
+    "mean": 1.8419,
+    "low": 1.8212,
+    "high": 1.8546,
+    "end": 1.8296
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/control_bldc_sine_switching.html"
+ },
+ {
+  "key": "control_stepper_closed_pm",
+  "name": "Closed-loop PM stepper",
+  "group": "Motor control",
+  "board": "STM32F4 Discovery",
+  "parts": 81,
+  "run_seconds": 0.014,
+  "result": [
+   {
+    "label": "Speed of Motor",
+    "unit": "rad/s",
+    "mean": 1.2664,
+    "low": -0.88653,
+    "high": 5.4199,
+    "end": -0.88653
+   },
+   {
+    "label": "Current sensor signal (AmpA, pin OUT)",
+    "unit": "V",
+    "mean": 1.6625,
+    "low": 1.6514,
+    "high": 1.68,
+    "end": 1.6533
+   },
+   {
+    "label": "Current sensor signal (AmpB, pin OUT)",
+    "unit": "V",
+    "mean": 1.651,
+    "low": 1.6495,
+    "high": 1.6523,
+    "end": 1.6503
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/control_stepper_closed_pm.html"
+ },
+ {
+  "key": "control_stepper_closed_hybrid",
+  "name": "Closed-loop hybrid stepper",
+  "group": "Motor control",
+  "board": "STM32F4 Discovery",
+  "parts": 82,
+  "run_seconds": 0.014,
+  "result": [
+   {
+    "label": "Speed of Motor",
+    "unit": "rad/s",
+    "mean": 6.3651,
+    "low": 3.5564,
+    "high": 10.812,
+    "end": 3.5564
+   },
+   {
+    "label": "Current sensor signal (AmpA, pin OUT)",
+    "unit": "V",
+    "mean": 1.6648,
+    "low": 1.6489,
+    "high": 1.6938,
+    "end": 1.6492
+   },
+   {
+    "label": "Current sensor signal (AmpB, pin OUT)",
+    "unit": "V",
+    "mean": 1.6645,
+    "low": 1.6551,
+    "high": 1.6694,
+    "end": 1.6608
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/control_stepper_closed_hybrid.html"
+ },
+ {
+  "key": "control_stepper_closed_vr",
+  "name": "Closed-loop VR stepper",
+  "group": "Motor control",
+  "board": "STM32F4 Discovery",
+  "parts": 41,
+  "run_seconds": 0.07,
+  "result": [
+   {
+    "label": "Speed of Motor",
+    "unit": "rad/s",
+    "mean": 1.8577,
+    "low": 1.0481,
+    "high": 3.2878,
+    "end": 1.0605
+   },
+   {
+    "label": "Voltage at RsA, pin P",
+    "unit": "V",
+    "mean": 0.00086612,
+    "low": -0.00017748,
+    "high": 0.052029,
+    "end": -3.3233e-06
+   },
+   {
+    "label": "Voltage at RsB, pin P",
+    "unit": "V",
+    "mean": 0.048547,
+    "low": -0.00016787,
+    "high": 0.090059,
+    "end": 0.028896
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/control_stepper_closed_vr.html"
+ },
+ {
+  "key": "control_dc_pi",
+  "name": "DC cascaded PI H-bridge",
+  "group": "Motor control",
+  "board": "STM32F4 Discovery",
+  "parts": 49,
+  "run_seconds": 0.012,
+  "result": [
+   {
+    "label": "Speed of Motor",
+    "unit": "rad/s",
+    "mean": 97.298,
+    "low": 90.626,
+    "high": 100.84,
+    "end": 98.873
+   },
+   {
+    "label": "Current sensor signal (Amp, pin OUT)",
+    "unit": "V",
+    "mean": 2.1049,
+    "low": 1.7881,
+    "high": 2.5798,
+    "end": 1.8695
+   },
+   {
+    "label": "Voltage at Motor, pin P",
+    "unit": "V",
+    "mean": 14.146,
+    "low": -0.81818,
+    "high": 23.956,
+    "end": 23.93
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/control_dc_pi.html"
+ },
+ {
+  "key": "control_im_flux_torque",
+  "name": "Induction motor torque and flux control",
+  "group": "Motor control",
+  "board": "STM32F4 Discovery",
+  "parts": 35,
+  "run_seconds": 0.045,
+  "result": [
+   {
+    "label": "Speed of Motor",
+    "unit": "rad/s",
+    "mean": 10.002,
+    "low": 4.6219,
+    "high": 13.181,
+    "end": 4.6219
+   },
+   {
+    "label": "Current sensor signal (SenseU, pin VIOUT)",
+    "unit": "V",
+    "mean": 2.6213,
+    "low": 2.5332,
+    "high": 2.6691,
+    "end": 2.6494
+   },
+   {
+    "label": "Current sensor signal (SenseV, pin VIOUT)",
+    "unit": "V",
+    "mean": 2.4318,
+    "low": 2.3265,
+    "high": 2.649,
+    "end": 2.3393
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/control_im_flux_torque.html"
+ },
+ {
+  "key": "control_im_voltage_observer",
+  "name": "Induction motor terminal voltage observer",
+  "group": "Motor control",
+  "board": "STM32F4 Discovery",
+  "parts": 35,
+  "run_seconds": 0.045,
+  "result": [
+   {
+    "label": "Speed of Motor",
+    "unit": "rad/s",
+    "mean": 27.048,
+    "low": 19.454,
+    "high": 29.892,
+    "end": 29.892
+   },
+   {
+    "label": "Current sensor signal (SenseU, pin VIOUT)",
+    "unit": "V",
+    "mean": 2.469,
+    "low": 2.4069,
+    "high": 2.5121,
+    "end": 2.5081
+   },
+   {
+    "label": "Current sensor signal (SenseV, pin VIOUT)",
+    "unit": "V",
+    "mean": 2.66,
+    "low": 2.5767,
+    "high": 2.8242,
+    "end": 2.5815
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/control_im_voltage_observer.html"
+ },
+ {
+  "key": "control_im_field_weakening",
+  "name": "Induction motor field weakening",
+  "group": "Motor control",
+  "board": "STM32F4 Discovery",
+  "parts": 35,
+  "run_seconds": 0.06,
+  "result": [
+   {
+    "label": "Speed of Motor",
+    "unit": "rad/s",
+    "mean": 54.332,
+    "low": 44.099,
+    "high": 59.211,
+    "end": 58.979
+   },
+   {
+    "label": "Current sensor signal (SenseU, pin VIOUT)",
+    "unit": "V",
+    "mean": 2.4237,
+    "low": 2.2378,
+    "high": 2.5592,
+    "end": 2.4817
+   },
+   {
+    "label": "Current sensor signal (SenseV, pin VIOUT)",
+    "unit": "V",
+    "mean": 2.4707,
+    "low": 2.3221,
+    "high": 2.6749,
+    "end": 2.5095
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/control_im_field_weakening.html"
+ },
+ {
+  "key": "control_im_switching_regen",
+  "name": "Induction motor switching / regeneration",
+  "group": "Motor control",
+  "board": "STM32F4 Discovery",
+  "parts": 36,
+  "run_seconds": 0.045,
+  "result": [
+   {
+    "label": "Speed of Motor",
+    "unit": "rad/s",
+    "mean": 20.857,
+    "low": 14.597,
+    "high": 25.007,
+    "end": 17.486
+   },
+   {
+    "label": "Current sensor signal (SenseU, pin VIOUT)",
+    "unit": "V",
+    "mean": 2.5703,
+    "low": 2.3898,
+    "high": 2.764,
+    "end": 2.7513
+   },
+   {
+    "label": "Current sensor signal (SenseV, pin VIOUT)",
+    "unit": "V",
+    "mean": 2.5659,
+    "low": 2.3138,
+    "high": 2.76,
+    "end": 2.3229
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/control_im_switching_regen.html"
+ },
+ {
+  "key": "control_im_start_capacitor",
+  "name": "Induction motor switched start capacitor",
+  "group": "Motor control",
+  "board": "STM32F4 Discovery",
+  "parts": 24,
+  "run_seconds": 0.25,
+  "result": [
+   {
+    "label": "Speed of Motor",
+    "unit": "rad/s",
+    "mean": 187.48,
+    "low": 185.71,
+    "high": 189.16,
+    "end": 189.1
+   },
+   {
+    "label": "Voltage at Cstart, pin P",
+    "unit": "V",
+    "mean": 13.623,
+    "low": -212.27,
+    "high": 242.7,
+    "end": -133.57
+   },
+   {
+    "label": "Voltage at Q1, pin B",
+    "unit": "V",
+    "mean": 7.4292e-09,
+    "low": 7.4292e-09,
+    "high": 7.4292e-09,
+    "end": 7.4292e-09
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/control_im_start_capacitor.html"
+ },
+ {
+  "key": "control_im_dtc_switching",
+  "name": "Induction motor direct torque control",
+  "group": "Motor control",
+  "board": "STM32F4 Discovery",
+  "parts": 35,
+  "run_seconds": 0.045,
+  "result": [
+   {
+    "label": "Speed of Motor",
+    "unit": "rad/s",
+    "mean": 11.496,
+    "low": 5.4727,
+    "high": 16.015,
+    "end": 5.4727
+   },
+   {
+    "label": "Current sensor signal (SenseU, pin VIOUT)",
+    "unit": "V",
+    "mean": 2.649,
+    "low": 2.4545,
+    "high": 2.7392,
+    "end": 2.6254
+   },
+   {
+    "label": "Current sensor signal (SenseV, pin VIOUT)",
+    "unit": "V",
+    "mean": 2.4079,
+    "low": 2.3153,
+    "high": 2.6916,
+    "end": 2.3578
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/control_im_dtc_switching.html"
+ },
+ {
+  "key": "control_linear_pm_position",
+  "name": "Linear PM position",
+  "group": "Motor control",
+  "board": "STM32F4 Discovery",
+  "parts": 65,
+  "run_seconds": 0.02,
+  "result": [
+   {
+    "label": "Speed of Motor",
+    "unit": "m/s",
+    "mean": -0.012038,
+    "low": -0.02527,
+    "high": -0.00014598,
+    "end": -0.00014598
+   },
+   {
+    "label": "Current sensor signal (AmpU, pin OUT)",
+    "unit": "V",
+    "mean": 1.6405,
+    "low": 1.6353,
+    "high": 1.6477,
+    "end": 1.6458
+   },
+   {
+    "label": "Current sensor signal (AmpV, pin OUT)",
+    "unit": "V",
+    "mean": 1.6593,
+    "low": 1.6519,
+    "high": 1.6645,
+    "end": 1.6539
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/control_linear_pm_position.html"
+ },
+ {
+  "key": "control_linear_pm_force",
+  "name": "Linear PM force",
+  "group": "Motor control",
+  "board": "STM32F4 Discovery",
+  "parts": 70,
+  "run_seconds": 0.012,
+  "result": [
+   {
+    "label": "Voltage at Rforce, pin N",
+    "unit": "V",
+    "mean": 1.9502,
+    "low": 1.9153,
+    "high": 1.9903,
+    "end": 1.9208
+   },
+   {
+    "label": "Speed of Motor",
+    "unit": "m/s",
+    "mean": -0.00026271,
+    "low": -0.004753,
+    "high": 0.0049293,
+    "end": -0.00059169
+   },
+   {
+    "label": "Current sensor signal (AmpU, pin OUT)",
+    "unit": "V",
+    "mean": 1.6526,
+    "low": 1.6486,
+    "high": 1.6646,
+    "end": 1.6607
+   },
+   {
+    "label": "Current sensor signal (AmpV, pin OUT)",
+    "unit": "V",
+    "mean": 1.8803,
+    "low": 1.8677,
+    "high": 1.8957,
+    "end": 1.8802
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/control_linear_pm_force.html"
+ },
+ {
+  "key": "control_linear_pm_force_feedback",
+  "name": "Linear PM measured force",
+  "group": "Motor control",
+  "board": "STM32F4 Discovery",
+  "parts": 70,
+  "run_seconds": 0.025,
+  "result": [
+   {
+    "label": "Voltage at Rforce, pin N",
+    "unit": "V",
+    "mean": 1.9951,
+    "low": 1.9625,
+    "high": 2.0344,
+    "end": 1.9625
+   },
+   {
+    "label": "Speed of Motor",
+    "unit": "m/s",
+    "mean": -0.00061777,
+    "low": -0.0033343,
+    "high": 0.0025957,
+    "end": -0.0007265
+   },
+   {
+    "label": "Current sensor signal (AmpU, pin OUT)",
+    "unit": "V",
+    "mean": 1.6542,
+    "low": 1.6485,
+    "high": 1.6682,
+    "end": 1.6631
+   },
+   {
+    "label": "Current sensor signal (AmpV, pin OUT)",
+    "unit": "V",
+    "mean": 1.9409,
+    "low": 1.9178,
+    "high": 1.9697,
+    "end": 1.9268
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/control_linear_pm_force_feedback.html"
+ },
+ {
+  "key": "control_linear_induction_force_feedback",
+  "name": "Linear induction measured force",
+  "group": "Motor control",
+  "board": "STM32F4 Discovery",
+  "parts": 36,
+  "run_seconds": 0.042,
+  "result": [
+   {
+    "label": "Speed of Motor",
+    "unit": "m/s",
+    "mean": 4.7574e-05,
+    "low": -0.0004183,
+    "high": 0.00082317,
+    "end": -1.3625e-05
+   },
+   {
+    "label": "Voltage at Rforce, pin N",
+    "unit": "V",
+    "mean": 2.1027,
+    "low": 2.0774,
+    "high": 2.1188,
+    "end": 2.0882
+   },
+   {
+    "label": "Current sensor signal (SenseU, pin VIOUT)",
+    "unit": "V",
+    "mean": 2.4166,
+    "low": 2.2623,
+    "high": 2.6202,
+    "end": 2.6196
+   },
+   {
+    "label": "Current sensor signal (SenseV, pin VIOUT)",
+    "unit": "V",
+    "mean": 2.3736,
+    "low": 2.2542,
+    "high": 2.5707,
+    "end": 2.2549
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/control_linear_induction_force_feedback.html"
+ },
+ {
+  "key": "control_linear_induction_position",
+  "name": "Linear induction position",
+  "group": "Motor control",
+  "board": "STM32F4 Discovery",
+  "parts": 31,
+  "run_seconds": 0.05,
+  "result": [
+   {
+    "label": "Speed of Motor",
+    "unit": "m/s",
+    "mean": 0.046932,
+    "low": 0.021167,
+    "high": 0.071829,
+    "end": 0.021167
+   },
+   {
+    "label": "Current sensor signal (SenseU, pin VIOUT)",
+    "unit": "V",
+    "mean": 2.2995,
+    "low": 2.2944,
+    "high": 2.3102,
+    "end": 2.302
+   },
+   {
+    "label": "Current sensor signal (SenseV, pin VIOUT)",
+    "unit": "V",
+    "mean": 2.5955,
+    "low": 2.5472,
+    "high": 2.6244,
+    "end": 2.6214
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/control_linear_induction_position.html"
+ },
+ {
+  "key": "control_linear_induction_force",
+  "name": "Linear induction force",
+  "group": "Motor control",
+  "board": "STM32F4 Discovery",
+  "parts": 36,
+  "run_seconds": 0.032,
+  "result": [
+   {
+    "label": "Speed of Motor",
+    "unit": "m/s",
+    "mean": -0.0009181,
+    "low": -0.001833,
+    "high": 0.00051236,
+    "end": 0.00051236
+   },
+   {
+    "label": "Voltage at Rforce, pin N",
+    "unit": "V",
+    "mean": 2.119,
+    "low": 2.0626,
+    "high": 2.2072,
+    "end": 2.0688
+   },
+   {
+    "label": "Current sensor signal (SenseU, pin VIOUT)",
+    "unit": "V",
+    "mean": 2.3504,
+    "low": 2.2724,
+    "high": 2.4652,
+    "end": 2.2739
+   },
+   {
+    "label": "Current sensor signal (SenseV, pin VIOUT)",
+    "unit": "V",
+    "mean": 2.7138,
+    "low": 2.6596,
+    "high": 2.7335,
+    "end": 2.6601
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/control_linear_induction_force.html"
+ },
+ {
+  "key": "control_im_battery_regen",
+  "name": "Induction motor battery regen",
+  "group": "Motor control",
+  "board": "STM32F4 Discovery",
+  "parts": 33,
+  "run_seconds": 0.04,
+  "result": [
+   {
+    "label": "Speed of Motor",
+    "unit": "rad/s",
+    "mean": 148.35,
+    "low": 143.75,
+    "high": 151.62,
+    "end": 143.75
+   },
+   {
+    "label": "Current sensor signal (SensePack, pin VIOUT)",
+    "unit": "V",
+    "mean": 2.4662,
+    "low": 2.4191,
+    "high": 2.6276,
+    "end": 2.4581
+   },
+   {
+    "label": "Voltage at Cbus, pin P",
+    "unit": "V",
+    "mean": 309.51,
+    "low": 306.75,
+    "high": 310.37,
+    "end": 309.64
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/control_im_battery_regen.html"
+ },
+ {
+  "key": "control_im_battery_protected",
+  "name": "Induction protected battery regeneration",
+  "group": "Motor control",
+  "board": "STM32F4 Discovery",
+  "parts": 40,
+  "run_seconds": 0.04,
+  "result": [
+   {
+    "label": "Speed of Motor",
+    "unit": "rad/s",
+    "mean": 134.82,
+    "low": 127.06,
+    "high": 142.7,
+    "end": 127.06
+   },
+   {
+    "label": "Current sensor signal (SensePack, pin VIOUT)",
+    "unit": "V",
+    "mean": 2.5199,
+    "low": 2.4742,
+    "high": 2.5556,
+    "end": 2.5487
+   },
+   {
+    "label": "Voltage at Cbus, pin P",
+    "unit": "V",
+    "mean": 308.61,
+    "low": 308.0,
+    "high": 309.44,
+    "end": 308.1
+   },
+   {
+    "label": "Voltage at Rgb, pin P",
+    "unit": "V",
+    "mean": 11.999,
+    "low": 11.999,
+    "high": 11.999,
+    "end": 11.999
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/control_im_battery_protected.html"
+ },
+ {
+  "key": "control_im_battery_full_soc",
+  "name": "Induction full SOC brake chopper",
+  "group": "Motor control",
+  "board": "STM32F4 Discovery",
+  "parts": 40,
+  "run_seconds": 0.034,
+  "result": [
+   {
+    "label": "Speed of Motor",
+    "unit": "rad/s",
+    "mean": 142.99,
+    "low": 136.39,
+    "high": 148.49,
+    "end": 136.39
+   },
+   {
+    "label": "Current sensor signal (SensePack, pin VIOUT)",
+    "unit": "V",
+    "mean": 2.5412,
+    "low": 2.4796,
+    "high": 2.6045,
+    "end": 2.5574
+   },
+   {
+    "label": "Voltage at Cbus, pin P",
+    "unit": "V",
+    "mean": 351.85,
+    "low": 350.72,
+    "high": 353.14,
+    "end": 351.56
+   },
+   {
+    "label": "Voltage at Rgb, pin P",
+    "unit": "V",
+    "mean": 10.998,
+    "low": -6.5774e-05,
+    "high": 11.999,
+    "end": 11.999
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/control_im_battery_full_soc.html"
+ },
+ {
+  "key": "control_im_field_weakening_feedback",
+  "name": "Induction field weakening torque feedback",
+  "group": "Motor control",
+  "board": "STM32F4 Discovery",
+  "parts": 35,
+  "run_seconds": 0.06,
+  "result": [
+   {
+    "label": "Speed of Motor",
+    "unit": "rad/s",
+    "mean": 54.228,
+    "low": 44.084,
+    "high": 59.042,
+    "end": 58.874
+   },
+   {
+    "label": "Current sensor signal (SenseU, pin VIOUT)",
+    "unit": "V",
+    "mean": 2.4453,
+    "low": 2.2491,
+    "high": 2.6193,
+    "end": 2.3869
+   },
+   {
+    "label": "Current sensor signal (SenseV, pin VIOUT)",
+    "unit": "V",
+    "mean": 2.4139,
+    "low": 2.2548,
+    "high": 2.6022,
+    "end": 2.487
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/control_im_field_weakening_feedback.html"
+ },
+ {
+  "key": "control_bldc_sensorless_loaded",
+  "name": "BLDC loaded sensorless startup",
+  "group": "Motor control",
+  "board": "STM32F4 Discovery",
+  "parts": 71,
+  "run_seconds": 0.012,
+  "result": [
+   {
+    "label": "Speed of Motor",
+    "unit": "rad/s",
+    "mean": 156.41,
+    "low": 143.04,
+    "high": 163.51,
+    "end": 162.83
+   },
+   {
+    "label": "Current sensor signal (Amp, pin OUT)",
+    "unit": "V",
+    "mean": 1.7204,
+    "low": 1.5471,
+    "high": 1.9718,
+    "end": 1.6501
+   },
+   {
+    "label": "Voltage at Motor, pin U",
+    "unit": "V",
+    "mean": 7.8138,
+    "low": -0.69129,
+    "high": 24.438,
+    "end": -0.61433
+   },
+   {
+    "label": "Voltage at CvU, pin P",
+    "unit": "V",
+    "mean": 0.99214,
+    "low": 0.19196,
+    "high": 2.5399,
+    "end": 0.68705
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/control_bldc_sensorless_loaded.html"
+ },
+ {
+  "key": "control_pmsm_if_startup",
+  "name": "PMSM I/f startup and flux handover",
+  "group": "Motor control",
+  "board": "STM32F4 Discovery",
+  "parts": 68,
+  "run_seconds": 0.009,
+  "result": [
+   {
+    "label": "Speed of Motor",
+    "unit": "rad/s",
+    "mean": 55.273,
+    "low": 55.133,
+    "high": 55.438,
+    "end": 55.134
+   },
+   {
+    "label": "Current sensor signal (AmpU, pin OUT)",
+    "unit": "V",
+    "mean": 1.6288,
+    "low": 1.6086,
+    "high": 1.6374,
+    "end": 1.6311
+   },
+   {
+    "label": "Current sensor signal (AmpV, pin OUT)",
+    "unit": "V",
+    "mean": 1.653,
+    "low": 1.6464,
+    "high": 1.6658,
+    "end": 1.654
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/control_pmsm_if_startup.html"
+ },
+ {
+  "key": "control_pmsm_thermal_feedback",
+  "name": "PMSM thermal feedback",
+  "group": "Motor control",
+  "board": "STM32F4 Discovery",
+  "parts": 72,
+  "run_seconds": 0.008,
+  "result": [
+   {
+    "label": "Speed of Motor",
+    "unit": "rad/s",
+    "mean": 40.247,
+    "low": 35.271,
+    "high": 44.994,
+    "end": 44.994
+   },
+   {
+    "label": "Current sensor signal (AmpU, pin OUT)",
+    "unit": "V",
+    "mean": 1.4176,
+    "low": 1.3786,
+    "high": 1.4593,
+    "end": 1.3792
+   },
+   {
+    "label": "Current sensor signal (AmpV, pin OUT)",
+    "unit": "V",
+    "mean": 1.8782,
+    "low": 1.8042,
+    "high": 1.9484,
+    "end": 1.8233
+   },
+   {
+    "label": "Temperature sensor signal (Winding, pin VOUT)",
+    "unit": "V",
+    "mean": 0.86469,
+    "low": 0.86021,
+    "high": 0.86745,
+    "end": 0.86745
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/control_pmsm_thermal_feedback.html"
+ },
+ {
+  "key": "control_linear_pm",
+  "name": "Linear PM",
+  "group": "Motor control",
+  "board": "STM32F4 Discovery",
+  "parts": 65,
+  "run_seconds": 0.01,
+  "result": [
+   {
+    "label": "Speed of Motor",
+    "unit": "m/s",
+    "mean": 0.50281,
+    "low": 0.50264,
+    "high": 0.50295,
+    "end": 0.50276
+   },
+   {
+    "label": "Current sensor signal (AmpU, pin OUT)",
+    "unit": "V",
+    "mean": 1.6499,
+    "low": 1.643,
+    "high": 1.6569,
+    "end": 1.6447
+   },
+   {
+    "label": "Current sensor signal (AmpV, pin OUT)",
+    "unit": "V",
+    "mean": 1.6498,
+    "low": 1.6398,
+    "high": 1.661,
+    "end": 1.6559
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/control_linear_pm.html"
+ },
+ {
+  "key": "control_linear_induction",
+  "name": "Linear induction",
+  "group": "Motor control",
+  "board": "STM32F4 Discovery",
+  "parts": 31,
+  "run_seconds": 0.042,
+  "result": [
+   {
+    "label": "Speed of Motor",
+    "unit": "m/s",
+    "mean": 0.075271,
+    "low": 0.070499,
+    "high": 0.078675,
+    "end": 0.078675
+   },
+   {
+    "label": "Current sensor signal (SenseU, pin VIOUT)",
+    "unit": "V",
+    "mean": 2.3395,
+    "low": 2.2879,
+    "high": 2.4079,
+    "end": 2.4066
+   },
+   {
+    "label": "Current sensor signal (SenseV, pin VIOUT)",
+    "unit": "V",
+    "mean": 2.4702,
+    "low": 2.3826,
+    "high": 2.5648,
+    "end": 2.3855
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/control_linear_induction.html"
+ },
+ {
+  "key": "control_dfig_power",
+  "name": "DFIG power",
+  "group": "Motor control",
+  "board": "STM32F4 Discovery",
+  "parts": 77,
+  "run_seconds": 0.04,
+  "result": [
+   {
+    "label": "Speed of Motor",
+    "unit": "rad/s",
+    "mean": 107.67,
+    "low": 107.61,
+    "high": 107.73,
+    "end": 107.61
+   },
+   {
+    "label": "Current sensor signal (AmpU, pin OUT)",
+    "unit": "V",
+    "mean": 1.5665,
+    "low": 1.5248,
+    "high": 1.5884,
+    "end": 1.53
+   },
+   {
+    "label": "Current sensor signal (AmpV, pin OUT)",
+    "unit": "V",
+    "mean": 1.4393,
+    "low": 1.4295,
+    "high": 1.4581,
+    "end": 1.4542
+   },
+   {
+    "label": "Current sensor signal (SenseU, pin VIOUT)",
+    "unit": "V",
+    "mean": 2.4991,
+    "low": 2.1625,
+    "high": 2.8319,
+    "end": 2.1628
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/control_dfig_power.html"
+ },
+ {
+  "key": "control_wound_field_weakening",
+  "name": "Wound field weakening",
+  "group": "Motor control",
+  "board": "STM32F4 Discovery",
+  "parts": 43,
+  "run_seconds": 0.025,
+  "result": [
+   {
+    "label": "Speed of Motor",
+    "unit": "rad/s",
+    "mean": 129.31,
+    "low": 129.3,
+    "high": 129.32,
+    "end": 129.31
+   },
+   {
+    "label": "Current sensor signal (SenseU, pin VIOUT)",
+    "unit": "V",
+    "mean": 2.5454,
+    "low": 2.488,
+    "high": 2.5873,
+    "end": 2.488
+   },
+   {
+    "label": "Current sensor signal (SenseV, pin VIOUT)",
+    "unit": "V",
+    "mean": 2.5396,
+    "low": 2.4805,
+    "high": 2.6354,
+    "end": 2.6354
+   },
+   {
+    "label": "Current sensor signal (Amp, pin OUT)",
+    "unit": "V",
+    "mean": 1.7343,
+    "low": 1.7251,
+    "high": 1.7442,
+    "end": 1.7319
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/control_wound_field_weakening.html"
+ },
+ {
+  "key": "control_wound_rotor_starter",
+  "name": "Wound rotor starter",
+  "group": "Motor control",
+  "board": "STM32F4 Discovery",
+  "parts": 29,
+  "run_seconds": 0.5,
+  "result": [
+   {
+    "label": "Speed of Motor",
+    "unit": "rad/s",
+    "mean": 88.22,
+    "low": 74.853,
+    "high": 97.151,
+    "end": 97.151
+   },
+   {
+    "label": "Voltage at Motor, pin RU",
+    "unit": "V",
+    "mean": -0.047536,
+    "low": -3.7001,
+    "high": 0.70295,
+    "end": -0.20212
+   },
+   {
+    "label": "Voltage at K1, pin COILN",
+    "unit": "V",
+    "mean": 0.0097041,
+    "low": 0.0097039,
+    "high": 0.0097053,
+    "end": 0.0097039
+   },
+   {
+    "label": "Voltage at K2, pin COILN",
+    "unit": "V",
+    "mean": 0.0094939,
+    "low": 0.0074663,
+    "high": 0.0097039,
+    "end": 0.0097039
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/control_wound_rotor_starter.html"
+ },
+ {
+  "key": "control_field_discharge",
+  "name": "Field discharge",
+  "group": "Motor control",
+  "board": "STM32F4 Discovery",
+  "parts": 21,
+  "run_seconds": 0.5,
+  "result": [
+   {
+    "label": "Voltage at Alternator, pin U",
+    "unit": "V",
+    "mean": 2.4055,
+    "low": -59.157,
+    "high": 62.914,
+    "end": -23.9
+   },
+   {
+    "label": "Speed of Alternator",
+    "unit": "rad/s",
+    "mean": 140.82,
+    "low": 140.11,
+    "high": 141.58,
+    "end": 140.11
+   },
+   {
+    "label": "Voltage at Alternator, pin FN",
+    "unit": "V",
+    "mean": 28.889,
+    "low": 27.55,
+    "high": 30.546,
+    "end": 27.55
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/control_field_discharge.html"
+ },
+ {
+  "key": "control_wound_alternator_avr",
+  "name": "Wound-field AVR",
+  "group": "Motor control",
+  "board": "STM32F4 Discovery",
+  "parts": 33,
+  "run_seconds": 0.15,
+  "result": [
+   {
+    "label": "Voltage at Alternator, pin U",
+    "unit": "V",
+    "mean": 6.3187,
+    "low": -193.49,
+    "high": 195.93,
+    "end": -147.18
+   },
+   {
+    "label": "Speed of Alternator",
+    "unit": "rad/s",
+    "mean": 152.3,
+    "low": 151.59,
+    "high": 153.0,
+    "end": 151.59
+   },
+   {
+    "label": "Current sensor signal (Amp, pin OUT)",
+    "unit": "V",
+    "mean": 1.8534,
+    "low": 1.8524,
+    "high": 1.8544,
+    "end": 1.8544
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/control_wound_alternator_avr.html"
+ },
+ {
+  "key": "control_wound_sync_motor",
+  "name": "Wound-field synchronous motor dq",
+  "group": "Motor control",
+  "board": "STM32F4 Discovery",
+  "parts": 42,
+  "run_seconds": 0.025,
+  "result": [
+   {
+    "label": "Speed of Motor",
+    "unit": "rad/s",
+    "mean": 0.52232,
+    "low": 0.45438,
+    "high": 0.5867,
+    "end": 0.5867
+   },
+   {
+    "label": "Current sensor signal (SenseU, pin VIOUT)",
+    "unit": "V",
+    "mean": 2.5011,
+    "low": 2.497,
+    "high": 2.531,
+    "end": 2.4985
+   },
+   {
+    "label": "Current sensor signal (SenseV, pin VIOUT)",
+    "unit": "V",
+    "mean": 2.6435,
+    "low": 2.5831,
+    "high": 2.7225,
+    "end": 2.6275
+   },
+   {
+    "label": "Current sensor signal (Amp, pin OUT)",
+    "unit": "V",
+    "mean": 1.7437,
+    "low": 1.7378,
+    "high": 1.7451,
+    "end": 1.7432
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/control_wound_sync_motor.html"
+ },
+ {
+  "key": "control_dfig_rotor_current",
+  "name": "DFIG rotor current control",
+  "group": "Motor control",
+  "board": "STM32F4 Discovery",
+  "parts": 73,
+  "run_seconds": 0.04,
+  "result": [
+   {
+    "label": "Speed of Motor",
+    "unit": "rad/s",
+    "mean": 107.78,
+    "low": 107.73,
+    "high": 107.82,
+    "end": 107.73
+   },
+   {
+    "label": "Current sensor signal (AmpU, pin OUT)",
+    "unit": "V",
+    "mean": 1.5663,
+    "low": 1.56,
+    "high": 1.5734,
+    "end": 1.5698
+   },
+   {
+    "label": "Current sensor signal (AmpV, pin OUT)",
+    "unit": "V",
+    "mean": 1.4953,
+    "low": 1.4808,
+    "high": 1.503,
+    "end": 1.491
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/control_dfig_rotor_current.html"
+ },
+ {
+  "key": "control_pmsm_ip_torque",
+  "name": "IPMSM torque / field weakening",
+  "group": "Motor control",
+  "board": "STM32F4 Discovery",
+  "parts": 71,
+  "run_seconds": 0.016,
+  "result": [
+   {
+    "label": "Speed of Motor",
+    "unit": "rad/s",
+    "mean": 44.304,
+    "low": 43.6,
+    "high": 45.017,
+    "end": 45.017
+   },
+   {
+    "label": "Current sensor signal (AmpU, pin OUT)",
+    "unit": "V",
+    "mean": 1.6126,
+    "low": 1.5424,
+    "high": 1.6862,
+    "end": 1.6862
+   },
+   {
+    "label": "Current sensor signal (AmpV, pin OUT)",
+    "unit": "V",
+    "mean": 1.4302,
+    "low": 1.389,
+    "high": 1.4816,
+    "end": 1.389
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/control_pmsm_ip_torque.html"
+ },
+ {
+  "key": "control_pmsm_sp_regen",
+  "name": "SPMSM switching / regeneration",
+  "group": "Motor control",
+  "board": "STM32F4 Discovery",
+  "parts": 71,
+  "run_seconds": 0.008,
+  "result": [
+   {
+    "label": "Speed of Motor",
+    "unit": "rad/s",
+    "mean": 92.7,
+    "low": 68.479,
+    "high": 112.54,
+    "end": 68.479
+   },
+   {
+    "label": "Current sensor signal (AmpU, pin OUT)",
+    "unit": "V",
+    "mean": 1.9722,
+    "low": 1.7224,
+    "high": 2.0253,
+    "end": 2.0153
+   },
+   {
+    "label": "Current sensor signal (AmpV, pin OUT)",
+    "unit": "V",
+    "mean": 1.5102,
+    "low": 1.4571,
+    "high": 1.5934,
+    "end": 1.5918
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/control_pmsm_sp_regen.html"
+ },
+ {
+  "key": "control_pmsm_hfi_axis",
+  "name": "IPMSM HFI rotor axis",
+  "group": "Motor control",
+  "board": "STM32F4 Discovery",
+  "parts": 71,
+  "run_seconds": 0.024,
+  "result": [
+   {
+    "label": "Speed of Motor",
+    "unit": "rad/s",
+    "mean": -0.0067754,
+    "low": -0.0074266,
+    "high": -0.0060842,
+    "end": -0.0074266
+   },
+   {
+    "label": "Current sensor signal (AmpU, pin OUT)",
+    "unit": "V",
+    "mean": 1.6557,
+    "low": 1.6469,
+    "high": 1.6643,
+    "end": 1.6586
+   },
+   {
+    "label": "Current sensor signal (AmpV, pin OUT)",
+    "unit": "V",
+    "mean": 1.6458,
+    "low": 1.6245,
+    "high": 1.6678,
+    "end": 1.6535
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/control_pmsm_hfi_axis.html"
+ },
+ {
+  "key": "control_pmsm_flux_observer",
+  "name": "SPMSM active flux observer",
+  "group": "Motor control",
+  "board": "STM32F4 Discovery",
+  "parts": 71,
+  "run_seconds": 0.009,
+  "result": [
+   {
+    "label": "Speed of Motor",
+    "unit": "rad/s",
+    "mean": 93.19,
+    "low": 89.523,
+    "high": 96.333,
+    "end": 96.333
+   },
+   {
+    "label": "Current sensor signal (AmpU, pin OUT)",
+    "unit": "V",
+    "mean": 1.5834,
+    "low": 1.5539,
+    "high": 1.6093,
+    "end": 1.6032
+   },
+   {
+    "label": "Current sensor signal (AmpV, pin OUT)",
+    "unit": "V",
+    "mean": 1.6558,
+    "low": 1.6276,
+    "high": 1.6928,
+    "end": 1.6276
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/control_pmsm_flux_observer.html"
+ },
+ {
+  "key": "control_pmsm_sensorless_foc",
+  "name": "SPMSM sensorless FOC",
+  "group": "Motor control",
+  "board": "STM32F4 Discovery",
+  "parts": 68,
+  "run_seconds": 0.009,
+  "result": [
+   {
+    "label": "Speed of Motor",
+    "unit": "rad/s",
+    "mean": 104.16,
+    "low": 95.492,
+    "high": 110.72,
+    "end": 110.72
+   },
+   {
+    "label": "Current sensor signal (AmpU, pin OUT)",
+    "unit": "V",
+    "mean": 1.514,
+    "low": 1.4417,
+    "high": 1.566,
+    "end": 1.5574
+   },
+   {
+    "label": "Current sensor signal (AmpV, pin OUT)",
+    "unit": "V",
+    "mean": 1.6985,
+    "low": 1.6358,
+    "high": 1.7985,
+    "end": 1.6358
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/control_pmsm_sensorless_foc.html"
+ },
+ {
+  "key": "control_pmsm_foc",
+  "name": "Sensored PMSM FOC switching",
+  "group": "Motor control",
+  "board": "STM32F4 Discovery",
+  "parts": 71,
+  "run_seconds": 0.008,
+  "result": [
+   {
+    "label": "Speed of Motor",
+    "unit": "rad/s",
+    "mean": 97.183,
+    "low": 94.135,
+    "high": 99.061,
+    "end": 99.061
+   },
+   {
+    "label": "Current sensor signal (AmpU, pin OUT)",
+    "unit": "V",
+    "mean": 1.5865,
+    "low": 1.5542,
+    "high": 1.6156,
+    "end": 1.6079
+   },
+   {
+    "label": "Current sensor signal (AmpV, pin OUT)",
+    "unit": "V",
+    "mean": 1.6853,
+    "low": 1.655,
+    "high": 1.732,
+    "end": 1.6555
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/control_pmsm_foc.html"
+ },
+ {
+  "key": "control_bldc_hall",
+  "name": "Hall six-step BLDC switching",
+  "group": "Motor control",
+  "board": "STM32F4 Discovery",
+  "parts": 68,
+  "run_seconds": 0.012,
+  "result": [
+   {
+    "label": "Speed of Motor",
+    "unit": "rad/s",
+    "mean": 188.55,
+    "low": 181.46,
+    "high": 193.54,
+    "end": 193.54
+   },
+   {
+    "label": "Current sensor signal (Amp, pin OUT)",
+    "unit": "V",
+    "mean": 1.6855,
+    "low": 1.5591,
+    "high": 1.788,
+    "end": 1.6503
+   },
+   {
+    "label": "Voltage at Motor, pin U",
+    "unit": "V",
+    "mean": 8.3425,
+    "low": -0.64517,
+    "high": 24.46,
+    "end": -0.6096
+   },
+   {
+    "label": "Voltage at Motor, pin H1",
+    "unit": "V",
+    "mean": 0.27479,
+    "low": -3.1818e-19,
+    "high": 4.8043,
+    "end": 1.0819e-14
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/control_bldc_hall.html"
+ },
+ {
+  "key": "control_stepper",
+  "name": "Stepper phase current control",
+  "group": "Motor control",
+  "board": "STM32F4 Discovery",
+  "parts": 79,
+  "run_seconds": 0.014,
+  "result": [
+   {
+    "label": "Speed of Motor",
+    "unit": "rad/s",
+    "mean": 20.155,
+    "low": 16.816,
+    "high": 23.21,
+    "end": 23.21
+   },
+   {
+    "label": "Current sensor signal (AmpA, pin OUT)",
+    "unit": "V",
+    "mean": 1.5557,
+    "low": 1.4588,
+    "high": 1.7684,
+    "end": 1.611
+   },
+   {
+    "label": "Current sensor signal (AmpB, pin OUT)",
+    "unit": "V",
+    "mean": 1.6982,
+    "low": 1.4626,
+    "high": 1.8483,
+    "end": 1.4658
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/control_stepper.html"
+ },
+ {
+  "key": "control_srm",
+  "name": "SRM position current control",
+  "group": "Motor control",
+  "board": "STM32F4 Discovery",
+  "parts": 41,
+  "run_seconds": 0.06,
+  "result": [
+   {
+    "label": "Speed of Motor",
+    "unit": "rad/s",
+    "mean": 40.137,
+    "low": 40.023,
+    "high": 40.195,
+    "end": 40.195
+   },
+   {
+    "label": "Voltage at RsA, pin P",
+    "unit": "V",
+    "mean": 0.014814,
+    "low": -9.5184e-05,
+    "high": 0.066157,
+    "end": 0.00027768
+   },
+   {
+    "label": "Voltage at RsB, pin P",
+    "unit": "V",
+    "mean": 0.016084,
+    "low": -0.00011063,
+    "high": 0.05323,
+    "end": 1.4366e-06
+   }
+  ],
+  "tested": "2026-12-24",
+  "page": "examples/control_srm.html"
+ }
+]

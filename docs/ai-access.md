@@ -32,4 +32,4 @@ The link is like a password. Anyone who has it can open and change your projects
 It sees only the projects of your account.
 
 ## Check its work
-Ask the assistant what it simulated, which values it read and what it did not check. Simulation uses approximate models and is not proof that hardware is safe.
+Ask the assistant what it simulated, which values it read and what it did not check. Simulation uses approximate models: it is the first step to building your product safely, before you measure a prototype.

@@ -19,7 +19,7 @@ They are hidden in the Component Library. The switch "Show ideal blocks" at the 
 
 ## The AI assistant follows the same rule
 Its part search leaves ideal blocks out. It may place one only with a reason (ideal_because), and it can make parts from a datasheet (part_from_datasheet).
-The bundled examples are older study models and still contain ideal blocks: the AI is told to replace them before treating an example as a design.
+The [ready examples](tested-examples.md) follow the rule too: all 118 are built from real parts, and wherever something is controlled, a program on a real microcontroller board does it.
 
 ## Microcontroller as a chip on your board
 An Arduino Uno or Nano in the schematic can go on the PCB as the bare ATmega328P chip instead of the whole board: select it in the PCB view, then Properties > Fit as > Only the chip. The 16 MHz crystal, its two 22 pF capacitors, the decoupling capacitors, the reset resistor, an ISP programming header and a 5 V input are added for you. An ATtiny85 is always fitted as the chip.

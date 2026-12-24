@@ -1,0 +1,34 @@
+# Half-bridge converter
+
+> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
+
+## What it is
+24 V to 12 V, 1 A isolated half bridge: LM5109B with bootstrap and two IRLZ44N, two 10 uF film capacitors split the input, custom transformer 1 : 1.5 : 1.5, full-wave Schottky rectifier, TL431 + PC817 feedback.
+
+## How to use it
+1. In the Studio choose **File > Examples > DC converters > Half-bridge converter**. An AI assistant uses `get_example` with the key `converter_half_bridge`.
+2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 145 seconds of computing.
+3. Read **Waveforms** and compare with the results below.
+4. Double-click the board to read or change its program, then run again.
+
+## What you should see
+Average over the last quarter of the run, with the lowest and highest value in brackets:
+
+- Output voltage (Cout, pin P): 12 V (11.8 to 12.3)
+- Voltage at Q1, pin S: 12.2 V (-0.657 to 24.6)
+
+## Parts
+43 parts: IRLZ44N MOSFET × 2; SB3H100 × 2; DC supply; LM7812; TLV1117-33; LM5109B gate driver; STPS1H100; HF transformer, 3 windings (custom wound); PC817; TL431; 15 resistors, 14 capacitors, 1 inductor; NUCLEO-F401RE.
+
+## The program
+Written in C. From its first lines:
+
+```
+Half bridge 24 V -> 12 V, 1 A, isolated, on a NUCLEO-F401RE (STM32F401RE, 16 MHz HSI clock after reset).
+TIM1 CH1 on PA8 (D7) -> LM5109B HI (upper switch); CH2 on PA9 (D8, PWM2 mode) -> LI (lower switch). Each at most 44 % of the 50 kHz period, at opposite ends.
+The output is measured on the isolated side by a TL431 and sent across with a PC817 optocoupler. The more the output
+rises, the more the opto pulls PA0 down, and the shorter the pulses. This is what the COMP pin of a PWM controller does.
+```
+
+## Limits
+The result comes from part models, not from a built board. Check the design against the datasheets and measure a prototype before you use it.

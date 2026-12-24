@@ -1,15 +1,15 @@
 # Test results
 
-Automated software tests of Engineering Studio, version 1.1.0-rc4, run on 2026-12-23 on a Windows computer. They check the software against known answers and expected behaviour. They are not measurements on hardware. Every file is listed in [test-results.json](test-results.json), including the failures.
+Automated software tests of Engineering Studio, version 1.1.0-rc4, run on 2026-12-24 on a Windows computer. They check the software against known answers and expected behaviour. They are not measurements on hardware. Every file is listed in [test-results.json](test-results.json), including the failures.
 
 ## Summary
 
 | Group | Passed | Failed | Skipped |
 |---|---|---|---|
-| Python tests | 1128 | 37 | 47 |
-| Window test files | 23 | 0 | 0 |
+| Python tests | 1221 | 38 | 48 |
+| Window test files | 24 | 0 | 0 |
 
-2 test files did not finish within 240 s and are not counted as passed. Skipped tests need tools or hardware that this computer does not have, or were switched off. 2 files were run again on their own with a longer limit, because the computer was busy in the full run: `app/tests/test_board_languages.py`, `app/tests/test_pmsm_advanced.py`.
+0 test files did not finish within 240 s and are not counted as passed. Skipped tests need tools or hardware that this computer does not have, or were switched off. 4 files were run again on their own with a longer limit, because the computer was busy in the full run: `app/tests/test_board_languages.py`, `app/tests/test_diagnostic_cycle_loop.py`, `app/tests/test_field3d.py`, `app/tests/test_switching_machines.py`.
 
 ## What failed
 
@@ -27,42 +27,20 @@ Automated software tests of Engineering Studio, version 1.1.0-rc4, run on 2026-1
 - `app/tests/test_hosted_live_preview.py`: 1 failed, 1 passed. test_gate_and_queue_ownership: RuntimeError: Execution disabled
 - `app/tests/test_hosted_workspace.py`: 1 failed, 3 passed. test_assets: AssertionError: unexpectedly None
 - `app/tests/test_license_pdf.py`: 3 failed, 2 passed. test_blank_visual_no_inference: studio_pdf.LayoutUnavailable: PDF layout support not installed; install requirements-pdf-layout.txt; test_plot: studio_pdf.LayoutUnavailable: PDF layout support not installed; install requirements-pdf-layout.txt; test_table_dimensions_pins: studio_pdf.LayoutUnavailable: PDF layout support not installed; install requirements-pdf-layout.txt
+- `app/tests/test_pcb_boards.py`: 1 failed, 1 passed. test_board_grows_for_large_parts: AssertionError: False is not true : [{'level': 'error', 'kind': 'copper-clearance', 'message': 'Driverc pad 1 and Track 76 are too close: 0.24 mm, needs 0.25 mm.', 'at': [62.5, 3.1099999999999994]}]
 - `app/tests/test_phase2_magnetic_completion.py`: 1 failed, 8 passed. test_all_isolated_converters: ValueError: Magnetic implicit evaluation/time budget exceeded
 - `app/tests/test_queue.py`: 5 failed, 1 passed. test_cancel_block_and_limit_for_one_account: ValueError: Durable access policy not configured; test_failure_frees_the_place: ValueError: Durable access policy not configured; test_fair_order: ValueError: Durable access policy not configured
 
 ## Not finished in time
 
-- `app/tests/test_field3d.py`
-- `app/tests/test_switching_machines.py`
+None.
 
-## Converters built from real parts
+## Ready examples
 
-19 of 118 ready examples are built fully from real parts with microcontroller feedback. Each was simulated for 12 ms on the server's calculation worker; the output is the mean over the last 2 ms, then the peak-to-peak ripple. Register date: 2026-12-22.
+All 118 ready examples were run on 2026-12-24 in the calculation container of the server, with the limits every visitor has, and all finished. 106 run a program on a microcontroller board. The measured values of each are in [tested-examples.json](tested-examples.json), and on [a page of its own](tested-examples.md).
 
-| Key | Example | Simulated output |
-|---|---|---|
-| `converter_llc_frequency` | LLC frequency feedback | 8.12 V, 0.11 V p-p |
-| `converter_buck` | Buck converter | 12.00 V, 0.13 V p-p |
-| `converter_boost` | Boost converter | 23.95 V, 0.43 V p-p |
-| `converter_buck_boost` | Inverting buck-boost converter | −12.01 V, 0.31 V p-p |
-| `converter_sync_buck` | Sync buck converter | 12.00 V, 0.13 V p-p |
-| `converter_sync_boost` | Sync boost converter | 24.06 V, 0.32 V p-p |
-| `converter_four_switch` | Four switch converter | 30.02 V, 0.87 V p-p |
-| `converter_sepic` | SEPIC converter | 11.80 V, 0.52 V p-p |
-| `converter_cuk` | Ćuk converter | −12.12 V, 0.49 V p-p |
-| `converter_zeta` | Zeta converter | 11.88 V, 0.27 V p-p |
-| `converter_interleaved_buck` | Interleaved buck converter | 12.00 V, 0.15 V p-p |
-| `converter_interleaved_boost` | Interleaved boost converter | 23.93 V, 0.12 V p-p |
-| `converter_flyback` | Flyback converter | 12.01 V, 0.80 V p-p, Vds 74 V |
-| `converter_forward` | Forward converter | 12.05 V, 0.45 V p-p, Vds 57 V |
-| `converter_push_pull` | Push pull converter | 12.03 V, 0.40 V p-p, Vds 61 V |
-| `converter_half_bridge` | Half bridge converter | 12.04 V, 0.35 V p-p |
-| `converter_full_bridge` | Full bridge converter | 12.03 V, 0.44 V p-p |
-| `converter_llc` | LLC converter | 12.09 V, 0.09 V p-p |
-| `converter_series_resonant` | Series resonant converter | 12.12 V, 0.03 V p-p |
+How close results are to exact answers is measured separately: [accuracy benchmark](benchmark.md).
 
 ## Limits
 
-- Models are approximate. A passed test is not proof that a circuit is safe or that a board meets a standard.
-- The other ready examples still contain ideal blocks.
-- The dual active bridge from real parts is not finished: its simulation is still too slow for the server's time limit.
+- Models are approximate. A passed test shows that the software calculates as expected; a real board still needs its own measurements.

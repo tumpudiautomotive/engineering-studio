@@ -2,36 +2,42 @@
 
 We took 23 circuits whose exact answer can be calculated with a textbook formula, ran them in the Studio, and compared. This page shows every result, including the poor ones.
 
-**In short:** with the settings you get when you just press Run, 19 of the 23 circuits are within 0.62 % of the exact answer. The other 4 are off by more than 1 %. All four are about swinging: ringing, or a filter driven by a sine wave. A smaller time step repairs three of them.
+**In short:** with the settings you get when you just press Run, 22 of the 23 circuits are within 0.30 % of the exact answer. The remaining one is a coil and capacitor swinging almost without loss for 30 swings. The conserving solver, which the Studio chooses for this circuit, is 0.37 % off. ngspice, the other engine, is 24.2 % off with its default method.
 
 ## Summary
 
 | Largest error in the circuit | Circuits, automatic time step | Circuits, time step 20 times smaller |
 |---|---|---|
-| under 0.01 % | 8 | 12 |
-| 0.01 to 0.1 % | 4 | 4 |
-| 0.1 to 1 % | 7 | 4 |
-| over 1 % | 4 | 1 |
+| under 0.01 % | 10 | 16 |
+| 0.01 to 0.1 % | 8 | 4 |
+| 0.1 to 1 % | 4 | 1 |
+| over 1 % | 1 | 0 |
 
 Two circuits have no result with the smaller step: the frequency response needs no time step, and the generator stopped at the Studio's limit for the amount of calculation in one run.
 
-## Where it is weak, and what to do
+## Circuits that swing: what changed
 
-| Circuit | Error with the automatic step | With the smaller step |
-|---|---|---|
-| Coil and capacitor swinging almost without loss, 30 swings, conserving solver | 100 %: the swinging dies out | 57.6 % |
-| The same circuit, ngspice | 24.2 % | 0.007 % |
-| RC filter driven by a sine wave, conserving solver | 12.0 % in phase (5.4°) | 0.60 % |
-| Mass on a spring, conserving solver | 8.1 % | 0.46 % |
-| Ringing after a voltage step, conserving solver | 3.5 % | 0.19 % |
+The first benchmark, on 24 December 2026, showed a weakness. The conserving solver took a little energy out of everything that swings, so ringing died out too fast and sine waves came late. It now uses a more exact method. The test circuits are the same as before.
 
-**Why:** the calculation goes forward in small time steps. The method of the conserving solver (backward Euler) is very stable, but it takes a little energy out of everything that swings. The larger the step compared with one swing, the more it takes.
+| Circuit, conserving solver | First benchmark, automatic step | Now, automatic step | First benchmark, smaller step | Now, smaller step |
+|---|---|---|---|---|
+| Coil and capacitor swinging almost without loss, 30 swings | 100 % | 0.37 % | 57.6 % | under 0.01 % |
+| RC filter driven by a sine wave | 12.0 % | 0.04 % | 0.60 % | under 0.01 % |
+| Mass on a spring | 8.1 % | 0.04 % | 0.46 % | under 0.01 % |
+| Ringing after a voltage step | 3.5 % | under 0.01 % | 0.19 % | under 0.01 % |
 
-**What to do** when your circuit rings, resonates or carries a sine wave:
+**How it works now:** the calculation goes forward in small time steps. The old method (backward Euler) was first order: half the step gave half the error. The new one (a two-stage implicit Runge-Kutta method, SDIRK2) is second order: half the step gives about a quarter of the error. It does twice the calculation in each step.
+
+## Where it is still weak, and what to do
+
+- **ngspice with its default method also takes energy out of a swing.** In the coil and capacitor circuit it was 24.2 % off after 30 swings. With the **trapezoidal** method in **Simulation > Settings…** it was 0.17 % off with the same step.
+- **Circuits with motors, power switches or nonlinear magnetic cores** on the conserving solver still use the old method, because they need its stability. Ringing in such a circuit still dies out too fast. This benchmark has no such ringing circuit.
+- **A signal that is measured in the circuit and fed back** still acts one time step later, as in a digital controller.
+
+When such a circuit rings, resonates or carries a sine wave:
 
 1. Open **Simulation > Settings…** and enter a **Largest time step** of at most 1/1000 of one swing. For 50 Hz that is 20 µs.
 2. Run again with half that step. If the result hardly changes, the step is small enough.
-3. A swing that should last for many periods needs even more care. The conserving solver was still 57.6 % off with about 670 steps per swing. ngspice with the **trapezoidal** method in the same window was 0.17 % off with only 33.
 
 Which one calculates my circuit? The Studio chooses. Circuits of only supplies, resistors, coils and capacitors, and anything with motors, mechanics or heat, go to the conserving solver. Circuits with diodes, transistors or program code normally go to ngspice.
 
@@ -45,28 +51,28 @@ Errors are in percent of the exact value. For a whole curve they are in percent 
 |---|---|---|---|---|
 | **Voltage divider: 12 V, 10 kΩ and 4.7 kΩ**: Output voltage | 3.8367 V | conserving solver | under 0.001 % | under 0.001 % |
 | Output voltage | 3.8367 V | ngspice | under 0.001 % | under 0.001 % |
-| **Capacitor charging through a resistor: 5 V, 1 kΩ, 1 µF**: Voltage after 1 ms | 3.1606 V | conserving solver | −0.15 % | −0.009 % |
+| **Capacitor charging through a resistor: 5 V, 1 kΩ, 1 µF**: Voltage after 1 ms | 3.1606 V | conserving solver | −0.003 % | −0.003 % |
 | Voltage after 1 ms | 3.1606 V | ngspice | +0.007 % | −0.002 % |
-| Largest difference anywhere on the curve | the formula | conserving solver | 0.094 % | 0.006 % |
+| Largest difference anywhere on the curve | the formula | conserving solver | 0.006 % | 0.007 % |
 | Largest difference anywhere on the curve | the formula | ngspice | 0.016 % | 0.003 % |
-| **Current rising in a coil: 12 V, 10 Ω, 10 mH**: Current after 1 ms | 0.75854 A | conserving solver | −0.15 % | −0.007 % |
+| **Current rising in a coil: 12 V, 10 Ω, 10 mH**: Current after 1 ms | 0.75854 A | conserving solver | under 0.001 % | under 0.001 % |
 | Current after 1 ms | 0.75854 A | ngspice | under 0.001 % | under 0.001 % |
-| Largest difference anywhere on the curve | the formula | conserving solver | 0.092 % | 0.005 % |
+| Largest difference anywhere on the curve | the formula | conserving solver | under 0.001 % | under 0.001 % |
 | Largest difference anywhere on the curve | the formula | ngspice | under 0.001 % | under 0.001 % |
-| **Ringing after a voltage step: 10 V, 10 Ω, 1 mH, 1 µF**: Highest voltage | 16.047 V | conserving solver | **−1.84 %** | −0.095 % |
+| **Ringing after a voltage step: 10 V, 10 Ω, 1 mH, 1 µF**: Highest voltage | 16.047 V | conserving solver | −0.001 % | under 0.001 % |
 | Highest voltage | 16.047 V | ngspice | +0.010 % | under 0.001 % |
-| Largest difference anywhere on the curve | the formula | conserving solver | **3.55 %** | 0.19 % |
+| Largest difference anywhere on the curve | the formula | conserving solver | 0.009 % | under 0.001 % |
 | Largest difference anywhere on the curve | the formula | ngspice | 0.076 % | under 0.001 % |
-| **Coil and capacitor swinging with almost no loss: 1 mH, 1 µF, 0.1 Ω, 30 swings**: Peak in the last swing | 7.4968 V | conserving solver | **−100 %** | **−58 %** |
+| **Coil and capacitor swinging with almost no loss: 1 mH, 1 µF, 0.1 Ω, 30 swings**: Peak in the last swing | 7.4968 V | conserving solver | −0.37 % | under 0.001 % |
 | Peak in the last swing | 7.4968 V | ngspice | **−24 %** | −0.007 % |
 | Peak in the last swing | 7.4968 V | ngspice, trapezoidal method | +0.17 % | +0.012 % |
-| **RC low-pass filter driven at its corner frequency: 10 V sine, 1 kΩ, 1 µF**: Amplitude | 7.0711 V | conserving solver | **−2.97 %** | −0.16 % |
+| **RC low-pass filter driven at its corner frequency: 10 V sine, 1 kΩ, 1 µF**: Amplitude | 7.0711 V | conserving solver | +0.012 % | −0.002 % |
 | Amplitude | 7.0711 V | ngspice | −0.29 % | −0.003 % |
-| Phase | −45 ° | conserving solver | **−12 %** | −0.60 % |
+| Phase | −45 ° | conserving solver | −0.038 % | +0.003 % |
 | Phase | −45 ° | ngspice | −0.30 % | +0.002 % |
 | **Frequency response of a resonant filter: 10 Ω, 1 mH, 1 µF, 100 Hz to 100 kHz**: Highest gain | 3.201 | frequency analysis | under 0.001 % | – |
 | Largest difference anywhere on the curve | the formula | frequency analysis | under 0.001 % | – |
-| **Two coupled coils with a load: 10 V, 1 kHz, L1 = 10 mH, L2 = 40 mH, coupling 0.98, load 100 Ω**: Output amplitude | 19.411 V | conserving solver | −0.62 % | −0.032 % |
+| **Two coupled coils with a load: 10 V, 1 kHz, L1 = 10 mH, L2 = 40 mH, coupling 0.98, load 100 Ω**: Output amplitude | 19.411 V | conserving solver | +0.042 % | under 0.001 % |
 | Output amplitude | 19.411 V | ngspice | −0.011 % | under 0.001 % |
 | **Three-phase supply with a star load: 230 V, 50 Hz, 10 Ω per phase**: Line voltage | 398.37 V rms | conserving solver | under 0.001 % | under 0.001 % |
 | Line voltage | 398.37 V rms | ngspice | under 0.001 % | under 0.001 % |
@@ -103,10 +109,10 @@ Errors are in percent of the exact value. For a whole curve they are in percent 
 | **DC motor starting on 24 V: 0.5 Ω, 5 mH, 0.1 V·s/rad, 0.01 kg·m², friction 0.001**: Final speed | 228.57 rad/s | conserving solver | under 0.001 % | under 0.001 % |
 | Largest speed difference anywhere on the curve | the formula | conserving solver | 0.20 % | 0.010 % |
 | **Permanent-magnet motor turned as a generator, no load: 100 rad/s, 4 pole pairs, 35 mWb**: Line voltage | 24.249 V peak | conserving solver | under 0.001 % | stopped at the work limit |
-| **Mass on a spring with a damper: 1 kg, 100 N/m, 2 N·s/m, pushed with 10 N**: Highest speed | 0.8626 m/s | conserving solver | **−3.60 %** | −0.18 % |
-| Largest difference anywhere on the curve | the formula | conserving solver | **8.10 %** | 0.46 % |
-| **A part warming up: 10 W, 2 K/W, 100 J/K, air at 25 °C**: Temperature rise after 200 s | 12.642 K | conserving solver | −0.15 % | −0.007 % |
-| Largest difference anywhere on the curve | the formula | conserving solver | 0.092 % | 0.005 % |
+| **Mass on a spring with a damper: 1 kg, 100 N/m, 2 N·s/m, pushed with 10 N**: Highest speed | 0.8626 m/s | conserving solver | −0.021 % | under 0.001 % |
+| Largest difference anywhere on the curve | the formula | conserving solver | 0.037 % | under 0.001 % |
+| **A part warming up: 10 W, 2 K/W, 100 J/K, air at 25 °C**: Temperature rise after 200 s | 12.642 K | conserving solver | under 0.001 % | under 0.001 % |
+| Largest difference anywhere on the curve | the formula | conserving solver | under 0.001 % | under 0.001 % |
 
 ## The formulas
 
@@ -140,6 +146,7 @@ Errors are in percent of the exact value. For a whole curve they are in percent 
 
 - **63 runs on 2026-12-24**, version 1.1.0-rc4, on a Windows computer, through the same program call as the **Run** button.
 - **The rules were set before the first run:** every circuit runs with the automatic time step (run time divided by 1000) and with a step 20 times smaller. Everything else stays at its default. The one extra is the trapezoidal method for the swinging coil and capacitor, added after its poor result and shown beside it.
+- **After the first benchmark we improved the solver, not the test.** The circuits, formulas and steps stayed the same.
 - **The exact values are calculated from the formulas**, never taken from a simulation.
 - **Nearly perfect parts, on purpose.** A formula for a perfect diode can only be checked with a nearly perfect diode. These are test circuits; real designs in the Studio use real parts.
 - **Three corrections to the test itself** after the first trial runs. Averages are now taken over exactly whole periods; before, the window could start one sample off. The amplifier test ended before the output had settled, so it now runs longer. The nearly perfect diode first had no capacitance at all, which stopped the step-up converter at the work limit; it now has 100 pF and 1 mΩ in all circuits.

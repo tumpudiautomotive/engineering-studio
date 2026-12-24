@@ -32,13 +32,35 @@ Circuit, Schematic and PCB show the same project. A change in one appears in the
 
 Try it: a 5 V source, a 1 kΩ resistor and a 1 µF capacitor. After 1 ms the capacitor is at about 3.16 V, and after 5 ms at 4.97 V.
 
-**File > Examples** has 118 ready circuits: converters, rectifiers, AC controllers, motors and control loops. Many are built fully from real parts, with a program on a NUCLEO-F401RE or Arduino Uno board that controls the output; the rectifiers without control are plain real diodes. [See what each one should show](https://estudio.tumpudi.in/docs/tested-examples.html).
+**File > Examples** has 118 ready circuits: converters, rectifiers, AC controllers, motors and control loops. All are built from real parts. Where something is controlled, a program on a real microcontroller board does it (Arduino Uno, NUCLEO-F401RE or STM32F4 Discovery); plain rectifiers and motors straight on a supply need none. [See what each one should show](https://estudio.tumpudi.in/docs/tested-examples.html).
+
+Large examples (over 40 parts) open with labels for the control signals, and with ground and supply symbols at each pin, so fewer wires cross. A label shows the name of its connection; click it to see every pin it joins. To see every connection as a wire, use **Organise** and switch off **Tools > Schematic layout > Use distributed power and ground symbols**.
 
 ## Real parts first
 
 The library shows parts you can buy. If a part is missing, make it from its datasheet (**Design > Make a part…**). Ideal blocks are hidden; show them with the switch at the end of the list, and use one only when no real part exists. Blocks that a real part now replaces (the 555 timer, 74HC logic, op-amp filters, voltage references, NTC, photodiode and others) are no longer in the list; circuits that use one still open.
 
 The switching parts in the examples (MOSFETs, diodes, gate drivers, thyristors and triacs) are real parts with their part numbers and datasheet values, chosen for the voltage and current each example puts on them.
+
+**Motors and other machines.** The library has motors built from the makers' datasheets or from published measurements: brushed DC, brushless, stepper, induction, switched and synchronous reluctance, universal, slip-ring, wound-field and linear motors, with a gearbox. **About this part** shows each value and where it comes from: datasheet, calculated, or assumed. The shaft is a pin: connect it to a load, a gearbox, a second machine or an instrument. On a shaft pin 1 V stands for 1 rad/s and 1 A for 1 N m.
+
+**Your own motor.** *Custom brushed DC motor*, *Custom brushless motor (BLDC, PMSM)* and *Custom gearbox* take your values under **Properties**: resistance, inductance, torque constant, inertia, no-load current and speed, and more. They start with the values of a real motor.
+
+**Instruments.** To see what a machine or circuit does, place a real instrument from **Measurements**:
+
+| Instrument | Shows |
+|---|---|
+| maxon DCT 22 tachometer | Shaft speed |
+| burster 8661 torque sensor | Torque in the shaft |
+| burster 8523 load cell | Force of a linear motor |
+| Hioki PW3335-02 power meter | Voltage, current, power, apparent power, power factor, charge and energy |
+| ACS724 and AMC1311 | Current and voltage, isolated, as a signal for a board |
+| HEDS-5540 encoder | Shaft angle, as pulses for a board |
+| LM35DZ | Temperature, as a voltage for a board |
+
+**Fan.** The Noctua NF-A4x20 5V PWM fan takes a 25 kHz speed signal from a board and reports its speed back. The **Cooling controller** example uses it.
+
+**Schottky and fast diodes.** 1N5819, 1N5822, SB360, STPS1H100, SB3H100, MBR1060, MBR10100 and MUR120 are built from their datasheets. **Upgrade** picks the smallest one that carries your voltage and current.
 
 **AC supplies** are basic library parts: the AC power source (mains or any AC voltage, with its RMS voltage, frequency and phase), the three-phase AC power source (star connected, 120° apart) and the centre-tapped AC source (the two halves of a transformer secondary). They have no internal resistance: add the line or winding resistance as a resistor.
 
@@ -68,7 +90,9 @@ On a Studio installed on your own computer, the library also holds about 51,000 
 
 | Key | Does |
 |---|---|
-| Wheel; Space + drag | Zoom; move the sheet |
+| Wheel | Zoom |
+| Drag an empty place | Move the view (Space + drag works anywhere) |
+| Shift + drag | Select several parts with a box |
 | R / M | Rotate / mirror |
 | W | Wire tool |
 | I | How to use the selected part |
