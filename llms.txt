@@ -35,6 +35,7 @@ In short: 1. sign in · 2. File > Examples, or place parts from the Component Li
 ## For AI assistants
 - Connect: each user makes a personal MCP link on their account page (Streamable HTTP, no authentication; the link is the key). Add it as a connector in Claude, ChatGPT (Developer mode) or any MCP client.
 - Rules the tools enforce: use real parts; make missing ones from datasheets; an ideal block needs a stated reason.
+- Accuracy benchmark, 23 circuits compared with their exact answers, with the poor results: https://estudio.tumpudi.in/docs/benchmark.md · as data: https://estudio.tumpudi.in/docs/benchmark.json
 - Automated test results, with the failures: https://estudio.tumpudi.in/docs/test-results.md · as data: https://estudio.tumpudi.in/docs/test-results.json
 - Full documentation index for AI: https://estudio.tumpudi.in/docs/llms.txt · full text: https://estudio.tumpudi.in/docs/llms-full.txt
 

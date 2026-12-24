@@ -1,0 +1,1594 @@
+{
+ "title": "Accuracy benchmark",
+ "version": "1.1.0-rc4",
+ "date": "2026-12-24",
+ "system": "Windows 11",
+ "circuits": [
+  {
+   "key": "divider",
+   "group": "Basic circuits",
+   "title": "Voltage divider: 12 V, 10 kΩ and 4.7 kΩ",
+   "formula": "V = 12 · 4.7 / (10 + 4.7)",
+   "source": "Ohm's and Kirchhoff's laws",
+   "duration": 0.001,
+   "runs": [
+    {
+     "engine": "conserving solver",
+     "step": "automatic",
+     "step_s": 1e-06,
+     "seconds": 2.69,
+     "measures": [
+      {
+       "name": "Output voltage",
+       "unit": "V",
+       "expected": 3.8367346938775517,
+       "simulated": 3.8367346938775513,
+       "error_percent": -1.157466557587929e-14,
+       "curve": false,
+       "scale": 3.8367346938775517
+      }
+     ]
+    },
+    {
+     "engine": "conserving solver",
+     "step": "small",
+     "step_s": 5e-08,
+     "seconds": 4.18,
+     "measures": [
+      {
+       "name": "Output voltage",
+       "unit": "V",
+       "expected": 3.8367346938775517,
+       "simulated": 3.8367346938775513,
+       "error_percent": -1.157466557587929e-14,
+       "curve": false,
+       "scale": 3.8367346938775517
+      }
+     ]
+    },
+    {
+     "engine": "ngspice",
+     "step": "automatic",
+     "step_s": 1e-06,
+     "seconds": 2.58,
+     "measures": [
+      {
+       "name": "Output voltage",
+       "unit": "V",
+       "expected": 3.8367346938775517,
+       "simulated": 3.836734693877551,
+       "error_percent": -2.314933115175858e-14,
+       "curve": false,
+       "scale": 3.8367346938775517
+      }
+     ]
+    },
+    {
+     "engine": "ngspice",
+     "step": "small",
+     "step_s": 5e-08,
+     "seconds": 3.04,
+     "measures": [
+      {
+       "name": "Output voltage",
+       "unit": "V",
+       "expected": 3.8367346938775517,
+       "simulated": 3.836734693877551,
+       "error_percent": -2.314933115175858e-14,
+       "curve": false,
+       "scale": 3.8367346938775517
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "rc",
+   "group": "Basic circuits",
+   "title": "Capacitor charging through a resistor: 5 V, 1 kΩ, 1 µF",
+   "formula": "v(t) = 5 · (1 − e^(−t/RC))",
+   "source": "Ohm's and Kirchhoff's laws",
+   "duration": 0.005,
+   "runs": [
+    {
+     "engine": "conserving solver",
+     "step": "automatic",
+     "step_s": 5e-06,
+     "seconds": 2.83,
+     "measures": [
+      {
+       "name": "Voltage after 1 ms",
+       "unit": "V",
+       "expected": 3.1606027941427883,
+       "simulated": 3.1558891214127,
+       "error_percent": -0.14913840925609576,
+       "curve": false,
+       "scale": 3.1606027941427883
+      },
+      {
+       "name": "Largest difference anywhere on the curve",
+       "unit": "V",
+       "expected": null,
+       "simulated": 0.004717253786052034,
+       "error_percent": 0.09434507572104067,
+       "curve": true,
+       "scale": 5
+      }
+     ]
+    },
+    {
+     "engine": "conserving solver",
+     "step": "small",
+     "step_s": 2.5e-07,
+     "seconds": 4.45,
+     "measures": [
+      {
+       "name": "Voltage after 1 ms",
+       "unit": "V",
+       "expected": 3.1606027941427883,
+       "simulated": 3.160311154324238,
+       "error_percent": -0.009227347994846731,
+       "curve": false,
+       "scale": 3.1606027941427883
+      },
+      {
+       "name": "Largest difference anywhere on the curve",
+       "unit": "V",
+       "expected": null,
+       "simulated": 0.0003128753434373799,
+       "error_percent": 0.006257506868747598,
+       "curve": true,
+       "scale": 5
+      }
+     ]
+    },
+    {
+     "engine": "ngspice",
+     "step": "automatic",
+     "step_s": 5e-06,
+     "seconds": 2.58,
+     "measures": [
+      {
+       "name": "Voltage after 1 ms",
+       "unit": "V",
+       "expected": 3.1606027941427883,
+       "simulated": 3.1608316633603994,
+       "error_percent": 0.0072413154236038585,
+       "curve": false,
+       "scale": 3.1606027941427883
+      },
+      {
+       "name": "Largest difference anywhere on the curve",
+       "unit": "V",
+       "expected": null,
+       "simulated": 0.0008016048842112156,
+       "error_percent": 0.01603209768422431,
+       "curve": true,
+       "scale": 5
+      }
+     ]
+    },
+    {
+     "engine": "ngspice",
+     "step": "small",
+     "step_s": 2.5e-07,
+     "seconds": 3.18,
+     "measures": [
+      {
+       "name": "Voltage after 1 ms",
+       "unit": "V",
+       "expected": 3.1606027941427883,
+       "simulated": 3.1605550520222376,
+       "error_percent": -0.0015105384529550266,
+       "curve": false,
+       "scale": 3.1606027941427883
+      },
+      {
+       "name": "Largest difference anywhere on the curve",
+       "unit": "V",
+       "expected": null,
+       "simulated": 0.00017277463556197858,
+       "error_percent": 0.0034554927112395717,
+       "curve": true,
+       "scale": 5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "rl",
+   "group": "Basic circuits",
+   "title": "Current rising in a coil: 12 V, 10 Ω, 10 mH",
+   "formula": "i(t) = 12/10 · (1 − e^(−t·R/L))",
+   "source": "Ohm's and Kirchhoff's laws",
+   "duration": 0.005,
+   "runs": [
+    {
+     "engine": "conserving solver",
+     "step": "automatic",
+     "step_s": 5e-06,
+     "seconds": 2.74,
+     "measures": [
+      {
+       "name": "Current after 1 ms",
+       "unit": "A",
+       "expected": 0.7585446705942692,
+       "simulated": 0.7574433257535309,
+       "error_percent": -0.14519182368989372,
+       "curve": false,
+       "scale": 0.7585446705942692
+      },
+      {
+       "name": "Largest difference anywhere on the curve",
+       "unit": "A",
+       "expected": null,
+       "simulated": 0.0011013448407383164,
+       "error_percent": 0.09177873672819303,
+       "curve": true,
+       "scale": 1.2
+      }
+     ]
+    },
+    {
+     "engine": "conserving solver",
+     "step": "small",
+     "step_s": 2.5e-07,
+     "seconds": 4.61,
+     "measures": [
+      {
+       "name": "Current after 1 ms",
+       "unit": "A",
+       "expected": 0.7585446705942692,
+       "simulated": 0.7584894943938845,
+       "error_percent": -0.007273955315186327,
+       "curve": false,
+       "scale": 0.7585446705942692
+      },
+      {
+       "name": "Largest difference anywhere on the curve",
+       "unit": "A",
+       "expected": null,
+       "simulated": 5.517620038475446e-05,
+       "error_percent": 0.0045980166987295385,
+       "curve": true,
+       "scale": 1.2
+      }
+     ]
+    },
+    {
+     "engine": "ngspice",
+     "step": "automatic",
+     "step_s": 5e-06,
+     "seconds": 2.62,
+     "measures": [
+      {
+       "name": "Current after 1 ms",
+       "unit": "A",
+       "expected": 0.7585446705942692,
+       "simulated": 0.758546730782449,
+       "error_percent": 0.00027159747602167997,
+       "curve": false,
+       "scale": 0.7585446705942692
+      },
+      {
+       "name": "Largest difference anywhere on the curve",
+       "unit": "A",
+       "expected": null,
+       "simulated": 3.448210534662266e-06,
+       "error_percent": 0.0002873508778885222,
+       "curve": true,
+       "scale": 1.2
+      }
+     ]
+    },
+    {
+     "engine": "ngspice",
+     "step": "small",
+     "step_s": 2.5e-07,
+     "seconds": 3.16,
+     "measures": [
+      {
+       "name": "Current after 1 ms",
+       "unit": "A",
+       "expected": 0.7585446705942692,
+       "simulated": 0.7585446275437561,
+       "error_percent": -5.6754090857449525e-06,
+       "curve": false,
+       "scale": 0.7585446705942692
+      },
+      {
+       "name": "Largest difference anywhere on the curve",
+       "unit": "A",
+       "expected": null,
+       "simulated": 8.68958216493354e-09,
+       "error_percent": 7.241318470777951e-07,
+       "curve": true,
+       "scale": 1.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "rlc",
+   "group": "Basic circuits",
+   "title": "Ringing after a voltage step: 10 V, 10 Ω, 1 mH, 1 µF",
+   "formula": "v(t) = 10 · (1 − e^(−αt)(cos ωt + (α/ω) sin ωt)), α = R/2L, ω = √(1/LC − α²)",
+   "source": "Linear second-order circuit theory (Nilsson and Riedel, Electric Circuits)",
+   "duration": 0.001,
+   "runs": [
+    {
+     "engine": "conserving solver",
+     "step": "automatic",
+     "step_s": 1e-06,
+     "seconds": 2.74,
+     "measures": [
+      {
+       "name": "Highest voltage",
+       "unit": "V",
+       "expected": 16.046790656943383,
+       "simulated": 15.751012645295905,
+       "error_percent": -1.8432222241242737,
+       "curve": false,
+       "scale": 16.046790656943383
+      },
+      {
+       "name": "Largest difference anywhere on the curve",
+       "unit": "V",
+       "expected": null,
+       "simulated": 0.3545570813762051,
+       "error_percent": 3.545570813762051,
+       "curve": true,
+       "scale": 10
+      }
+     ]
+    },
+    {
+     "engine": "conserving solver",
+     "step": "small",
+     "step_s": 5e-08,
+     "seconds": 5.18,
+     "measures": [
+      {
+       "name": "Highest voltage",
+       "unit": "V",
+       "expected": 16.046790656943383,
+       "simulated": 16.03160309398524,
+       "error_percent": -0.09464548571007671,
+       "curve": false,
+       "scale": 16.046790656943383
+      },
+      {
+       "name": "Largest difference anywhere on the curve",
+       "unit": "V",
+       "expected": null,
+       "simulated": 0.018578434528821575,
+       "error_percent": 0.18578434528821575,
+       "curve": true,
+       "scale": 10
+      }
+     ]
+    },
+    {
+     "engine": "ngspice",
+     "step": "automatic",
+     "step_s": 1e-06,
+     "seconds": 2.56,
+     "measures": [
+      {
+       "name": "Highest voltage",
+       "unit": "V",
+       "expected": 16.046790656943383,
+       "simulated": 16.048396205496157,
+       "error_percent": 0.010005418448452678,
+       "curve": false,
+       "scale": 16.046790656943383
+      },
+      {
+       "name": "Largest difference anywhere on the curve",
+       "unit": "V",
+       "expected": null,
+       "simulated": 0.00760348119635168,
+       "error_percent": 0.0760348119635168,
+       "curve": true,
+       "scale": 10
+      }
+     ]
+    },
+    {
+     "engine": "ngspice",
+     "step": "small",
+     "step_s": 5e-08,
+     "seconds": 3.29,
+     "measures": [
+      {
+       "name": "Highest voltage",
+       "unit": "V",
+       "expected": 16.046790656943383,
+       "simulated": 16.046731532015766,
+       "error_percent": -0.00036845328689675454,
+       "curve": false,
+       "scale": 16.046790656943383
+      },
+      {
+       "name": "Largest difference anywhere on the curve",
+       "unit": "V",
+       "expected": null,
+       "simulated": 5.622960592610582e-05,
+       "error_percent": 0.0005622960592610582,
+       "curve": true,
+       "scale": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "lc",
+   "group": "Basic circuits",
+   "title": "Coil and capacitor swinging with almost no loss: 1 mH, 1 µF, 0.1 Ω, 30 swings",
+   "formula": "Peak after n swings = 10 · e^(−αnT), α = R/2L",
+   "source": "Linear second-order circuit theory (Nilsson and Riedel, Electric Circuits)",
+   "duration": 0.00596075295947766,
+   "runs": [
+    {
+     "engine": "conserving solver",
+     "step": "automatic",
+     "step_s": 5.96075295947766e-06,
+     "seconds": 2.68,
+     "measures": [
+      {
+       "name": "Peak in the last swing",
+       "unit": "V",
+       "expected": 7.496840560264035,
+       "simulated": 2.899960370727421e-07,
+       "error_percent": -99.99999613175663,
+       "curve": false,
+       "scale": 7.496840560264035
+      }
+     ]
+    },
+    {
+     "engine": "conserving solver",
+     "step": "small",
+     "step_s": 2.98037647973883e-07,
+     "seconds": 4.65,
+     "measures": [
+      {
+       "name": "Peak in the last swing",
+       "unit": "V",
+       "expected": 7.496840560264035,
+       "simulated": 3.176773551191156,
+       "error_percent": -57.625168553947866,
+       "curve": false,
+       "scale": 7.496840560264035
+      }
+     ]
+    },
+    {
+     "engine": "ngspice",
+     "step": "automatic",
+     "step_s": 5.96075295947766e-06,
+     "seconds": 2.53,
+     "measures": [
+      {
+       "name": "Peak in the last swing",
+       "unit": "V",
+       "expected": 7.496840560264035,
+       "simulated": 5.6847833677397315,
+       "error_percent": -24.170944786112457,
+       "curve": false,
+       "scale": 7.496840560264035
+      }
+     ]
+    },
+    {
+     "engine": "ngspice",
+     "step": "small",
+     "step_s": 2.98037647973883e-07,
+     "seconds": 3.15,
+     "measures": [
+      {
+       "name": "Peak in the last swing",
+       "unit": "V",
+       "expected": 7.496840560264035,
+       "simulated": 7.496348718103487,
+       "error_percent": -0.006560659208289731,
+       "curve": false,
+       "scale": 7.496840560264035
+      }
+     ]
+    },
+    {
+     "engine": "ngspice, trapezoidal method",
+     "step": "automatic",
+     "step_s": 5.96075295947766e-06,
+     "seconds": 2.58,
+     "measures": [
+      {
+       "name": "Peak in the last swing",
+       "unit": "V",
+       "expected": 7.496840560264035,
+       "simulated": 7.509412387810474,
+       "error_percent": 0.1676950102563745,
+       "curve": false,
+       "scale": 7.496840560264035
+      }
+     ]
+    },
+    {
+     "engine": "ngspice, trapezoidal method",
+     "step": "small",
+     "step_s": 2.98037647973883e-07,
+     "seconds": 3.15,
+     "measures": [
+      {
+       "name": "Peak in the last swing",
+       "unit": "V",
+       "expected": 7.496840560264035,
+       "simulated": 7.497724079919303,
+       "error_percent": 0.011785226698712127,
+       "curve": false,
+       "scale": 7.496840560264035
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "lowpass",
+   "group": "Basic circuits",
+   "title": "RC low-pass filter driven at its corner frequency: 10 V sine, 1 kΩ, 1 µF",
+   "formula": "Amplitude = 10/√2, phase = −45°, at f = 1/(2πRC)",
+   "source": "Ohm's and Kirchhoff's laws",
+   "duration": 0.12566370614359174,
+   "runs": [
+    {
+     "engine": "conserving solver",
+     "step": "automatic",
+     "step_s": 0.00012566370614359174,
+     "seconds": 0.76,
+     "measures": [
+      {
+       "name": "Amplitude",
+       "unit": "V",
+       "expected": 7.071067811865475,
+       "simulated": 6.861274280754102,
+       "error_percent": -2.9669285699584558,
+       "curve": false,
+       "scale": 7.071067811865475
+      },
+      {
+       "name": "Phase",
+       "unit": "°",
+       "expected": -45,
+       "simulated": -50.38239118350516,
+       "error_percent": -11.960869296678139,
+       "curve": false,
+       "scale": 45
+      }
+     ]
+    },
+    {
+     "engine": "conserving solver",
+     "step": "small",
+     "step_s": 6.283185307179587e-06,
+     "seconds": 6.19,
+     "measures": [
+      {
+       "name": "Amplitude",
+       "unit": "V",
+       "expected": 7.071067811865475,
+       "simulated": 7.060008042847414,
+       "error_percent": -0.15640875342054608,
+       "curve": false,
+       "scale": 7.071067811865475
+      },
+      {
+       "name": "Phase",
+       "unit": "°",
+       "expected": -45,
+       "simulated": -45.27007851040833,
+       "error_percent": -0.6001744675740718,
+       "curve": false,
+       "scale": 45
+      }
+     ]
+    },
+    {
+     "engine": "ngspice",
+     "step": "automatic",
+     "step_s": 0.00012566370614359174,
+     "seconds": 2.56,
+     "measures": [
+      {
+       "name": "Amplitude",
+       "unit": "V",
+       "expected": 7.071067811865475,
+       "simulated": 7.050693903011746,
+       "error_percent": -0.2881305821949609,
+       "curve": false,
+       "scale": 7.071067811865475
+      },
+      {
+       "name": "Phase",
+       "unit": "°",
+       "expected": -45,
+       "simulated": -45.134686988544836,
+       "error_percent": -0.2993044189885236,
+       "curve": false,
+       "scale": 45
+      }
+     ]
+    },
+    {
+     "engine": "ngspice",
+     "step": "small",
+     "step_s": 6.283185307179587e-06,
+     "seconds": 3.15,
+     "measures": [
+      {
+       "name": "Amplitude",
+       "unit": "V",
+       "expected": 7.071067811865475,
+       "simulated": 7.0708700467613355,
+       "error_percent": -0.00279682092437725,
+       "curve": false,
+       "scale": 7.071067811865475
+      },
+      {
+       "name": "Phase",
+       "unit": "°",
+       "expected": -45,
+       "simulated": -44.99915450427079,
+       "error_percent": 0.0018788793982417297,
+       "curve": false,
+       "scale": 45
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "bode",
+   "group": "Basic circuits",
+   "title": "Frequency response of a resonant filter: 10 Ω, 1 mH, 1 µF, 100 Hz to 100 kHz",
+   "formula": "H = 1 / (1 − ω²LC + jωRC)",
+   "source": "Linear second-order circuit theory (Nilsson and Riedel, Electric Circuits)",
+   "duration": 0.001,
+   "runs": [
+    {
+     "engine": "frequency analysis",
+     "step": "automatic",
+     "step_s": null,
+     "seconds": 2.29,
+     "measures": [
+      {
+       "name": "Highest gain",
+       "unit": "",
+       "expected": 3.2010035327481017,
+       "simulated": 3.2010035321313173,
+       "error_percent": -1.9268469872664857e-08,
+       "curve": false,
+       "scale": 3.2010035327481017
+      },
+      {
+       "name": "Largest difference anywhere on the curve",
+       "unit": "",
+       "expected": null,
+       "simulated": 6.399261413768917e-10,
+       "error_percent": 6.399261413768917e-08,
+       "curve": true,
+       "scale": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "transformer",
+   "group": "Basic circuits",
+   "title": "Two coupled coils with a load: 10 V, 1 kHz, L1 = 10 mH, L2 = 40 mH, coupling 0.98, load 100 Ω",
+   "formula": "Complex coil equations with M = k√(L1·L2)",
+   "source": "Linear second-order circuit theory (Nilsson and Riedel, Electric Circuits)",
+   "duration": 0.02,
+   "runs": [
+    {
+     "engine": "conserving solver",
+     "step": "automatic",
+     "step_s": 2e-05,
+     "seconds": 0.76,
+     "measures": [
+      {
+       "name": "Output amplitude",
+       "unit": "V",
+       "expected": 19.41054805537972,
+       "simulated": 19.290294023732102,
+       "error_percent": -0.6195292956413453,
+       "curve": false,
+       "scale": 19.41054805537972
+      }
+     ]
+    },
+    {
+     "engine": "conserving solver",
+     "step": "small",
+     "step_s": 1e-06,
+     "seconds": 6.85,
+     "measures": [
+      {
+       "name": "Output amplitude",
+       "unit": "V",
+       "expected": 19.41054805537972,
+       "simulated": 19.404391404492785,
+       "error_percent": -0.03171806828622664,
+       "curve": false,
+       "scale": 19.41054805537972
+      }
+     ]
+    },
+    {
+     "engine": "ngspice",
+     "step": "automatic",
+     "step_s": 2e-05,
+     "seconds": 2.52,
+     "measures": [
+      {
+       "name": "Output amplitude",
+       "unit": "V",
+       "expected": 19.41054805537972,
+       "simulated": 19.408493088699807,
+       "error_percent": -0.010586855528505149,
+       "curve": false,
+       "scale": 19.41054805537972
+      }
+     ]
+    },
+    {
+     "engine": "ngspice",
+     "step": "small",
+     "step_s": 1e-06,
+     "seconds": 2.98,
+     "measures": [
+      {
+       "name": "Output amplitude",
+       "unit": "V",
+       "expected": 19.41054805537972,
+       "simulated": 19.410503831367052,
+       "error_percent": -0.00022783495109266207,
+       "curve": false,
+       "scale": 19.41054805537972
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "threephase",
+   "group": "Basic circuits",
+   "title": "Three-phase supply with a star load: 230 V, 50 Hz, 10 Ω per phase",
+   "formula": "Line voltage = √3 · 230, power = 3 · 230² / 10",
+   "source": "Ohm's and Kirchhoff's laws",
+   "duration": 0.1,
+   "runs": [
+    {
+     "engine": "conserving solver",
+     "step": "automatic",
+     "step_s": 0.0001,
+     "seconds": 0.52,
+     "measures": [
+      {
+       "name": "Line voltage",
+       "unit": "V rms",
+       "expected": 398.37168574084177,
+       "simulated": 398.3716857408419,
+       "error_percent": 2.8537881026909706e-14,
+       "curve": false,
+       "scale": 398.37168574084177
+      },
+      {
+       "name": "Total power",
+       "unit": "W",
+       "expected": 15870.0,
+       "simulated": 15870.0,
+       "error_percent": 0.0,
+       "curve": false,
+       "scale": 15870.0
+      }
+     ]
+    },
+    {
+     "engine": "conserving solver",
+     "step": "small",
+     "step_s": 5e-06,
+     "seconds": 2.68,
+     "measures": [
+      {
+       "name": "Line voltage",
+       "unit": "V rms",
+       "expected": 398.37168574084177,
+       "simulated": 398.37168574084194,
+       "error_percent": 4.280682154036455e-14,
+       "curve": false,
+       "scale": 398.37168574084177
+      },
+      {
+       "name": "Total power",
+       "unit": "W",
+       "expected": 15870.0,
+       "simulated": 15869.999999999998,
+       "error_percent": -1.1461810986426316e-14,
+       "curve": false,
+       "scale": 15870.0
+      }
+     ]
+    },
+    {
+     "engine": "ngspice",
+     "step": "automatic",
+     "step_s": 0.0001,
+     "seconds": 2.52,
+     "measures": [
+      {
+       "name": "Line voltage",
+       "unit": "V rms",
+       "expected": 398.37168574084177,
+       "simulated": 398.37162851141653,
+       "error_percent": -1.4365836550723808e-05,
+       "curve": false,
+       "scale": 398.37168574084177
+      },
+      {
+       "name": "Total power",
+       "unit": "W",
+       "expected": 15870.0,
+       "simulated": 15870.00000001836,
+       "error_percent": 1.1569552009698725e-10,
+       "curve": false,
+       "scale": 15870.0
+      }
+     ]
+    },
+    {
+     "engine": "ngspice",
+     "step": "small",
+     "step_s": 5e-06,
+     "seconds": 2.96,
+     "measures": [
+      {
+       "name": "Line voltage",
+       "unit": "V rms",
+       "expected": 398.37168574084177,
+       "simulated": 398.3716646385768,
+       "error_percent": -5.297129717713137e-06,
+       "curve": false,
+       "scale": 398.37168574084177
+      },
+      {
+       "name": "Total power",
+       "unit": "W",
+       "expected": 15870.0,
+       "simulated": 15870.00000001836,
+       "error_percent": 1.1569552009698725e-10,
+       "curve": false,
+       "scale": 15870.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "diode",
+   "group": "Diodes, transistors and amplifiers",
+   "title": "Diode with a resistor: 5 V, 1 kΩ, Is = 10 fA, 27 °C",
+   "formula": "Shockley: I = Is · (e^(V/Vt) − 1), solved together with 5 V = I·R + V",
+   "source": "Sedra and Smith, Microelectronic Circuits",
+   "duration": 0.001,
+   "runs": [
+    {
+     "engine": "ngspice",
+     "step": "automatic",
+     "step_s": 1e-06,
+     "seconds": 2.51,
+     "measures": [
+      {
+       "name": "Diode voltage",
+       "unit": "V",
+       "expected": 0.692887832382192,
+       "simulated": 0.6928875985993175,
+       "error_percent": -3.374036367471429e-05,
+       "curve": false,
+       "scale": 0.692887832382192
+      },
+      {
+       "name": "Current",
+       "unit": "mA",
+       "expected": 4.307112167617808,
+       "simulated": 4.3071124014006825,
+       "error_percent": 5.427833447067265e-06,
+       "curve": false,
+       "scale": 4.307112167617808
+      }
+     ]
+    },
+    {
+     "engine": "ngspice",
+     "step": "small",
+     "step_s": 5e-08,
+     "seconds": 2.98,
+     "measures": [
+      {
+       "name": "Diode voltage",
+       "unit": "V",
+       "expected": 0.692887832382192,
+       "simulated": 0.6928875985993175,
+       "error_percent": -3.374036367471429e-05,
+       "curve": false,
+       "scale": 0.692887832382192
+      },
+      {
+       "name": "Current",
+       "unit": "mA",
+       "expected": 4.307112167617808,
+       "simulated": 4.3071124014006825,
+       "error_percent": 5.427833447067265e-06,
+       "curve": false,
+       "scale": 4.307112167617808
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "mosfet",
+   "group": "Diodes, transistors and amplifiers",
+   "title": "MOSFET as a current source: Vgs = 4 V, Vth = 2 V, K = 0.5 A/V², 10 Ω, 24 V",
+   "formula": "I = ½ · K · (Vgs − Vth)²",
+   "source": "Sedra and Smith, Microelectronic Circuits",
+   "duration": 0.001,
+   "runs": [
+    {
+     "engine": "ngspice",
+     "step": "automatic",
+     "step_s": 1e-06,
+     "seconds": 2.58,
+     "measures": [
+      {
+       "name": "Drain current",
+       "unit": "A",
+       "expected": 1.0,
+       "simulated": 1.0000000000140106,
+       "error_percent": 1.4010570481559625e-09,
+       "curve": false,
+       "scale": 1.0
+      }
+     ]
+    },
+    {
+     "engine": "ngspice",
+     "step": "small",
+     "step_s": 5e-08,
+     "seconds": 3.17,
+     "measures": [
+      {
+       "name": "Drain current",
+       "unit": "A",
+       "expected": 1.0,
+       "simulated": 1.0000000000140106,
+       "error_percent": 1.4010570481559625e-09,
+       "curve": false,
+       "scale": 1.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "bjt",
+   "group": "Diodes, transistors and amplifiers",
+   "title": "Transistor amplifier stage: 12 V, base 1 MΩ, collector 5 kΩ, β = 100",
+   "formula": "Ic = β · Ib, Ib from the base loop with Vbe = Vt · ln(Ic/Is)",
+   "source": "Sedra and Smith, Microelectronic Circuits",
+   "duration": 0.001,
+   "runs": [
+    {
+     "engine": "ngspice",
+     "step": "automatic",
+     "step_s": 1e-06,
+     "seconds": 2.61,
+     "measures": [
+      {
+       "name": "Collector voltage",
+       "unit": "V",
+       "expected": 6.329187185586094,
+       "simulated": 6.32918450850492,
+       "error_percent": -4.2297392951416304e-05,
+       "curve": false,
+       "scale": 6.329187185586094
+      }
+     ]
+    },
+    {
+     "engine": "ngspice",
+     "step": "small",
+     "step_s": 5e-08,
+     "seconds": 3.11,
+     "measures": [
+      {
+       "name": "Collector voltage",
+       "unit": "V",
+       "expected": 6.329187185586094,
+       "simulated": 6.32918450850492,
+       "error_percent": -4.2297392951416304e-05,
+       "curve": false,
+       "scale": 6.329187185586094
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "amplifier",
+   "group": "Diodes, transistors and amplifiers",
+   "title": "The Studio's amplifier part with feedback: open-loop gain 1000, 1 kHz, gain set to 10",
+   "formula": "Gain = A / (1 + A·β), time constant = 1 / (2π · f · (1 + A·β))",
+   "source": "Sedra and Smith, Microelectronic Circuits",
+   "duration": 2.5e-05,
+   "runs": [
+    {
+     "engine": "ngspice",
+     "step": "automatic",
+     "step_s": 2.5000000000000002e-08,
+     "seconds": 2.6,
+     "measures": [
+      {
+       "name": "Final output",
+       "unit": "V",
+       "expected": 4.9504950495049505,
+       "simulated": 4.950493922610853,
+       "error_percent": -2.2763260762381776e-05,
+       "curve": false,
+       "scale": 4.9504950495049505
+      },
+      {
+       "name": "Output after 1.576 µs (one time constant)",
+       "unit": "V",
+       "expected": 3.1293096971710774,
+       "simulated": 3.1293910693996487,
+       "error_percent": 0.0026003251977539388,
+       "curve": false,
+       "scale": 3.1293096971710774
+      }
+     ]
+    },
+    {
+     "engine": "ngspice",
+     "step": "small",
+     "step_s": 1.25e-09,
+     "seconds": 3.35,
+     "measures": [
+      {
+       "name": "Final output",
+       "unit": "V",
+       "expected": 4.9504950495049505,
+       "simulated": 4.950493921760755,
+       "error_percent": -2.278043275527608e-05,
+       "curve": false,
+       "scale": 4.9504950495049505
+      },
+      {
+       "name": "Output after 1.576 µs (one time constant)",
+       "unit": "V",
+       "expected": 3.1293096971710774,
+       "simulated": 3.1293064233952865,
+       "error_percent": -0.00010461654830333168,
+       "curve": false,
+       "scale": 3.1293096971710774
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "halfwave",
+   "group": "Rectifiers and power converters",
+   "title": "One-diode rectifier: 325 V peak, 50 Hz, 100 Ω",
+   "formula": "Average = Vpeak / π",
+   "source": "Mohan, Undeland and Robbins, Power Electronics",
+   "duration": 0.1,
+   "runs": [
+    {
+     "engine": "ngspice",
+     "step": "automatic",
+     "step_s": 0.0001,
+     "seconds": 2.65,
+     "measures": [
+      {
+       "name": "Average output",
+       "unit": "V",
+       "expected": 103.45071300973197,
+       "simulated": 103.42144643688806,
+       "error_percent": -0.028290353920669236,
+       "curve": false,
+       "scale": 103.45071300973197
+      }
+     ]
+    },
+    {
+     "engine": "ngspice",
+     "step": "small",
+     "step_s": 5e-06,
+     "seconds": 3.18,
+     "measures": [
+      {
+       "name": "Average output",
+       "unit": "V",
+       "expected": 103.45071300973197,
+       "simulated": 103.44620054779753,
+       "error_percent": -0.00436194377318087,
+       "curve": false,
+       "scale": 103.45071300973197
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "bridge",
+   "group": "Rectifiers and power converters",
+   "title": "Four-diode bridge rectifier: 325 V peak, 50 Hz, 100 Ω",
+   "formula": "Average = 2 · Vpeak / π",
+   "source": "Mohan, Undeland and Robbins, Power Electronics",
+   "duration": 0.1,
+   "runs": [
+    {
+     "engine": "ngspice",
+     "step": "automatic",
+     "step_s": 0.0001,
+     "seconds": 2.61,
+     "measures": [
+      {
+       "name": "Average output",
+       "unit": "V",
+       "expected": 206.90142601946394,
+       "simulated": 206.86763170145144,
+       "error_percent": -0.01633353556940565,
+       "curve": false,
+       "scale": 206.90142601946394
+      }
+     ]
+    },
+    {
+     "engine": "ngspice",
+     "step": "small",
+     "step_s": 5e-06,
+     "seconds": 3.18,
+     "measures": [
+      {
+       "name": "Average output",
+       "unit": "V",
+       "expected": 206.90142601946394,
+       "simulated": 206.8829677627594,
+       "error_percent": -0.00892128056324354,
+       "curve": false,
+       "scale": 206.90142601946394
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sixpulse",
+   "group": "Rectifiers and power converters",
+   "title": "Three-phase six-diode rectifier: 230 V per phase, 50 Hz, 50 Ω",
+   "formula": "Average = 3√2 / π · V(line)",
+   "source": "Mohan, Undeland and Robbins, Power Electronics",
+   "duration": 0.1,
+   "runs": [
+    {
+     "engine": "ngspice",
+     "step": "automatic",
+     "step_s": 0.0001,
+     "seconds": 2.71,
+     "measures": [
+      {
+       "name": "Average output",
+       "unit": "V",
+       "expected": 537.9907928512365,
+       "simulated": 537.9169954602581,
+       "error_percent": -0.013717221922564886,
+       "curve": false,
+       "scale": 537.9907928512365
+      }
+     ]
+    },
+    {
+     "engine": "ngspice",
+     "step": "small",
+     "step_s": 5e-06,
+     "seconds": 3.33,
+     "measures": [
+      {
+       "name": "Average output",
+       "unit": "V",
+       "expected": 537.9907928512365,
+       "simulated": 537.9539935378333,
+       "error_percent": -0.00684013813845756,
+       "curve": false,
+       "scale": 537.9907928512365
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "buck",
+   "group": "Rectifiers and power converters",
+   "title": "Step-down converter: 24 V, 100 kHz, duty 50 %, 100 µH, 22 µF, 6 Ω",
+   "formula": "Vout = D · Vin, current ripple = (Vin − Vout) · D / (L · f)",
+   "source": "Erickson and Maksimović, Fundamentals of Power Electronics",
+   "duration": 0.003,
+   "runs": [
+    {
+     "engine": "ngspice",
+     "step": "automatic",
+     "step_s": 3e-06,
+     "seconds": 3.43,
+     "measures": [
+      {
+       "name": "Average output",
+       "unit": "V",
+       "expected": 12.0,
+       "simulated": 11.992664435691259,
+       "error_percent": -0.061129702572844856,
+       "curve": false,
+       "scale": 12.0
+      },
+      {
+       "name": "Coil current, peak to peak",
+       "unit": "A",
+       "expected": 0.6,
+       "simulated": 0.6012357960270658,
+       "error_percent": 0.20596600451096755,
+       "curve": false,
+       "scale": 0.6
+      }
+     ]
+    },
+    {
+     "engine": "ngspice",
+     "step": "small",
+     "step_s": 1.5e-07,
+     "seconds": 3.94,
+     "measures": [
+      {
+       "name": "Average output",
+       "unit": "V",
+       "expected": 12.0,
+       "simulated": 11.992585908664406,
+       "error_percent": -0.0617840944632834,
+       "curve": false,
+       "scale": 12.0
+      },
+      {
+       "name": "Coil current, peak to peak",
+       "unit": "A",
+       "expected": 0.6,
+       "simulated": 0.599951410690367,
+       "error_percent": -0.008098218272171536,
+       "curve": false,
+       "scale": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "buckdcm",
+   "group": "Rectifiers and power converters",
+   "title": "The same converter at light load (coil current reaches zero): 24 V, duty 30 %, 20 µH, 50 Ω",
+   "formula": "Vout = 2·Vin / (1 + √(1 + 4K/D²)), K = 2L·f/R",
+   "source": "Erickson and Maksimović, Fundamentals of Power Electronics",
+   "duration": 0.008,
+   "runs": [
+    {
+     "engine": "ngspice",
+     "step": "automatic",
+     "step_s": 8e-06,
+     "seconds": 15.45,
+     "measures": [
+      {
+       "name": "Average output",
+       "unit": "V",
+       "expected": 15.314059068447818,
+       "simulated": 15.334431392618454,
+       "error_percent": 0.1330302049873192,
+       "curve": false,
+       "scale": 15.314059068447818
+      }
+     ]
+    },
+    {
+     "engine": "ngspice",
+     "step": "small",
+     "step_s": 4e-07,
+     "seconds": 16.82,
+     "measures": [
+      {
+       "name": "Average output",
+       "unit": "V",
+       "expected": 15.314059068447818,
+       "simulated": 15.330053165848645,
+       "error_percent": 0.10444061453164581,
+       "curve": false,
+       "scale": 15.314059068447818
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "boost",
+   "group": "Rectifiers and power converters",
+   "title": "Step-up converter: 12 V, 100 kHz, duty 50 %, 100 µH, 47 µF, 24 Ω",
+   "formula": "Vout = Vin / (1 − D)",
+   "source": "Erickson and Maksimović, Fundamentals of Power Electronics",
+   "duration": 0.012,
+   "runs": [
+    {
+     "engine": "ngspice",
+     "step": "automatic",
+     "step_s": 1.2e-05,
+     "seconds": 5.17,
+     "measures": [
+      {
+       "name": "Average output",
+       "unit": "V",
+       "expected": 24.0,
+       "simulated": 23.991568278321406,
+       "error_percent": -0.03513217366080864,
+       "curve": false,
+       "scale": 24.0
+      }
+     ]
+    },
+    {
+     "engine": "ngspice",
+     "step": "small",
+     "step_s": 6e-07,
+     "seconds": 5.49,
+     "measures": [
+      {
+       "name": "Average output",
+       "unit": "V",
+       "expected": 24.0,
+       "simulated": 23.98685563828979,
+       "error_percent": -0.05476817379254465,
+       "curve": false,
+       "scale": 24.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "dcmotor",
+   "group": "Motors, mechanics and heat",
+   "title": "DC motor starting on 24 V: 0.5 Ω, 5 mH, 0.1 V·s/rad, 0.01 kg·m², friction 0.001",
+   "formula": "L·di/dt = V − R·i − k·ω and J·dω/dt = k·i − B·ω, solved exactly",
+   "source": "Two linear equations of the motor (Fitzgerald, Kingsley and Umans, Electric Machinery)",
+   "duration": 5.0,
+   "runs": [
+    {
+     "engine": "conserving solver",
+     "step": "automatic",
+     "step_s": 0.005,
+     "seconds": 1.34,
+     "measures": [
+      {
+       "name": "Final speed",
+       "unit": "rad/s",
+       "expected": 228.56625970019076,
+       "simulated": 228.5659562857257,
+       "error_percent": -0.00013274683037799663,
+       "curve": false,
+       "scale": 228.56625970019076
+      },
+      {
+       "name": "Largest speed difference anywhere on the curve",
+       "unit": "rad/s",
+       "expected": null,
+       "simulated": 0.45869907601925775,
+       "error_percent": 0.20068084575842526,
+       "curve": true,
+       "scale": 228.57142857142858
+      }
+     ]
+    },
+    {
+     "engine": "conserving solver",
+     "step": "small",
+     "step_s": 0.00025,
+     "seconds": 16.49,
+     "measures": [
+      {
+       "name": "Final speed",
+       "unit": "rad/s",
+       "expected": 228.56625970019076,
+       "simulated": 228.56624483675753,
+       "error_percent": -6.502899089955885e-06,
+       "curve": false,
+       "scale": 228.56625970019076
+      },
+      {
+       "name": "Largest speed difference anywhere on the curve",
+       "unit": "rad/s",
+       "expected": null,
+       "simulated": 0.023032336428428835,
+       "error_percent": 0.010076647187437615,
+       "curve": true,
+       "scale": 228.57142857142858
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pmsm",
+   "group": "Motors, mechanics and heat",
+   "title": "Permanent-magnet motor turned as a generator, no load: 100 rad/s, 4 pole pairs, 35 mWb",
+   "formula": "Line voltage peak = √3 · p · ω · Ψ",
+   "source": "Synchronous machine equations (Fitzgerald, Kingsley and Umans, Electric Machinery)",
+   "duration": 0.1,
+   "runs": [
+    {
+     "engine": "conserving solver",
+     "step": "automatic",
+     "step_s": 0.0001,
+     "seconds": 5.32,
+     "measures": [
+      {
+       "name": "Line voltage",
+       "unit": "V peak",
+       "expected": 24.248711305964285,
+       "simulated": 24.24863085329765,
+       "error_percent": -0.00033178120527090413,
+       "curve": false,
+       "scale": 24.248711305964285
+      }
+     ]
+    },
+    {
+     "engine": "conserving solver",
+     "step": "small",
+     "failed": "ValueError: Machine implicit evaluation/time budget exceeded; increase budget or adjust timestep"
+    }
+   ]
+  },
+  {
+   "key": "spring",
+   "group": "Motors, mechanics and heat",
+   "title": "Mass on a spring with a damper: 1 kg, 100 N/m, 2 N·s/m, pushed with 10 N",
+   "formula": "v(t) = F/(m·ω) · e^(−αt) · sin ωt, α = c/2m, ω = √(k/m − α²)",
+   "source": "Linear second-order system theory",
+   "duration": 5.0,
+   "runs": [
+    {
+     "engine": "conserving solver",
+     "step": "automatic",
+     "step_s": 0.005,
+     "seconds": 0.45,
+     "measures": [
+      {
+       "name": "Highest speed",
+       "unit": "m/s",
+       "expected": 0.8626003690390669,
+       "simulated": 0.8315742823966544,
+       "error_percent": -3.596808876510845,
+       "curve": false,
+       "scale": 0.8626003690390669
+      },
+      {
+       "name": "Largest difference anywhere on the curve",
+       "unit": "m/s",
+       "expected": null,
+       "simulated": 0.08137180124573351,
+       "error_percent": 8.096391997424165,
+       "curve": true,
+       "scale": 1.005037815259212
+      }
+     ]
+    },
+    {
+     "engine": "conserving solver",
+     "step": "small",
+     "step_s": 0.00025,
+     "seconds": 1.76,
+     "measures": [
+      {
+       "name": "Highest speed",
+       "unit": "m/s",
+       "expected": 0.8626003690390669,
+       "simulated": 0.8610054825194107,
+       "error_percent": -0.18489286312651607,
+       "curve": false,
+       "scale": 0.8626003690390669
+      },
+      {
+       "name": "Largest difference anywhere on the curve",
+       "unit": "m/s",
+       "expected": null,
+       "simulated": 0.004574837782980179,
+       "error_percent": 0.45519061208659795,
+       "curve": true,
+       "scale": 1.005037815259212
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "heat",
+   "group": "Motors, mechanics and heat",
+   "title": "A part warming up: 10 W, 2 K/W, 100 J/K, air at 25 °C",
+   "formula": "ΔT(t) = P · Rth · (1 − e^(−t/(Rth·Cth)))",
+   "source": "Heat balance of one thermal mass",
+   "duration": 1000.0,
+   "runs": [
+    {
+     "engine": "conserving solver",
+     "step": "automatic",
+     "step_s": 1.0,
+     "seconds": 0.43,
+     "measures": [
+      {
+       "name": "Temperature rise after 200 s",
+       "unit": "K",
+       "expected": 12.642411176571159,
+       "simulated": 12.624055429753014,
+       "error_percent": -0.14519181951747892,
+       "curve": false,
+       "scale": 12.642411176571159
+      },
+      {
+       "name": "Largest difference anywhere on the curve",
+       "unit": "K",
+       "expected": null,
+       "simulated": 0.01835574681814478,
+       "error_percent": 0.0917787340907239,
+       "curve": true,
+       "scale": 20
+      }
+     ]
+    },
+    {
+     "engine": "conserving solver",
+     "step": "small",
+     "step_s": 0.05,
+     "seconds": 1.15,
+     "measures": [
+      {
+       "name": "Temperature rise after 200 s",
+       "unit": "K",
+       "expected": 12.642411176571159,
+       "simulated": 12.64149157375806,
+       "error_percent": -0.007273951149467958,
+       "curve": false,
+       "scale": 12.642411176571159
+      },
+      {
+       "name": "Largest difference anywhere on the curve",
+       "unit": "K",
+       "expected": null,
+       "simulated": 0.0009196028130986633,
+       "error_percent": 0.004598014065493317,
+       "curve": true,
+       "scale": 20
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

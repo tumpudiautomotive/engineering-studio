@@ -7,6 +7,7 @@
 - [User guide: every screen](user-guide.md)
 - [Ready examples](tested-examples.md)
 - [Cooling for hot parts](gui/cooling.md)
+- [Accuracy benchmark: 23 circuits with a known exact answer, with the poor results](benchmark.md) ([data](benchmark.json))
 - [Automated test results, with the failures](test-results.md) ([data](test-results.json))
 - [AI access](ai-access.md)
 - [Release notes](release-notes.md)
