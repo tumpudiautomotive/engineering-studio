@@ -32,7 +32,7 @@ Circuit, Schematic and PCB show the same project. A change in one appears in the
 
 Try it: a 5 V source, a 1 kΩ resistor and a 1 µF capacitor. After 1 ms the capacitor is at about 3.16 V, and after 5 ms at 4.97 V.
 
-**File > Examples** has 118 ready circuits: converters, rectifiers, AC controllers, motors and control loops. Many are built fully from real parts, with a program on a NUCLEO-F401RE or Arduino Uno board that controls the output; the rectifiers without control are plain real diodes. [See what each one should show](https://raw.githubusercontent.com/tumpudiautomotive/engineering-studio/main/docs/tested-examples.html).
+**File > Examples** has 118 ready circuits: converters, rectifiers, AC controllers, motors and control loops. Many are built fully from real parts, with a program on a NUCLEO-F401RE or Arduino Uno board that controls the output; the rectifiers without control are plain real diodes. [See what each one should show](https://raw.githubusercontent.com/tumpudiautomotive/engineering-studio/main/docs/tested-examples.md).
 
 ## Real parts first
 

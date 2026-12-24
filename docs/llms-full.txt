@@ -295,7 +295,7 @@ Read https://raw.githubusercontent.com/tumpudiautomotive/engineering-studio/main
 If your AI cannot open web pages, open that address yourself, copy the text and paste it into the chat.
 
 ## Read the documentation, without an account
-All pages under https://raw.githubusercontent.com/tumpudiautomotive/engineering-studio/main/docs/ are open. An assistant can start with the [index for AI](llms.txt), the [full text](llms-full.txt) or the [catalogue](catalog.json). Ask it to explain a part, its pins and units, or how to wire a circuit.
+All pages under https://raw.githubusercontent.com/tumpudiautomotive/engineering-studio/main/docs/llms.txt are open. An assistant can start with the [index for AI](llms.txt), the [full text](llms-full.txt) or the [catalogue](catalog.json). Ask it to explain a part, its pins and units, or how to wire a circuit.
 
 ## Work in the Studio, with your account
 Accounts are made by an administrator during the beta. With an account, an assistant can build a circuit, run it, check it and lay out the board, while you watch in the Studio.
@@ -59123,7 +59123,7 @@ Circuit, Schematic and PCB show the same project. A change in one appears in the
 
 Try it: a 5 V source, a 1 kΩ resistor and a 1 µF capacitor. After 1 ms the capacitor is at about 3.16 V, and after 5 ms at 4.97 V.
 
-**File > Examples** has 118 ready circuits: converters, motors and control loops. 19 converters are built fully from real parts, with a program on a NUCLEO-F401RE board that controls the output. [See what each one should show](https://raw.githubusercontent.com/tumpudiautomotive/engineering-studio/main/docs/tested-examples.html).
+**File > Examples** has 118 ready circuits: converters, motors and control loops. 19 converters are built fully from real parts, with a program on a NUCLEO-F401RE board that controls the output. [See what each one should show](https://raw.githubusercontent.com/tumpudiautomotive/engineering-studio/main/docs/tested-examples.md).
 
 ## Real parts first
 
@@ -59314,7 +59314,7 @@ Circuit, Schematic and PCB show the same project. A change in one appears in the
 
 Try it: a 5 V source, a 1 kΩ resistor and a 1 µF capacitor. After 1 ms the capacitor is at about 3.16 V, and after 5 ms at 4.97 V.
 
-**File > Examples** has 118 ready circuits: converters, rectifiers, AC controllers, motors and control loops. Many are built fully from real parts, with a program on a NUCLEO-F401RE or Arduino Uno board that controls the output; the rectifiers without control are plain real diodes. [See what each one should show](https://raw.githubusercontent.com/tumpudiautomotive/engineering-studio/main/docs/tested-examples.html).
+**File > Examples** has 118 ready circuits: converters, rectifiers, AC controllers, motors and control loops. Many are built fully from real parts, with a program on a NUCLEO-F401RE or Arduino Uno board that controls the output; the rectifiers without control are plain real diodes. [See what each one should show](https://raw.githubusercontent.com/tumpudiautomotive/engineering-studio/main/docs/tested-examples.md).
 
 ## Real parts first
 

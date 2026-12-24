@@ -12,7 +12,7 @@ Read https://raw.githubusercontent.com/tumpudiautomotive/engineering-studio/main
 If your AI cannot open web pages, open that address yourself, copy the text and paste it into the chat.
 
 ## Read the documentation, without an account
-All pages under https://raw.githubusercontent.com/tumpudiautomotive/engineering-studio/main/docs/ are open. An assistant can start with the [index for AI](llms.txt), the [full text](llms-full.txt) or the [catalogue](catalog.json). Ask it to explain a part, its pins and units, or how to wire a circuit.
+All pages under https://raw.githubusercontent.com/tumpudiautomotive/engineering-studio/main/docs/llms.txt are open. An assistant can start with the [index for AI](llms.txt), the [full text](llms-full.txt) or the [catalogue](catalog.json). Ask it to explain a part, its pins and units, or how to wire a circuit.
 
 ## Work in the Studio, with your account
 Accounts are made by an administrator during the beta. With an account, an assistant can build a circuit, run it, check it and lay out the board, while you watch in the Studio.
