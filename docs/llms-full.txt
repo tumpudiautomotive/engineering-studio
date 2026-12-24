@@ -1,23 +1,15 @@
 <!-- how-to-use.md -->
 # How to use Engineering Studio, step by step
 
-This page is complete on its own. It takes a person from nothing to a checked circuit board, with the exact names of the buttons. An AI assistant can guide a user with this page alone.
+From nothing to a checked circuit board, with the exact names of the buttons. **New here?** Start with the [first steps, with pictures](first-steps.md).
 
-## For an AI assistant that guides a user
+An AI assistant that guides a user: read the notes at the end of this page first.
 
-1. Ask what the user wants to do, and whether they have an account. Then pick one route from the table below.
-2. Give **one step at a time**. Say what to click and what should appear. Wait until the user says it worked.
-3. Use the button names exactly as written here. Do not invent menus, buttons or parts. If something is not on this page, look in the [user guide](user-guide.md), or say that you do not know.
-4. If the user sees something else, use the table "When something does not work" below.
-5. Say that results are estimates. Never tell a user that a design is safe to build because the simulation passed.
-
-You can only explain from here. To work in the user's project yourself, the user must connect you: see "Let an AI work in the Studio".
-
-| The user wants to | Go to |
+| You want to | Go to |
 |---|---|
 | get in | Step 1 |
 | see something working quickly | Step 2 |
-| draw their own circuit | Step 3 |
+| draw your own circuit | Step 3 |
 | add an Arduino or another board with code | Step 4 |
 | know if the design is good | Step 5 |
 | cool a hot part | Step 6 |
@@ -38,7 +30,7 @@ You can only explain from here. To work in the user's project yourself, the user
 ## Step 2: run a ready example
 
 1. **File > Examples**.
-2. Type `buck` in the search box and click an example, such as the synchronous buck converter.
+2. Click an example. **RC filter step response** has only 3 parts and is the easiest. To find another, type in the search box, for example `buck`.
 3. Press **Run** (or F5). Wait until the bottom line says **Finished**. If the server is busy, it shows your place in line.
 4. Look at **Waveforms** for the voltages and currents, and at **Results** for the checks.
 
@@ -52,10 +44,10 @@ A good first circuit is a 5 V source, a 1 kΩ resistor and a 1 µF capacitor.
 2. In the **Component Library** on the right, click a type, such as Resistor. A window lists its parts.
 3. Double-click a part, then click on the drawing to place it. Do this for each part. If you do not know which part you need, choose by task in the library.
 4. Wire them: drag from one pin to another pin. Source plus to the resistor, resistor to the capacitor, capacitor back to source minus.
-5. Add a **ground**: **Place > Ground**, then click a wire or pin on the minus side. Every circuit needs one.
+5. Add a **ground**: **Place > Ground**, then click a wire or pin on the minus side. Every circuit needs one. The **DC supply** from the library already has it.
 6. Click a part to change its values on the left, for example `1k`, `4.7k`, `100n` or `1u`.
 7. **Design > Check the wiring** shows missing connections.
-8. Press **Run**. After 1 ms the capacitor is at about 3.16 V.
+8. Press **Run**. Tick the wire of the capacitor in **Waveforms** to see its voltage: after 1 ms it is at about 3.16 V.
 
 **Pick real parts.** Choose parts you can buy, with a part number. If a part is missing: **Design > Make a part…** makes it from its datasheet PDF, its ratings or the maker's SPICE model.
 
@@ -158,6 +150,16 @@ An AI assistant can build, run and check a design in the user's own account whil
 ## What the results mean
 
 The models are approximate. A good result is a reason to build a prototype and measure it, not proof that it is safe. Take special care with mains voltage, batteries, motors and high power.
+
+## For an AI assistant that guides a user
+
+1. Ask what the user wants to do, and whether they have an account. Then pick one route from the table at the top.
+2. Give **one step at a time**. Say what to click and what should appear. Wait until the user says it worked.
+3. Use the button names exactly as written here. Do not invent menus, buttons or parts. If something is not on this page, look in the [user guide](user-guide.md), or say that you do not know.
+4. If the user sees something else, use the table "When something does not work".
+5. Say that results are estimates. Never tell a user that a design is safe to build because the simulation passed.
+
+You can only explain from here. To work in the user's project yourself, the user must connect you: see "Let an AI work in the Studio".
 
 
 <!-- HOSTING.md -->

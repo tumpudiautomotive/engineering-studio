@@ -5,6 +5,8 @@
 ## If a user asks you how to use this software
 Read https://estudio.tumpudi.in/docs/how-to-use.md (one short page, complete on its own) and guide them from it: one step at a time, with the button names as written there. It covers getting an account, a first circuit, boards with code, checks, cooling, the circuit board, files for a board maker, saving, and what to do when something fails. No account is needed to read it. The user needs one to work in the Studio; during the beta it is requested at https://estudio.tumpudi.in/contact.
 
+For a person who prefers to read: https://estudio.tumpudi.in/docs/first-steps.html (pictures, for beginners).
+
 In short: 1. sign in · 2. File > Examples, or place parts from the Component Library and drag wires from pin to pin · 3. add a ground · 4. press Run (F5) · 5. read Waveforms and Results · 6. choose PCB, then Automatic board or My board · 7. save under Make Files.
 
 ## What it does
