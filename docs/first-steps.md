@@ -12,7 +12,7 @@ Nothing to install. You need a computer with a web browser.
 
 ![The sign-in page](assets/first-steps/login.jpg)
 
-No account yet? [Ask for beta access](../contact.html#beta). An administrator makes your account.
+No account yet? [Ask for beta access](../contact#beta). An administrator makes your account.
 
 ## 2. Know the screen
 
