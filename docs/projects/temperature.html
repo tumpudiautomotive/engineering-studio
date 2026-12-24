@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Temperature PID controller | Engineering Studio</title><link rel="stylesheet" href="../assets/style.css"></head><body><main><nav><a href="../index.html">Engineering Studio</a> · <a href="../getting-started.html">Getting started</a> · <a href="../real-parts-first.html">Real parts first</a> · <a href="../tested-examples.html">Examples</a> · <a href="../ai-access.html">AI access</a></nav><h1>Temperature PID controller</h1>
+<p class="status">Instructional material from the earlier guide collection. No individual execution is claimed; check the current candidate reference and tested examples.</p>
+<p>Status: conceptual application; Alpha V2 execution not verified.</p>
+<h2>Components</h2>
+<p>Thermal mass 100 J/K, thermal resistance 2 K/W, 100 W heater, sensor, controller</p>
+<h2>Connections</h2>
+<p>Connect heater power to thermal mass, resistance to 25 °C ambient, temperature feedback to controller.</p>
+<h2>Control logic</h2>
+<p>Set 50 °C target; PI with initial Kp=5 W/K, Ki=0.05 W/(K s), output 0–100 W and anti-windup.</p>
+<h2>GUI and simulation procedure</h2>
+<p>Create a blank project, select compatible models, verify pin maps, place and wire components, configure parameters, and compile firmware if required. Associate binary with MCU and select compatible solver. Run 1000 s, sample controller every 0.1 s. Stop simulation before rewiring. Exact GUI labels and screenshots pending.</p>
+<h2>Acceptance criteria</h2>
+<p>Steady heater power near 12.5 W; temperature within 1 °C of target after settling.</p>
+<h2>Troubleshooting</h2>
+<p>Check units, saturation and thermal time constant 200 s.</p>
+<h2>Evidence required</h2>
+<p>Record build, model IDs, project file, firmware source/binary if applicable, solver settings, screenshots and measured traces. No runnable project or execution claimed.</p><footer>Engineering Studio, beta. Simulation is the first step to building your product safely with confidence.</footer></main></body></html>

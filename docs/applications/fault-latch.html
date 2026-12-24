@@ -1,0 +1,40 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Converter protection latch | Engineering Studio</title><link rel="stylesheet" href="../assets/style.css"></head><body><main><nav><a href="../index.html">Engineering Studio</a> · <a href="../getting-started.html">Getting started</a> · <a href="../real-parts-first.html">Real parts first</a> · <a href="../tested-examples.html">Examples</a> · <a href="../ai-access.html">AI access</a></nav><h1>Converter protection latch</h1>
+<p class="status">Instructional material from the earlier guide collection. No individual execution is claimed; check the current candidate reference and tested examples.</p>
+<p>Status: historical registration only; simulation not run.</p>
+<p>Set imax=50 A, vmin=10 V, vmax=100 V, tmax=125 C, delay=1 ms. Apply current=20 A, bus=48 V, temperature=40 C, enable=1, reset=0. Raise current to 60 A for 5 ms; observe O_fault and O_overcurrent. Return to 20 A and check latch persistence, then pulse reset. Expected safety behavior: inhibit after qualified fault, remain inhibited until valid reset. Exact timing and reset priority require source verification.</p>
+<h2>Historical definition</h2>
+<p>{</p>
+<p>  &quot;key&quot;: &quot;converter_fault_latch&quot;,</p>
+<p>  &quot;label&quot;: &quot;Converter fault latch&quot;,</p>
+<p>  &quot;category&quot;: &quot;Motor control&quot;,</p>
+<p>  &quot;model&quot;: {</p>
+<p>    &quot;type&quot;: &quot;converter_fault_latch&quot;,</p>
+<p>    &quot;label&quot;: &quot;Converter fault latch&quot;,</p>
+<p>    &quot;params&quot;: {</p>
+<p>      &quot;imax&quot;: 50.0,</p>
+<p>      &quot;vmin&quot;: 10.0,</p>
+<p>      &quot;vmax&quot;: 100.0,</p>
+<p>      &quot;tmax&quot;: 125.0,</p>
+<p>      &quot;delay&quot;: 0.001</p>
+<p>    }</p>
+<p>  },</p>
+<p>  &quot;ports&quot;: {</p>
+<p>    &quot;I_current&quot;: &quot;input&quot;,</p>
+<p>    &quot;I_bus&quot;: &quot;input&quot;,</p>
+<p>    &quot;I_temperature&quot;: &quot;input&quot;,</p>
+<p>    &quot;I_enable&quot;: &quot;input&quot;,</p>
+<p>    &quot;I_reset&quot;: &quot;input&quot;,</p>
+<p>    &quot;O_out&quot;: &quot;output&quot;,</p>
+<p>    &quot;O_fault&quot;: &quot;output&quot;,</p>
+<p>    &quot;O_overcurrent&quot;: &quot;output&quot;,</p>
+<p>    &quot;O_overvoltage&quot;: &quot;output&quot;,</p>
+<p>    &quot;O_undervoltage&quot;: &quot;output&quot;,</p>
+<p>    &quot;O_overtemperature&quot;: &quot;output&quot;</p>
+<p>  },</p>
+<p>  &quot;units&quot;: {</p>
+<p>    &quot;I_current&quot;: &quot;A&quot;,</p>
+<p>    &quot;I_bus&quot;: &quot;V&quot;,</p>
+<p>    &quot;I_temperature&quot;: &quot;degC&quot;</p>
+<p>  },</p>
+<p>  &quot;fidelity&quot;: &quot;Scalar signal-flow&quot;</p>
+<p>}</p><footer>Engineering Studio, beta. Simulation is the first step to building your product safely with confidence.</footer></main></body></html>

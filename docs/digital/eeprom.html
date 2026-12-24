@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>I2C EEPROM 24LC256 | Engineering Studio</title><link rel="stylesheet" href="../assets/style.css"></head><body><main><nav><a href="../index.html">Engineering Studio</a> · <a href="../getting-started.html">Getting started</a> · <a href="../real-parts-first.html">Real parts first</a> · <a href="../tested-examples.html">Examples</a> · <a href="../ai-access.html">AI access</a></nav><h1>I2C EEPROM 24LC256</h1>
+<p class="status">Instructional material from the earlier guide collection. No individual execution is claimed; check the current candidate reference and tested examples.</p>
+<p>Status: Conceptual; native model unconfirmed.</p>
+<h2>Circuit and configuration</h2>
+<p>Use 3.3 V, SDA/SCL pull-ups 4.7 kΩ, address pins low, WP low. Write 0x5A at address 0x0010; poll ACK then read.</p>
+<h2>Expected analytical result</h2>
+<p>Read returns 0x5A after write cycle; 7-bit address 0x50.</p>
+<h2>GUI and measurement procedure</h2>
+<p>Place the required parts on a blank canvas, wire named terminals, configure values and reference ground. Select DC operating point, AC sweep or transient analysis as appropriate to the stimulus above. Run, inspect voltage/current traces, stop and record the result. Exact GUI labels and screenshots pending Alpha V2.</p>
+<h2>Diagnostics</h2>
+<p>Check page boundaries, busy NACK and nonvolatile persistence.</p>
+<h2>Historical model definition</h2>
+<p>See the current public component entry for pins and exposed settings.</p>
+<p>Acceptance: compare with analytical reference using actual model assumptions; record build, settings, traces and deviations. No execution claimed.</p><footer>Engineering Studio, beta. Simulation is the first step to building your product safely with confidence.</footer></main></body></html>

@@ -1,0 +1,207 @@
+# User guide
+
+Engineering Studio ver. β: draw a circuit, run it, make its board, and check its heat and noise, all in the browser.
+
+## Sign in
+
+Open the address you were given and sign in with the username and temporary password from your administrator. At the first sign-in the Studio asks you to set your own password: at least 10 characters, using three of small letters, capital letters, digits and symbols.
+
+**My profile** (top right) shows your account, changes your password, and has **AI assistant access**. It is off until you switch it on. Only then does your personal link appear, and only then can an AI chat use your account, and only if the administrator allows AI access on the server. Switch it off and the assistant stops at once. Sessions end after 8 hours.
+
+Administrators also have **Users & access**: create accounts (the temporary password is shown once), set how long an account lasts, block, reset a password, and read the **Activity log** of sign-ins, failed attempts, password changes, AI assistant use and administrator actions.
+
+## The screen
+
+| Where | What |
+|---|---|
+| Bottom bar | Switch between **Circuit** (real-looking parts), **Schematic** (symbols) and **PCB** (the board) |
+| Right side | **Component Library**, which folds away with **»**, and the drawing tools beside it, sorted by kind |
+| Left side | A small overview, **Parts in Use**, and the values of the selected part. In PCB: the layers and the parts still to place |
+| Bottom panel | Waveforms, Console, Cooling, Results and the text printed by boards |
+| Small **i** buttons | What a part is, what each pin does, how to use it |
+
+Circuit, Schematic and PCB show the same project. A change in one appears in the others.
+
+## Your first circuit
+
+1. Click a type in the Component Library. A window shows all parts of that type, with ratings you can filter. Not sure which part? Choose a task instead.
+2. Double-click a part, then click on the sheet.
+3. Drag from one pin to another to wire them. Every circuit needs one **ground**.
+4. Click a part to change its values. You can write `4.7k`, `100n` or `10m`.
+5. Press **Run** (F5). Use the Voltage and Current tools to read values on the drawing.
+
+Try it: a 5 V source, a 1 kΩ resistor and a 1 µF capacitor. After 1 ms the capacitor is at about 3.16 V, and after 5 ms at 4.97 V.
+
+**File > Examples** has 118 ready circuits: converters, rectifiers, AC controllers, motors and control loops. Many are built fully from real parts, with a program on a NUCLEO-F401RE or Arduino Uno board that controls the output; the rectifiers without control are plain real diodes. [See what each one should show](https://raw.githubusercontent.com/tumpudiautomotive/engineering-studio/main/docs/tested-examples.html).
+
+## Real parts first
+
+The library shows parts you can buy. If a part is missing, make it from its datasheet (**Design > Make a part…**). Ideal blocks are hidden; show them with the switch at the end of the list, and use one only when no real part exists. Blocks that a real part now replaces (the 555 timer, 74HC logic, op-amp filters, voltage references, NTC, photodiode and others) are no longer in the list; circuits that use one still open.
+
+The switching parts in the examples (MOSFETs, diodes, gate drivers, thyristors and triacs) are real parts with their part numbers and datasheet values, chosen for the voltage and current each example puts on them.
+
+**AC supplies** are basic library parts: the AC power source (mains or any AC voltage, with its RMS voltage, frequency and phase), the three-phase AC power source (star connected, 120° apart) and the centre-tapped AC source (the two halves of a transformer secondary). They have no internal resistance: add the line or winding resistance as a resistor.
+
+**Thyristors.** The BT151-800R SCR and the BT136-600E triac are built from their WeEn datasheets: on-state voltage and resistance, gate trigger current and voltage (all four quadrants for the triac), holding current, off-state rating and leakage, and turn-on time. They do not model latching current, dV/dt or dI/dt turn-on, turn-off time or temperature.
+
+**Isolated gate driver.** The UCC5390SC is built from its TI datasheet: it drives a MOSFET or IGBT gate whose source is not on the circuit ground, such as an AC switch or the upper switch of a bridge. Give its output side its own isolated 13.2 to 33 V supply (VCC2 to VEE2, with VEE2 on the source), and use separate gate resistors on OUTH (turn-on) and OUTL (turn-off). It models the under-voltage lockouts, input thresholds, 17 A peak current, 65 ns delay and 10 ns edges, but not the barrier capacitance or common-mode transients.
+
+On a Studio installed on your own computer, the library also holds about 51,000 SPICE models from open collections and makers (KiCad Spice Library, Infineon, TI, Vishay, the LTspice library, onsemi and others). Each one was loaded and run in the simulator before it was added; its source and file are shown with it. Check it against its datasheet like any maker model. On studio.tumpudi.in the library has 275 of these models, shown as "Studio library" (see [third-party licences](../docs/third-party-licences.html)); the makers' own models are only on a Studio installed on your computer, because their terms do not allow passing them on.
+
+## Tidy the drawing
+
+**Tools > Schematic layout** arranges the parts and wires for you. The circuit itself never changes.
+
+| Choice | Does |
+|---|---|
+| Auto organise circuit | Places the parts again and draws the wires. It asks first how to draw connections: all as wires, power as wires and control signals as labels, or as on the PCB |
+| Optimise wiring only | Draws the wires again. No part moves |
+| Compact circuit | Moves the parts closer together |
+| Organise selection | Tidies only the selected parts |
+| Lock position and turn, Lock wire route | Keeps a part or wire where you put it |
+| Show connection as net labels | Replaces a long wire by the same name at each end |
+| Use distributed power and ground symbols | A ground symbol at each ground pin instead of one long line |
+| Check layout quality… | A score out of 100, with what to improve |
+| Restore previous layout | Takes the last tidy-up back |
+
+## Keys
+
+| Key | Does |
+|---|---|
+| Wheel; Space + drag | Zoom; move the sheet |
+| R / M | Rotate / mirror |
+| W | Wire tool |
+| I | How to use the selected part |
+| F | Fit the sheet |
+| Ctrl + K | Find a part |
+| Ctrl + Z / Y | Undo / redo |
+| Ctrl + S / O | Save / open |
+| F5 | Run |
+| Esc | Stop what you are doing |
+
+## Run settings
+
+**Simulation > Settings** has the run time and the longest step. For switching circuits use a step of at most 1/50 of the switching period. A 100 kHz converter therefore needs 0.2 µs or less. Keep the run short: 2 to 3 ms is often enough.
+
+If many people press Run at once, your run waits in line and starts by itself. The status bar shows your place.
+
+**Simulation > Settings** also has the surrounding air temperature and the emission limits (CISPR 32 class B for homes, class A for business use) used by the design check.
+
+If a run fails, read the message in the results panel first. Common causes: no ground, an open pin, two voltage sources in parallel, or a step that is too long.
+
+## Boards and their programs
+
+Place an Arduino or another board, select it and choose **Write code…**. The file name tells the language:
+
+| File | Language | Boards |
+|---|---|---|
+| `.ino` | Arduino sketch | All |
+| `.c` or `.cpp` | C or C++ with the chip maker's functions: AVR registers, Pico SDK, ESP-IDF with FreeRTOS tasks, STM32 HAL or registers | All |
+| `.py` | MicroPython or CircuitPython | Pico, ESP32, ESP8266, STM32 (not the small AVR boards) |
+
+**Start from a sample…** has a blink and more in each language. Wire, SPI, EEPROM, SoftwareSerial, LiquidCrystal, Stepper and Servo work, and their signals appear on the pins. Text from `Serial`, `printf` or `print` appears in the Serial Monitor.
+
+The program runs on the Studio computer, not on a copy of the chip, so the timing is close but not exact to the clock cycle. Wi-Fi, Bluetooth and the Pico's PIO are not simulated. An Uno, Nano or Pro Mini can also run a compiled HEX file.
+
+On a server with accounts, the owner may have switched programs off. The Studio then says so when you press Run.
+
+**Follow your program step by step.** Put `STUDIO_WATCH(speed);` in a C or Arduino program, or `from studio import watch` and `watch(speed)` in MicroPython. After a run, the **Debug** tab lists every time the program passed that line: the time, the value, the code around it and the state of every pin. `STUDIO_CHECKPOINT();` or `checkpoint()` only records that the line was reached. Choose one watched value to draw it against time.
+
+**Test with a real board** (Tools menu): your own board runs its control program while the Studio plays the circuit around it, step by step over USB. Download the test firmware from that window and flash it first. Connect only the board: no motors or power stages.
+
+## Live inputs
+
+Place a **live slider** (Component Library, Signals & test inputs) and press Run. A box with a slider appears over the drawing; move it while the run goes. Short runs are slowed to at least 10 seconds so you have time.
+
+## Your own parts and blocks
+
+**Design > Make a part…** has five ways in:
+
+| Way | For |
+|---|---|
+| From the datasheet PDF | Choose the maker's PDF. The Studio reads the type (MOSFET, transistor, IGBT, diode or Zener), the name, the package and the main values, and shows the page and line of each one. Correct anything that looks wrong, then **Make and place it**. Works with text PDFs, not scanned pages |
+| From Python or C code | A part whose behaviour you write yourself, such as a regulator, a sensor or a fuse. Name its pins and choose which pins it drives (as a voltage or a current). Your `step` code runs at every time step. **Check** finds mistakes by line number. Samples show the pattern |
+| From the datasheet ratings | A MOSFET or transistor not in the library: its voltage, current, on resistance and gate charge. It stays in your Component Library, in this browser |
+| From a SPICE model | A maker's model file (.lib, .mod, .cir, .txt). Check the pin order |
+| From datasheet values | A diode, an NTC thermistor or a simple op-amp |
+
+**Design > Group into a block…** turns the selected parts into one block with a pin for each wire that leaves it, and for each named wire inside. Copy and paste the block to reuse it. **Design > Ungroup the block** puts the parts back.
+
+**Your own code** blocks (Python, C or C++) open a code window with a double-click or **Write code…**: name the inputs and outputs, write the `step`, and press **Check**. Samples: gain, PI controller, low-pass filter, look-up table, signal over time. A part made from code opens the same window; its pins stay fixed.
+
+Block diagrams (gains, sums, transfer functions, state space, PID and more than 500 other blocks) are drawn in the Schematic like any part. Files from the earlier System studio open with File > Open.
+
+## Analysis and calculators
+
+**Simulation > Circuit analysis…** works on the drawn circuit without changing it:
+
+| Choice | Shows |
+|---|---|
+| Voltages and currents at rest (DC) | Every node voltage and part current |
+| Frequency response | Gain and phase from a source to an output, swept in frequency |
+| Noise of the resistors | Thermal noise at a node |
+| Change one value step by step, How much one value matters | The DC output against one part value |
+| Find part values for a goal | Values inside your ranges that bring an output to a number, or as high or low as possible |
+| Tolerances: worst corners, share of good boards | What part tolerances do to an output |
+| Measure a signal, Spectrum of a signal | Average, RMS, frequency, power, FFT and distortion of a signal from the last run |
+
+**Simulation > Compare two versions…** runs the circuit as drawn and a copy with up to four part values changed, then lists every signal side by side, with both curves in one plot. **Keep version B** puts the new values in the project (Undo takes them back).
+
+**Tools > Engineering calculators…** has quick sums with example values: converter output and switch stress, switch losses, soft switching, snubber, control loop margins, heatsink, transformer and inductor design, sharing losses between heat points, and **Compare with a measurement** (a number, or a signal of the last run against a measured CSV file).
+
+## Design check after each run
+
+After every run, **Results** has a **Design check** of the whole circuit:
+
+| Part | Shows |
+|---|---|
+| Stress | Each part against its ratings: voltage, current, power, gate voltage. Over 80 % is a warning, over 100 % a problem, with advice. **Show** selects the part |
+| Temperatures | An estimate of each part's temperature at the surrounding air temperature, and the heatsink needed if it is too hot |
+| Conducted emissions | The noise each supply sees, against the CISPR 32 limits, as a plot, with the filter needed. It needs a step small enough to show 150 kHz and above |
+| Fast switching wires | The wires that switch fastest: keep them short on the board |
+
+After the board is routed (PCB view), the next run checks the board as well: each switching loop's area gives an estimate of the radiated field at 3 m, and the copper around each part, with the vias under it, lowers its temperature. The heading then says **with the routed board**.
+
+These are screening estimates to find problems early, not a test lab result. Emissions cover differential noise only (no common mode). The radiated estimate treats each track as a small loop with a 20 ns edge if the run step cannot show the real edge. Temperatures use typical package values.
+
+After a run with ideal switches, **Results** also lists how often each switch turned on and off, and how many turn-ons were at almost zero voltage.
+
+## When a part is too hot, or over its rating
+
+**Upgrade…** in the yellow bar of Results lists parts used above 80 % of a rating and tracks too narrow for their current. It offers the next standard rating or a real MOSFET from the library, and wider tracks. It also offers a real part (with its part number and datasheet values) for every generic switching part, sized for what the last run put on it.
+
+**Cooling…** in the same place, or **Tools > Cooling for hot parts…**, helps with heat. Choose the part, the cooling, the metal and the air temperature, then press **Show result**. The **Cooling** tab beside Console shows:
+
+- how hot the part will be, and a ready-made heat sink you can use at once
+- the size needed in still air, with a fan and with liquid
+- a plain "not possible" when no heat sink can do it
+
+**Check my own heat sink** opens a view of its own. Give a 3D file (STL), the sizes, or the maker's °C/W figure. The file is read on your computer and is not uploaded.
+
+## PCB
+
+1. Switch to **PCB**. Parts arrive from the schematic with their footprints.
+2. Choose **Automatic board** or **My board** at the top right (see below).
+3. **Place**: by hand, or let the Studio do it.
+4. **Route**: by hand, or let the Studio do it.
+5. **Check**, then export the manufacturing files (Gerber).
+
+**Automatic board or My board.** The switch at the top right of the board shows one or the other. The automatic board is made for you from the circuit. Your own board is kept apart, so looking at the automatic one never changes it. **Use as my board** takes the automatic one over, so that you can go on from it. **Make a new one** tries again. Both are saved with the project. Checks, runs and files always use the board on screen.
+
+**Change anything by hand.** Drag, turn (R) and flip (F) parts. Draw tracks with **Track**; V continues on the other side with a via. **Via**, **Copper fill**, **Pad**, **Hole** and **Keep-out** are beside it. Automatic routing keeps the tracks you drew when **Keep tracks I drew or locked** is ticked. Undo takes back any automatic step.
+
+**Vias under hot parts.** Vias are small holes with copper walls. Under a part with a metal tab soldered to the board (SOT-223, TO-252), they carry heat to copper on the other side. Automatic routing adds them, with copper on both sides, for the parts that got hot in the last run, or for every such part before the first run. For your own board, click the part and press **Add vias under this part**; they move with the part. The temperature check counts them only when they reach copper of the same net on the other side, and says how much copper counts. They do little for a part that stands on its pins (TO-220): use a heat sink. Ask your board maker to fill or cover holes that lie in a pad.
+
+The **2D / 3D** switch beside it shows the finished board in 3D. Turn it with the mouse and zoom with the wheel. It is for looking only: choose a tool or press Esc to go back to 2D and edit. A board can have 2, 4 or 6 copper layers.
+
+Always compare the files with the rules of your board maker before you order.
+
+**Design > Make the board for me (Auto)** does placing and routing in one go. **Design > Final check of the board** then runs the circuit with the board as built: part stress, temperatures with the copper around each part, and EMI/EMC.
+
+## Saving
+
+**File > Save** downloads the project to your computer. Keep that file. **File > Save to my account** keeps a copy on the server; find it again under **File > My account projects…**, together with the projects your AI assistant made.
+
+## How far to trust the results
+
+This is a beta. Models are approximate and some are simplified. Check important values against the datasheet and measure the real circuit. Take special care with mains voltage, batteries, motors and high power.

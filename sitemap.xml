@@ -358,6 +358,7 @@
   <url><loc>https://studio.tumpudi.in/docs/engineering/thermal-network.html</loc></url>
   <url><loc>https://studio.tumpudi.in/docs/engineering/trace.html</loc></url>
   <url><loc>https://studio.tumpudi.in/docs/engineering/transformer.html</loc></url>
+  <url><loc>https://studio.tumpudi.in/docs/how-to-use.html</loc></url>
   <url><loc>https://studio.tumpudi.in/docs/getting-started.html</loc></url>
   <url><loc>https://studio.tumpudi.in/docs/gui/canvas.html</loc></url>
   <url><loc>https://studio.tumpudi.in/docs/gui/current.html</loc></url>
@@ -1679,4 +1680,6 @@
   <url><loc>https://studio.tumpudi.in/docs/tutorials/0076.html</loc></url>
   <url><loc>https://studio.tumpudi.in/docs/tutorials/0077.html</loc></url>
   <url><loc>https://studio.tumpudi.in/docs/tutorials/index.html</loc></url>
+  <url><loc>https://studio.tumpudi.in/docs/gui/cooling.html</loc></url>
+  <url><loc>https://studio.tumpudi.in/docs/user-guide.html</loc></url>
 </urlset>

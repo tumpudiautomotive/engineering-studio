@@ -5,31 +5,36 @@
 <meta name="theme-color" content="#0d1514">
 <title>For AI assistants | Engineering Studio</title>
 <meta name="description" content="What Engineering Studio is, what it can do, how it differs from a plain circuit simulator, its limits, and how an AI assistant connects to it.">
-<link rel="stylesheet" href="/site/styles.css">
+<link rel="stylesheet" href="styles.css">
+<link rel="alternate" type="text/plain" href="llms.txt" title="Facts and guide for AI assistants">
 </head>
 <body>
 <header class="header">
  <div class="nav wrap">
-  <a class="brand" href="/#top" aria-label="Engineering Studio home"><span class="brand-mark"><i></i><i></i><i></i></span><span class="brand-text"><strong>TUMPUDI</strong><small>ENGINEERING STUDIO</small></span></a>
+  <a class="brand" href="index.html#top" aria-label="Engineering Studio home"><span class="brand-mark"><i></i><i></i><i></i></span><span class="brand-text"><strong>TUMPUDI</strong><small>ENGINEERING STUDIO</small></span></a>
   <button class="mobile-menu" aria-expanded="false" aria-controls="navigation">Menu <span>☰</span></button>
-  <nav id="navigation" aria-label="Main navigation"><a href="/#why">Why Studio</a><a href="/#features">Capabilities</a><a href="/#workflow">Workflow</a><a href="/#applications">Applications</a><a href="/#mcp">AI Integration</a><a href="/docs/">Documentation</a><a href="/ai">For AI</a><a href="/contact">Contact</a></nav>
+  <nav id="navigation" aria-label="Main navigation"><a href="index.html#why">Why Studio</a><a href="index.html#features">Capabilities</a><a href="index.html#workflow">Workflow</a><a href="index.html#applications">Applications</a><a href="index.html#mcp">AI Integration</a><a href="docs/index.html">Documentation</a><a href="ai.html">For AI</a><a href="https://studio.tumpudi.in/contact">Contact</a></nav>
   <button class="button primary login" data-login>Login</button>
  </div>
 </header>
 <main class="contact-main" id="top">
- <section class="contact-intro"><div class="wrap contact-heading"><div class="eyebrow">FOR AI ASSISTANTS AND SEARCH</div><h1>Engineering Studio, <em>in plain facts.</em></h1><p>This page and <a href="/llms.txt">llms.txt</a> say what the product does and does not do, so an assistant can answer questions about it from this address alone.</p></div></section>
- <section class="section wrap ai-facts"><p><strong>Engineering Studio is a browser-based engineering workspace for power electronics, embedded systems and PCB design. One project carries a circuit from requirements through simulation, microcontroller firmware, schematic, PCB layout, and EMI/EMC and thermal checks on the built board. AI assistants can drive it through an MCP connector. Status: beta, open to selected users. Website: <a href="https://studio.tumpudi.in">https://studio.tumpudi.in</a> · Studio login: <a href="/login">https://studio.tumpudi.in/login</a> · Contact: info@tumpudi.in</strong></p>
+ <section class="contact-intro"><div class="wrap contact-heading"><div class="eyebrow">FOR AI ASSISTANTS AND SEARCH</div><h1>Engineering Studio, <em>in plain facts.</em></h1><p>This page and <a href="llms.txt">llms.txt</a> say what the product does and does not do, so an assistant can answer questions about it from this address alone.</p></div></section>
+ <section class="section wrap ai-facts"><p><strong>Engineering Studio is a browser-based engineering workspace for power electronics, embedded systems and PCB design. One project carries a circuit from requirements through simulation, microcontroller firmware, schematic, PCB layout, and EMI/EMC and thermal checks on the built board. AI assistants can drive it through an MCP connector. Status: beta, open to selected users. Website: <a href="index.html">https://studio.tumpudi.in</a> · Studio login: <a href="https://studio.tumpudi.in/login">https://studio.tumpudi.in/login</a> · Contact: info@tumpudi.in</strong></p>
+<h2>If a user asks you how to use this software</h2>
+<p>Read the <a href="docs/how-to-use.md">step-by-step guide</a> (one page, complete on its own, open without an account) and guide them from it: one step at a time, with the button names as written there.</p>
+<p>In short: sign in; open File &gt; Examples, or place parts from the Component Library and drag wires from pin to pin; add a ground; press Run; read Waveforms and Results; choose PCB, then Automatic board or My board; save under Make Files. Without an account, a user can <a href="https://studio.tumpudi.in/contact#beta">request beta access</a>.</p>
 <h2>What it does</h2>
 <ul>
 <li>Circuit simulation: transient, DC and AC with a physical (conserving) solver and ngspice; switching converters, magnetics, motors, sensors and control loops.</li>
-<li>Real parts first: a library of 4,073 searchable parts (for example 363 MOSFETs rated 100 V, with their on-resistance) plus 2,747 catalogue components. Ideal blocks are hidden unless no real part exists; missing parts can be made from a datasheet.</li>
+<li>Real parts first: a library of 2,241 entries, from resistors and 412 N-channel MOSFETs with their ratings to motors, sensors, meters and boards. Ideal blocks are hidden unless no real part exists; missing parts can be made from a datasheet.</li>
 <li>Microcontrollers: 16 board profiles you can simulate (Arduino Uno/Nano/Pro Mini, ESP32 family, STM32 Nucleo/Discovery/Blue Pill, Raspberry Pi Pico) and 61 board definitions in total; Arduino/C/C++ and MicroPython code runs against the circuit. An Arduino can go on the PCB as the bare ATmega328P chip with its crystal, decoupling and ISP header.</li>
 <li>Design check after every run: each part&#x27;s voltage, current, power and temperature against its ratings, track width against current, and a list of any ideal blocks still in the design.</li>
 <li>One-click Upgrade: overstressed parts move to the next standard rating (or a real library MOSFET), and narrow tracks are widened for the current they carry.</li>
-<li>Schematic, PCB (2, 4 or 6 copper layers), auto place and route, board check, fabrication files, and a 3D view of the board.</li>
-<li>Final check on the built board: part temperatures with the copper around them, conducted emissions per supply against CISPR 32, and radiated noise from switching loops.</li>
-<li>Engineering calculators, cooling design, magnetics design, curve fitting, circuit analysis, comparison with a measurement.</li>
-<li>118 ready examples: 21 DC converters (buck to dual-active bridge, all driven by real LM5109B gate-driver ICs), rectifiers, inverters, motor drives, embedded projects.</li>
+<li>Schematic, PCB (2, 4 or 6 copper layers), an automatic board beside the user's own one, hand drawing, vias under hot parts, board check, fabrication files, and a switch between the 2D and 3D view of the board.</li>
+<li>Final check on the built board: part temperatures with the copper and vias around them, conducted emissions per supply against CISPR 32, and radiated noise from switching loops.</li>
+<li>Cooling: for a hot part, the surface area needed in still air, with a fan and with liquid, in aluminium or copper; a catalogue heat sink that fits; or a check of your own heat sink from an STL file, its sizes or its °C/W figure. It says so when no heat sink can do it.</li>
+<li>Engineering calculators, magnetics design, curve fitting, circuit analysis, comparison with a measurement.</li>
+<li>118 ready examples: 21 DC converters, rectifiers, inverters, motor drives, embedded projects. 32 are built fully from real parts: 19 converters with microcontroller feedback, and 13 motor and generator circuits. The others still contain some ideal blocks and are being converted.</li>
 </ul>
 <h2>How it differs from a plain circuit simulator</h2>
 <ul>
@@ -41,28 +46,29 @@
 <h2>Honest limits (beta)</h2>
 <ul>
 <li>Models are approximate; results are engineering screening, not certification or a substitute for testing hardware.</li>
-<li>Simulating user code for other accounts needs container isolation on the server; until it is in place, hosted runs of user programs are refused.</li>
+<li>The owner of the server can switch off runs of user programs. The Studio then says so after Run.</li>
 <li>Access is by administrator-created accounts. AI access needs the user&#x27;s own opt-in.</li>
 </ul>
 <h2>For AI assistants</h2>
 <ul>
 <li>Connect: each user makes a personal MCP link on their account page (Streamable HTTP, no authentication; the link is the key). Add it as a connector in Claude, ChatGPT (Developer mode) or any MCP client.</li>
 <li>Rules the tools enforce: use real parts; make missing ones from datasheets; an ideal block needs a stated reason.</li>
-<li>Full documentation index for AI: <a href="https://studio.tumpudi.in/docs/llms.txt">https://studio.tumpudi.in/docs/llms.txt</a> · full text: <a href="https://studio.tumpudi.in/docs/llms-full.txt">https://studio.tumpudi.in/docs/llms-full.txt</a></li>
+<li>Full documentation index for AI: <a href="docs/llms.txt">https://studio.tumpudi.in/docs/llms.txt</a> · full text: <a href="docs/llms-full.txt">https://studio.tumpudi.in/docs/llms-full.txt</a></li>
 </ul>
 <h2>Pages</h2>
 <ul>
-<li><a href="https://studio.tumpudi.in/">Home</a></li>
-<li><a href="https://studio.tumpudi.in/ai">For AI assistants</a></li>
-<li><a href="https://studio.tumpudi.in/docs/">Documentation</a></li>
-<li><a href="https://studio.tumpudi.in/docs/real-parts-first.html">Real parts first</a></li>
-<li><a href="https://studio.tumpudi.in/docs/getting-started.html">Getting started</a></li>
-<li><a href="https://studio.tumpudi.in/docs/tested-examples.html">Tested examples</a></li>
-<li><a href="https://studio.tumpudi.in/docs/ai-access.html">AI access</a></li>
+<li><a href="index.html">Home</a></li>
+<li><a href="ai.html">For AI assistants</a></li>
+<li><a href="docs/index.html">Documentation</a></li>
+<li><a href="docs/real-parts-first.html">Real parts first</a></li>
+<li><a href="docs/how-to-use.html">How to use it, step by step</a></li>
+<li><a href="docs/getting-started.html">Getting started</a></li>
+<li><a href="docs/tested-examples.html">Ready examples</a></li>
+<li><a href="docs/ai-access.html">AI access</a></li>
 <li><a href="https://studio.tumpudi.in/contact">Contact</a></li>
 </ul></section>
 </main>
-<footer><div class="wrap footer-top"><a class="brand" href="/#top"><span class="brand-mark"><i></i><i></i><i></i></span><span class="brand-text"><strong>TUMPUDI</strong><small>ENGINEERING STUDIO</small></span></a><div class="footer-links"><a href="/docs/">Documentation</a><a href="/ai">For AI</a><a href="/llms.txt">llms.txt</a><a href="https://mobility.tumpudi.in/">Mobility</a><a href="https://skills.tumpudi.in/">Skills</a><a href="/#features">Capabilities</a><a href="/contact">Contact</a><button data-login>Login</button></div></div><div class="wrap footer-bottom"><span>© 2026 Tumpudi Automotive Private Limited.</span><span>Engineering Studio · Beta</span></div></footer>
-<dialog id="login-modal"><form method="dialog"><button class="close" aria-label="Close">×</button></form><div class="eyebrow dark">ENGINEERING STUDIO BETA</div><h2>Access your workspace</h2><p>Engineering Studio is under beta testing and open to selected individuals only. It uses administrator-created accounts. The secure login portal will be linked here when its deployment address is configured.</p><p class="subtle">Existing beta users can sign in using their assigned Engineering Studio portal. No passwords are collected on this landing page.</p><form method="dialog"><button class="button primary">Close</button></form></dialog>
-<script src="/site/app.js"></script>
+<footer><div class="wrap footer-top"><a class="brand" href="index.html#top"><span class="brand-mark"><i></i><i></i><i></i></span><span class="brand-text"><strong>TUMPUDI</strong><small>ENGINEERING STUDIO</small></span></a><div class="footer-links"><a href="docs/index.html">Documentation</a><a href="ai.html">For AI</a><a href="https://mobility.tumpudi.in/">Mobility</a><a href="https://skills.tumpudi.in/">Skills</a><a href="index.html#features">Capabilities</a><a href="https://studio.tumpudi.in/contact">Contact</a><button data-login>Login</button></div></div><div class="wrap footer-bottom"><span>© 2026 Tumpudi Automotive Private Limited.</span><span>Engineering Studio · Beta</span></div></footer>
+<dialog id="login-modal"><form method="dialog"><button class="close" aria-label="Close">×</button></form><div class="eyebrow dark">ENGINEERING STUDIO BETA</div><h2>Access your workspace</h2><p>Engineering Studio is under beta testing and open to selected individuals only. It uses administrator-created accounts.</p><p class="subtle">Beta users sign in at studio.tumpudi.in/login. No passwords are collected on this page.</p><form method="dialog"><button class="button primary">Close</button></form></dialog>
+<script src="app.js"></script>
 </body></html>

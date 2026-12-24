@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Rectifier single phase | Engineering Studio</title><link rel="stylesheet" href="../assets/style.css"></head><body><main><nav><a href="../index.html">Engineering Studio</a> · <a href="../how-to-use.html">How to use it</a> · <a href="../getting-started.html">Getting started</a> · <a href="../real-parts-first.html">Real parts first</a> · <a href="../tested-examples.html">Examples</a> · <a href="../ai-access.html">AI access</a></nav><h1>Rectifier single phase</h1>
+<p>&gt; Built from real parts, with the control program of a NUCLEO-F401RE board. Simulated on 2026-12-23.</p>
+<h2>What it is</h2>
+<p>Full-wave bridge: 18 V RMS secondary, four 1N5408, 2200 uF, 20 ohm load. The DC minus is the bridge's own return.</p>
+<ul><li><b>Parts:</b> 8, among them 1N5408</li><li><b>Control:</b> the board measures the output and adjusts the switches</li></ul>
+<h2>Open it</h2>
+<p>In the Studio: <b>File &gt; Examples &gt; DC converters &gt; Rectifier single phase</b>. An AI assistant uses <code>get_example</code> with the key <code>rectifier_single_phase</code>.</p>
+<h2>What you should see</h2>
+<p>Run it for 100 ms. Output over the last 2 ms: <b>21.94 V mean (20.07–23.75 V)</b> (mean, then peak to peak). 4 × 1N5408 bridge; no control needed.</p>
+<h2>Limits</h2>
+<p>The result comes from part models, not from a built board. Check the design against the datasheets and measure a prototype before you use it.</p><footer>Engineering Studio, beta. Simulation is the first step to building your product safely with confidence.</footer></main></body></html>

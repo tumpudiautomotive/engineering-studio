@@ -1,29 +1,20 @@
-# Engineering Studio — static website
+# Engineering Studio: website, documentation and test results
 
-## Publish on GitHub Pages
+A copy of the public pages of [Engineering Studio](https://studio.tumpudi.in) (Tumpudi Automotive). It stays readable when the server is off. Status: beta.
 
-1. Extract this ZIP.
-2. Create or select a GitHub repository for the landing page.
-3. Upload the extracted files and the assets directory to the root of the repository (not the ZIP itself).
-4. In Settings > Pages, select Deploy from a branch, choose main and /(root), then Save.
-5. Open the URL shown by GitHub Pages after deployment.
+## For AI assistants
+Read these files directly; no account is needed.
 
-No Node.js, backend, build process, database or dependencies are required.
+- [How to guide a user, step by step](docs/how-to-use.md)
+- [Index of the documentation](docs/llms.txt), or everything in one file: [llms-full.txt](docs/llms-full.txt)
+- [Automated test results, with the failures](docs/test-results.md), and the same [as data](docs/test-results.json)
+- [Real parts first](docs/real-parts-first.md) · [User guide](docs/user-guide.md) · [Ready examples](docs/tested-examples.md)
 
-## Login destination
+Plain text, without the GitHub page around it: `https://raw.githubusercontent.com/tumpudiautomotive/engineering-studio/main/llms.txt` · `https://raw.githubusercontent.com/tumpudiautomotive/engineering-studio/main/docs/how-to-use.md` · `https://raw.githubusercontent.com/tumpudiautomotive/engineering-studio/main/docs/llms-full.txt` · `https://raw.githubusercontent.com/tumpudiautomotive/engineering-studio/main/docs/test-results.md`
 
-Edit app.js and set the LOGIN_URL constant to the deployed Engineering Studio login page URL.
-Leave it empty until the portal is ready. The landing page will show an explanatory dialog instead.
-Never embed an MCP access credential, API key or user password in this static website.
+Building and simulating needs the Studio itself: https://studio.tumpudi.in/login
 
-The website is a public product introduction. The actual Engineering Studio beta access and account security must be enforced by the separate application backend. The beta notice is informational only.
+## For people
+[Documentation](docs/user-guide.md) · Live: https://studio.tumpudi.in
 
-## Custom domain (optional)
-
-Configure your chosen custom domain in the repository's Pages settings, then update DNS using GitHub's official instructions. No domain is preset in this ZIP.
-
-Docs: https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
-
-## Contact
-
-All email links open the visitor's mail client with info@tumpudi.in as the recipient.
+Engineering Studio, beta. Simulation is the first step to building your product safely with confidence.

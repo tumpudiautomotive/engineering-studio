@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SiC MOSFET | Engineering Studio</title><link rel="stylesheet" href="../assets/style.css"></head><body><main><nav><a href="../index.html">Engineering Studio</a> · <a href="../getting-started.html">Getting started</a> · <a href="../real-parts-first.html">Real parts first</a> · <a href="../tested-examples.html">Examples</a> · <a href="../ai-access.html">AI access</a></nav><h1>SiC MOSFET</h1>
+<p class="status">Instructional material from the earlier guide collection. No individual execution is claimed; check the current candidate reference and tested examples.</p>
+<p><a href="../reference/0201.html">Current component entry</a></p>
+<p>Historical registration: <code>unified:switch_sic</code>; latest Alpha V2 unverified.</p>
+<h2>Setup</h2>
+<p>Use device-specific gate voltage and low-inductance commutation loop.</p>
+<p>Use the recorded port and parameter metadata below; confirm exact units and compatible domains in the current application before wiring. Add probes for electrical and mechanical quantities, initialize at rest where appropriate, and run until the measured output settles.</p>
+<h2>Engineering principle</h2>
+<p>Overshoot ΔV=L di/dt.</p>
+<h2>Proposed acceptance test</h2>
+<p>20 nH at 2 A/ns gives 40 V overshoot.</p>
+<h2>Troubleshooting</h2>
+<p>Check model capacitances and gate limits.</p>
+<h2>Historical definition</h2>
+<p>See the current public component entry for pins and exposed settings.</p>
+<p>No native execution, GUI screenshot or actual result verified. Numerical values are proposed ideal benchmarks, not recorded simulation results.</p><footer>Engineering Studio, beta. Simulation is the first step to building your product safely with confidence.</footer></main></body></html>

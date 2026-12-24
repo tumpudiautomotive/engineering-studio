@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pid — practical example | Engineering Studio</title><link rel="stylesheet" href="../assets/style.css"></head><body><main><nav><a href="../index.html">Engineering Studio</a> · <a href="../getting-started.html">Getting started</a> · <a href="../real-parts-first.html">Real parts first</a> · <a href="../tested-examples.html">Examples</a> · <a href="../ai-access.html">AI access</a></nav><h1>Pid — practical example</h1>
+<p class="status">Instructional material from the earlier guide collection. No individual execution is claimed; check the current candidate reference and tested examples.</p>
+<p><a href="../reference/0016.html">Current component entry</a></p>
+<p>Historical catalogue ID: unified:pid</p>
+<p>Status: theoretical example; not executed in Engineering Studio.</p>
+<h2>Setup</h2>
+<p>Connect Constant(value=1) to I_error; kp=1, ki=1, kd=0, initial=0.</p>
+<h2>Ports</h2>
+<ul>
+<li><code>I_error</code>: input</li>
+<li><code>O_out</code>: output</li>
+</ul>
+<h2>Procedure</h2>
+<p>Place the named blocks using the historical unified catalogue. Apply the settings above, connect named ports, select a compatible time-domain analysis, and observe O_out. Exact Alpha V2 menu labels and solver configuration are unverified.</p>
+<h2>Expected result</h2>
+<p>Ideal PI-equivalent: 1+t before saturation.</p>
+<h2>Acceptance</h2>
+<p>Compare the recorded output with the expected result at the specified times. Record build, solver, step size, tolerance and actual output before marking passed.</p><footer>Engineering Studio, beta. Simulation is the first step to building your product safely with confidence.</footer></main></body></html>

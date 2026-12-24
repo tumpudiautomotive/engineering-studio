@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pmsm thermal | Engineering Studio</title><link rel="stylesheet" href="../assets/style.css"></head><body><main><nav><a href="../index.html">Engineering Studio</a> · <a href="../getting-started.html">Getting started</a> · <a href="../real-parts-first.html">Real parts first</a> · <a href="../tested-examples.html">Examples</a> · <a href="../ai-access.html">AI access</a></nav><h1>Pmsm thermal</h1>
+<p class="status">Instructional material from the earlier guide collection. No individual execution is claimed; check the current candidate reference and tested examples.</p>
+<p><a href="../reference/0045.html">Current component entry</a></p>
+<p>Historical ID: <code>unified:pmsm_thermal</code>. Individual workflow not verified in candidate 05.</p>
+<p>Pmsm thermal signal-flow model. Inputs: I_vd, I_vq, I_load, I_ambient; outputs: O_out, O_id, O_iq, O_torque, O_angle, O_temperature, O_loss.</p>
+<h2>Access</h2>
+<p>Design → Schematic → component library / unified model catalogue</p>
+<h2>Usage reference</h2>
+<p>See the current public component entry for pins and exposed settings.</p>
+<p>Missing units or parameters must be confirmed in the Properties panel or with the test operator; do not infer them.</p>
+<h2>Proposed bench procedure</h2>
+<ol>
+<li>Confirm exact ID and model type in the current registry. Place the component on a blank canvas.</li>
+<li>Inspect port direction and electrical versus signal domain; connect compatible sources and probes only.</li>
+<li>Use recorded defaults after confirming units and limits. Run a nominal case, then vary one parameter at a time within its verified range.</li>
+<li>Record inputs, outputs, solver settings, and compare with an independent reference calculation or datasheet. Test invalid inputs and stop/restart.</li>
+</ol>
+<h2>Limitations</h2>
+<p>Scalar signal-flow; verify solver, parameter units and validity range for the actual use case.</p>
+<p>No executable circuit, exact GUI procedure or quantitative acceptance result is established by this profile.</p><footer>Engineering Studio, beta. Simulation is the first step to building your product safely with confidence.</footer></main></body></html>

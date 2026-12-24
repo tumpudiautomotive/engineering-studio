@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Solar MPPT controller | Engineering Studio</title><link rel="stylesheet" href="../assets/style.css"></head><body><main><nav><a href="../index.html">Engineering Studio</a> · <a href="../getting-started.html">Getting started</a> · <a href="../real-parts-first.html">Real parts first</a> · <a href="../tested-examples.html">Examples</a> · <a href="../ai-access.html">AI access</a></nav><h1>Solar MPPT controller</h1>
+<p class="status">Instructional material from the earlier guide collection. No individual execution is claimed; check the current candidate reference and tested examples.</p>
+<p>Status: conceptual application; Alpha V2 execution not verified.</p>
+<h2>Components</h2>
+<p>PV model, boost converter, voltage/current sensors, controller, DC load</p>
+<h2>Connections</h2>
+<p>Connect PV to boost input, sensors at PV terminals; output to suitable DC sink; gate driver and protection.</p>
+<h2>Control logic</h2>
+<p>Perturb PV voltage reference by 0.2 V every 100 ms; retain direction when power increases, reverse otherwise; inner loop regulates PV voltage.</p>
+<h2>GUI and simulation procedure</h2>
+<p>Create a blank project, select compatible models, verify pin maps, place and wire components, configure parameters, and compile firmware if required. Associate binary with MCU and select compatible solver. Use illustrative PV curve with MPP 18 V, 5 A; step irradiance and compare against curve maximum. Stop simulation before rewiring. Exact GUI labels and screenshots pending.</p>
+<h2>Acceptance criteria</h2>
+<p>Near 90 W at nominal curve, target within 5% after settling; lower power at reduced irradiance.</p>
+<h2>Troubleshooting</h2>
+<p>Check converter operating range, sampling settling and reference-to-duty sign.</p>
+<h2>Evidence required</h2>
+<p>Record build, model IDs, project file, firmware source/binary if applicable, solver settings, screenshots and measured traces. No runnable project or execution claimed.</p><footer>Engineering Studio, beta. Simulation is the first step to building your product safely with confidence.</footer></main></body></html>

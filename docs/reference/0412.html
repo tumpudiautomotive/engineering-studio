@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Inverting buck-boost converter | Engineering Studio</title><link rel="stylesheet" href="../assets/style.css"></head><body><main><nav><a href="../index.html">Engineering Studio</a> · <a href="../how-to-use.html">How to use it</a> · <a href="../getting-started.html">Getting started</a> · <a href="../real-parts-first.html">Real parts first</a> · <a href="../tested-examples.html">Examples</a> · <a href="../ai-access.html">AI access</a></nav><h1>Inverting buck-boost converter</h1>
+<p>&gt; Built from real parts, with the control program of a NUCLEO-F401RE board. Simulated on 2026-12-23.</p>
+<h2>What it is</h2>
+<p>24 V to -12 V, 1 A inverting buck-boost: high-side P-channel FQP27P06, 100 uH inductor to ground, Schottky diode.</p>
+<ul><li><b>Parts:</b> 25, among them FQP27P06, LM7812, TLV1117-33</li><li><b>Control:</b> the board measures the output and adjusts the switches</li></ul>
+<h2>Open it</h2>
+<p>In the Studio: <b>File &gt; Examples &gt; DC converters &gt; Inverting buck-boost converter</b>. An AI assistant uses <code>get_example</code> with the key <code>converter_buck_boost</code>.</p>
+<h2>What you should see</h2>
+<p>Run it for 12 ms. Output over the last 2 ms: <b>−12.01 V, 0.31 V p-p</b> (mean, then peak to peak).</p>
+<h2>Limits</h2>
+<p>The result comes from part models, not from a built board. Check the design against the datasheets and measure a prototype before you use it.</p><footer>Engineering Studio, beta. Simulation is the first step to building your product safely with confidence.</footer></main></body></html>

@@ -1,0 +1,36 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Steam engine | Engineering Studio</title><link rel="stylesheet" href="../assets/style.css"></head><body><main><nav><a href="../index.html">Engineering Studio</a> · <a href="../getting-started.html">Getting started</a> · <a href="../real-parts-first.html">Real parts first</a> · <a href="../tested-examples.html">Examples</a> · <a href="../ai-access.html">AI access</a></nav><h1>Steam engine</h1>
+<p class="status">Registered in candidate 05 metadata. This page is a usage reference, not an individual simulation pass or device qualification.</p>
+<h2>Description</h2>
+<p>Steam engine; explicit interface between a directed signal and a conserving physical network.</p>
+<h2>Where to find it</h2>
+<p>Design → Schematic → component library / unified model catalogue</p>
+<h2>Pins and connections</h2>
+<table><thead><tr><th>Pin</th><th>Direction / domain</th><th>Unit (if documented)</th></tr></thead><tbody>
+<tr><td>I_enthalpy_drop</td><td>input</td><td>J/kg</td></tr>
+<tr><td>I_mass_flow</td><td>input</td><td>kg/s</td></tr>
+<tr><td>I_speed</td><td>input</td><td>rad/s</td></tr>
+<tr><td>O_cycle_efficiency</td><td>output</td><td>1</td></tr>
+<tr><td>O_input_power</td><td>output</td><td>W</td></tr>
+<tr><td>O_out</td><td>output</td><td>N*m</td></tr>
+<tr><td>O_shaft_power</td><td>output</td><td>W</td></tr>
+<tr><td>O_unconverted_power</td><td>output</td><td>W</td></tr>
+<tr><td>O_valid</td><td>output</td><td>logic</td></tr>
+</tbody></table>
+<h2>Adjustable settings</h2>
+<p>These are catalogue defaults, not hardware ratings. Check the property editor and relevant datasheet; unspecified units must be confirmed.</p>
+<table><thead><tr><th>Setting</th><th>Default</th><th>Unit (if documented)</th></tr></thead><tbody>
+<tr><td>efficiency</td><td>0.6</td><td>—</td></tr>
+<tr><td>max_torque_Nm</td><td>50.0</td><td>—</td></tr>
+<tr><td>min_speed_rad_s</td><td>20.0</td><td>—</td></tr>
+</tbody></table>
+<h2>How to use</h2>
+<ol>
+<li>Start with a blank schematic or a copy of an example. Search for the component and place it.</li>
+<li>Inspect the pin directions/domains and connect compatible signals or physical terminals. Add the required circuit reference or ground.</li>
+<li>Edit settings in Properties, select a compatible analysis and run a short test. Observe the expected output or measured waveform; vary one setting at a time.</li>
+<li>Compare with a known circuit or datasheet and review Diagnostics. Do not infer hardware ratings or safe operation from defaults.</li>
+</ol>
+<h2>Examples</h2>
+<p>No dedicated verified component-specific example is established here. Use the <a href="../tested-examples.html">ready examples</a> and <a href="../learning/index.html">learning guides</a> for related workflows.</p>
+<h2>Limitations</h2>
+<p>Verify compatible solver and parameter ranges; validate results against independent engineering evidence. The full local simulator differs from the limited static browser demonstration.</p><footer>Engineering Studio, beta. Simulation is the first step to building your product safely with confidence.</footer></main></body></html>

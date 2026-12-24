@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Capacitor with ESR and ESL — practical example | Engineering Studio</title><link rel="stylesheet" href="../assets/style.css"></head><body><main><nav><a href="../index.html">Engineering Studio</a> · <a href="../getting-started.html">Getting started</a> · <a href="../real-parts-first.html">Real parts first</a> · <a href="../tested-examples.html">Examples</a> · <a href="../ai-access.html">AI access</a></nav><h1>Capacitor with ESR and ESL — practical example</h1>
+<p class="status">Instructional material from the earlier guide collection. No individual execution is claimed; check the current candidate reference and tested examples.</p>
+<p><a href="../reference/0242.html">Current component entry</a></p>
+<p>Historical ID: <code>spice:p21d0beec7fd55a3914</code>. Latest release and simulation not verified.</p>
+<h2>Purpose</h2>
+<p>Lumped equivalent; no tolerance or voltage dependence.</p>
+<h2>Pins and configuration</h2>
+<p>Pins: P, N.</p>
+<p>Historical defaults: <code>{&quot;capacitance&quot;: 1e-06, &quot;esr&quot;: 0.06, &quot;esl&quot;: 5e-09}</code>.</p>
+<h2>Setup</h2>
+<p>Set capacitance=1e-6; feed P through 1 kΩ from a 5 V step; N to ground. Keep default parasitics.</p>
+<h2>Expected result and acceptance</h2>
+<p>Approximately 3.16 V at 1 ms. Compare the simulated trace against this analytical or qualitative expectation; record model version, actual result and error.</p>
+<h2>Troubleshooting and limitations</h2>
+<p>Resolve fast edges if studying ESL; no voltage dependence.</p>
+<p>Generic SPICE model; model status is historical catalogue metadata, not a fresh transient check or manufacturer qualification.</p>
+<p>Verification: not run.</p><footer>Engineering Studio, beta. Simulation is the first step to building your product safely with confidence.</footer></main></body></html>

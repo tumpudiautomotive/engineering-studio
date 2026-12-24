@@ -1,8 +1,0 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>GPIO output and input | Engineering Studio</title><link rel="stylesheet" href="../assets/style.css"></head><body><main><nav><a href="../index.html">Engineering Studio</a> · <a href="../getting-started.html">Getting started</a> · <a href="../real-parts-first.html">Real parts first</a> · <a href="../tested-examples.html">Tested examples</a> · <a href="../ai-access.html">AI access</a></nav><h1>GPIO output and input</h1>
-<p class="status">Instructional material from the earlier guide collection. No individual execution is claimed; check the current candidate reference and tested examples.</p>
-<p><a href="../reference/0294.html">Current component entry</a></p>
-<p>Status: instructional draft; not executed in Alpha V2. Historical catalogue references: board:Arduino Uno / ATmega328P, action:mcu-lab:gpio-demo.</p>
-<p>Arduino Uno: connect D8 through 330 ohms and an LED to GND; connect D2 to a switch to GND. Use INPUT_PULLUP so open reads HIGH and closed LOW. Configure D8 OUTPUT. Sketch:</p>
-<pre><code>void setup(){pinMode(8,OUTPUT);pinMode(2,INPUT_PULLUP);}
-void loop(){digitalWrite(8,!digitalRead(2));}</code></pre>
-<p>Expected: LED on when pressed, off when released. With ideal 5 V output and 2 V LED drop, current is 9.1 mA. Verify output voltage and branch current, not merely a console message. STM32 and ESP32 typically use 3.3 V logic; use board-specific pins and voltage limits. Check common ground and input direction.</p><footer>Phase 1 candidate 05 + MCP add-on 06 · Documentation updated 19 December 2026 · Private test candidate; not a production release.</footer></main></body></html>

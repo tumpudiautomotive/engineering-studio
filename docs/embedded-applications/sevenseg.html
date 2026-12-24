@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Seven-segment display | Engineering Studio</title><link rel="stylesheet" href="../assets/style.css"></head><body><main><nav><a href="../index.html">Engineering Studio</a> · <a href="../getting-started.html">Getting started</a> · <a href="../real-parts-first.html">Real parts first</a> · <a href="../tested-examples.html">Examples</a> · <a href="../ai-access.html">AI access</a></nav><h1>Seven-segment display</h1>
+<p class="status">Instructional material from the earlier guide collection. No individual execution is claimed; check the current candidate reference and tested examples.</p>
+<p>Status: Conceptual; native model unconfirmed.</p>
+<h2>Circuit and configuration</h2>
+<p>Common cathode to ground; seven GPIO outputs through individual 330 Ω resistors; light a,b,c,d,g for digit 3.</p>
+<h2>GUI procedure</h2>
+<p>Start a blank project. Select the required models, check their pin maps and supply ratings, place and wire them. Configure stimulus or firmware as specified above; compile and associate firmware with the selected MCU if applicable. Run transient or co-simulation, observe the display or actuator and probe the relevant signals. Stop, change stimulus and repeat. Exact GUI labels and screenshots pending Alpha V2.</p>
+<h2>Expected result</h2>
+<p>Digit 3; with 5 V and 2 V LED drop each lit segment draws about 9.1 mA.</p>
+<h2>Diagnostics</h2>
+<p>Check common anode inversion and total GPIO current limits.</p>
+<h2>Acceptance evidence</h2>
+<p>Record build, model IDs, wiring, stimulus, firmware, traces and observed response. No execution claimed.</p><footer>Engineering Studio, beta. Simulation is the first step to building your product safely with confidence.</footer></main></body></html>

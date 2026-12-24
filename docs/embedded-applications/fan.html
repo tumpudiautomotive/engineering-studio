@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Temperature-controlled fan | Engineering Studio</title><link rel="stylesheet" href="../assets/style.css"></head><body><main><nav><a href="../index.html">Engineering Studio</a> · <a href="../getting-started.html">Getting started</a> · <a href="../real-parts-first.html">Real parts first</a> · <a href="../tested-examples.html">Examples</a> · <a href="../ai-access.html">AI access</a></nav><h1>Temperature-controlled fan</h1>
+<p class="status">Instructional material from the earlier guide collection. No individual execution is claimed; check the current candidate reference and tested examples.</p>
+<p>Status: Related historical model; full application unverified.</p>
+<h2>Circuit and configuration</h2>
+<p>Connect temperature sensor to ADC and PWM output to rated motor driver. Set fan off below 30 °C, on above 35 °C. Sweep 25→40→25 °C.</p>
+<h2>GUI procedure</h2>
+<p>Start a blank project. Select the required models, check their pin maps and supply ratings, place and wire them. Configure stimulus or firmware as specified above; compile and associate firmware with the selected MCU if applicable. Run transient or co-simulation, observe the display or actuator and probe the relevant signals. Stop, change stimulus and repeat. Exact GUI labels and screenshots pending Alpha V2.</p>
+<h2>Expected result</h2>
+<p>Fan command turns on at upper threshold and off at lower threshold; no chatter between.</p>
+<h2>Diagnostics</h2>
+<p>Check sensor scaling, hysteresis, supply and motor feedback.</p>
+<h2>Acceptance evidence</h2>
+<p>Record build, model IDs, wiring, stimulus, firmware, traces and observed response. No execution claimed.</p>
+<h2>Historical model definition</h2>
+<p>See the current public component entry for pins and exposed settings.</p><footer>Engineering Studio, beta. Simulation is the first step to building your product safely with confidence.</footer></main></body></html>
