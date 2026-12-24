@@ -28,7 +28,7 @@ You can only explain from here. To work in the user's project yourself, the user
 ## Step 1: get in
 
 1. The Studio runs in a web browser on a computer. Nothing has to be installed.
-2. **No account yet?** The beta is open to selected people. Open https://studio.tumpudi.in/contact and choose **Request beta access**. It starts an email to info@tumpudi.in. Say who you are and what you want to design. An administrator makes the account; you cannot sign up by yourself.
+2. **No account yet?** The beta is open to selected people. Open https://estudio.tumpudi.in/contact and choose **Request beta access**. It starts an email to info@tumpudi.in. Say who you are and what you want to design. An administrator makes the account; you cannot sign up by yourself.
 3. **With an account:** open https://studio.tumpudi.in/login, enter the username and password, and press **Sign in**.
 4. Forgot the password? Only the administrator can reset it.
 

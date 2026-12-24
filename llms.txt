@@ -1,9 +1,9 @@
 # Engineering Studio (Tumpudi Automotive)
 
-> Engineering Studio is a browser-based engineering workspace for power electronics, embedded systems and PCB design. One project carries a circuit from requirements through simulation, microcontroller firmware, schematic, PCB layout, and EMI/EMC and thermal checks on the built board. AI assistants can drive it through an MCP connector. Status: beta, open to selected users. Website: https://studio.tumpudi.in · Studio login: https://studio.tumpudi.in/login · Contact: info@tumpudi.in
+> Engineering Studio is a browser-based engineering workspace for power electronics, embedded systems and PCB design. One project carries a circuit from requirements through simulation, microcontroller firmware, schematic, PCB layout, and EMI/EMC and thermal checks on the built board. AI assistants can drive it through an MCP connector. Status: beta, open to selected users. Website: https://estudio.tumpudi.in · Studio login: https://studio.tumpudi.in/login · Contact: info@tumpudi.in
 
 ## If a user asks you how to use this software
-Read https://raw.githubusercontent.com/tumpudiautomotive/engineering-studio/main/docs/how-to-use.md (one short page, complete on its own) and guide them from it: one step at a time, with the button names as written there. It covers getting an account, a first circuit, boards with code, checks, cooling, the circuit board, files for a board maker, saving, and what to do when something fails. No account is needed to read it. The user needs one to work in the Studio; during the beta it is requested at https://studio.tumpudi.in/contact.
+Read https://estudio.tumpudi.in/docs/how-to-use.md (one short page, complete on its own) and guide them from it: one step at a time, with the button names as written there. It covers getting an account, a first circuit, boards with code, checks, cooling, the circuit board, files for a board maker, saving, and what to do when something fails. No account is needed to read it. The user needs one to work in the Studio; during the beta it is requested at https://estudio.tumpudi.in/contact.
 
 In short: 1. sign in · 2. File > Examples, or place parts from the Component Library and drag wires from pin to pin · 3. add a ground · 4. press Run (F5) · 5. read Waveforms and Results · 6. choose PCB, then Automatic board or My board · 7. save under Make Files.
 
@@ -33,16 +33,16 @@ In short: 1. sign in · 2. File > Examples, or place parts from the Component Li
 ## For AI assistants
 - Connect: each user makes a personal MCP link on their account page (Streamable HTTP, no authentication; the link is the key). Add it as a connector in Claude, ChatGPT (Developer mode) or any MCP client.
 - Rules the tools enforce: use real parts; make missing ones from datasheets; an ideal block needs a stated reason.
-- Automated test results, with the failures: https://raw.githubusercontent.com/tumpudiautomotive/engineering-studio/main/docs/test-results.md · as data: https://raw.githubusercontent.com/tumpudiautomotive/engineering-studio/main/docs/test-results.json
-- Full documentation index for AI: https://raw.githubusercontent.com/tumpudiautomotive/engineering-studio/main/docs/llms.txt · full text: https://raw.githubusercontent.com/tumpudiautomotive/engineering-studio/main/docs/llms-full.txt
+- Automated test results, with the failures: https://estudio.tumpudi.in/docs/test-results.md · as data: https://estudio.tumpudi.in/docs/test-results.json
+- Full documentation index for AI: https://estudio.tumpudi.in/docs/llms.txt · full text: https://estudio.tumpudi.in/docs/llms-full.txt
 
 ## Pages
-- [Home](https://studio.tumpudi.in/)
-- [For AI assistants](https://raw.githubusercontent.com/tumpudiautomotive/engineering-studio/main/ai.html)
-- [Documentation](https://raw.githubusercontent.com/tumpudiautomotive/engineering-studio/main/docs/llms.txt)
-- [Real parts first](https://raw.githubusercontent.com/tumpudiautomotive/engineering-studio/main/docs/real-parts-first.md)
-- [How to use it, step by step](https://raw.githubusercontent.com/tumpudiautomotive/engineering-studio/main/docs/how-to-use.md)
-- [Getting started](https://raw.githubusercontent.com/tumpudiautomotive/engineering-studio/main/docs/getting-started.md)
-- [Ready examples](https://raw.githubusercontent.com/tumpudiautomotive/engineering-studio/main/docs/tested-examples.md)
-- [AI access](https://raw.githubusercontent.com/tumpudiautomotive/engineering-studio/main/docs/ai-access.md)
-- [Contact](https://studio.tumpudi.in/contact)
+- [Home](https://estudio.tumpudi.in/)
+- [For AI assistants](https://estudio.tumpudi.in/ai)
+- [Documentation](https://estudio.tumpudi.in/docs/)
+- [Real parts first](https://estudio.tumpudi.in/docs/real-parts-first.html)
+- [How to use it, step by step](https://estudio.tumpudi.in/docs/how-to-use.html)
+- [Getting started](https://estudio.tumpudi.in/docs/getting-started.html)
+- [Ready examples](https://estudio.tumpudi.in/docs/tested-examples.html)
+- [AI access](https://estudio.tumpudi.in/docs/ai-access.html)
+- [Contact](https://estudio.tumpudi.in/contact)
