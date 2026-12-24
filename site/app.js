@@ -1,4 +1,5 @@
 // Set this to the deployed Engineering Studio login URL when provided. Do not store an MCP credential here.
+if (location.hostname === 'estudio.tumpudi.in') location.replace('https://studio.tumpudi.in' + location.pathname + location.hash);   // the storage address of the public pages; people see one address
 const LOGIN_URL = 'https://studio.tumpudi.in/login';
 const dialog = document.getElementById('login-modal');
 document.querySelectorAll('[data-login]').forEach(b=>b.addEventListener('click',()=>{if(LOGIN_URL){location.assign(LOGIN_URL)}else{dialog.showModal()}}));
