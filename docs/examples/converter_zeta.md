@@ -3,7 +3,7 @@
 > Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
 
 ## What it is
-24 V to 12 V, 1 A Zeta: high-side P-channel FQP27P06 with a transistor level shifter, two 100 uH inductors.
+24 V to 12 V, 1 A Zeta: high-side P-channel FQP27P06 with a transistor level shifter, two 100 uH inductors. It is asynchronous: the Schottky diode D1 does the work of a second switch. Why: one gate signal is enough and no dead time is needed. The price is about 0.6 W in the diode, near 5 % of the 12 W output. A MOSFET in place of D1 would save most of that, but it needs a second gate signal and a dead time.
 
 ## How to use it
 1. In the Studio choose **File > Examples > DC converters > Zeta converter**. An AI assistant uses `get_example` with the key `converter_zeta`.

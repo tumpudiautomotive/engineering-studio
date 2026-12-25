@@ -3,7 +3,7 @@
 > Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
 
 ## What it is
-CC-CV charger for a 2S lithium-ion pack (two Molicel INR-18650-P28A, 8.4 V) from 24 V: buck with an IRLZ44N high-side switch through the LM5109B, Schottky freewheel diode, 50 mohm shunt + INA240A1 for the charge current. The pack starts half full, so the charger runs in its constant-current phase at 1.5 A. The output capacitor starts at the pack voltage (pack connected).
+CC-CV charger for a 2S lithium-ion pack (two Molicel INR-18650-P28A, 8.4 V) from 24 V: buck with an IRLZ44N high-side switch through the LM5109B, a second IRLZ44N as the low-side switch (synchronous, 250 ns dead time), 50 mohm shunt + INA240A1 for the charge current. The pack starts half full, so the charger runs in its constant-current phase at 1.5 A. The output capacitor starts at the pack voltage (pack connected). Why synchronous here: the pack is only about 7.4 V and the charge current is 1.5 A, so a diode would carry the current for more than half of each cycle and waste about 0.4 W. The lower MOSFET drops far less voltage. The current loop measures the charge current all the time, so the program can keep it from flowing back out of the pack.
 
 ## How to use it
 1. In the Studio choose **File > Examples > DC converters > Battery charger, 24 V to 2 cells (buck)**. An AI assistant uses `get_example` with the key `converter_cccv_buck`.

@@ -121,7 +121,7 @@
  },
  {
   "key": "converter_buck",
-  "name": "Buck converter",
+  "name": "Asynchronous buck converter",
   "group": "DC converters",
   "board": "NUCLEO-F401RE",
   "parts": 24,
@@ -146,6 +146,34 @@
   ],
   "tested": "2026-12-24",
   "page": "examples/converter_buck.html"
+ },
+ {
+  "key": "converter_buck_chip",
+  "name": "Asynchronous buck converter with the STM32 chip",
+  "group": "DC converters",
+  "board": "STM32F401RE",
+  "parts": 36,
+  "run_seconds": 0.017,
+  "result": [
+   {
+    "label": "Output voltage (Cout, pin P)",
+    "unit": "V",
+    "mean": 12.007,
+    "low": 11.932,
+    "high": 12.091,
+    "end": 12.042
+   },
+   {
+    "label": "Voltage at Q1, pin S",
+    "unit": "V",
+    "mean": 12.464,
+    "low": -0.42537,
+    "high": 24.007,
+    "end": 23.974
+   }
+  ],
+  "tested": "2026-12-25",
+  "page": "examples/converter_buck_chip.html"
  },
  {
   "key": "converter_boost",

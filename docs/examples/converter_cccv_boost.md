@@ -3,7 +3,7 @@
 > Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
 
 ## What it is
-CC-CV charger for a 4S lithium-ion pack (four Molicel INR-18650-P28A, 16.8 V) from 12 V: boost with an IRLZ44N low-side switch through the LM5109B, Schottky output diode, 50 mohm shunt + INA240A1. The pack starts nearly full (99 %), so the charger holds 16.8 V and the current is below the 1.5 A limit: the constant-voltage phase. The output capacitor starts at the pack voltage (pack connected).
+CC-CV charger for a 4S lithium-ion pack (four Molicel INR-18650-P28A, 16.8 V) from 12 V: boost with an IRLZ44N low-side switch through the LM5109B, Schottky output diode, 50 mohm shunt + INA240A1. The pack starts nearly full (99 %), so the charger holds 16.8 V and the current is below the 1.5 A limit: the constant-voltage phase. The output capacitor starts at the pack voltage (pack connected). It is asynchronous: a Schottky diode leads to the pack, not a second MOSFET. Why: the diode lets current flow only towards the battery, so the pack cannot discharge back into the supply through the converter, and one low-side gate signal is enough. A synchronous version loses less power but must switch its upper MOSFET off in time to stop that reverse current.
 
 ## How to use it
 1. In the Studio choose **File > Examples > DC converters > Battery charger, 12 V to 4 cells (boost)**. An AI assistant uses `get_example` with the key `converter_cccv_boost`.

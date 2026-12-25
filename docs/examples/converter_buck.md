@@ -1,12 +1,12 @@
-# Buck converter
+# Asynchronous buck converter
 
 > Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
 
 ## What it is
-24 V to 12 V, 1 A buck: one IRLZ44N high-side switch through the LM5109B high side, Schottky freewheel diode.
+Asynchronous (non-synchronous) buck converter: it steps 24 V down to 12 V at 1 A. One MOSFET (IRLZ44N) switches the input. When it turns off, the Schottky diode D1 carries the inductor current by itself, so one PWM signal is enough. How it differs from a synchronous buck: there a second MOSFET takes the place of D1. That wastes less power as heat, because a MOSFET that is on drops less voltage than a diode, but it needs a second gate signal and a short dead time so that both MOSFETs are never on together. Why asynchronous here: at 1 A the diode costs only about 0.2 W, under 2 % of the 12 W output, and there is no second MOSFET that could short the supply when the timing is wrong. That makes it the simpler and safer circuit to start with. Choose the synchronous form when the current is several amperes or the output voltage is low, because there the diode loss counts. The example "Synchronous buck converter" does the same job that way.
 
 ## How to use it
-1. In the Studio choose **File > Examples > DC converters > Buck converter**. An AI assistant uses `get_example` with the key `converter_buck`.
+1. In the Studio choose **File > Examples > DC converters > Asynchronous buck converter**. An AI assistant uses `get_example` with the key `converter_buck`.
 2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 45 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.

@@ -3,7 +3,7 @@
 > Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
 
 ## What it is
-24 V to 12 V, 1 A isolated forward: IRF640N (200 V), custom transformer with a 1:1 reset winding (1 : 1.5 to the output), two Schottky diodes and a 100 uH output inductor, TL431 + PC817 feedback.
+24 V to 12 V, 1 A isolated forward: IRF640N (200 V), custom transformer with a 1:1 reset winding (1 : 1.5 to the output), two Schottky diodes and a 100 uH output inductor, TL431 + PC817 feedback. The output uses two Schottky diodes, not synchronous rectifiers. Why: MOSFETs in their place would need gate signals on the isolated side, timed to the switch on the input side. The price is about 0.7 W in the diodes, near 6 % of the 12 W output; at higher currents synchronous rectifiers pay off.
 
 ## How to use it
 1. In the Studio choose **File > Examples > DC converters > Forward converter**. An AI assistant uses `get_example` with the key `converter_forward`.

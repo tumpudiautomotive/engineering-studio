@@ -3,7 +3,7 @@
 > Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
 
 ## What it is
-Boost converter behind a mains-type rectifier with a voltage loop only. The output is steady, but the input current follows the input voltage only roughly. Compare it with the closed-loop version.
+Boost converter behind a mains-type rectifier with a voltage loop only. The output is steady, but the input current follows the input voltage only roughly. Compare it with the closed-loop version. It is asynchronous: a MUR460 diode leads to the output, not a second MOSFET. Why: the load takes only about 0.4 A, so the diode loss stays small, and one low-side gate signal per stage is enough. The synchronous way, without a diode bridge, is shown in the example "Totem-pole PFC".
 
 ## How to use it
 1. In the Studio choose **File > Examples > Mains, rectifiers and inverters > Boost PFC, voltage loop only**. An AI assistant uses `get_example` with the key `pfc_boost`.

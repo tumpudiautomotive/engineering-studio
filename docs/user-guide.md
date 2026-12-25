@@ -32,9 +32,9 @@ Circuit, Schematic and PCB show the same project. A change in one appears in the
 
 Try it: a 5 V source, a 1 kΩ resistor and a 1 µF capacitor. After 1 ms the capacitor is at about 3.16 V, and after 5 ms at 4.97 V.
 
-**File > Examples** has 118 ready circuits: converters, rectifiers, AC controllers, motors and control loops. All are built from real parts. Where something is controlled, a program on a real microcontroller board does it (Arduino Uno, NUCLEO-F401RE or STM32F4 Discovery); plain rectifiers and motors straight on a supply need none. [See what each one should show](https://studio.tumpudi.in/docs/tested-examples.html).
+**File > Examples** has 119 ready circuits: converters, rectifiers, AC controllers, motors and control loops. All are built from real parts. Where something is controlled, a program on a real microcontroller board does it (Arduino Uno, NUCLEO-F401RE or STM32F4 Discovery); plain rectifiers and motors straight on a supply need none. [See what each one should show](https://studio.tumpudi.in/docs/tested-examples.html).
 
-Large examples (over 40 parts) open with labels for the control signals, and with ground and supply symbols at each pin, so fewer wires cross. A label shows the name of its connection; click it to see every pin it joins. To see every connection as a wire, use **Organise** and switch off **Tools > Schematic layout > Use distributed power and ground symbols**.
+Large examples (over 40 parts) open with labels for the control signals, and with ground and supply symbols at each pin, so fewer wires cross. A label shows the name of its connection; click it to see every pin it joins. To see every connection as a wire, use **Organise** and choose **Traditional Wiring**.
 
 ## Real parts first
 
@@ -76,7 +76,7 @@ On a Studio installed on your own computer, the library also holds about 51,000 
 
 | Choice | Does |
 |---|---|
-| Auto organise circuit | Places the parts again and draws the wires. It asks first how to draw connections: all as wires, power as wires and control signals as labels, or as on the PCB |
+| Auto organise circuit (also the **Organise** button) | Places the parts again and draws the wires. It asks first how to draw connections (see below). Only the view on screen changes |
 | Optimise wiring only | Draws the wires again. No part moves |
 | Compact circuit | Moves the parts closer together |
 | Organise selection | Tidies only the selected parts |
@@ -85,6 +85,16 @@ On a Studio installed on your own computer, the library also holds about 51,000 
 | Use distributed power and ground symbols | A ground symbol at each ground pin instead of one long line |
 | Check layout quality… | A score out of 100, with what to improve |
 | Restore previous layout | Takes the last tidy-up back |
+
+**Three ways to draw connections:**
+
+| Way | What you see |
+|---|---|
+| Traditional Wiring | Every connection is a wire you can follow from pin to pin. The usual choice for up to 25 parts |
+| Control Signals as Labels | Ground, input and supplies stay connected by wires. Only control signals become labels |
+| By Block (for PCB) | Each block (power stage, driver, controller, feedback, supply) stands on its own with a title, joined to the others by labels. The usual choice for larger circuits. Parts in one block belong close together on the board |
+
+When a drawing is already in blocks, changing the way moves no part, unless you tick **Place the Parts Again**. Circuit and Schematic use the same arrangement, so you find each part in the same place in both.
 
 ## Keys
 
@@ -139,15 +149,17 @@ Place a **live slider** (Component Library, Signals & test inputs) and press Run
 
 ## Your own parts and blocks
 
-**Design > Make a part…** has five ways in:
+**Design > Make a part…** has five ways in. When a search in the Component Library finds nothing, **New component? Upload Datasheet** there opens the first one directly:
 
 | Way | For |
 |---|---|
-| From the datasheet PDF | Choose the maker's PDF. The Studio reads the type (MOSFET, transistor, IGBT, diode or Zener), the name, the package and the main values, and shows the page and line of each one. Correct anything that looks wrong, then **Make and place it**. Works with text PDFs, not scanned pages |
+| From the datasheet PDF | Choose the maker's PDF, up to 25 MB. The Studio reads the type (MOSFET, transistor, IGBT, diode or Zener), the name, the package and the main values, and shows the page and line of each one. Correct anything that looks wrong, then **Make and place it**. It needs a PDF with text, not a scan, and one that opens without a password |
 | From Python or C code | A part whose behaviour you write yourself, such as a regulator, a sensor or a fuse. Name its pins and choose which pins it drives (as a voltage or a current). Your `step` code runs at every time step. **Check** finds mistakes by line number. Samples show the pattern |
 | From the datasheet ratings | A MOSFET or transistor not in the library: its voltage, current, on resistance and gate charge. It stays in your Component Library, in this browser |
 | From a SPICE model | A maker's model file (.lib, .mod, .cir, .txt). Check the pin order |
 | From datasheet values | A diode, an NTC thermistor or a simple op-amp |
+
+**When the datasheet does not give a value.** The main ratings (voltage and current) must be typed in: the Studio never guesses what a part can take. For any other value, type it, or leave the box empty: the typical value shown in the box is used, and the part says which values were assumed. Never type a random number.
 
 **Design > Group into a block…** turns the selected parts into one block with a pin for each wire that leaves it, and for each named wire inside. Copy and paste the block to reuse it. **Design > Ungroup the block** puts the parts back.
 
@@ -192,12 +204,12 @@ After every run, **Results** has a **Design check** of the whole circuit:
 |---|---|
 | Stress | Each part against its ratings: voltage, current, power, gate voltage. Over 80 % is a warning, over 100 % a problem, with advice. **Show** selects the part |
 | Temperatures | An estimate of each part's temperature at the surrounding air temperature, and the heatsink needed if it is too hot |
-| Conducted emissions | The noise each supply sees, against the CISPR 32 limits, as a plot, with the filter needed. It needs a step small enough to show 150 kHz and above |
+| Conducted emissions | The noise each supply sees, against the CISPR 32 limits, from 150 kHz to 30 MHz as a plot, with the filter needed. It is worked out from every calculated step of the run. Capacitors placed right across the supply count, with 15 nH for their leads |
 | Fast switching wires | The wires that switch fastest: keep them short on the board |
 
-After the board is routed (PCB view), the next run checks the board as well: each switching loop's area gives an estimate of the radiated field at 3 m, and the copper around each part, with the vias under it, lowers its temperature. The heading then says **with the routed board**.
+After the board is routed (PCB view), the next run checks the board as well: each switching loop's area gives an estimate of the radiated field at 3 m, against the class A or class B limit you chose. The Studio follows the current back through the ground copper: where another track or a row of pins cuts the ground, the current must go around it and the loop grows. The table names the place and the track that makes the cut, and an orange dashed circle marks it on the board. The copper around each part, with the vias under it, lowers its temperature. The heading then says **with the routed board**.
 
-These are screening estimates to find problems early, not a test lab result. Emissions cover differential noise only (no common mode). The radiated estimate treats each track as a small loop with a 20 ns edge if the run step cannot show the real edge. Temperatures use typical package values.
+These are screening estimates to find problems early, not a test lab result. Emissions cover differential noise only (no common mode). Noise that leaves on the cables (common mode) is often what fails a real test, so keep switching copper small and the ground under it whole. The radiated estimate treats each track as a small loop over the reflecting floor of a test site, with the switching edges of the run. Temperatures use typical package values.
 
 After a run with ideal switches, **Results** also lists how often each switch turned on and off, and how many turn-ons were at almost zero voltage.
 
@@ -216,18 +228,37 @@ After a run with ideal switches, **Results** also lists how often each switch tu
 ## PCB
 
 1. Switch to **PCB**. Parts arrive from the schematic with their footprints.
-2. Choose **Automatic board** or **My board** at the top right (see below).
+2. Answer the **Board Setup** questions (see below), and choose **Automatic board** or **My board** at the top right.
 3. **Place**: by hand, or let the Studio do it.
 4. **Route**: by hand, or let the Studio do it.
 5. **Check**, then export the manufacturing files (Gerber).
+
+**Board Setup.** The first automatic board asks two things. **Change** beside the board's summary opens them again.
+
+| Question | Choices |
+|---|---|
+| How many copper layers? | **1**: copper only at the bottom, the simplest to make yourself; where tracks cross you solder a short wire on top. **2** (usual): tracks on top and ground at the bottom. **4**: a full ground layer inside, and one more for tracks. **6**: for very dense boards |
+| How is the controller fitted? | **An external module**: the whole board plugs in. **Built in, only the chip**: the bare chip is soldered on your PCB, with the parts it needs added for you. **Off the board**: only a pin header |
+
+The example **Asynchronous buck converter with the STM32 chip** shows the same converter drawn with the bare chip.
+
+**How the automatic board places parts.** Each switching loop stays short, each driver sits close to its transistor, small parts stand beside the chip they belong to, and supply and load connectors go to the edges. Parts stand in rows. A motor shaft is not a wire, so it gets no terminal.
+
+**How it draws tracks.** Tracks run on top where they can, so that the ground at the bottom stays in one piece. That keeps the board quiet. A via (a plated hole to the other side) is used only where going around would be much longer, and least of all in power tracks. In a crowded board some connections can stay open: they are listed under **Check**, and you can draw them by hand.
 
 **Automatic board or My board.** The switch at the top right of the board shows one or the other. The automatic board is made for you from the circuit. Your own board is kept apart, so looking at the automatic one never changes it. **Use as my board** takes the automatic one over, so that you can go on from it. **Make a new one** tries again. Both are saved with the project. Checks, runs and files always use the board on screen.
 
 **Change anything by hand.** Drag, turn (R) and flip (F) parts. Draw tracks with **Track**; V continues on the other side with a via. **Via**, **Copper fill**, **Pad**, **Hole** and **Keep-out** are beside it. Automatic routing keeps the tracks you drew when **Keep tracks I drew or locked** is ticked. Undo takes back any automatic step.
 
+**Goal of the automatic routing.** A via costs money and space; a track on the ground side cuts the ground copper and adds noise. The goal decides between the two. **Balanced** weighs both. **Low cost** saves vias where it can, with wide gaps. **Fast signals** keeps the ground whole, for the least noise, and uses more vias. **Compact** makes a small board, **Cooler** wide tracks.
+
 **Vias under hot parts.** Vias are small holes with copper walls. Under a part with a metal tab soldered to the board (SOT-223, TO-252), they carry heat to copper on the other side. Automatic routing adds them, with copper on both sides, for the parts that got hot in the last run, or for every such part before the first run. For your own board, click the part and press **Add vias under this part**; they move with the part. The temperature check counts them only when they reach copper of the same net on the other side, and says how much copper counts. They do little for a part that stands on its pins (TO-220): use a heat sink. Ask your board maker to fill or cover holes that lie in a pad.
 
-The **2D / 3D** switch beside it shows the finished board in 3D. Turn it with the mouse and zoom with the wheel. It is for looking only: choose a tool or press Esc to go back to 2D and edit. A board can have 2, 4 or 6 copper layers.
+**2D, 3D and Layers.** The switch above the board has three views. **2D** is for editing. **3D** shows the finished board; turn it with the mouse and zoom with the wheel. **Layers** shows every copper layer above the next, with the vias that join them. Choose a layer there to draw on it alone.
+
+**Draw layer by layer.** Every copper layer has its own colour. In the **Layers** list on the left, click a layer to work on it, and choose **Only the active one** to see only its tracks.
+
+**Parts Table** (bottom panel) lists every part with its name, package, pad sizes and hole sizes. Filter it by layer or by holes, and save it as a spreadsheet.
 
 Always compare the files with the rules of your board maker before you order.
 

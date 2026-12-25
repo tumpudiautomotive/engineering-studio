@@ -33,7 +33,7 @@ An AI assistant that guides a user: read the notes at the end of this page first
 3. Press **Run** (or F5). Wait until the bottom line says **Finished**. If the server is busy, it shows your place in line.
 4. Look at **Waveforms** for the voltages and currents, and at **Results** for the checks.
 
-There are 118 examples, all built from real parts. The [ready examples](tested-examples.md) page has a page for each one: what it is, how to use it, the results you should see, its parts and its wiring.
+There are 119 examples, all built from real parts. The [ready examples](tested-examples.md) page has a page for each one: what it is, how to use it, the results you should see, its parts and its wiring.
 
 ## Step 3: draw your own circuit
 
@@ -48,7 +48,7 @@ A good first circuit is a 5 V source, a 1 kΩ resistor and a 1 µF capacitor.
 7. **Design > Check the wiring** shows missing connections.
 8. Press **Run**. Tick the wire of the capacitor in **Waveforms** to see its voltage: after 1 ms it is at about 3.16 V.
 
-**Pick real parts.** Choose parts you can buy, with a part number. If a part is missing: **Design > Make a part…** makes it from its datasheet PDF, its ratings or the maker's SPICE model.
+**Pick real parts.** Choose parts you can buy, with a part number. If a part is missing: **Design > Make a part…** makes it from its datasheet PDF, its ratings or the maker's SPICE model. **Upload Datasheet** in the Component Library is the short way. Type the values the Studio could not find; if you leave one empty, a typical value is used and marked as assumed.
 
 **Untidy drawing?** **Tools > Schematic layout > Auto organise circuit**.
 
@@ -91,6 +91,8 @@ Your own heat sink can be tested with **Check my own heat sink**. Small parts so
 3. At the top right of the board, choose:
    **Automatic board** to see a complete board made for you, or **My board** to build it yourself. The two are kept apart, so looking at the automatic one never changes yours.
 
+**Answer Board Setup.** The Studio asks how many copper layers you want (2 is usual; 1 is the simplest to make yourself) and how the controller is fitted: the whole board plugged in, only the chip soldered on, or a pin header. **Change** opens these questions again.
+
 **Automatic board.** The Studio places the parts and draws the tracks. **Make a new one** tries again. **Use as my board** takes it over so that you can go on from it. You can change anything on it.
 
 **My board, by hand.** Drag each part from the list onto the board. Turn it with R and flip it to the other side with F. Then choose the **Track** tool, click a pad, click for corners, and end on the pad at the other end of the thin line. Press V to continue on the other side: this adds a via. The **Via** tool places a single via. **Copper fill**, **Hole** and **Keep-out** are beside it.
@@ -99,7 +101,7 @@ Your own heat sink can be tested with **Check my own heat sink**. Small parts so
 
 **Vias under hot parts.** Vias are small holes with copper walls. Under a part with a metal tab, such as SOT-223 or TO-252, they carry heat to the copper on the other side. Automatic routing adds them when **Vias under hot parts** is ticked. To do it yourself, click the part and press **Add vias under this part**. They count in the temperature check. They do little for a part that stands on its pins, such as a TO-220: that needs a heat sink.
 
-**Look at it in 3D** with the **2D / 3D** switch. Go back to 2D to edit. Ctrl + Z undoes any step.
+**Look at it** in **3D**, or in **Layers** to see each copper layer and the vias that join them. Go back to **2D** to edit. **Parts Table** below lists every part with its pads and holes. Ctrl + Z undoes any step.
 
 **Check it.** The **Board Check** tab lists gaps that are too small and links that are missing. **Design > Final check of the board** runs the circuit again with the board as built.
 
@@ -139,7 +141,7 @@ An AI assistant can build, run and check a design in the user's own account whil
 | A pin is not connected | **Design > Check the wiring**, then **Show** |
 | "The drawing changed after this run" | Press **Run** again |
 | The run takes long, or stops at the time limit | Make **Run time** shorter in **Simulation > Settings…**. A run on the server may take up to 7 minutes |
-| No emissions plot | Set a smaller **Largest time step**, such as 0.5 µs, in **Simulation > Settings…** |
+| No emissions plot | Only supplies in the circuit get one: add a DC or mains source from the library and run again |
 | A part is too hot | Step 6. For a part soldered flat: vias under it, or more copper |
 | Net still needs a link, on the board | Move a part to make room, then **Connect this net for me** in the right-click menu, or draw it |
 | A part has a connector instead of its own shape on the board | It has no built-in footprint. Click it and choose a **Package** |

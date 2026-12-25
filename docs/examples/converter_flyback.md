@@ -3,7 +3,7 @@
 > Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
 
 ## What it is
-24 V to 12 V, 1 A isolated flyback: IRF640N with RCD clamp, custom 200 uH : 72 uH (1 : 0.6) transformer, TL431 + PC817 feedback.
+24 V to 12 V, 1 A isolated flyback: IRF640N with RCD clamp, custom 200 uH : 72 uH (1 : 0.6) transformer, TL431 + PC817 feedback. The output uses a Schottky diode, not a synchronous rectifier. Why: a MOSFET in its place would need a gate signal on the isolated side, timed to the switch on the input side. The price is about 0.7 W in the diode, near 6 % of the 12 W output; at higher currents a synchronous rectifier pays off.
 
 ## How to use it
 1. In the Studio choose **File > Examples > DC converters > Flyback converter**. An AI assistant uses `get_example` with the key `converter_flyback`.

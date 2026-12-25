@@ -3,7 +3,7 @@
 > Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
 
 ## What it is
-24 V to 12 V, 2 A two-phase buck: two LM5109B high sides, two IRLZ44N, two Schottky diodes, two 100 uH inductors, half a period apart, so the output ripple partly cancels and each phase carries half of the current.
+24 V to 12 V, 2 A two-phase buck: two LM5109B high sides, two IRLZ44N, two Schottky diodes, two 100 uH inductors, half a period apart, so the output ripple partly cancels and each phase carries half of the current. It is asynchronous: each phase has a Schottky diode, not a second MOSFET. Why: each phase carries only 1 A, so each diode costs about 0.2 W, under 2 % of the output in all, and two gate signals are enough. A synchronous version would need four, with dead times. Choose the synchronous form when the current is several amperes or the output voltage is low, because there the diode loss counts.
 
 ## How to use it
 1. In the Studio choose **File > Examples > DC converters > Interleaved buck converter**. An AI assistant uses `get_example` with the key `converter_interleaved_buck`.

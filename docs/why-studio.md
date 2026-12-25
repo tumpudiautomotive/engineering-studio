@@ -9,7 +9,7 @@
 - **It sizes the cooling.** For a hot part it shows the surface needed in still air, with a fan and with liquid, in aluminium or copper, and a ready-made heat sink that fits. You can also test your own heat sink file.
 - **It checks the finished board.** Part temperatures with the copper and vias around them, and an estimate of electrical noise against the CISPR 32 limits.
 - **It shows its own accuracy.** 23 circuits are compared with their exact answers, and the poor results are published too: [accuracy benchmark](benchmark.md).
-- **You do not start from zero.** 118 [ready examples](tested-examples.md): converters, chargers, inverters, motor drives and more, each with its steps, results and wiring.
+- **You do not start from zero.** 119 [ready examples](tested-examples.md): converters, chargers, inverters, motor drives and more, each with its steps, results and wiring.
 
 ## Compared with MATLAB/Simulink and Proteus
 | | Engineering Studio | MATLAB, Simulink and Simscape Electrical | Proteus |

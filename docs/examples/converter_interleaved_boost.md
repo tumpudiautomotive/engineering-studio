@@ -3,7 +3,7 @@
 > Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
 
 ## What it is
-12 V to 24 V, 1 A two-phase boost: two LM5109B low sides, two IRLZ44N, two Schottky diodes, two 100 uH inductors, half a period apart.
+12 V to 24 V, 1 A two-phase boost: two LM5109B low sides, two IRLZ44N, two Schottky diodes, two 100 uH inductors, half a period apart. It is asynchronous: each phase has a Schottky diode, not a second MOSFET. Why: each diode costs only about 0.2 W, under 2 % of the output in all, and two low-side gate signals are enough. A synchronous version would need four, two of them high-side, with dead times. Choose the synchronous form when the current is several amperes or the output voltage is low, because there the diode loss counts.
 
 ## How to use it
 1. In the Studio choose **File > Examples > DC converters > Interleaved boost converter**. An AI assistant uses `get_example` with the key `converter_interleaved_boost`.

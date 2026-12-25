@@ -3,7 +3,7 @@
 > Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
 
 ## What it is
-24 V to -12 V, 1 A inverting buck-boost: high-side P-channel FQP27P06, 100 uH inductor to ground, Schottky diode.
+24 V to -12 V, 1 A inverting buck-boost: high-side P-channel FQP27P06, 100 uH inductor to ground, Schottky diode. It is asynchronous: the Schottky diode D1 does the work of a second switch. Why: one gate signal is enough and no dead time is needed. The price is about 0.6 W in the diode, near 5 % of the 12 W output. A MOSFET in place of D1 would save most of that, but its source sits at the negative output, so it needs a gate drive that follows that voltage.
 
 ## How to use it
 1. In the Studio choose **File > Examples > DC converters > Inverting buck-boost converter**. An AI assistant uses `get_example` with the key `converter_buck_boost`.

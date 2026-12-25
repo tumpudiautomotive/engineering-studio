@@ -6930,6 +6930,13 @@
     "runtime_status": "simulated_2026-12-24"
   },
   {
+    "id": "example:converter_buck_chip",
+    "html": "examples/converter_buck_chip.html",
+    "markdown": "examples/converter_buck_chip.md",
+    "registry_status": "present",
+    "runtime_status": "simulated_2026-12-25"
+  },
+  {
     "id": "example:converter_boost",
     "html": "examples/converter_boost.html",
     "markdown": "examples/converter_boost.md",

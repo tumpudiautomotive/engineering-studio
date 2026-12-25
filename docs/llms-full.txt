@@ -34,7 +34,7 @@ An AI assistant that guides a user: read the notes at the end of this page first
 3. Press **Run** (or F5). Wait until the bottom line says **Finished**. If the server is busy, it shows your place in line.
 4. Look at **Waveforms** for the voltages and currents, and at **Results** for the checks.
 
-There are 118 examples, all built from real parts. The [ready examples](tested-examples.md) page has a page for each one: what it is, how to use it, the results you should see, its parts and its wiring.
+There are 119 examples, all built from real parts. The [ready examples](tested-examples.md) page has a page for each one: what it is, how to use it, the results you should see, its parts and its wiring.
 
 ## Step 3: draw your own circuit
 
@@ -49,7 +49,7 @@ A good first circuit is a 5 V source, a 1 kΩ resistor and a 1 µF capacitor.
 7. **Design > Check the wiring** shows missing connections.
 8. Press **Run**. Tick the wire of the capacitor in **Waveforms** to see its voltage: after 1 ms it is at about 3.16 V.
 
-**Pick real parts.** Choose parts you can buy, with a part number. If a part is missing: **Design > Make a part…** makes it from its datasheet PDF, its ratings or the maker's SPICE model.
+**Pick real parts.** Choose parts you can buy, with a part number. If a part is missing: **Design > Make a part…** makes it from its datasheet PDF, its ratings or the maker's SPICE model. **Upload Datasheet** in the Component Library is the short way. Type the values the Studio could not find; if you leave one empty, a typical value is used and marked as assumed.
 
 **Untidy drawing?** **Tools > Schematic layout > Auto organise circuit**.
 
@@ -92,6 +92,8 @@ Your own heat sink can be tested with **Check my own heat sink**. Small parts so
 3. At the top right of the board, choose:
    **Automatic board** to see a complete board made for you, or **My board** to build it yourself. The two are kept apart, so looking at the automatic one never changes yours.
 
+**Answer Board Setup.** The Studio asks how many copper layers you want (2 is usual; 1 is the simplest to make yourself) and how the controller is fitted: the whole board plugged in, only the chip soldered on, or a pin header. **Change** opens these questions again.
+
 **Automatic board.** The Studio places the parts and draws the tracks. **Make a new one** tries again. **Use as my board** takes it over so that you can go on from it. You can change anything on it.
 
 **My board, by hand.** Drag each part from the list onto the board. Turn it with R and flip it to the other side with F. Then choose the **Track** tool, click a pad, click for corners, and end on the pad at the other end of the thin line. Press V to continue on the other side: this adds a via. The **Via** tool places a single via. **Copper fill**, **Hole** and **Keep-out** are beside it.
@@ -100,7 +102,7 @@ Your own heat sink can be tested with **Check my own heat sink**. Small parts so
 
 **Vias under hot parts.** Vias are small holes with copper walls. Under a part with a metal tab, such as SOT-223 or TO-252, they carry heat to the copper on the other side. Automatic routing adds them when **Vias under hot parts** is ticked. To do it yourself, click the part and press **Add vias under this part**. They count in the temperature check. They do little for a part that stands on its pins, such as a TO-220: that needs a heat sink.
 
-**Look at it in 3D** with the **2D / 3D** switch. Go back to 2D to edit. Ctrl + Z undoes any step.
+**Look at it** in **3D**, or in **Layers** to see each copper layer and the vias that join them. Go back to **2D** to edit. **Parts Table** below lists every part with its pads and holes. Ctrl + Z undoes any step.
 
 **Check it.** The **Board Check** tab lists gaps that are too small and links that are missing. **Design > Final check of the board** runs the circuit again with the board as built.
 
@@ -140,7 +142,7 @@ An AI assistant can build, run and check a design in the user's own account whil
 | A pin is not connected | **Design > Check the wiring**, then **Show** |
 | "The drawing changed after this run" | Press **Run** again |
 | The run takes long, or stops at the time limit | Make **Run time** shorter in **Simulation > Settings…**. A run on the server may take up to 7 minutes |
-| No emissions plot | Set a smaller **Largest time step**, such as 0.5 µs, in **Simulation > Settings…** |
+| No emissions plot | Only supplies in the circuit get one: add a DC or mains source from the library and run again |
 | A part is too hot | Step 6. For a part soldered flat: vias under it, or more copper |
 | Net still needs a link, on the board | Move a part to make room, then **Connect this net for me** in the right-click menu, or draw it |
 | A part has a connector instead of its own shape on the board | It has no built-in footprint. Click it and choose a **Package** |
@@ -53926,6 +53928,13 @@ Verify compatible solver and parameter ranges; validate results against independ
 
 ## 25 December 2026
 
+- **Drawings like in a textbook.** Organise has three ways: Traditional Wiring, Control Signals as Labels, and By Block (for PCB). Drivers stand in the power stage, parts stand in the middle, and Circuit and Schematic show each part in the same place.
+- **Better automatic boards.** The Studio asks how many copper layers you want (1, 2, 4 or 6) and whether the controller is a plug-in board or only the chip. Parts stand in rows, switching loops are short, and there are fewer vias. Motor shafts no longer get a terminal.
+- **Faster automatic routing.** Several tries now run side by side on up to three processor cores, and the path search is compiled. On 43 example boards the total routing time fell by more than a third. A small board such as the flyback converter takes about 15 seconds.
+- **Layers view** shows every copper layer and what joins them. **Parts Table** lists each part with its pads and holes.
+- **New example:** the asynchronous buck converter with a bare STM32 chip. The converter examples now say why they are synchronous or asynchronous.
+- **Better EMI/EMC check.** It now uses every calculated step, so noise up to 30 MHz and the real switching edges are seen. Mains supplies are checked too, input capacitors count, class A and class B have their own radiated limits, and the check shows where a track cuts the ground on the board and how far the current must go around it.
+- **Parts from datasheets:** Upload Datasheet is now in the Component Library, takes PDFs up to 25 MB, and marks every value that was assumed.
 - **True peaks and averages.** The lowest, highest, average and RMS value of every signal now come from every calculated point of the run, not only from the points of the drawn curve. Short voltage spikes and fast ripple show in full. Waveforms has a [shaded area](user-guide.md) for how far a signal went between the points of the line. The design check, Compare, Measure and the answers to your AI assistant use these values too. A part that is close to its limit may now get a warning it did not get before.
 - **Small ripple is readable:** the two numbers beside a curve now have enough digits to tell them apart.
 
@@ -57583,9 +57592,9 @@ Circuit, Schematic and PCB show the same project. A change in one appears in the
 
 Try it: a 5 V source, a 1 kΩ resistor and a 1 µF capacitor. After 1 ms the capacitor is at about 3.16 V, and after 5 ms at 4.97 V.
 
-**File > Examples** has 118 ready circuits: converters, rectifiers, AC controllers, motors and control loops. All are built from real parts. Where something is controlled, a program on a real microcontroller board does it (Arduino Uno, NUCLEO-F401RE or STM32F4 Discovery); plain rectifiers and motors straight on a supply need none. [See what each one should show](https://studio.tumpudi.in/docs/tested-examples.html).
+**File > Examples** has 119 ready circuits: converters, rectifiers, AC controllers, motors and control loops. All are built from real parts. Where something is controlled, a program on a real microcontroller board does it (Arduino Uno, NUCLEO-F401RE or STM32F4 Discovery); plain rectifiers and motors straight on a supply need none. [See what each one should show](https://studio.tumpudi.in/docs/tested-examples.html).
 
-Large examples (over 40 parts) open with labels for the control signals, and with ground and supply symbols at each pin, so fewer wires cross. A label shows the name of its connection; click it to see every pin it joins. To see every connection as a wire, use **Organise** and switch off **Tools > Schematic layout > Use distributed power and ground symbols**.
+Large examples (over 40 parts) open with labels for the control signals, and with ground and supply symbols at each pin, so fewer wires cross. A label shows the name of its connection; click it to see every pin it joins. To see every connection as a wire, use **Organise** and choose **Traditional Wiring**.
 
 ## Real parts first
 
@@ -57627,7 +57636,7 @@ On a Studio installed on your own computer, the library also holds about 51,000 
 
 | Choice | Does |
 |---|---|
-| Auto organise circuit | Places the parts again and draws the wires. It asks first how to draw connections: all as wires, power as wires and control signals as labels, or as on the PCB |
+| Auto organise circuit (also the **Organise** button) | Places the parts again and draws the wires. It asks first how to draw connections (see below). Only the view on screen changes |
 | Optimise wiring only | Draws the wires again. No part moves |
 | Compact circuit | Moves the parts closer together |
 | Organise selection | Tidies only the selected parts |
@@ -57636,6 +57645,16 @@ On a Studio installed on your own computer, the library also holds about 51,000 
 | Use distributed power and ground symbols | A ground symbol at each ground pin instead of one long line |
 | Check layout quality… | A score out of 100, with what to improve |
 | Restore previous layout | Takes the last tidy-up back |
+
+**Three ways to draw connections:**
+
+| Way | What you see |
+|---|---|
+| Traditional Wiring | Every connection is a wire you can follow from pin to pin. The usual choice for up to 25 parts |
+| Control Signals as Labels | Ground, input and supplies stay connected by wires. Only control signals become labels |
+| By Block (for PCB) | Each block (power stage, driver, controller, feedback, supply) stands on its own with a title, joined to the others by labels. The usual choice for larger circuits. Parts in one block belong close together on the board |
+
+When a drawing is already in blocks, changing the way moves no part, unless you tick **Place the Parts Again**. Circuit and Schematic use the same arrangement, so you find each part in the same place in both.
 
 ## Keys
 
@@ -57690,15 +57709,17 @@ Place a **live slider** (Component Library, Signals & test inputs) and press Run
 
 ## Your own parts and blocks
 
-**Design > Make a part…** has five ways in:
+**Design > Make a part…** has five ways in. When a search in the Component Library finds nothing, **New component? Upload Datasheet** there opens the first one directly:
 
 | Way | For |
 |---|---|
-| From the datasheet PDF | Choose the maker's PDF. The Studio reads the type (MOSFET, transistor, IGBT, diode or Zener), the name, the package and the main values, and shows the page and line of each one. Correct anything that looks wrong, then **Make and place it**. Works with text PDFs, not scanned pages |
+| From the datasheet PDF | Choose the maker's PDF, up to 25 MB. The Studio reads the type (MOSFET, transistor, IGBT, diode or Zener), the name, the package and the main values, and shows the page and line of each one. Correct anything that looks wrong, then **Make and place it**. It needs a PDF with text, not a scan, and one that opens without a password |
 | From Python or C code | A part whose behaviour you write yourself, such as a regulator, a sensor or a fuse. Name its pins and choose which pins it drives (as a voltage or a current). Your `step` code runs at every time step. **Check** finds mistakes by line number. Samples show the pattern |
 | From the datasheet ratings | A MOSFET or transistor not in the library: its voltage, current, on resistance and gate charge. It stays in your Component Library, in this browser |
 | From a SPICE model | A maker's model file (.lib, .mod, .cir, .txt). Check the pin order |
 | From datasheet values | A diode, an NTC thermistor or a simple op-amp |
+
+**When the datasheet does not give a value.** The main ratings (voltage and current) must be typed in: the Studio never guesses what a part can take. For any other value, type it, or leave the box empty: the typical value shown in the box is used, and the part says which values were assumed. Never type a random number.
 
 **Design > Group into a block…** turns the selected parts into one block with a pin for each wire that leaves it, and for each named wire inside. Copy and paste the block to reuse it. **Design > Ungroup the block** puts the parts back.
 
@@ -57743,12 +57764,12 @@ After every run, **Results** has a **Design check** of the whole circuit:
 |---|---|
 | Stress | Each part against its ratings: voltage, current, power, gate voltage. Over 80 % is a warning, over 100 % a problem, with advice. **Show** selects the part |
 | Temperatures | An estimate of each part's temperature at the surrounding air temperature, and the heatsink needed if it is too hot |
-| Conducted emissions | The noise each supply sees, against the CISPR 32 limits, as a plot, with the filter needed. It needs a step small enough to show 150 kHz and above |
+| Conducted emissions | The noise each supply sees, against the CISPR 32 limits, from 150 kHz to 30 MHz as a plot, with the filter needed. It is worked out from every calculated step of the run. Capacitors placed right across the supply count, with 15 nH for their leads |
 | Fast switching wires | The wires that switch fastest: keep them short on the board |
 
-After the board is routed (PCB view), the next run checks the board as well: each switching loop's area gives an estimate of the radiated field at 3 m, and the copper around each part, with the vias under it, lowers its temperature. The heading then says **with the routed board**.
+After the board is routed (PCB view), the next run checks the board as well: each switching loop's area gives an estimate of the radiated field at 3 m, against the class A or class B limit you chose. The Studio follows the current back through the ground copper: where another track or a row of pins cuts the ground, the current must go around it and the loop grows. The table names the place and the track that makes the cut, and an orange dashed circle marks it on the board. The copper around each part, with the vias under it, lowers its temperature. The heading then says **with the routed board**.
 
-These are screening estimates to find problems early, not a test lab result. Emissions cover differential noise only (no common mode). The radiated estimate treats each track as a small loop with a 20 ns edge if the run step cannot show the real edge. Temperatures use typical package values.
+These are screening estimates to find problems early, not a test lab result. Emissions cover differential noise only (no common mode). Noise that leaves on the cables (common mode) is often what fails a real test, so keep switching copper small and the ground under it whole. The radiated estimate treats each track as a small loop over the reflecting floor of a test site, with the switching edges of the run. Temperatures use typical package values.
 
 After a run with ideal switches, **Results** also lists how often each switch turned on and off, and how many turn-ons were at almost zero voltage.
 
@@ -57767,18 +57788,37 @@ After a run with ideal switches, **Results** also lists how often each switch tu
 ## PCB
 
 1. Switch to **PCB**. Parts arrive from the schematic with their footprints.
-2. Choose **Automatic board** or **My board** at the top right (see below).
+2. Answer the **Board Setup** questions (see below), and choose **Automatic board** or **My board** at the top right.
 3. **Place**: by hand, or let the Studio do it.
 4. **Route**: by hand, or let the Studio do it.
 5. **Check**, then export the manufacturing files (Gerber).
+
+**Board Setup.** The first automatic board asks two things. **Change** beside the board's summary opens them again.
+
+| Question | Choices |
+|---|---|
+| How many copper layers? | **1**: copper only at the bottom, the simplest to make yourself; where tracks cross you solder a short wire on top. **2** (usual): tracks on top and ground at the bottom. **4**: a full ground layer inside, and one more for tracks. **6**: for very dense boards |
+| How is the controller fitted? | **An external module**: the whole board plugs in. **Built in, only the chip**: the bare chip is soldered on your PCB, with the parts it needs added for you. **Off the board**: only a pin header |
+
+The example **Asynchronous buck converter with the STM32 chip** shows the same converter drawn with the bare chip.
+
+**How the automatic board places parts.** Each switching loop stays short, each driver sits close to its transistor, small parts stand beside the chip they belong to, and supply and load connectors go to the edges. Parts stand in rows. A motor shaft is not a wire, so it gets no terminal.
+
+**How it draws tracks.** Tracks run on top where they can, so that the ground at the bottom stays in one piece. That keeps the board quiet. A via (a plated hole to the other side) is used only where going around would be much longer, and least of all in power tracks. In a crowded board some connections can stay open: they are listed under **Check**, and you can draw them by hand.
 
 **Automatic board or My board.** The switch at the top right of the board shows one or the other. The automatic board is made for you from the circuit. Your own board is kept apart, so looking at the automatic one never changes it. **Use as my board** takes the automatic one over, so that you can go on from it. **Make a new one** tries again. Both are saved with the project. Checks, runs and files always use the board on screen.
 
 **Change anything by hand.** Drag, turn (R) and flip (F) parts. Draw tracks with **Track**; V continues on the other side with a via. **Via**, **Copper fill**, **Pad**, **Hole** and **Keep-out** are beside it. Automatic routing keeps the tracks you drew when **Keep tracks I drew or locked** is ticked. Undo takes back any automatic step.
 
+**Goal of the automatic routing.** A via costs money and space; a track on the ground side cuts the ground copper and adds noise. The goal decides between the two. **Balanced** weighs both. **Low cost** saves vias where it can, with wide gaps. **Fast signals** keeps the ground whole, for the least noise, and uses more vias. **Compact** makes a small board, **Cooler** wide tracks.
+
 **Vias under hot parts.** Vias are small holes with copper walls. Under a part with a metal tab soldered to the board (SOT-223, TO-252), they carry heat to copper on the other side. Automatic routing adds them, with copper on both sides, for the parts that got hot in the last run, or for every such part before the first run. For your own board, click the part and press **Add vias under this part**; they move with the part. The temperature check counts them only when they reach copper of the same net on the other side, and says how much copper counts. They do little for a part that stands on its pins (TO-220): use a heat sink. Ask your board maker to fill or cover holes that lie in a pad.
 
-The **2D / 3D** switch beside it shows the finished board in 3D. Turn it with the mouse and zoom with the wheel. It is for looking only: choose a tool or press Esc to go back to 2D and edit. A board can have 2, 4 or 6 copper layers.
+**2D, 3D and Layers.** The switch above the board has three views. **2D** is for editing. **3D** shows the finished board; turn it with the mouse and zoom with the wheel. **Layers** shows every copper layer above the next, with the vias that join them. Choose a layer there to draw on it alone.
+
+**Draw layer by layer.** Every copper layer has its own colour. In the **Layers** list on the left, click a layer to work on it, and choose **Only the active one** to see only its tracks.
+
+**Parts Table** (bottom panel) lists every part with its name, package, pad sizes and hole sizes. Filter it by layer or by holes, and save it as a spreadsheet.
 
 Always compare the files with the rules of your board maker before you order.
 
@@ -58047,7 +58087,7 @@ They are hidden in the Component Library. The switch "Show ideal blocks" at the 
 
 ## The AI assistant follows the same rule
 Its part search leaves ideal blocks out. It may place one only with a reason (ideal_because), and it can make parts from a datasheet (part_from_datasheet).
-The [ready examples](tested-examples.md) follow the rule too: all 118 are built from real parts, and wherever something is controlled, a program on a real microcontroller board does it.
+The [ready examples](tested-examples.md) follow the rule too: all 119 are built from real parts, and wherever something is controlled, a program on a real microcontroller board does it.
 
 ## Microcontroller as a chip on your board
 An Arduino Uno or Nano in the schematic can go on the PCB as the bare ATmega328P chip instead of the whole board: select it in the PCB view, then Properties > Fit as > Only the chip. The 16 MHz crystal, its two 22 pF capacitors, the decoupling capacitors, the reset resistor, an ISP programming header and a 5 V input are added for you. An ATtiny85 is always fitted as the chip.
@@ -58065,7 +58105,7 @@ An Arduino Uno or Nano in the schematic can go on the PCB as the bare ATmega328P
 - **It sizes the cooling.** For a hot part it shows the surface needed in still air, with a fan and with liquid, in aluminium or copper, and a ready-made heat sink that fits. You can also test your own heat sink file.
 - **It checks the finished board.** Part temperatures with the copper and vias around them, and an estimate of electrical noise against the CISPR 32 limits.
 - **It shows its own accuracy.** 23 circuits are compared with their exact answers, and the poor results are published too: [accuracy benchmark](benchmark.md).
-- **You do not start from zero.** 118 [ready examples](tested-examples.md): converters, chargers, inverters, motor drives and more, each with its steps, results and wiring.
+- **You do not start from zero.** 119 [ready examples](tested-examples.md): converters, chargers, inverters, motor drives and more, each with its steps, results and wiring.
 
 ## Compared with MATLAB/Simulink and Proteus
 | | Engineering Studio | MATLAB, Simulink and Simscape Electrical | Proteus |
@@ -58101,9 +58141,9 @@ MATLAB and Simulink are trademarks of The MathWorks, Inc. Proteus is a product o
 <!-- tested-examples.md -->
 # Ready examples
 
-118 examples, all from real parts. 106 of them run a program on a real microcontroller board; the other 12 have nothing to control, such as plain rectifiers and motors on the mains. Open one with **File > Examples**, or let an AI assistant copy it with `get_example`. Change it, run it again, and see what happens.
+119 examples, all from real parts. 107 of them run a program on a real microcontroller board; the other 12 have nothing to control, such as plain rectifiers and motors on the mains. Open one with **File > Examples**, or let an AI assistant copy it with `get_example`. Change it, run it again, and see what happens.
 
-Every example was run on 2026-12-24 with the limits every visitor has. The table shows the first measured value: the average over the last quarter of the run. Click a name for the steps, all results with their curves, the parts and the wiring.
+Every example was run on 2026-12-25 with the limits every visitor has. The table shows the first measured value: the average over the last quarter of the run. Click a name for the steps, all results with their curves, the parts and the wiring.
 
 ## The first circuit: RC
 Place a 5 V DC source, a 1 kΩ resistor and a 1 µF capacitor. Source negative and capacitor negative go to ground, source positive to the resistor, and the other end of the resistor to the capacitor. Run 4 ms. The capacitor reaches about 3.16 V after 1 ms, 4.32 V after 2 ms and 4.91 V after 4 ms.
@@ -58123,7 +58163,8 @@ One input supply and a program on a microcontroller board that measures the outp
 | [Battery charger, 24 V to 2 cells (buck)](examples/converter_cccv_buck.html) | Voltage at Rsh, pin N: 7.42 V | NUCLEO-F401RE | 30 |
 | [Battery charger, 12 V to 4 cells (boost)](examples/converter_cccv_boost.html) | Voltage at Rsh, pin N: 16.8 V | NUCLEO-F401RE | 25 |
 | [LLC converter, 8 V output](examples/converter_llc_frequency.html) | Output voltage (Cout, pin P): 8.26 V | NUCLEO-F401RE | 45 |
-| [Buck converter](examples/converter_buck.html) | Output voltage (Cout, pin P): 12 V | NUCLEO-F401RE | 24 |
+| [Asynchronous buck converter](examples/converter_buck.html) | Output voltage (Cout, pin P): 12 V | NUCLEO-F401RE | 24 |
+| [Asynchronous buck converter with the STM32 chip](examples/converter_buck_chip.html) | Output voltage (Cout, pin P): 12 V | STM32F401RE | 36 |
 | [Boost converter](examples/converter_boost.html) | Output voltage (Cout, pin P): 24 V | NUCLEO-F401RE | 18 |
 | [Inverting buck-boost converter](examples/converter_buck_boost.html) | Voltage at Cout, pin N: -12 V | NUCLEO-F401RE | 25 |
 | [Synchronous buck converter](examples/converter_sync_buck.html) | Output voltage (Cout, pin P): 12 V | NUCLEO-F401RE | 25 |
@@ -58302,7 +58343,7 @@ The result comes from part models, not from a built board. Check the design agai
 > Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
 
 ## What it is
-CC-CV charger for a 2S lithium-ion pack (two Molicel INR-18650-P28A, 8.4 V) from 24 V: buck with an IRLZ44N high-side switch through the LM5109B, Schottky freewheel diode, 50 mohm shunt + INA240A1 for the charge current. The pack starts half full, so the charger runs in its constant-current phase at 1.5 A. The output capacitor starts at the pack voltage (pack connected).
+CC-CV charger for a 2S lithium-ion pack (two Molicel INR-18650-P28A, 8.4 V) from 24 V: buck with an IRLZ44N high-side switch through the LM5109B, a second IRLZ44N as the low-side switch (synchronous, 250 ns dead time), 50 mohm shunt + INA240A1 for the charge current. The pack starts half full, so the charger runs in its constant-current phase at 1.5 A. The output capacitor starts at the pack voltage (pack connected). Why synchronous here: the pack is only about 7.4 V and the charge current is 1.5 A, so a diode would carry the current for more than half of each cycle and waste about 0.4 W. The lower MOSFET drops far less voltage. The current loop measures the charge current all the time, so the program can keep it from flowing back out of the pack.
 
 ## How to use it
 1. In the Studio choose **File > Examples > DC converters > Battery charger, 24 V to 2 cells (buck)**. An AI assistant uses `get_example` with the key `converter_cccv_buck`.
@@ -58340,7 +58381,7 @@ The result comes from part models, not from a built board. Check the design agai
 > Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
 
 ## What it is
-CC-CV charger for a 4S lithium-ion pack (four Molicel INR-18650-P28A, 16.8 V) from 12 V: boost with an IRLZ44N low-side switch through the LM5109B, Schottky output diode, 50 mohm shunt + INA240A1. The pack starts nearly full (99 %), so the charger holds 16.8 V and the current is below the 1.5 A limit: the constant-voltage phase. The output capacitor starts at the pack voltage (pack connected).
+CC-CV charger for a 4S lithium-ion pack (four Molicel INR-18650-P28A, 16.8 V) from 12 V: boost with an IRLZ44N low-side switch through the LM5109B, Schottky output diode, 50 mohm shunt + INA240A1. The pack starts nearly full (99 %), so the charger holds 16.8 V and the current is below the 1.5 A limit: the constant-voltage phase. The output capacitor starts at the pack voltage (pack connected). It is asynchronous: a Schottky diode leads to the pack, not a second MOSFET. Why: the diode lets current flow only towards the battery, so the pack cannot discharge back into the supply through the converter, and one low-side gate signal is enough. A synchronous version loses less power but must switch its upper MOSFET off in time to stop that reverse current.
 
 ## How to use it
 1. In the Studio choose **File > Examples > DC converters > Battery charger, 12 V to 4 cells (boost)**. An AI assistant uses `get_example` with the key `converter_cccv_boost`.
@@ -58378,7 +58419,7 @@ The result comes from part models, not from a built board. Check the design agai
 > Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
 
 ## What it is
-Isolated 24 V to 8 V resonant converter. The switches always run at half and half; the program keeps the output steady by changing the frequency. The output is sent back across the isolation with a TL431 and an optocoupler.
+Isolated 24 V to 8 V resonant converter. The switches always run at half and half; the program keeps the output steady by changing the frequency. The output is sent back across the isolation with a TL431 and an optocoupler. The output uses two diodes, not synchronous rectifiers. Why: MOSFETs in their place would need gate signals on the isolated side, timed to the switches on the input side. The price is about 0.7 W in the diodes, near 8 % of the output power; at higher currents or lower output voltages synchronous rectifiers pay off.
 
 ## How to use it
 1. In the Studio choose **File > Examples > DC converters > LLC converter, 8 V output**. An AI assistant uses `get_example` with the key `converter_llc_frequency`.
@@ -58410,15 +58451,15 @@ The result comes from part models, not from a built board. Check the design agai
 
 
 <!-- examples/converter_buck.md -->
-# Buck converter
+# Asynchronous buck converter
 
 > Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
 
 ## What it is
-24 V to 12 V, 1 A buck: one IRLZ44N high-side switch through the LM5109B high side, Schottky freewheel diode.
+Asynchronous (non-synchronous) buck converter: it steps 24 V down to 12 V at 1 A. One MOSFET (IRLZ44N) switches the input. When it turns off, the Schottky diode D1 carries the inductor current by itself, so one PWM signal is enough. How it differs from a synchronous buck: there a second MOSFET takes the place of D1. That wastes less power as heat, because a MOSFET that is on drops less voltage than a diode, but it needs a second gate signal and a short dead time so that both MOSFETs are never on together. Why asynchronous here: at 1 A the diode costs only about 0.2 W, under 2 % of the 12 W output, and there is no second MOSFET that could short the supply when the timing is wrong. That makes it the simpler and safer circuit to start with. Choose the synchronous form when the current is several amperes or the output voltage is low, because there the diode loss counts. The example "Synchronous buck converter" does the same job that way.
 
 ## How to use it
-1. In the Studio choose **File > Examples > DC converters > Buck converter**. An AI assistant uses `get_example` with the key `converter_buck`.
+1. In the Studio choose **File > Examples > DC converters > Asynchronous buck converter**. An AI assistant uses `get_example` with the key `converter_buck`.
 2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 45 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
@@ -58446,13 +58487,50 @@ feed-forward, active damping of the output filter (KD), and a 5 ms soft start.
 The result comes from part models, not from a built board. Check the design against the datasheets and measure a prototype before you use it.
 
 
+<!-- examples/converter_buck_chip.md -->
+# Asynchronous buck converter with the STM32 chip
+
+> Real parts, controlled by a program on an STM32F401RE. Tested on 2026-12-25.
+
+## What it is
+The asynchronous buck converter (24 V to 12 V, 1 A) with the bare STM32F401RET6 chip on the board instead of a NUCLEO board: same power stage, same program, same result. The chip needs what the NUCLEO board had on it: a capacitor at every supply pin, a 4.7 µF capacitor at VCAP1 for its core supply, a capacitor at the reset pin NRST, a resistor that holds BOOT0 low so that the program starts from flash, and a header to load the program. The reset capacitor charges through the resistor inside the chip, so the program starts about 5 ms after the supply. Why asynchronous here: at 1 A the diode costs only about 0.2 W, under 2 % of the 12 W output, and there is no second MOSFET that could short the supply when the timing is wrong. The example "Synchronous buck converter" does the same job with a second MOSFET.
+
+## How to use it
+1. In the Studio choose **File > Examples > DC converters > Asynchronous buck converter with the STM32 chip**. An AI assistant uses `get_example` with the key `converter_buck_chip`.
+2. Press **Run** and confirm that you trust the program. It simulates 17 ms and can take up to about 85 seconds of computing.
+3. Read **Waveforms** and compare with the results below.
+4. Double-click the board to read or change its program, then run again.
+
+## What you should see
+Average over the last quarter of the run, with the lowest and highest value in brackets:
+
+- Output voltage (Cout, pin P): 12 V
+- Voltage at Q1, pin S: 12.5 V (-0.425 to 24)
+
+## Parts
+36 parts: DC supply; LM7812; TLV1117-33; M20-9990546; LM5109B gate driver; STPS1H100; IRLZ44N MOSFET; 1N5822; 8 resistors, 18 capacitors, 1 inductor; STM32F401RE.
+
+## The program
+Written in C. From its first lines:
+
+```
+Buck 24 V -> 12 V, 1 A, on the bare STM32F401RET6 chip (16 MHz HSI clock after reset).
+TIM1 CH1 on PA8 (pin 41) -> LM5109B HI, 50 kHz. The low-side input LI is tied to ground: a Schottky diode freewheels.
+TIM2 interrupts every 100 us: read the output through its divider on PA0 (pin 14), integral control with
+feed-forward, active damping of the output filter (KD), and a 5 ms soft start.
+```
+
+## Limits
+The result comes from part models, not from a built board. Check the design against the datasheets and measure a prototype before you use it.
+
+
 <!-- examples/converter_boost.md -->
 # Boost converter
 
 > Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
 
 ## What it is
-12 V to 24 V, 0.5 A boost: IRLZ44N low-side switch through the LM5109B low side, Schottky output diode.
+12 V to 24 V, 0.5 A boost: IRLZ44N low-side switch through the LM5109B low side, Schottky output diode. It is asynchronous: the Schottky diode D1 carries the current to the output, not a second MOSFET. Why: at 0.5 A output the diode costs only about 0.2 W of the 12 W output, and the one MOSFET has its source at ground, so its gate is easy to drive. A MOSFET in place of D1 would need a high-side drive with a bootstrap capacitor and a dead time. Choose the synchronous form when the current is several amperes or the output voltage is low, because there the diode loss counts. The example "Synchronous boost converter" shows it.
 
 ## How to use it
 1. In the Studio choose **File > Examples > DC converters > Boost converter**. An AI assistant uses `get_example` with the key `converter_boost`.
@@ -58489,7 +58567,7 @@ The result comes from part models, not from a built board. Check the design agai
 > Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
 
 ## What it is
-24 V to -12 V, 1 A inverting buck-boost: high-side P-channel FQP27P06, 100 uH inductor to ground, Schottky diode.
+24 V to -12 V, 1 A inverting buck-boost: high-side P-channel FQP27P06, 100 uH inductor to ground, Schottky diode. It is asynchronous: the Schottky diode D1 does the work of a second switch. Why: one gate signal is enough and no dead time is needed. The price is about 0.6 W in the diode, near 5 % of the 12 W output. A MOSFET in place of D1 would save most of that, but its source sits at the negative output, so it needs a gate drive that follows that voltage.
 
 ## How to use it
 1. In the Studio choose **File > Examples > DC converters > Inverting buck-boost converter**. An AI assistant uses `get_example` with the key `converter_buck_boost`.
@@ -58526,7 +58604,7 @@ The result comes from part models, not from a built board. Check the design agai
 > Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
 
 ## What it is
-24 V to 12 V, 1 A synchronous buck: NUCLEO-F401RE + LM5109B + two IRLZ44N, closed loop on the output voltage.
+24 V to 12 V, 1 A synchronous buck: NUCLEO-F401RE + LM5109B + two IRLZ44N, closed loop on the output voltage. Why synchronous: the lower MOSFET takes the place of the diode in the asynchronous buck converter and drops far less voltage (22 mohm, about 0.02 V at 1 A, where a Schottky diode drops about 0.4 V). The program keeps a short dead time so that both MOSFETs are never on together. At 1 A this saves only about 0.2 W; at higher currents and low output voltages it is the normal choice.
 
 ## How to use it
 1. In the Studio choose **File > Examples > DC converters > Synchronous buck converter**. An AI assistant uses `get_example` with the key `converter_sync_buck`.
@@ -58567,7 +58645,7 @@ The result comes from part models, not from a built board. Check the design agai
 > Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
 
 ## What it is
-12 V to 24 V, 0.5 A synchronous boost: LM5109B + two IRLZ44N; the upper MOSFET replaces the diode.
+12 V to 24 V, 0.5 A synchronous boost: LM5109B + two IRLZ44N; the upper MOSFET replaces the diode. Why synchronous: the upper MOSFET drops far less voltage than the diode of the asynchronous boost converter. It needs the high-side output of the driver with its bootstrap capacitor, and a short dead time so that both MOSFETs are never on together. At this small current it saves only about 0.2 W; at higher currents it is the normal choice.
 
 ## How to use it
 1. In the Studio choose **File > Examples > DC converters > Synchronous boost converter**. An AI assistant uses `get_example` with the key `converter_sync_boost`.
@@ -58641,7 +58719,7 @@ The result comes from part models, not from a built board. Check the design agai
 > Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
 
 ## What it is
-24 V to 12 V, 1 A SEPIC: low-side IRLZ44N, two 100 uH inductors, 10 uF coupling capacitor, Schottky diode.
+24 V to 12 V, 1 A SEPIC: low-side IRLZ44N, two 100 uH inductors, 10 uF coupling capacitor, Schottky diode. It is asynchronous: the Schottky diode D1 does the work of a second switch. Why: one low-side gate signal is enough and no dead time is needed. The price is about 0.6 W in the diode, near 5 % of the 12 W output. A MOSFET in place of D1 would save most of that, but it sits at the output side, so it needs a high-side gate drive.
 
 ## How to use it
 1. In the Studio choose **File > Examples > DC converters > SEPIC converter**. An AI assistant uses `get_example` with the key `converter_sepic`.
@@ -58678,7 +58756,7 @@ The result comes from part models, not from a built board. Check the design agai
 > Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
 
 ## What it is
-24 V to -12 V, 1 A Cuk: low-side IRLZ44N, two 100 uH inductors, 10 uF transfer capacitor; the output is negative.
+24 V to -12 V, 1 A Cuk: low-side IRLZ44N, two 100 uH inductors, 10 uF transfer capacitor; the output is negative. It is asynchronous: the Schottky diode D1 does the work of a second switch. Why: one gate signal is enough and no dead time is needed. The price is about 0.6 W in the diode, near 5 % of the 12 W output. A MOSFET in place of D1 would save most of that, but its source is not at ground, so it needs a floating gate drive.
 
 ## How to use it
 1. In the Studio choose **File > Examples > DC converters > Ćuk converter**. An AI assistant uses `get_example` with the key `converter_cuk`.
@@ -58715,7 +58793,7 @@ The result comes from part models, not from a built board. Check the design agai
 > Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
 
 ## What it is
-24 V to 12 V, 1 A Zeta: high-side P-channel FQP27P06 with a transistor level shifter, two 100 uH inductors.
+24 V to 12 V, 1 A Zeta: high-side P-channel FQP27P06 with a transistor level shifter, two 100 uH inductors. It is asynchronous: the Schottky diode D1 does the work of a second switch. Why: one gate signal is enough and no dead time is needed. The price is about 0.6 W in the diode, near 5 % of the 12 W output. A MOSFET in place of D1 would save most of that, but it needs a second gate signal and a dead time.
 
 ## How to use it
 1. In the Studio choose **File > Examples > DC converters > Zeta converter**. An AI assistant uses `get_example` with the key `converter_zeta`.
@@ -58752,7 +58830,7 @@ The result comes from part models, not from a built board. Check the design agai
 > Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
 
 ## What it is
-24 V to 12 V, 2 A two-phase buck: two LM5109B high sides, two IRLZ44N, two Schottky diodes, two 100 uH inductors, half a period apart, so the output ripple partly cancels and each phase carries half of the current.
+24 V to 12 V, 2 A two-phase buck: two LM5109B high sides, two IRLZ44N, two Schottky diodes, two 100 uH inductors, half a period apart, so the output ripple partly cancels and each phase carries half of the current. It is asynchronous: each phase has a Schottky diode, not a second MOSFET. Why: each phase carries only 1 A, so each diode costs about 0.2 W, under 2 % of the output in all, and two gate signals are enough. A synchronous version would need four, with dead times. Choose the synchronous form when the current is several amperes or the output voltage is low, because there the diode loss counts.
 
 ## How to use it
 1. In the Studio choose **File > Examples > DC converters > Interleaved buck converter**. An AI assistant uses `get_example` with the key `converter_interleaved_buck`.
@@ -58790,7 +58868,7 @@ The result comes from part models, not from a built board. Check the design agai
 > Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
 
 ## What it is
-12 V to 24 V, 1 A two-phase boost: two LM5109B low sides, two IRLZ44N, two Schottky diodes, two 100 uH inductors, half a period apart.
+12 V to 24 V, 1 A two-phase boost: two LM5109B low sides, two IRLZ44N, two Schottky diodes, two 100 uH inductors, half a period apart. It is asynchronous: each phase has a Schottky diode, not a second MOSFET. Why: each diode costs only about 0.2 W, under 2 % of the output in all, and two low-side gate signals are enough. A synchronous version would need four, two of them high-side, with dead times. Choose the synchronous form when the current is several amperes or the output voltage is low, because there the diode loss counts.
 
 ## How to use it
 1. In the Studio choose **File > Examples > DC converters > Interleaved boost converter**. An AI assistant uses `get_example` with the key `converter_interleaved_boost`.
@@ -58828,7 +58906,7 @@ The result comes from part models, not from a built board. Check the design agai
 > Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
 
 ## What it is
-24 V to 12 V, 1 A isolated flyback: IRF640N with RCD clamp, custom 200 uH : 72 uH (1 : 0.6) transformer, TL431 + PC817 feedback.
+24 V to 12 V, 1 A isolated flyback: IRF640N with RCD clamp, custom 200 uH : 72 uH (1 : 0.6) transformer, TL431 + PC817 feedback. The output uses a Schottky diode, not a synchronous rectifier. Why: a MOSFET in its place would need a gate signal on the isolated side, timed to the switch on the input side. The price is about 0.7 W in the diode, near 6 % of the 12 W output; at higher currents a synchronous rectifier pays off.
 
 ## How to use it
 1. In the Studio choose **File > Examples > DC converters > Flyback converter**. An AI assistant uses `get_example` with the key `converter_flyback`.
@@ -58865,7 +58943,7 @@ The result comes from part models, not from a built board. Check the design agai
 > Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
 
 ## What it is
-24 V to 12 V, 1 A isolated forward: IRF640N (200 V), custom transformer with a 1:1 reset winding (1 : 1.5 to the output), two Schottky diodes and a 100 uH output inductor, TL431 + PC817 feedback.
+24 V to 12 V, 1 A isolated forward: IRF640N (200 V), custom transformer with a 1:1 reset winding (1 : 1.5 to the output), two Schottky diodes and a 100 uH output inductor, TL431 + PC817 feedback. The output uses two Schottky diodes, not synchronous rectifiers. Why: MOSFETs in their place would need gate signals on the isolated side, timed to the switch on the input side. The price is about 0.7 W in the diodes, near 6 % of the 12 W output; at higher currents synchronous rectifiers pay off.
 
 ## How to use it
 1. In the Studio choose **File > Examples > DC converters > Forward converter**. An AI assistant uses `get_example` with the key `converter_forward`.
@@ -58902,7 +58980,7 @@ The result comes from part models, not from a built board. Check the design agai
 > Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
 
 ## What it is
-24 V to 12 V, 1 A isolated push-pull: two IRF640N (200 V) on a centre-tapped custom transformer, one LM5109B driving both (HS tied to ground, so HO is a second low-side output), full-wave rectifier with MUR120 ultrafast diodes, 100 uH, TL431 + PC817 feedback.
+24 V to 12 V, 1 A isolated push-pull: two IRF640N (200 V) on a centre-tapped custom transformer, one LM5109B driving both (HS tied to ground, so HO is a second low-side output), full-wave rectifier with MUR120 ultrafast diodes, 100 uH, TL431 + PC817 feedback. The output uses two diodes, not synchronous rectifiers. Why: MOSFETs in their place would need gate signals on the isolated side, timed to the switches on the input side. The price is about 0.9 W in the diodes, near 7 % of the output power; at higher currents or lower output voltages synchronous rectifiers pay off.
 
 ## How to use it
 1. In the Studio choose **File > Examples > DC converters > Push-pull converter**. An AI assistant uses `get_example` with the key `converter_push_pull`.
@@ -58939,7 +59017,7 @@ The result comes from part models, not from a built board. Check the design agai
 > Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
 
 ## What it is
-24 V to 12 V, 1 A isolated half bridge: LM5109B with bootstrap and two IRLZ44N, two 10 uF film capacitors split the input, custom transformer 1 : 1.5 : 1.5, full-wave Schottky rectifier, TL431 + PC817 feedback.
+24 V to 12 V, 1 A isolated half bridge: LM5109B with bootstrap and two IRLZ44N, two 10 uF film capacitors split the input, custom transformer 1 : 1.5 : 1.5, full-wave Schottky rectifier, TL431 + PC817 feedback. The output uses two diodes, not synchronous rectifiers. Why: MOSFETs in their place would need gate signals on the isolated side, timed to the switches on the input side. The price is about 0.7 W in the diodes, near 6 % of the output power; at higher currents or lower output voltages synchronous rectifiers pay off.
 
 ## How to use it
 1. In the Studio choose **File > Examples > DC converters > Half-bridge converter**. An AI assistant uses `get_example` with the key `converter_half_bridge`.
@@ -58976,7 +59054,7 @@ The result comes from part models, not from a built board. Check the design agai
 > Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
 
 ## What it is
-24 V to 12 V, 1 A isolated full bridge: two LM5109B half bridges (four IRLZ44N), custom transformer 1 : 0.75 : 0.75, full-wave Schottky rectifier, TL431 + PC817 feedback. Diagonal switches are on together.
+24 V to 12 V, 1 A isolated full bridge: two LM5109B half bridges (four IRLZ44N), custom transformer 1 : 0.75 : 0.75, full-wave Schottky rectifier, TL431 + PC817 feedback. Diagonal switches are on together. The output uses two diodes, not synchronous rectifiers. Why: MOSFETs in their place would need gate signals on the isolated side, timed to the switches on the input side. The price is about 0.7 W in the diodes, near 6 % of the output power; at higher currents or lower output voltages synchronous rectifiers pay off.
 
 ## How to use it
 1. In the Studio choose **File > Examples > DC converters > Full-bridge converter**. An AI assistant uses `get_example` with the key `converter_full_bridge`.
@@ -59013,7 +59091,7 @@ The result comes from part models, not from a built board. Check the design agai
 > Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
 
 ## What it is
-24 V to 12 V, 1 A isolated LLC half bridge: LM5109B + two IRLZ44N, resonant tank 10 uH + 390 nF (about 80 kHz), custom transformer with 60 uH magnetising inductance, centre-tapped output with MUR120 ultrafast diodes, TL431 + PC817 frequency control.
+24 V to 12 V, 1 A isolated LLC half bridge: LM5109B + two IRLZ44N, resonant tank 10 uH + 390 nF (about 80 kHz), custom transformer with 60 uH magnetising inductance, centre-tapped output with MUR120 ultrafast diodes, TL431 + PC817 frequency control. The output uses two diodes, not synchronous rectifiers. Why: MOSFETs in their place would need gate signals on the isolated side, timed to the switches on the input side. The price is about 0.9 W in the diodes, near 7 % of the output power; at higher currents or lower output voltages synchronous rectifiers pay off.
 
 ## How to use it
 1. In the Studio choose **File > Examples > DC converters > LLC converter**. An AI assistant uses `get_example` with the key `converter_llc`.
@@ -59050,7 +59128,7 @@ The result comes from part models, not from a built board. Check the design agai
 > Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
 
 ## What it is
-24 V to 12 V, 1 A isolated series resonant full bridge: two LM5109B half bridges, tank 20 uH + 470 nF (about 52 kHz), custom transformer 1 : 0.6 : 0.6 with a large magnetising inductance, run at or above resonance.
+24 V to 12 V, 1 A isolated series resonant full bridge: two LM5109B half bridges, tank 20 uH + 470 nF (about 52 kHz), custom transformer 1 : 0.6 : 0.6 with a large magnetising inductance, run at or above resonance. The output uses two diodes, not synchronous rectifiers. Why: MOSFETs in their place would need gate signals on the isolated side, timed to the switches on the input side. The price is about 0.7 W in the diodes, near 6 % of the output power; at higher currents or lower output voltages synchronous rectifiers pay off.
 
 ## How to use it
 1. In the Studio choose **File > Examples > DC converters > Series resonant converter**. An AI assistant uses `get_example` with the key `converter_series_resonant`.
@@ -59300,7 +59378,7 @@ The result comes from part models, not from a built board. Check the design agai
 > Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
 
 ## What it is
-Boost converter behind a rectifier with an inner current loop: the input current follows the input voltage, so the power factor is close to 1.
+Boost converter behind a rectifier with an inner current loop: the input current follows the input voltage, so the power factor is close to 1. It is asynchronous: a MUR460 diode leads to the output, not a second MOSFET. Why: the load takes only about 0.4 A, so the diode loss stays small, and one low-side gate signal per stage is enough. The synchronous way, without a diode bridge, is shown in the example "Totem-pole PFC".
 
 ## How to use it
 1. In the Studio choose **File > Examples > Mains, rectifiers and inverters > Boost PFC with current loop**. An AI assistant uses `get_example` with the key `pfc_boost_feedback`.
@@ -59430,7 +59508,7 @@ The result comes from part models, not from a built board. Check the design agai
 > Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
 
 ## What it is
-Boost converter behind a mains-type rectifier with a voltage loop only. The output is steady, but the input current follows the input voltage only roughly. Compare it with the closed-loop version.
+Boost converter behind a mains-type rectifier with a voltage loop only. The output is steady, but the input current follows the input voltage only roughly. Compare it with the closed-loop version. It is asynchronous: a MUR460 diode leads to the output, not a second MOSFET. Why: the load takes only about 0.4 A, so the diode loss stays small, and one low-side gate signal per stage is enough. The synchronous way, without a diode bridge, is shown in the example "Totem-pole PFC".
 
 ## How to use it
 1. In the Studio choose **File > Examples > Mains, rectifiers and inverters > Boost PFC, voltage loop only**. An AI assistant uses `get_example` with the key `pfc_boost`.
@@ -59468,7 +59546,7 @@ The result comes from part models, not from a built board. Check the design agai
 > Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
 
 ## What it is
-Two boost stages that switch half a period apart. Their current ripples partly cancel, so the input current is smoother than with one stage.
+Two boost stages that switch half a period apart. Their current ripples partly cancel, so the input current is smoother than with one stage. It is asynchronous: a MUR460 diode leads to the output, not a second MOSFET. Why: the load takes only about 0.4 A, so the diode loss stays small, and one low-side gate signal per stage is enough. The synchronous way, without a diode bridge, is shown in the example "Totem-pole PFC".
 
 ## How to use it
 1. In the Studio choose **File > Examples > Mains, rectifiers and inverters > Interleaved boost PFC**. An AI assistant uses `get_example` with the key `pfc_interleaved`.

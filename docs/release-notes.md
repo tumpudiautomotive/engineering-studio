@@ -2,6 +2,13 @@
 
 ## 25 December 2026
 
+- **Drawings like in a textbook.** Organise has three ways: Traditional Wiring, Control Signals as Labels, and By Block (for PCB). Drivers stand in the power stage, parts stand in the middle, and Circuit and Schematic show each part in the same place.
+- **Better automatic boards.** The Studio asks how many copper layers you want (1, 2, 4 or 6) and whether the controller is a plug-in board or only the chip. Parts stand in rows, switching loops are short, and there are fewer vias. Motor shafts no longer get a terminal.
+- **Faster automatic routing.** Several tries now run side by side on up to three processor cores, and the path search is compiled. On 43 example boards the total routing time fell by more than a third. A small board such as the flyback converter takes about 15 seconds.
+- **Layers view** shows every copper layer and what joins them. **Parts Table** lists each part with its pads and holes.
+- **New example:** the asynchronous buck converter with a bare STM32 chip. The converter examples now say why they are synchronous or asynchronous.
+- **Better EMI/EMC check.** It now uses every calculated step, so noise up to 30 MHz and the real switching edges are seen. Mains supplies are checked too, input capacitors count, class A and class B have their own radiated limits, and the check shows where a track cuts the ground on the board and how far the current must go around it.
+- **Parts from datasheets:** Upload Datasheet is now in the Component Library, takes PDFs up to 25 MB, and marks every value that was assumed.
 - **True peaks and averages.** The lowest, highest, average and RMS value of every signal now come from every calculated point of the run, not only from the points of the drawn curve. Short voltage spikes and fast ripple show in full. Waveforms has a [shaded area](user-guide.md) for how far a signal went between the points of the line. The design check, Compare, Measure and the answers to your AI assistant use these values too. A part that is close to its limit may now get a warning it did not get before.
 - **Small ripple is readable:** the two numbers beside a curve now have enough digits to tell them apart.
 

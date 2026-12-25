@@ -6,8 +6,8 @@ Automated software tests of Engineering Studio, version 1.1.0-rc4, run on 2026-1
 
 | Group | Passed | Failed | Skipped |
 |---|---|---|---|
-| Python tests | 1229 | 38 | 48 |
-| Window test files | 25 | 0 | 0 |
+| Python tests | 1272 | 38 | 50 |
+| Window test files | 31 | 0 | 0 |
 
 0 test files did not finish within 900 s and are not counted as passed. Skipped tests need tools or hardware that this computer does not have, or were switched off.
 
@@ -27,9 +27,9 @@ Automated software tests of Engineering Studio, version 1.1.0-rc4, run on 2026-1
 - `app/tests/test_hosted_live_preview.py`: 1 failed, 1 passed. test_gate_and_queue_ownership: RuntimeError: Execution disabled
 - `app/tests/test_hosted_workspace.py`: 1 failed, 3 passed. test_assets: AssertionError: unexpectedly None
 - `app/tests/test_license_pdf.py`: 3 failed, 2 passed. test_blank_visual_no_inference: studio_pdf.LayoutUnavailable: PDF layout support not installed; install requirements-pdf-layout.txt; test_plot: studio_pdf.LayoutUnavailable: PDF layout support not installed; install requirements-pdf-layout.txt; test_table_dimensions_pins: studio_pdf.LayoutUnavailable: PDF layout support not installed; install requirements-pdf-layout.txt
-- `app/tests/test_pcb_boards.py`: 1 failed, 1 passed. test_board_grows_for_large_parts: AssertionError: False is not true : [{'level': 'error', 'kind': 'copper-clearance', 'message': 'Driverc pad 1 and Track 76 are too close: 0.24 mm, needs 0.25 mm.', 'at': [62.5, 3.1099999999999994]}]
 - `app/tests/test_phase2_magnetic_completion.py`: 1 failed, 8 passed. test_all_isolated_converters: ValueError: Magnetic implicit evaluation/time budget exceeded
 - `app/tests/test_queue.py`: 5 failed, 1 passed. test_cancel_block_and_limit_for_one_account: ValueError: Durable access policy not configured; test_failure_frees_the_place: ValueError: Durable access policy not configured; test_fair_order: ValueError: Durable access policy not configured
+- `app/tests/test_switching_machines.py`: 1 failed, 12 passed. test_three_phase_rectifier_vfd: ValueError: Machine implicit evaluation/time budget exceeded; increase budget or adjust timestep
 
 ## Not finished in time
 
@@ -37,7 +37,7 @@ None.
 
 ## Ready examples
 
-All 118 ready examples were run on 2026-12-24 in the calculation container of the server, with the limits every visitor has, and all finished. 106 run a program on a microcontroller board. The measured values of each are in [tested-examples.json](tested-examples.json), and on [a page of its own](tested-examples.md).
+All 119 ready examples were run on 2026-12-25 in the calculation container of the server, with the limits every visitor has, and all finished. 107 run a program on a microcontroller board. The measured values of each are in [tested-examples.json](tested-examples.json), and on [a page of its own](tested-examples.md).
 
 How close results are to exact answers is measured separately: [accuracy benchmark](benchmark.md).
 

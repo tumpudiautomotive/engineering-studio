@@ -19,7 +19,7 @@ In short: 1. sign in · 2. File > Examples, or place parts from the Component Li
 - Final check on the built board: part temperatures with the copper and vias around them, conducted emissions per supply against CISPR 32, and radiated noise from switching loops.
 - Cooling: for a hot part, the surface area needed in still air, with a fan and with liquid, in aluminium or copper; a catalogue heat sink that fits; or a check of your own heat sink from an STL file, its sizes or its °C/W figure. It says so when no heat sink can do it.
 - Engineering calculators, magnetics design, curve fitting, circuit analysis, comparison with a measurement.
-- 118 ready examples, all built from real parts: DC converters, chargers, rectifiers, power factor correction, inverters, motors, generators and motor control. Where something is controlled, a program on a real microcontroller board does it. Each has a page with the steps, the tested results and the wiring: https://studio.tumpudi.in/docs/tested-examples.html (as data: https://studio.tumpudi.in/docs/tested-examples.json).
+- 119 ready examples, all built from real parts: DC converters, chargers, rectifiers, power factor correction, inverters, motors, generators and motor control. Where something is controlled, a program on a real microcontroller board does it. Each has a page with the steps, the tested results and the wiring: https://studio.tumpudi.in/docs/tested-examples.html (as data: https://studio.tumpudi.in/docs/tested-examples.json).
 
 ## Why use it, and how it compares with MATLAB/Simulink and Proteus
 Full comparison with sources: https://studio.tumpudi.in/docs/why-studio.md
