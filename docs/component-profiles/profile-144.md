@@ -1,20 +1,20 @@
 # Seven-segment LED, common anode
 
-> Instructional material from the earlier guide collection. No individual execution is claimed; check the current candidate reference and tested examples.
+> Learning material. This page was not run as a circuit of its own; circuits that were run are in the tested examples.
 
 [Current component entry](../reference/0274.html)
 
 
-Historical ID: `spice:p66e8fa640747d6df23`. Individual workflow not verified in candidate 05.
+Part ID: `spice:p66e8fa640747d6df23`. This workflow was not tested on its own.
 
 Electrical diode model for eight segments. Visible glyph rendering is outside this model.
 
 ## Access
-Design → Schematic → Browse component catalog; Live ngspice
+Component Library, at the right of the Circuit and Schematic views
 
 ## Usage reference
 See the current public component entry for pins and exposed settings.
-Missing units or parameters must be confirmed in the Properties panel or with the test operator; do not infer them.
+Missing units or parameters must be confirmed in the Properties panel or with the datasheet; do not infer them.
 
 ## Proposed bench procedure
 1. Confirm exact ID and model type in the current registry. Place the component on a blank canvas.
@@ -23,6 +23,6 @@ Missing units or parameters must be confirmed in the Properties panel or with th
 4. Record inputs, outputs, solver settings, and compare with an independent reference calculation or datasheet. Test invalid inputs and stop/restart.
 
 ## Limitations
-Generic SPICE model; model status is historical catalogue metadata, not a fresh transient check or manufacturer qualification.
+Generic SPICE model; the model was not compared with measurements of the real part.
 
 No executable circuit, exact GUI procedure or quantitative acceptance result is established by this profile.

@@ -1,8 +1,8 @@
 # Feature availability and evidence
 
-> Instructional material from the earlier guide collection. No individual execution is claimed; check the current candidate reference and tested examples.
+> Learning material. This page was not run as a circuit of its own; circuits that were run are in the tested examples.
 
 
-Separate historical registration, metadata factory check, conceptual guide, verified execution and unavailable evidence. Current Alpha V2 is unverified. A registered model is not proof of native solver support. Ask for a version or screenshot if necessary; never assert a control exists from a proposed workflow.
+Keep apart: a part that is in the library, a learning page, and a circuit that was run. A registered model is not proof of native solver support. Ask for a version or screenshot if necessary; never assert a control exists from a proposed workflow.
 
-Historical teaching guidance retained; candidate 05 acceptance remains limited to listed evidence.
+Teaching guidance. Say that something was tested only when it is in the tested examples.

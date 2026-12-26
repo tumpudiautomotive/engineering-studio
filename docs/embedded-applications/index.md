@@ -1,6 +1,6 @@
 # Embedded applications
 
-> Instructional drafts and learning material. Candidate 05 individual execution has not been established.
+> Learning material. These pages were not run one by one; circuits that were run are in the tested examples.
 
 - [Accelerometer](accel.html)
 - [Piezo buzzer](buzzer.html)

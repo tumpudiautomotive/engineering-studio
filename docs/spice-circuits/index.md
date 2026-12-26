@@ -1,6 +1,6 @@
 # Electrical and SPICE circuits
 
-> Instructional drafts and learning material. Candidate 05 individual execution has not been established.
+> Learning material. These pages were not run one by one; circuits that were run are in the tested examples.
 
 - [Series resistor](p00f7762c3c470ddda0.html)
 - [Voltage-controlled SPST switch](p01126555bf805fe92a.html)

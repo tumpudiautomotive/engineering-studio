@@ -2,6 +2,8 @@
 
 ## 26 December 2026
 
+- **Benchmark repeated.** The [accuracy benchmark](benchmark.html) was run again on the current version, with the same results.
+- **Better parts pages.** Each part now has a plain explanation, the job of every pin, and the tested examples that use it. Parts built from datasheets have a page of their own, with the values they are built from.
 - **Curves from datasheets.** Upload Datasheet now also reads the graphs: forward voltage and capacitance of diodes, current gain of transistors, and on resistance with temperature, gate charge, capacitance and body diode of MOSFETs. It shows each curve beside what the simulation will do, so you can check it and leave it out. See the [user guide](user-guide.html).
 - **Temperatures of more parts.** Diodes, and MOSFETs and transistors that come with a model of their own, now appear in the temperature check. Before, they were missing there. Their heat is voltage times current, added up at every calculated step. A design that showed no heat problem may now show one.
 - **Hot MOSFETs lose more.** When the datasheet has the on resistance curve, the temperature check uses it. The thermal values read from the datasheet are used too.
@@ -63,9 +65,9 @@
 
 ## Earlier: Phase 1 test documentation
 
-Both the current component catalogue and retained educational guides are aligned to candidate 05 + optional MCP add-on 06 as of 19 December 2026. Current registration and tested behavior are identified separately. User-facing workflows, component descriptions, pins and configurable defaults are public; implementation and licensing analysis are restricted to developer documentation.
+State of 19 December 2026, kept as history. The parts pages and learning guides were written then; the parts pages were brought up to date on 26 December 2026. User-facing workflows, component descriptions, pins and configurable defaults are public; implementation and licensing analysis are restricted to developer documentation.
 
-The full local Studio and static browser demo are separate. Hosted beta, all-vendor native MCU execution, complete model/pin extraction, production PCB closure, full thermal/EMI/multiphysics acceptance and public/commercial distribution remain pending. The documentation archive is static; it does not install, start, or publish the simulator.
+Still open at that time: hosted beta, all-vendor native MCU execution, complete model/pin extraction, production PCB closure, full thermal/EMI/multiphysics acceptance and public distribution.
 
 Engineering Studio is a tested system, open for candidate trials. See [testing examples](tested-examples.html).
 

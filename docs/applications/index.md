@@ -1,6 +1,6 @@
 # Application guides
 
-> Instructional drafts and learning material. Candidate 05 individual execution has not been established.
+> Learning material. These pages were not run one by one; circuits that were run are in the tested examples.
 
 - [CAN physical layer](can-transceiver.html)
 - [CC-CV battery charger](cc-cv.html)

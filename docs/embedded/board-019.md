@@ -1,13 +1,13 @@
 # Arduino Nano / ATmega328P — target configuration
 
-> Instructional material from the earlier guide collection. No individual execution is claimed; check the current candidate reference and tested examples.
+> Learning material. This page was not run as a circuit of its own; circuits that were run are in the tested examples.
 
 [Current component entry](../reference/0295.html)
 
 
-Status: instructional draft; not executed in Alpha V2. Historical catalogue references: board:Arduino Nano / ATmega328P.
+Status: instructional draft; not run in the Studio. Catalogue references: board:Arduino Nano / ATmega328P.
 
-Historical target: Arduino Nano / ATmega328P
+Target: Arduino Nano / ATmega328P
 Chip: ATmega328P
 Backend: avr8js
 Mode: experimental circuit adapter

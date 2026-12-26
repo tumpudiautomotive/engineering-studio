@@ -1,13 +1,13 @@
 # ATtiny85 — target configuration
 
-> Instructional material from the earlier guide collection. No individual execution is claimed; check the current candidate reference and tested examples.
+> Learning material. This page was not run as a circuit of its own; circuits that were run are in the tested examples.
 
 [Current component entry](../reference/0300.html)
 
 
-Status: instructional draft; not executed in Alpha V2. Historical catalogue references: board:ATtiny85.
+Status: instructional draft; not run in the Studio. Catalogue references: board:ATtiny85.
 
-Historical target: ATtiny85
+Target: ATtiny85
 Chip: ATtiny85
 Backend: simavr
 Mode: standalone launcher and experimental local electrical adapter; native runtime unverified

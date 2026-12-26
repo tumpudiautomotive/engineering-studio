@@ -1,6 +1,6 @@
 # Power electronics
 
-> Instructional drafts and learning material. Candidate 05 individual execution has not been established.
+> Learning material. These pages were not run one by one; circuits that were run are in the tested examples.
 
 - [24 V to 12 V buck](01-buck_average.html)
 - [12 V to 24 V boost](02-boost_average.html)

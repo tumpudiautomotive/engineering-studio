@@ -1,6 +1,6 @@
 # Basic electronics
 
-> Instructional material from the earlier guide collection. No individual execution is claimed; check the current candidate reference and tested examples.
+> Learning material. This page was not run as a circuit of its own; circuits that were run are in the tested examples.
 
 
 Level: Beginner. Suggested study time: 8 hours (not accredited). Prerequisites: None.
@@ -20,4 +20,4 @@ Build a 5 V divider with two 10 kΩ resistors; predict 2.5 V unloaded and 1.667 
 ## Assessment
 Prediction and units 20%; configuration and wiring 25%; evidence and comparison 35%; diagnosis and explanation 20%. Suggested pass: 70%, with no unresolved safety-critical errors. Record version, solver, settings, measured values and limitations. If execution is unavailable, mark practical assessment blocked; analytical work may still be graded separately.
 
-Status: proposed learning path; Alpha V2 workflows not verified.
+Status: proposed learning path; Not run in the Studio.

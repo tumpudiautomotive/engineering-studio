@@ -1,9 +1,9 @@
 # Component properties
 
-> Instructional material from the earlier guide collection. No individual execution is claimed; check the current candidate reference and tested examples.
+> Learning material. This page was not run as a circuit of its own; circuits that were run are in the tested examples.
 
 
-Status: historical registration; GUI unverified.
+Status: GUI unverified.
 
 ## User workflow
 Select resistor; change 1 kΩ to 2 kΩ; save and reopen. Try invalid negative resistance for a passive resistor.

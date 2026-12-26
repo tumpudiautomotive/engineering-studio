@@ -1,11 +1,11 @@
 # Synchronous reluctance machine
 
-> Instructional material from the earlier guide collection. No individual execution is claimed; check the current candidate reference and tested examples.
+> Learning material. This page was not run as a circuit of its own; circuits that were run are in the tested examples.
 
 [Current component entry](../reference/0184.html)
 
 
-Historical registration: `unified:machine_synrm`; latest Alpha V2 unverified.
+Part ID: `unified:machine_synrm`; not run in the Studio.
 
 ## Setup
 Use three-phase inverter, rotor position and dq current control.
@@ -21,7 +21,7 @@ At p=2, Ld−Lq=0.01 H and id=iq=5 A peak, expect 0.75 Nm within 5%.
 ## Troubleshooting
 Zero id or iq gives zero ideal torque.
 
-## Historical definition
+## Definition
 See the current public component entry for pins and exposed settings.
 
 No native execution, GUI screenshot or actual result verified. Numerical values are proposed ideal benchmarks, not recorded simulation results.

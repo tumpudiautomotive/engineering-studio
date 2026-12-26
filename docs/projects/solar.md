@@ -1,9 +1,9 @@
 # Solar MPPT controller
 
-> Instructional material from the earlier guide collection. No individual execution is claimed; check the current candidate reference and tested examples.
+> Learning material. This page was not run as a circuit of its own; circuits that were run are in the tested examples.
 
 
-Status: conceptual application; Alpha V2 execution not verified.
+Status: conceptual application; Not run in the Studio.
 
 ## Components
 PV model, boost converter, voltage/current sensors, controller, DC load
@@ -15,7 +15,7 @@ Connect PV to boost input, sensors at PV terminals; output to suitable DC sink; 
 Perturb PV voltage reference by 0.2 V every 100 ms; retain direction when power increases, reverse otherwise; inner loop regulates PV voltage.
 
 ## GUI and simulation procedure
-Create a blank project, select compatible models, verify pin maps, place and wire components, configure parameters, and compile firmware if required. Associate binary with MCU and select compatible solver. Use illustrative PV curve with MPP 18 V, 5 A; step irradiance and compare against curve maximum. Stop simulation before rewiring. Exact GUI labels and screenshots pending.
+Create a blank project, select compatible models, verify pin maps, place and wire components, configure parameters, and compile firmware if required. Associate binary with MCU and select compatible solver. Use illustrative PV curve with MPP 18 V, 5 A; step irradiance and compare against curve maximum. Stop simulation before rewiring. The names of the buttons are in the user guide.
 
 ## Acceptance criteria
 Near 90 W at nominal curve, target within 5% after settling; lower power at reduced irradiance.

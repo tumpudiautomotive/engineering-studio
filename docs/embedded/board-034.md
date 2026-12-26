@@ -1,13 +1,13 @@
 # STM32F746 — target configuration
 
-> Instructional material from the earlier guide collection. No individual execution is claimed; check the current candidate reference and tested examples.
+> Learning material. This page was not run as a circuit of its own; circuits that were run are in the tested examples.
 
 [Current component entry](../reference/0310.html)
 
 
-Status: instructional draft; not executed in Alpha V2. Historical catalogue references: board:STM32F746.
+Status: instructional draft; not run in the Studio. Catalogue references: board:STM32F746.
 
-Historical target: STM32F746
+Target: STM32F746
 Chip: STM32F7
 Backend: renode
 Mode: target platform required; standalone and experimental local electrical adapter

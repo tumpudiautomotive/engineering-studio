@@ -1,11 +1,11 @@
 # TVS clamp
 
-> Instructional material from the earlier guide collection. No individual execution is claimed; check the current candidate reference and tested examples.
+> Learning material. This page was not run as a circuit of its own; circuits that were run are in the tested examples.
 
 [Current component entry](../reference/0206.html)
 
 
-Historical registration: `unified:switch_tvs`; latest Alpha V2 unverified.
+Part ID: `unified:switch_tvs`; not run in the Studio.
 
 ## Setup
 Connect across protected node with source impedance and transient source.
@@ -21,7 +21,7 @@ At 40 V and 5 A for 10 µs expect 2 mJ.
 ## Troubleshooting
 Check dynamic clamp voltage and pulse rating.
 
-## Historical definition
+## Definition
 See the current public component entry for pins and exposed settings.
 
 No native execution, GUI screenshot or actual result verified. Numerical values are proposed ideal benchmarks, not recorded simulation results.

@@ -1,13 +1,13 @@
 # STM32WB55 — target configuration
 
-> Instructional material from the earlier guide collection. No individual execution is claimed; check the current candidate reference and tested examples.
+> Learning material. This page was not run as a circuit of its own; circuits that were run are in the tested examples.
 
 [Current component entry](../reference/0321.html)
 
 
-Status: instructional draft; not executed in Alpha V2. Historical catalogue references: board:STM32WB55.
+Status: instructional draft; not run in the Studio. Catalogue references: board:STM32WB55.
 
-Historical target: STM32WB55
+Target: STM32WB55
 Chip: STM32WB
 Backend: renode
 Mode: target platform required; standalone and experimental local electrical adapter

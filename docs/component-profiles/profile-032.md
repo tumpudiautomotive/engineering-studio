@@ -1,20 +1,20 @@
 # Rotor startup
 
-> Instructional material from the earlier guide collection. No individual execution is claimed; check the current candidate reference and tested examples.
+> Learning material. This page was not run as a circuit of its own; circuits that were run are in the tested examples.
 
 [Current component entry](../reference/0077.html)
 
 
-Historical ID: `unified:rotor_startup`. 
+Part ID: `unified:rotor_startup`. 
 
 Rotor startup control block. Connect named feedback/command inputs and use output signals with appropriate inverter/driver or actuator models.
 
 ## Access
-Design → Schematic → component library / unified model catalogue
+Component Library, at the right of the Circuit and Schematic views
 
 ## Usage reference
 See the current public component entry for pins and exposed settings.
-Missing units or parameters must be confirmed in the Properties panel or with the test operator; do not infer them.
+Missing units or parameters must be confirmed in the Properties panel or with the datasheet; do not infer them.
 
 ## Proposed bench procedure
 1. Confirm exact ID and model type in the current registry. Place the component on a blank canvas.

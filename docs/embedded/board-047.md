@@ -1,13 +1,13 @@
 # NUCLEO-G474RE — target configuration
 
-> Instructional material from the earlier guide collection. No individual execution is claimed; check the current candidate reference and tested examples.
+> Learning material. This page was not run as a circuit of its own; circuits that were run are in the tested examples.
 
 [Current component entry](../reference/0323.html)
 
 
-Status: instructional draft; not executed in Alpha V2. Historical catalogue references: board:NUCLEO-G474RE.
+Status: instructional draft; not run in the Studio. Catalogue references: board:NUCLEO-G474RE.
 
-Historical target: NUCLEO-G474RE
+Target: NUCLEO-G474RE
 Chip: STM32G474RET6
 Backend: renode
 Mode: target platform required; standalone and experimental local electrical adapter

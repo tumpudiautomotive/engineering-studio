@@ -1,15 +1,15 @@
 # IPMSM MTPA
 
-> Instructional material from the earlier guide collection. No individual execution is claimed; check the current candidate reference and tested examples.
+> Learning material. This page was not run as a circuit of its own; circuits that were run are in the tested examples.
 
 [Current component entry](../reference/0064.html)
 
 
-Status: historical registry; tutorial not executed.
+Status: tutorial not executed.
 
 Component: `unified:pmsm_mtpa`
 
-Historical access: Design → Schematic → component library / unified model catalogue
+Where to find it: Component Library, at the right of the Circuit and Schematic views
 
 ## Usage reference
 See the current public component entry for pins and exposed settings.
@@ -17,7 +17,7 @@ See the current public component entry for pins and exposed settings.
 ## Setup
 Set Ld=1 mH, Lq=2 mH, flux=0.04 Wb; I_current=10 A.
 
-Connect compatible sources to named inputs, observe named outputs, select a compatible analysis and run. Exact current UI labels are not audited.
+Connect compatible sources to named inputs, observe named outputs, select a compatible analysis and run. The names of the buttons are in the user guide.
 
 ## Expected result / acceptance
 Current magnitude should not exceed 10 A; optimal negative id approximately -2.25 A under standard torque model.

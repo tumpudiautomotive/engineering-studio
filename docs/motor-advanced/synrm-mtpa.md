@@ -1,11 +1,11 @@
 # SynRM maximum torque per ampere
 
-> Instructional material from the earlier guide collection. No individual execution is claimed; check the current candidate reference and tested examples.
+> Learning material. This page was not run as a circuit of its own; circuits that were run are in the tested examples.
 
 [Current component entry](../reference/0099.html)
 
 
-Historical registration: `unified:synrm_mtpa`; latest Alpha V2 unverified.
+Part ID: `unified:synrm_mtpa`; not run in the Studio.
 
 ## Setup
 Generate dq references for positive reluctance torque.
@@ -21,7 +21,7 @@ At 10 A vector magnitude expect id=iq≈7.071 A.
 ## Troubleshooting
 Saturation shifts optimum.
 
-## Historical definition
+## Definition
 See the current public component entry for pins and exposed settings.
 
 No native execution, GUI screenshot or actual result verified. Numerical values are proposed ideal benchmarks, not recorded simulation results.

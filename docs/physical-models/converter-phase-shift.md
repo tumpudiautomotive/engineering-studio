@@ -1,11 +1,11 @@
 # Phase-shift converter control
 
-> Instructional material from the earlier guide collection. No individual execution is claimed; check the current candidate reference and tested examples.
+> Learning material. This page was not run as a circuit of its own; circuits that were run are in the tested examples.
 
 [Current component entry](../reference/0088.html)
 
 
-Historical registration: `unified:converter_phase_shift`; latest Alpha V2 unverified.
+Part ID: `unified:converter_phase_shift`; not run in the Studio.
 
 ## Setup
 Use isolated bridges and leakage inductance; verify phase commands.
@@ -21,7 +21,7 @@ At zero phase shift ideal transferred power is zero; reversing phase reverses po
 ## Troubleshooting
 Check transformer ratio, flux balance and circulating current.
 
-## Historical definition
+## Definition
 See the current public component entry for pins and exposed settings.
 
 No native execution, GUI screenshot or actual result verified. Numerical values are proposed ideal benchmarks, not recorded simulation results.

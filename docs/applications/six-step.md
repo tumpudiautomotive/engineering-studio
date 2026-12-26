@@ -1,13 +1,13 @@
 # BLDC Hall six-step
 
-> Instructional material from the earlier guide collection. No individual execution is claimed; check the current candidate reference and tested examples.
+> Learning material. This page was not run as a circuit of its own; circuits that were run are in the tested examples.
 
 
-Status: historical registration only; simulation not run.
+Status: simulation not run.
 
 Set period=0.00005 s, deadtime=0.0000002 s, logic_high=3.3. Apply Hall inputs 001, 101, 100, 110, 010, 011 in sequence; duty=0.5, enable=1. Observe six gate outputs, sector, valid and inhibit. Expected: one active high-side and one active low-side phase per sector during active conduction; no same-leg overlap. Test 000 and 111 for invalid-state inhibition. Exact phase mapping and PWM strategy require source verification. Do not connect outputs directly to power MOSFET gates.
 
-## Historical definition
+## Definition
 
 {
   "key": "bldc_six_step",

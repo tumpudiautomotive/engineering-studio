@@ -1,15 +1,15 @@
 # Clarke alpha
 
-> Instructional material from the earlier guide collection. No individual execution is claimed; check the current candidate reference and tested examples.
+> Learning material. This page was not run as a circuit of its own; circuits that were run are in the tested examples.
 
 [Current component entry](../reference/0020.html)
 
 
-Status: historical registry; tutorial not executed.
+Status: tutorial not executed.
 
 Component: `unified:clarke_alpha`
 
-Historical access: Design → Schematic → component library / unified model catalogue
+Where to find it: Component Library, at the right of the Circuit and Schematic views
 
 ## Usage reference
 See the current public component entry for pins and exposed settings.
@@ -17,7 +17,7 @@ See the current public component entry for pins and exposed settings.
 ## Setup
 Apply I_a=10, I_b=-5, I_c=-5.
 
-Connect compatible sources to named inputs, observe named outputs, select a compatible analysis and run. Exact current UI labels are not audited.
+Connect compatible sources to named inputs, observe named outputs, select a compatible analysis and run. The names of the buttons are in the user guide.
 
 ## Expected result / acceptance
 Amplitude-invariant alpha=10 A.

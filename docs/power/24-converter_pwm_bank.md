@@ -1,15 +1,15 @@
 # Interleaved PWM
 
-> Instructional material from the earlier guide collection. No individual execution is claimed; check the current candidate reference and tested examples.
+> Learning material. This page was not run as a circuit of its own; circuits that were run are in the tested examples.
 
 [Current component entry](../reference/0087.html)
 
 
-Status: historical registry; tutorial not executed.
+Status: tutorial not executed.
 
 Component: `unified:converter_pwm_bank`
 
-Historical access: Design → Schematic → component library / unified model catalogue
+Where to find it: Component Library, at the right of the Circuit and Schematic views
 
 ## Usage reference
 See the current public component entry for pins and exposed settings.
@@ -17,7 +17,7 @@ See the current public component entry for pins and exposed settings.
 ## Setup
 Set phases=2, period=100 us, duty=0.4, enable=1.
 
-Connect compatible sources to named inputs, observe named outputs, select a compatible analysis and run. Exact current UI labels are not audited.
+Connect compatible sources to named inputs, observe named outputs, select a compatible analysis and run. The names of the buttons are in the user guide.
 
 ## Expected result / acceptance
 Expected phase spacing 50 us and no complementary overlap.

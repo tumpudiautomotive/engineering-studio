@@ -1,9 +1,9 @@
 # EV traction system
 
-> Instructional material from the earlier guide collection. No individual execution is claimed; check the current candidate reference and tested examples.
+> Learning material. This page was not run as a circuit of its own; circuits that were run are in the tested examples.
 
 
-Status: conceptual application; Alpha V2 execution not verified.
+Status: conceptual application; Not run in the Studio.
 
 ## Components
 72 V battery model, inverter, PMSM, gear, wheel and vehicle mass
@@ -15,7 +15,7 @@ Connect battery DC bus to inverter, phases to motor; mechanical shaft through ge
 Torque command with current and voltage limits; regenerative torque only within battery acceptance.
 
 ## GUI and simulation procedure
-Create a blank project, select compatible models, verify pin maps, place and wire components, configure parameters, and compile firmware if required. Associate binary with MCU and select compatible solver. For 200 kg vehicle, command 0.5 m/s² on level road; first neglect drag and rolling resistance. Stop simulation before rewiring. Exact GUI labels and screenshots pending.
+Create a blank project, select compatible models, verify pin maps, place and wire components, configure parameters, and compile firmware if required. Associate binary with MCU and select compatible solver. For 200 kg vehicle, command 0.5 m/s² on level road; first neglect drag and rolling resistance. Stop simulation before rewiring. The names of the buttons are in the user guide.
 
 ## Acceptance criteria
 Ideal tractive force 100 N; at 10 m/s mechanical power 1 kW; compare with losses enabled.

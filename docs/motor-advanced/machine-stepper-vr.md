@@ -1,11 +1,11 @@
 # Variable reluctance stepper
 
-> Instructional material from the earlier guide collection. No individual execution is claimed; check the current candidate reference and tested examples.
+> Learning material. This page was not run as a circuit of its own; circuits that were run are in the tested examples.
 
 [Current component entry](../reference/0188.html)
 
 
-Historical registration: `unified:machine_stepper_vr`; latest Alpha V2 unverified.
+Part ID: `unified:machine_stepper_vr`; not run in the Studio.
 
 ## Setup
 Drive independent phases in sequence with current limiting.
@@ -21,7 +21,7 @@ At i=2 A and dL/dθ=0.1 H/rad expect 0.2 Nm within 5%.
 ## Troubleshooting
 Check phase sequence and missed steps under load.
 
-## Historical definition
+## Definition
 See the current public component entry for pins and exposed settings.
 
 No native execution, GUI screenshot or actual result verified. Numerical values are proposed ideal benchmarks, not recorded simulation results.

@@ -1,9 +1,9 @@
 # Pulse generator
 
-> Instructional material from the earlier guide collection. No individual execution is claimed; check the current candidate reference and tested examples.
+> Learning material. This page was not run as a circuit of its own; circuits that were run are in the tested examples.
 
 
-Status: historical registration; GUI unverified.
+Status: GUI unverified.
 
 ## User workflow
 Set low 0 V, high 5 V, period 1 ms, on time 250 µs; observe waveform.

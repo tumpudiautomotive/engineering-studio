@@ -1,9 +1,9 @@
 # Voltage probe
 
-> Instructional material from the earlier guide collection. No individual execution is claimed; check the current candidate reference and tested examples.
+> Learning material. This page was not run as a circuit of its own; circuits that were run are in the tested examples.
 
 
-Status: historical registration; GUI unverified.
+Status: GUI unverified.
 
 ## User workflow
 Measure midpoint of two equal 10 kΩ resistors across 5 V; inspect reference node.

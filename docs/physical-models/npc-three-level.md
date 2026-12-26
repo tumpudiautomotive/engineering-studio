@@ -1,11 +1,11 @@
 # Three-level NPC inverter
 
-> Instructional material from the earlier guide collection. No individual execution is claimed; check the current candidate reference and tested examples.
+> Learning material. This page was not run as a circuit of its own; circuits that were run are in the tested examples.
 
 [Current component entry](../reference/0078.html)
 
 
-Historical registration: `unified:npc_three_level`; latest Alpha V2 unverified.
+Part ID: `unified:npc_three_level`; not run in the Studio.
 
 ## Setup
 Split DC link with two capacitors; use clamping paths and valid switching states.
@@ -21,7 +21,7 @@ Ideal pole levels relative to midpoint are ±Vdc/2 and zero.
 ## Troubleshooting
 Check neutral drift and illegal states.
 
-## Historical definition
+## Definition
 See the current public component entry for pins and exposed settings.
 
 No native execution, GUI screenshot or actual result verified. Numerical values are proposed ideal benchmarks, not recorded simulation results.

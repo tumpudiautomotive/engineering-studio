@@ -1,30 +1,20 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="theme-color" content="#0d1514"><meta name="viewport" content="width=device-width,initial-scale=1"><title>DFF | Engineering Studio</title><link rel="stylesheet" href="../assets/style.css"><link rel="canonical" href="https://studio.tumpudi.in/docs/reference/0669.html"></head><body><header class="header"><div class="nav wrap"><a class="brand" href="../../" aria-label="Engineering Studio home"><span class="brand-mark"><i></i><i></i><i></i></span><span class="brand-text"><strong>TUMPUDI</strong><small>ENGINEERING STUDIO</small></span></a><nav aria-label="Main navigation"><a href="../../#why">Why Studio</a><a href="../../#features">Capabilities</a><a href="../../#workflow">Workflow</a><a href="../../#applications">Applications</a><a href="../../#mcp">AI Integration</a><a href="../../docs/first-steps.html">How to use it</a><a href="../../contact">Contact</a></nav><a class="login" href="https://studio.tumpudi.in/login">Login</a></div></header><div class="doc-head"><div class="wrap"><p class="eyebrow">DOCUMENTATION</p><h1>DFF</h1></div></div><div class="doc-nav"><nav class="wrap" aria-label="Documentation"><a href="../index.html">All documents</a><a href="../first-steps.html">First steps</a><a href="../how-to-use.html">In detail</a><a href="../why-studio.html">Why use it</a><a href="../user-guide.html">User guide</a><a href="../real-parts-first.html">Real parts first</a><a href="../tested-examples.html">Examples</a><a href="../gui/cooling.html">Cooling</a><a href="../ai-access.html">AI access</a><a href="../benchmark.html">Accuracy</a><a href="../release-notes.html">What is new</a></nav></div><main>
-<p class="status">Registered in candidate 05 metadata. This page is a usage reference, not an individual simulation pass or device qualification.</p>
-<h2>Description</h2>
+<p class="status">In the parts library of Engineering Studio 1.1.0-rc4, checked on 2026-12-26. This page explains the part; it is not a rating of a real device.</p>
+<h2>What it is</h2>
+<p>D flip-flop, a memory for one bit.</p>
 <p>DFF signal-flow model. Inputs: I_d, I_clock, I_reset; outputs: O_out, O_notq.</p>
+<h2>How it works</h2>
+<p>At each rising clock edge the output takes the value of D and keeps it.</p>
+<h2>Good to know</h2>
+<p>NOTQ is always the opposite.</p>
 <h2>Where to find it</h2>
-<p>Design → Schematic → component library / unified model catalogue</p>
-<h2>Pins and connections</h2>
-<table><thead><tr><th>Pin</th><th>Direction / domain</th><th>Unit (if documented)</th></tr></thead><tbody>
-<tr><td>I_clock</td><td>input</td><td>logic</td></tr>
-<tr><td>I_d</td><td>input</td><td>logic</td></tr>
-<tr><td>I_reset</td><td>input</td><td>logic</td></tr>
-<tr><td>O_notq</td><td>output</td><td>logic</td></tr>
-<tr><td>O_out</td><td>output</td><td>logic</td></tr>
-</tbody></table>
-<h2>Adjustable settings</h2>
-<p>These are catalogue defaults, not hardware ratings. Check the property editor and relevant datasheet; unspecified units must be confirmed.</p>
-<table><thead><tr><th>Setting</th><th>Default</th><th>Unit (if documented)</th></tr></thead><tbody>
-<tr><td>initial</td><td>0</td><td>—</td></tr>
-</tbody></table>
-<h2>How to use</h2>
-<ol>
-<li>Start with a blank schematic or a copy of an example. Search for the component and place it.</li>
-<li>Inspect the pin directions/domains and connect compatible signals or physical terminals. Add the required circuit reference or ground.</li>
-<li>Edit settings in Properties, select a compatible analysis and run a short test. Observe the expected output or measured waveform; vary one setting at a time.</li>
-<li>Compare with a known circuit or datasheet and review Diagnostics. Do not infer hardware ratings or safe operation from defaults.</li>
-</ol>
-<h2>Examples</h2>
-<p>No dedicated verified component-specific example is established here. Use the <a href="../tested-examples.html">ready examples</a> and <a href="../learning/index.html">learning guides</a> for related workflows.</p>
-<h2>Limitations</h2>
-<p>Verify compatible solver and parameter ranges; validate results against independent engineering evidence. The full local simulator differs from the limited static browser demonstration.</p></main><footer class="site-foot"><div class="wrap foot-top"><a class="brand" href="../../" aria-label="Engineering Studio home"><span class="brand-mark"><i></i><i></i><i></i></span><span class="brand-text"><strong>TUMPUDI</strong><small>ENGINEERING STUDIO</small></span></a><div class="footer-links"><a href="../../docs/">Documentation</a><a href="../../ai">For AI</a><a href="https://mobility.tumpudi.in/">Mobility</a><a href="https://skills.tumpudi.in/">Skills</a><a href="../../#features">Capabilities</a><a href="../../contact">Contact</a><a href="https://studio.tumpudi.in/login">Login</a></div></div><div class="wrap foot-bottom"><span>© 2026 Tumpudi Automotive Private Limited.</span><span>Engineering Studio, beta. Simulation is the first step to building your product safely with confidence.</span></div></footer></body></html>
+<p>No longer offered in the Component Library, because a real part does the job: 74HC74. Circuits that already use this block still open.</p>
+<h2>Pins</h2>
+<table><tr><th>Pin</th><th>Kind</th><th>Unit</th><th>What it is for</th></tr><tr><td>I_d</td><td>input</td><td>logic</td><td>Input: signal D. From the output of another block, or from a Constant.</td></tr><tr><td>I_clock</td><td>input</td><td>logic</td><td>Input: signal CLOCK. From a CLOCK block.</td></tr><tr><td>I_reset</td><td>input</td><td>logic</td><td>Input: signal RESET. From a Constant with 0. A short 1 clears it.</td></tr><tr><td>O_out</td><td>output</td><td>logic</td><td>Output: on or off. To the input of the next block, or watch it with the Voltage tool. To drive a circuit, use a Controlled circuit voltage source.</td></tr><tr><td>O_notq</td><td>output</td><td>logic</td><td>Output: opposite output. To the input of another block, or leave it open.</td></tr></table>
+<h2>Settings</h2>
+<p>The values a new part starts with. They are not ratings of a real device.</p>
+<table><tr><th>Setting</th><th>Start value</th><th>Unit</th></tr><tr><td>initial</td><td>0</td><td>—</td></tr></table>
+<h2>Tested examples with this part</h2>
+<p>No ready example uses it. Try it in a small circuit first and compare the result with a calculation or a datasheet. All circuits that were run are in the <a href="../tested-examples.html">tested examples</a>.</p>
+<h2>Limits</h2>
+<p>The model is approximate. A real board needs its own measurements.</p></main><footer class="site-foot"><div class="wrap foot-top"><a class="brand" href="../../" aria-label="Engineering Studio home"><span class="brand-mark"><i></i><i></i><i></i></span><span class="brand-text"><strong>TUMPUDI</strong><small>ENGINEERING STUDIO</small></span></a><div class="footer-links"><a href="../../docs/">Documentation</a><a href="../../ai">For AI</a><a href="https://mobility.tumpudi.in/">Mobility</a><a href="https://skills.tumpudi.in/">Skills</a><a href="../../#features">Capabilities</a><a href="../../contact">Contact</a><a href="https://studio.tumpudi.in/login">Login</a></div></div><div class="wrap foot-bottom"><span>© 2026 Tumpudi Automotive Private Limited.</span><span>Engineering Studio, beta. Simulation is the first step to building your product safely with confidence.</span></div></footer></body></html>

@@ -1,6 +1,6 @@
 # Component usage profiles
 
-> Instructional drafts and learning material. Candidate 05 individual execution has not been established.
+> Learning material. These pages were not run one by one; circuits that were run are in the tested examples.
 
 - [Pmsm](profile-001.html)
 - [Vehicle](profile-002.html)

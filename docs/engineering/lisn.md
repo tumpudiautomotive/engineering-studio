@@ -1,11 +1,11 @@
 # Conducted EMI screening
 
-> Instructional material from the earlier guide collection. No individual execution is claimed; check the current candidate reference and tested examples.
+> Learning material. This page was not run as a circuit of its own; circuits that were run are in the tested examples.
 
 [Current component entry](../reference/0378.html)
 
 
-Status: historical registration; workflow unverified. Not executed.
+Status: workflow unverified. Not executed.
 
 ## Setup
 Use a defined LISN impedance and switching waveform; compare frequency-domain voltage with applicable detector and bandwidth.
@@ -16,12 +16,12 @@ Use a defined LISN impedance and switching waveform; compare frequency-domain vo
 ## Verification procedure
 Record software version, selected backend, inputs, units, output and any warnings. Compare against the acceptance reference; retain screenshots or exported data. Do not mark passed until executed.
 
-## Historical registration
+## Part ID
 ID: `analysis:10:emi-lisn-screen`
 
 Access: Engineering → Engineering tools → Thermal, EMC and control analysis → emi lisn screen
 
 Limitations: Standalone analysis; not live coupling or certified EMC. Sample values are not validated product specifications.
 
-Definition (historical):
+Definition:
 See the current public component entry for pins and exposed settings.

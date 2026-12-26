@@ -144,7 +144,7 @@ Errors are in percent of the exact value. For a whole curve they are in percent 
 
 ## How it was done
 
-- **63 runs on 2026-12-24**, version 1.1.0-rc4, on a Windows computer, through the same program call as the **Run** button.
+- **63 runs on 2026-12-26**, version 1.1.0-rc4, on a Windows computer, through the same program call as the **Run** button.
 - **The rules were set before the first run:** every circuit runs with the automatic time step (run time divided by 1000) and with a step 20 times smaller. Everything else stays at its default. The one extra is the trapezoidal method for the swinging coil and capacitor, added after its poor result and shown beside it.
 - **After the first benchmark we improved the solver, not the test.** The circuits, formulas and steps stayed the same.
 - **The exact values are calculated from the formulas**, never taken from a simulation.

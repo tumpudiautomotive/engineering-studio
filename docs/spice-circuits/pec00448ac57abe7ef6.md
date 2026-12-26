@@ -1,11 +1,11 @@
 # Pulse voltage generator
 
-> Instructional material from the earlier guide collection. No individual execution is claimed; check the current candidate reference and tested examples.
+> Learning material. This page was not run as a circuit of its own; circuits that were run are in the tested examples.
 
 [Current component entry](../reference/0233.html)
 
 
-Historical registration: `spice:pec00448ac57abe7ef6`; latest Alpha V2 unverified.
+Part ID: `spice:pec00448ac57abe7ef6`; not run in the Studio.
 
 ## Setup
 Apply 0–5 V pulses, 1 ms period and 250 µs on-time to a resistive load.
@@ -21,7 +21,7 @@ D=Ton/T
 ## Troubleshooting
 Check rise/fall time and pulse width convention.
 
-## Historical definition
+## Definition
 See the current public component entry for pins and exposed settings.
 
 No native execution, GUI screenshot or actual result verified. Numerical values are proposed ideal benchmarks, not recorded simulation results.

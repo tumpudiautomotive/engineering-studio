@@ -1,11 +1,11 @@
 # Converter fault latch
 
-> Instructional material from the earlier guide collection. No individual execution is claimed; check the current candidate reference and tested examples.
+> Learning material. This page was not run as a circuit of its own; circuits that were run are in the tested examples.
 
 [Current component entry](../reference/0094.html)
 
 
-Historical registration: `unified:converter_fault_latch`; latest Alpha V2 unverified.
+Part ID: `unified:converter_fault_latch`; not run in the Studio.
 
 ## Setup
 Connect overcurrent and overvoltage comparators to PWM inhibit and manual reset.
@@ -21,7 +21,7 @@ Inject overcurrent; PWM remains disabled after fault clears and until reset.
 ## Troubleshooting
 Check reset priority and safe startup.
 
-## Historical definition
+## Definition
 See the current public component entry for pins and exposed settings.
 
 No native execution, GUI screenshot or actual result verified. Numerical values are proposed ideal benchmarks, not recorded simulation results.

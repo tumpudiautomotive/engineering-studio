@@ -1,15 +1,15 @@
 # Half-bridge gate driver
 
-> Instructional material from the earlier guide collection. No individual execution is claimed; check the current candidate reference and tested examples.
+> Learning material. This page was not run as a circuit of its own; circuits that were run are in the tested examples.
 
 [Current component entry](../reference/0199.html)
 
 
-Status: historical registry; tutorial not executed.
+Status: tutorial not executed.
 
 Component: `unified:switch_gate_driver`
 
-Historical access: Design → Schematic → component library / unified model catalogue
+Where to find it: Component Library, at the right of the Circuit and Schematic views
 
 ## Usage reference
 See the current public component entry for pins and exposed settings.
@@ -17,7 +17,7 @@ See the current public component entry for pins and exposed settings.
 ## Setup
 Use 12 V driver supply; provide bootstrap supply relative to HS; drive HI and LI separately then together.
 
-Connect compatible sources to named inputs, observe named outputs, select a compatible analysis and run. Exact current UI labels are not audited.
+Connect compatible sources to named inputs, observe named outputs, select a compatible analysis and run. The names of the buttons are in the user guide.
 
 ## Expected result / acceptance
 Check UVLO below 8 V and interlock prevents simultaneous conduction.

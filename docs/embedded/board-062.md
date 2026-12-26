@@ -1,13 +1,13 @@
 # Raspberry Pi Pico 2 — target configuration
 
-> Instructional material from the earlier guide collection. No individual execution is claimed; check the current candidate reference and tested examples.
+> Learning material. This page was not run as a circuit of its own; circuits that were run are in the tested examples.
 
 [Current component entry](../reference/0338.html)
 
 
-Status: instructional draft; not executed in Alpha V2. Historical catalogue references: board:Raspberry Pi Pico 2.
+Status: instructional draft; not run in the Studio. Catalogue references: board:Raspberry Pi Pico 2.
 
-Historical target: Raspberry Pi Pico 2
+Target: Raspberry Pi Pico 2
 Chip: RP2350
 Backend: rp2350js
 Mode: experimental external electrical adapter; runtime unverified

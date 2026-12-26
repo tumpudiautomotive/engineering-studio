@@ -1,11 +1,11 @@
 # Transformer parasitics
 
-> Instructional material from the earlier guide collection. No individual execution is claimed; check the current candidate reference and tested examples.
+> Learning material. This page was not run as a circuit of its own; circuits that were run are in the tested examples.
 
 [Current component entry](../reference/0210.html)
 
 
-Status: historical registration; workflow unverified. Not executed.
+Status: workflow unverified. Not executed.
 
 ## Setup
 Use leakage inductance 100 nH and current slope 100 A/us to screen overshoot.
@@ -16,12 +16,12 @@ L di/dt=10 V; actual ringing depends on capacitance, damping and layout.
 ## Verification procedure
 Record software version, selected backend, inputs, units, output and any warnings. Compare against the acceptance reference; retain screenshots or exported data. Do not mark passed until executed.
 
-## Historical registration
+## Part ID
 ID: `unified:hf_transformer_parasitic_2`
 
-Access: Design → Schematic → component library / unified model catalogue
+Access: Component Library, at the right of the Circuit and Schematic views
 
 Limitations: Linear conserving model; verify solver, parameter units and validity range for the actual use case.
 
-Definition (historical):
+Definition:
 See the current public component entry for pins and exposed settings.

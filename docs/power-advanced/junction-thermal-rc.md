@@ -1,11 +1,11 @@
 # Junction thermal model
 
-> Instructional material from the earlier guide collection. No individual execution is claimed; check the current candidate reference and tested examples.
+> Learning material. This page was not run as a circuit of its own; circuits that were run are in the tested examples.
 
 [Current component entry](../reference/0093.html)
 
 
-Historical registration: `unified:junction_thermal_rc`; latest Alpha V2 unverified.
+Part ID: `unified:junction_thermal_rc`; not run in the Studio.
 
 ## Setup
 Feed device dissipation into thermal RC and ambient reference.
@@ -21,7 +21,7 @@ Steady rise=P Rθ; time constant=Rθ Cθ.
 ## Troubleshooting
 Check thermal boundary and transient impedance.
 
-## Historical definition
+## Definition
 See the current public component entry for pins and exposed settings.
 
 No native execution, GUI screenshot or actual result verified. Numerical values are proposed ideal benchmarks, not recorded simulation results.

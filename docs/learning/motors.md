@@ -1,6 +1,6 @@
 # Electric machines and drives
 
-> Instructional material from the earlier guide collection. No individual execution is claimed; check the current candidate reference and tested examples.
+> Learning material. This page was not run as a circuit of its own; circuits that were run are in the tested examples.
 
 
 Level: Advanced. Suggested study time: 16 hours (not accredited). Prerequisites: Power electronics.
@@ -18,4 +18,4 @@ Calculate 1500 rpm synchronous speed for a four-pole 50 Hz machine; demonstrate 
 ## Assessment
 Prediction and units 20%; configuration and wiring 25%; evidence and comparison 35%; diagnosis and explanation 20%. Suggested pass: 70%, with no unresolved safety-critical errors. Record version, solver, settings, measured values and limitations. If execution is unavailable, mark practical assessment blocked; analytical work may still be graded separately.
 
-Status: proposed learning path; Alpha V2 workflows not verified.
+Status: proposed learning path; Not run in the Studio.

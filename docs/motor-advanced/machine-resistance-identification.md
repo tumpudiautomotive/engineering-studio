@@ -1,11 +1,11 @@
 # Machine resistance identification
 
-> Instructional material from the earlier guide collection. No individual execution is claimed; check the current candidate reference and tested examples.
+> Learning material. This page was not run as a circuit of its own; circuits that were run are in the tested examples.
 
 [Current component entry](../reference/0107.html)
 
 
-Historical registration: `unified:machine_resistance_identification`; latest Alpha V2 unverified.
+Part ID: `unified:machine_resistance_identification`; not run in the Studio.
 
 ## Setup
 Lock rotor or use stationary test with controlled low DC current.
@@ -21,7 +21,7 @@ At 2 V across a 1 Ω ideal winding expect 2 A; verify topology conversion for li
 ## Troubleshooting
 Limit heating and account for inverter voltage drops.
 
-## Historical definition
+## Definition
 See the current public component entry for pins and exposed settings.
 
 No native execution, GUI screenshot or actual result verified. Numerical values are proposed ideal benchmarks, not recorded simulation results.

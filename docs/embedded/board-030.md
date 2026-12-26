@@ -1,13 +1,13 @@
 # STM32F407VG — target configuration
 
-> Instructional material from the earlier guide collection. No individual execution is claimed; check the current candidate reference and tested examples.
+> Learning material. This page was not run as a circuit of its own; circuits that were run are in the tested examples.
 
 [Current component entry](../reference/0306.html)
 
 
-Status: instructional draft; not executed in Alpha V2. Historical catalogue references: board:STM32F407VG.
+Status: instructional draft; not run in the Studio. Catalogue references: board:STM32F407VG.
 
-Historical target: STM32F407VG
+Target: STM32F407VG
 Chip: STM32F407VG
 Backend: renode
 Mode: target platform required; standalone and experimental local electrical adapter

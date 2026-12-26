@@ -1,9 +1,9 @@
 # Obstacle detection
 
-> Instructional material from the earlier guide collection. No individual execution is claimed; check the current candidate reference and tested examples.
+> Learning material. This page was not run as a circuit of its own; circuits that were run are in the tested examples.
 
 
-Status: conceptual application; Alpha V2 execution not verified.
+Status: conceptual application; Not run in the Studio.
 
 ## Components
 MCU, ultrasonic model, display, buzzer driver
@@ -15,7 +15,7 @@ Trigger and echo to GPIO with level conversion as required; display via I2C with
 Measure echo duration with timeout; distance=343*t/2; alarm below 0.3 m.
 
 ## GUI and simulation procedure
-Create a blank project, select compatible models, verify pin maps, place and wire components, configure parameters, and compile firmware if required. Associate binary with MCU and select compatible solver. Set target 1 m then 0.2 m, then no echo. Stop simulation before rewiring. Exact GUI labels and screenshots pending.
+Create a blank project, select compatible models, verify pin maps, place and wire components, configure parameters, and compile firmware if required. Associate binary with MCU and select compatible solver. Set target 1 m then 0.2 m, then no echo. Stop simulation before rewiring. The names of the buttons are in the user guide.
 
 ## Acceptance criteria
 Echo 5.83 ms then 1.17 ms; alarm only near target; timeout displayed as invalid.

@@ -1,13 +1,13 @@
 # STM32F103 — target configuration
 
-> Instructional material from the earlier guide collection. No individual execution is claimed; check the current candidate reference and tested examples.
+> Learning material. This page was not run as a circuit of its own; circuits that were run are in the tested examples.
 
 [Current component entry](../reference/0301.html)
 
 
-Status: instructional draft; not executed in Alpha V2. Historical catalogue references: board:STM32F103.
+Status: instructional draft; not run in the Studio. Catalogue references: board:STM32F103.
 
-Historical target: STM32F103
+Target: STM32F103
 Chip: STM32F103
 Backend: renode
 Mode: target platform required; standalone and experimental local electrical adapter

@@ -1,13 +1,13 @@
 # STM32H743 — target configuration
 
-> Instructional material from the earlier guide collection. No individual execution is claimed; check the current candidate reference and tested examples.
+> Learning material. This page was not run as a circuit of its own; circuits that were run are in the tested examples.
 
 [Current component entry](../reference/0314.html)
 
 
-Status: instructional draft; not executed in Alpha V2. Historical catalogue references: board:STM32H743.
+Status: instructional draft; not run in the Studio. Catalogue references: board:STM32H743.
 
-Historical target: STM32H743
+Target: STM32H743
 Chip: STM32H7
 Backend: renode
 Mode: target platform required; standalone and experimental local electrical adapter

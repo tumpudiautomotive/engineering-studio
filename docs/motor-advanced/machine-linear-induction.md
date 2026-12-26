@@ -1,11 +1,11 @@
 # Linear induction machine
 
-> Instructional material from the earlier guide collection. No individual execution is claimed; check the current candidate reference and tested examples.
+> Learning material. This page was not run as a circuit of its own; circuits that were run are in the tested examples.
 
 [Current component entry](../reference/0193.html)
 
 
-Historical registration: `unified:machine_linear_induction`; latest Alpha V2 unverified.
+Part ID: `unified:machine_linear_induction`; not run in the Studio.
 
 ## Setup
 Connect traveling-field excitation and translational mass/load.
@@ -21,7 +21,7 @@ At pole pitch 0.1 m and 50 Hz expect 10 m/s synchronous field speed.
 ## Troubleshooting
 End effects may be absent in ideal model.
 
-## Historical definition
+## Definition
 See the current public component entry for pins and exposed settings.
 
 No native execution, GUI screenshot or actual result verified. Numerical values are proposed ideal benchmarks, not recorded simulation results.

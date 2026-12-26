@@ -1,11 +1,11 @@
 # Environment and firmware compilation
 
-> Instructional material from the earlier guide collection. No individual execution is claimed; check the current candidate reference and tested examples.
+> Learning material. This page was not run as a circuit of its own; circuits that were run are in the tested examples.
 
 [Current component entry](../reference/0294.html)
 
 
-Status: instructional draft; not executed in Alpha V2. Historical catalogue references: board:Arduino Uno / ATmega328P, action:mcu-lab:compile, action:mcu-advanced:build-plan.
+Status: instructional draft; not run in the Studio. Catalogue references: board:Arduino Uno / ATmega328P, action:mcu-lab:compile, action:mcu-advanced:build-plan.
 
 Use an isolated local environment. Record OS, ES release hash, compiler version, board core/SDK version, emulator version and executable paths. Do not assume an installed compiler implies an available emulator.
 
