@@ -9,14 +9,15 @@ All ten use an Arduino Uno and parts you can buy. So you can build them on a bre
 1. Sign in, then choose **File > Examples**. The circuits are at the top, under **Start here**.
 2. Click one, for example **Blink an LED**. Press **Circuit** at the bottom to see the parts as pictures.
 3. Press **Run**. The Studio asks if you trust the program of the example. Choose **I trust it, run**. The first run takes about half a minute, because the program is translated for the board.
-4. Look at **Waveforms** for the voltages, and at **Serial Monitor** for the text the Arduino writes.
-5. To read or change the program, click the Arduino and choose **Write code…**. To change a part, click it and type a new value in **Properties**.
+4. When the run is finished, it plays once at its real speed: the LED blinks and the display counts on the drawing. Move the mouse over the curves to see any moment again.
+5. Look at **Waveforms** for the voltages, and at **Serial Monitor** for the text the Arduino writes.
+6. To read or change the program, click the Arduino and choose **Write code…**. To change a part, click it and type a new value in **Properties**.
 
 ## The circuits
 
 | Circuit | What you learn | What you see | Try this |
 |---|---|---|---|
-| [Blink an LED](examples/beginner_blink.html) | Switch a pin on and off | Pin 8 changes every half second | Change `delay(500)` to `delay(200)` |
+| [Blink an LED](examples/beginner_blink.html) | Switch a pin on and off | The LED is on for half a second, then off for half a second | Change `delay(500)` to `delay(200)` |
 | [Say Hi](examples/beginner_hello.html) | Write text | "Hi! I am an Arduino Uno." and a count of the seconds | Put your name in the text |
 | [Traffic light](examples/beginner_traffic.html) | Several pins, one after the other | Red, green, yellow | Make green last longer |
 | [Button switches an LED](examples/beginner_button.html) | Read a button | The LED is on while the button is pressed | Change **Hold** of the button |

@@ -5,6 +5,7 @@
 ### For beginners
 
 - **Ten small Arduino circuits.** Blink an LED, say Hi, traffic light, button, thermometer, night light, seven-segment counter, keypad with display, doorbell, and an LED switched by text commands. Each has a short program with comments and one thing to try. They are at the top of **File > Examples**, and in [ten circuits for beginners](beginner-circuits.md).
+- **Lights on the drawing.** LEDs, the LED on a board and the segments of a display now light up after a run on the server too. A finished run of up to 15 seconds plays once at its real speed.
 - **Eight new parts from datasheets:** red, yellow and green LED (Vishay TLHR5400, TLHY5400, TLHG5400), seven-segment display (Kingbright SC56-11EWA), push button (Omron B3F-1000), 4 x 4 keypad (Parallax 27899), light sensor (NSL-19M51) and buzzer (Murata PKM22EPPH4001-B0). The button and the keypad have settings for when a finger presses them.
 
 ### The software
