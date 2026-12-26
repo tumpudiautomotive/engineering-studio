@@ -1,6 +1,6 @@
 # Ready examples
 
-119 examples, all from real parts. 107 of them run a program on a real microcontroller board; the other 12 have nothing to control, such as plain rectifiers and motors on the mains. Open one with **File > Examples**, or let an AI assistant copy it with `get_example`. Change it, run it again, and see what happens.
+129 examples, all from real parts. 117 of them run a program on a real microcontroller board; the other 12 have nothing to control, such as plain rectifiers and motors on the mains. Open one with **File > Examples**, or let an AI assistant copy it with `get_example`. Change it, run it again, and see what happens.
 
 Every example was run on 2026-12-26 with the limits every visitor has. The table shows the first measured value: the average over the last quarter of the run. Click a name for the steps, all results with their curves, the parts and the wiring.
 
@@ -23,6 +23,16 @@ Small circuits to learn the Studio with.
 | Example | Result | Board | Parts |
 |---|---|---|---|
 | [Cooling controller](examples/cooling_fan.html) | Speed of Fan: 4910 rpm | Arduino Uno | 6 |
+| [Blink an LED](examples/beginner_blink.html) | Voltage at U1, pin D8: 1.6 V | Arduino Uno | 4 |
+| [Say Hi](examples/beginner_hello.html) | Voltage at U1, pin D13: 2.22 V | Arduino Uno | 2 |
+| [Traffic light](examples/beginner_traffic.html) | Voltage at U1, pin D8: 0 V | Arduino Uno | 8 |
+| [Button switches an LED](examples/beginner_button.html) | Voltage at U1, pin D2: 3.33 V | Arduino Uno | 5 |
+| [Thermometer with alarm](examples/beginner_temperature.html) | Temperature at Sensor: 39.7 °C | Arduino Uno | 6 |
+| [Night light](examples/beginner_night_light.html) | Light on Sensor: 2.85 lux | Arduino Uno | 7 |
+| [Seven-segment counter](examples/beginner_counter.html) | Voltage at Display, pin A: 1.9 V | Arduino Uno | 10 |
+| [Keypad and display](examples/beginner_keypad.html) | Voltage at Display, pin A: 1.9 V | Arduino Uno | 11 |
+| [Doorbell](examples/beginner_doorbell.html) | Voltage at U1, pin D2: 5 V | Arduino Uno | 5 |
+| [Switch by text command](examples/beginner_command.html) | Voltage at U1, pin D8: 4.78 V | Arduino Uno | 4 |
 
 ## DC converters
 One input supply and a program on a microcontroller board that measures the output and controls the switches.

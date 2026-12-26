@@ -130,6 +130,7 @@ Do this before you close the page.
 
 ## What next?
 
+- [Ten circuits for beginners](beginner-circuits.md): Small Arduino circuits: a blinking LED, a button, a thermometer, a keypad
 - [All steps in more detail](how-to-use.md): Program an Arduino, check temperatures, cool a hot part, draw the board by hand
 - [Ready examples](tested-examples.md): Power supplies, chargers, motor drives
 - [User guide](user-guide.md): Every screen explained

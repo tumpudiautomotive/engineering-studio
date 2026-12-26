@@ -36,6 +36,318 @@
   "page": "examples/cooling_fan.html"
  },
  {
+  "key": "beginner_blink",
+  "name": "Blink an LED",
+  "group": "Start here",
+  "board": "Arduino Uno",
+  "parts": 4,
+  "run_seconds": 3,
+  "result": [
+   {
+    "label": "Voltage at U1, pin D8",
+    "unit": "V",
+    "mean": 1.5952,
+    "low": -3.0433e-24,
+    "high": 4.7818,
+    "end": 0.0
+   },
+   {
+    "label": "Voltage at LED1, pin A",
+    "unit": "V",
+    "mean": 0.63441,
+    "low": -4.2989e-23,
+    "high": 1.9017,
+    "end": 0.0
+   }
+  ],
+  "tested": "2026-12-26",
+  "page": "examples/beginner_blink.html"
+ },
+ {
+  "key": "beginner_hello",
+  "name": "Say Hi",
+  "group": "Start here",
+  "board": "Arduino Uno",
+  "parts": 2,
+  "run_seconds": 4.5,
+  "result": [
+   {
+    "label": "Voltage at U1, pin D13",
+    "unit": "V",
+    "mean": 2.2221,
+    "low": 0.0,
+    "high": 5.0,
+    "end": 5.0
+   }
+  ],
+  "tested": "2026-12-26",
+  "page": "examples/beginner_hello.html"
+ },
+ {
+  "key": "beginner_traffic",
+  "name": "Traffic light",
+  "group": "Start here",
+  "board": "Arduino Uno",
+  "parts": 8,
+  "run_seconds": 7,
+  "result": [
+   {
+    "label": "Voltage at U1, pin D8",
+    "unit": "V",
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "end": 0.0
+   },
+   {
+    "label": "Voltage at U1, pin D9",
+    "unit": "V",
+    "mean": 1.3745,
+    "low": 0.0,
+    "high": 4.8091,
+    "end": 4.8091
+   },
+   {
+    "label": "Voltage at U1, pin D10",
+    "unit": "V",
+    "mean": 3.4346,
+    "low": -5.9163e-30,
+    "high": 4.8091,
+    "end": 0.0
+   }
+  ],
+  "tested": "2026-12-26",
+  "page": "examples/beginner_traffic.html"
+ },
+ {
+  "key": "beginner_button",
+  "name": "Button switches an LED",
+  "group": "Start here",
+  "board": "Arduino Uno",
+  "parts": 5,
+  "run_seconds": 6,
+  "result": [
+   {
+    "label": "Voltage at U1, pin D2",
+    "unit": "V",
+    "mean": 3.3281,
+    "low": 1.3889e-05,
+    "high": 4.998,
+    "end": 4.998
+   },
+   {
+    "label": "Voltage at U1, pin D8",
+    "unit": "V",
+    "mean": 1.6071,
+    "low": -4.0509e-39,
+    "high": 4.7818,
+    "end": 0.0
+   }
+  ],
+  "tested": "2026-12-26",
+  "page": "examples/beginner_button.html"
+ },
+ {
+  "key": "beginner_temperature",
+  "name": "Thermometer with alarm",
+  "group": "Start here",
+  "board": "Arduino Uno",
+  "parts": 6,
+  "run_seconds": 6,
+  "result": [
+   {
+    "label": "Temperature at Sensor",
+    "unit": "°C",
+    "mean": 39.668,
+    "low": 38.006,
+    "high": 40.0,
+    "end": 40.0
+   },
+   {
+    "label": "Temperature sensor signal (Sensor, pin VOUT)",
+    "unit": "V",
+    "mean": 0.39668,
+    "low": 0.38006,
+    "high": 0.4,
+    "end": 0.4
+   },
+   {
+    "label": "Voltage at U1, pin D8",
+    "unit": "V",
+    "mean": 4.7818,
+    "low": 4.7818,
+    "high": 4.7818,
+    "end": 4.7818
+   }
+  ],
+  "tested": "2026-12-26",
+  "page": "examples/beginner_temperature.html"
+ },
+ {
+  "key": "beginner_night_light",
+  "name": "Night light",
+  "group": "Start here",
+  "board": "Arduino Uno",
+  "parts": 7,
+  "run_seconds": 5,
+  "result": [
+   {
+    "label": "Light on Sensor",
+    "unit": "lux",
+    "mean": 2.8519,
+    "low": 1.0,
+    "high": 19.594,
+    "end": 1.0
+   },
+   {
+    "label": "Voltage at Sensor, pin N",
+    "unit": "V",
+    "mean": 0.56719,
+    "low": 0.36874,
+    "high": 1.9494,
+    "end": 0.36874
+   },
+   {
+    "label": "Voltage at U1, pin D8",
+    "unit": "V",
+    "mean": 4.7722,
+    "low": 0.0,
+    "high": 4.7818,
+    "end": 4.7818
+   }
+  ],
+  "tested": "2026-12-26",
+  "page": "examples/beginner_night_light.html"
+ },
+ {
+  "key": "beginner_counter",
+  "name": "Seven-segment counter",
+  "group": "Start here",
+  "board": "Arduino Uno",
+  "parts": 10,
+  "run_seconds": 5.4,
+  "result": [
+   {
+    "label": "Voltage at Display, pin A",
+    "unit": "V",
+    "mean": 1.9017,
+    "low": 1.9017,
+    "high": 1.9017,
+    "end": 1.9017
+   },
+   {
+    "label": "Voltage at Display, pin B",
+    "unit": "V",
+    "mean": 1.9017,
+    "low": 1.9017,
+    "high": 1.9017,
+    "end": 1.9017
+   },
+   {
+    "label": "Voltage at Display, pin G",
+    "unit": "V",
+    "mean": 1.3386,
+    "low": -6.9104e-32,
+    "high": 1.9017,
+    "end": 0.0
+   }
+  ],
+  "tested": "2026-12-26",
+  "page": "examples/beginner_counter.html"
+ },
+ {
+  "key": "beginner_keypad",
+  "name": "Keypad and display",
+  "group": "Start here",
+  "board": "Arduino Uno",
+  "parts": 11,
+  "run_seconds": 5.4,
+  "result": [
+   {
+    "label": "Voltage at Display, pin A",
+    "unit": "V",
+    "mean": 1.9017,
+    "low": 1.9017,
+    "high": 1.9017,
+    "end": 1.9017
+   },
+   {
+    "label": "Voltage at Display, pin B",
+    "unit": "V",
+    "mean": 1.9017,
+    "low": 1.9017,
+    "high": 1.9017,
+    "end": 1.9017
+   },
+   {
+    "label": "Voltage at Display, pin G",
+    "unit": "V",
+    "mean": 1.9017,
+    "low": 1.9017,
+    "high": 1.9017,
+    "end": 1.9017
+   }
+  ],
+  "tested": "2026-12-26",
+  "page": "examples/beginner_keypad.html"
+ },
+ {
+  "key": "beginner_doorbell",
+  "name": "Doorbell",
+  "group": "Start here",
+  "board": "Arduino Uno",
+  "parts": 5,
+  "run_seconds": 0.6,
+  "result": [
+   {
+    "label": "Voltage at U1, pin D2",
+    "unit": "V",
+    "mean": 4.998,
+    "low": 4.998,
+    "high": 4.998,
+    "end": 4.998
+   },
+   {
+    "label": "Voltage at Buzzer, pin A",
+    "unit": "V",
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "end": 0.0
+   }
+  ],
+  "tested": "2026-12-26",
+  "page": "examples/beginner_doorbell.html"
+ },
+ {
+  "key": "beginner_command",
+  "name": "Switch by text command",
+  "group": "Start here",
+  "board": "Arduino Uno",
+  "parts": 4,
+  "run_seconds": 4,
+  "result": [
+   {
+    "label": "Voltage at U1, pin D8",
+    "unit": "V",
+    "mean": 4.7818,
+    "low": 4.7818,
+    "high": 4.7818,
+    "end": 4.7818
+   },
+   {
+    "label": "Voltage at LED1, pin A",
+    "unit": "V",
+    "mean": 1.9017,
+    "low": 1.9017,
+    "high": 1.9017,
+    "end": 1.9017
+   }
+  ],
+  "tested": "2026-12-26",
+  "page": "examples/beginner_command.html"
+ },
+ {
   "key": "converter_cccv_buck",
   "name": "Battery charger, 24 V to 2 cells (buck)",
   "group": "DC converters",

@@ -32,7 +32,7 @@ Circuit, Schematic and PCB show the same project. A change in one appears in the
 
 Try it: a 5 V source, a 1 kΩ resistor and a 1 µF capacitor. After 1 ms the capacitor is at about 3.16 V, and after 5 ms at 4.97 V.
 
-**File > Examples** has 119 ready circuits: converters, rectifiers, AC controllers, motors and control loops. All are built from real parts. Where something is controlled, a program on a real microcontroller board does it (Arduino Uno, NUCLEO-F401RE or STM32F4 Discovery); plain rectifiers and motors straight on a supply need none. [See what each one should show](https://studio.tumpudi.in/docs/tested-examples.html).
+**File > Examples** has 129 ready circuits. The first ones, under **Start here**, are small Arduino circuits for beginners: a blinking LED, a button, a thermometer, a keypad with a display ([ten circuits for beginners](https://studio.tumpudi.in/docs/beginner-circuits.html)). The others are converters, rectifiers, AC controllers, motors and control loops. All are built from real parts. Where something is controlled, a program on a real microcontroller board does it (Arduino Uno, NUCLEO-F401RE or STM32F4 Discovery); plain rectifiers and motors straight on a supply need none. [See what each one should show](https://studio.tumpudi.in/docs/tested-examples.html).
 
 Every example has its own page in the documentation, under **Ready examples**. It says what the circuit is, why this switching frequency, noise filter, run time and time step were chosen, and which part runs hottest. A table gives the reason for every part, its value and its rating, and how hard the part worked in our tested run.
 

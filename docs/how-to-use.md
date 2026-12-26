@@ -29,11 +29,11 @@ An AI assistant that guides a user: read the notes at the end of this page first
 ## Step 2: run a ready example
 
 1. **File > Examples**.
-2. Click an example. **RC filter step response** has only 3 parts and is the easiest. To find another, type in the search box, for example `buck`.
+2. Click an example. **RC filter step response** has only 3 parts. If you want to learn Arduino, take **Blink an LED**: [ten circuits for beginners](beginner-circuits.md). To find another, type in the search box, for example `buck`.
 3. Press **Run** (or F5). Wait until the bottom line says **Finished**. If the server is busy, it shows your place in line and about how long it takes. The run starts by itself.
 4. Look at **Waveforms** for the voltages and currents, and at **Results** for the checks.
 
-There are 119 examples, all built from real parts. The [ready examples](tested-examples.md) page has a page for each one: what it is, how to use it, the results you should see, its wiring, and why each part has its value, rating or frequency.
+There are 129 examples, all built from real parts. The [ready examples](tested-examples.md) page has a page for each one: what it is, how to use it, the results you should see, its wiring, and why each part has its value, rating or frequency.
 
 ## Step 3: draw your own circuit
 

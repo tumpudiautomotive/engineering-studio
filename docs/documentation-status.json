@@ -9261,9 +9261,135 @@
     "runtime_status": "used_in_tested_examples"
   },
   {
+    "id": "spice:studio_sc56_11ewa",
+    "html": "reference/1550.html",
+    "markdown": "reference/1550.md",
+    "registry_status": "in_current_library",
+    "runtime_status": "used_in_tested_examples"
+  },
+  {
+    "id": "spice:studio_nsl_19m51",
+    "html": "reference/1551.html",
+    "markdown": "reference/1551.md",
+    "registry_status": "in_current_library",
+    "runtime_status": "used_in_tested_examples"
+  },
+  {
+    "id": "spice:studio_pkm22epph4001",
+    "html": "reference/1552.html",
+    "markdown": "reference/1552.md",
+    "registry_status": "in_current_library",
+    "runtime_status": "used_in_tested_examples"
+  },
+  {
+    "id": "spice:studio_b3f_1000",
+    "html": "reference/1553.html",
+    "markdown": "reference/1553.md",
+    "registry_status": "in_current_library",
+    "runtime_status": "used_in_tested_examples"
+  },
+  {
+    "id": "spice:studio_keypad_27899",
+    "html": "reference/1554.html",
+    "markdown": "reference/1554.md",
+    "registry_status": "in_current_library",
+    "runtime_status": "used_in_tested_examples"
+  },
+  {
+    "id": "spice:studio_tlhg5400",
+    "html": "reference/1555.html",
+    "markdown": "reference/1555.md",
+    "registry_status": "in_current_library",
+    "runtime_status": "used_in_tested_examples"
+  },
+  {
+    "id": "spice:studio_tlhr5400",
+    "html": "reference/1556.html",
+    "markdown": "reference/1556.md",
+    "registry_status": "in_current_library",
+    "runtime_status": "used_in_tested_examples"
+  },
+  {
+    "id": "spice:studio_tlhy5400",
+    "html": "reference/1557.html",
+    "markdown": "reference/1557.md",
+    "registry_status": "in_current_library",
+    "runtime_status": "used_in_tested_examples"
+  },
+  {
     "id": "example:cooling_fan",
     "html": "examples/cooling_fan.html",
     "markdown": "examples/cooling_fan.md",
+    "registry_status": "present",
+    "runtime_status": "simulated_2026-12-26"
+  },
+  {
+    "id": "example:beginner_blink",
+    "html": "examples/beginner_blink.html",
+    "markdown": "examples/beginner_blink.md",
+    "registry_status": "present",
+    "runtime_status": "simulated_2026-12-26"
+  },
+  {
+    "id": "example:beginner_hello",
+    "html": "examples/beginner_hello.html",
+    "markdown": "examples/beginner_hello.md",
+    "registry_status": "present",
+    "runtime_status": "simulated_2026-12-26"
+  },
+  {
+    "id": "example:beginner_traffic",
+    "html": "examples/beginner_traffic.html",
+    "markdown": "examples/beginner_traffic.md",
+    "registry_status": "present",
+    "runtime_status": "simulated_2026-12-26"
+  },
+  {
+    "id": "example:beginner_button",
+    "html": "examples/beginner_button.html",
+    "markdown": "examples/beginner_button.md",
+    "registry_status": "present",
+    "runtime_status": "simulated_2026-12-26"
+  },
+  {
+    "id": "example:beginner_temperature",
+    "html": "examples/beginner_temperature.html",
+    "markdown": "examples/beginner_temperature.md",
+    "registry_status": "present",
+    "runtime_status": "simulated_2026-12-26"
+  },
+  {
+    "id": "example:beginner_night_light",
+    "html": "examples/beginner_night_light.html",
+    "markdown": "examples/beginner_night_light.md",
+    "registry_status": "present",
+    "runtime_status": "simulated_2026-12-26"
+  },
+  {
+    "id": "example:beginner_counter",
+    "html": "examples/beginner_counter.html",
+    "markdown": "examples/beginner_counter.md",
+    "registry_status": "present",
+    "runtime_status": "simulated_2026-12-26"
+  },
+  {
+    "id": "example:beginner_keypad",
+    "html": "examples/beginner_keypad.html",
+    "markdown": "examples/beginner_keypad.md",
+    "registry_status": "present",
+    "runtime_status": "simulated_2026-12-26"
+  },
+  {
+    "id": "example:beginner_doorbell",
+    "html": "examples/beginner_doorbell.html",
+    "markdown": "examples/beginner_doorbell.md",
+    "registry_status": "present",
+    "runtime_status": "simulated_2026-12-26"
+  },
+  {
+    "id": "example:beginner_command",
+    "html": "examples/beginner_command.html",
+    "markdown": "examples/beginner_command.md",
     "registry_status": "present",
     "runtime_status": "simulated_2026-12-26"
   },

@@ -30,11 +30,11 @@ An AI assistant that guides a user: read the notes at the end of this page first
 ## Step 2: run a ready example
 
 1. **File > Examples**.
-2. Click an example. **RC filter step response** has only 3 parts and is the easiest. To find another, type in the search box, for example `buck`.
+2. Click an example. **RC filter step response** has only 3 parts. If you want to learn Arduino, take **Blink an LED**: [ten circuits for beginners](beginner-circuits.md). To find another, type in the search box, for example `buck`.
 3. Press **Run** (or F5). Wait until the bottom line says **Finished**. If the server is busy, it shows your place in line and about how long it takes. The run starts by itself.
 4. Look at **Waveforms** for the voltages and currents, and at **Results** for the checks.
 
-There are 119 examples, all built from real parts. The [ready examples](tested-examples.md) page has a page for each one: what it is, how to use it, the results you should see, its wiring, and why each part has its value, rating or frequency.
+There are 129 examples, all built from real parts. The [ready examples](tested-examples.md) page has a page for each one: what it is, how to use it, the results you should see, its wiring, and why each part has its value, rating or frequency.
 
 ## Step 3: draw your own circuit
 
@@ -9944,7 +9944,7 @@ You need an account to work in the Studio. During the beta, accounts are made by
 Try a 5 V source, a 1 kΩ resistor and a 1 µF capacitor. After 1 ms the capacitor is at about 3.16 V.
 
 ## From circuit to board
-- **Start from an example.** File > Examples. See the [ready examples](tested-examples.html).
+- **Start from an example.** File > Examples. New to microcontrollers? Take the [ten circuits for beginners](beginner-circuits.html). See all [ready examples](tested-examples.html).
 - **Tidy the drawing.** Tools > Schematic layout > Auto organise circuit.
 - **Check it.** After each run, Results shows ratings, temperatures and noise. Use Upgrade for overloaded parts and [Cooling](gui/cooling.html) for hot ones.
 - **Make the board.** Switch to PCB at the bottom. **Automatic board** shows one made for you; **My board** is the one you build yourself. Look at it in 3D with the switch at the top right.
@@ -24416,7 +24416,7 @@ The values a new part starts with. They are not ratings of a real device.
 | v | 12 | — |
 
 ## Tested examples with this part
-88 of the ready examples use it, for instance:
+98 of the ready examples use it, for instance:
 
 - [Alternator with a field winding](../examples/machine_sync_alternator.html), run on 2026-12-26
 - [Alternator with a resistive load](../examples/machine_generator.html), run on 2026-12-26
@@ -24470,7 +24470,7 @@ The values a new part starts with. They are not ratings of a real device.
 | w | 0.25 | — |
 
 ## Tested examples with this part
-117 of the ready examples use it, for instance:
+126 of the ready examples use it, for instance:
 
 - [AC heater controller](../examples/ac_voltage_controller.html), run on 2026-12-26
 - [Active rectifier, three-phase](../examples/rectifier_active_three.html), run on 2026-12-26
@@ -25273,11 +25273,13 @@ The values a new part starts with. They are not ratings of a real device.
 | stop | 5 | — |
 
 ## Tested examples with this part
-3 of the ready examples use it:
+5 of the ready examples use it:
 
 - [Cooling controller](../examples/cooling_fan.html), run on 2026-12-26
 - [Induction full SOC brake chopper](../examples/control_im_battery_full_soc.html), run on 2026-12-26
 - [Induction protected battery regeneration](../examples/control_im_battery_protected.html), run on 2026-12-26
+- [Night light](../examples/beginner_night_light.html), run on 2026-12-26
+- [Thermometer with alarm](../examples/beginner_temperature.html), run on 2026-12-26
 
 ## Limits
 The model is approximate. A real board needs its own measurements.
@@ -27741,14 +27743,16 @@ Component Library, at the right of the Circuit and Schematic views. Press Ctrl +
 | A5 | Analogue input, also a digital pin, also I²C clock (SCL). To SCL of displays and sensors, with about 4.7 kΩ to 5 V. |
 
 ## Tested examples with this part
-6 of the ready examples use it:
+16 of the ready examples use it, for instance:
 
 - [AC heater controller](../examples/ac_voltage_controller.html), run on 2026-12-26
+- [Blink an LED](../examples/beginner_blink.html), run on 2026-12-26
+- [Button switches an LED](../examples/beginner_button.html), run on 2026-12-26
 - [Cooling controller](../examples/cooling_fan.html), run on 2026-12-26
 - [Cycloconverter](../examples/ac_cyclo_resistive.html), run on 2026-12-26
+- [Doorbell](../examples/beginner_doorbell.html), run on 2026-12-26
+- [Keypad and display](../examples/beginner_keypad.html), run on 2026-12-26
 - [Matrix switching, three-phase](../examples/ac_matrix_resistive.html), run on 2026-12-26
-- [SCR full-wave rectifier](../examples/rectifier_scr_center.html), run on 2026-12-26
-- [TRIAC lamp dimmer](../examples/ac_triac_phase.html), run on 2026-12-26
 
 ## Limits
 The model is approximate. A real board needs its own measurements.
@@ -56927,6 +56931,11 @@ Verify compatible solver and parameter ranges; validate results against independ
 
 ## 26 December 2026
 
+### For beginners
+
+- **Ten small Arduino circuits.** Blink an LED, say Hi, traffic light, button, thermometer, night light, seven-segment counter, keypad with display, doorbell, and an LED switched by text commands. Each has a short program with comments and one thing to try. They are at the top of **File > Examples**, and in [ten circuits for beginners](beginner-circuits.md).
+- **Eight new parts from datasheets:** red, yellow and green LED (Vishay TLHR5400, TLHY5400, TLHG5400), seven-segment display (Kingbright SC56-11EWA), push button (Omron B3F-1000), 4 x 4 keypad (Parallax 27899), light sensor (NSL-19M51) and buzzer (Murata PKM22EPPH4001-B0). The button and the keypad have settings for when a finger presses them.
+
 ### The software
 
 - **Examples explain themselves.** The [page of every ready example](tested-examples.md) now gives the reason for each part, its value and its rating, for the switching frequency and for the noise filter, and shows how hard each part worked in our tested run. AI assistants have the same reasons.
@@ -60390,7 +60399,7 @@ Circuit, Schematic and PCB show the same project. A change in one appears in the
 
 Try it: a 5 V source, a 1 kΩ resistor and a 1 µF capacitor. After 1 ms the capacitor is at about 3.16 V, and after 5 ms at 4.97 V.
 
-**File > Examples** has 119 ready circuits: converters, rectifiers, AC controllers, motors and control loops. All are built from real parts. Where something is controlled, a program on a real microcontroller board does it (Arduino Uno, NUCLEO-F401RE or STM32F4 Discovery); plain rectifiers and motors straight on a supply need none. [See what each one should show](https://studio.tumpudi.in/docs/tested-examples.html).
+**File > Examples** has 129 ready circuits. The first ones, under **Start here**, are small Arduino circuits for beginners: a blinking LED, a button, a thermometer, a keypad with a display ([ten circuits for beginners](https://studio.tumpudi.in/docs/beginner-circuits.html)). The others are converters, rectifiers, AC controllers, motors and control loops. All are built from real parts. Where something is controlled, a program on a real microcontroller board does it (Arduino Uno, NUCLEO-F401RE or STM32F4 Discovery); plain rectifiers and motors straight on a supply need none. [See what each one should show](https://studio.tumpudi.in/docs/tested-examples.html).
 
 Every example has its own page in the documentation, under **Ready examples**. It says what the circuit is, why this switching frequency, noise filter, run time and time step were chosen, and which part runs hottest. A table gives the reason for every part, its value and its rating, and how hard the part worked in our tested run.
 
@@ -62944,12 +62953,13 @@ Source: [Texas Instruments LM35 data sheet SNIS159H, electrical characteristics]
 Limits of the model: Follows the temperature at once; a real one in still air needs minutes. No measuring error (a real one: ±0.6 °C typical, ±1.5 °C at most at 25 °C). The real part works from 0 °C to 100 °C.
 
 ## Tested examples with this part
-4 of the ready examples use it:
+5 of the ready examples use it:
 
 - [Cooling controller](../examples/cooling_fan.html), run on 2026-12-26
 - [Induction full SOC brake chopper](../examples/control_im_battery_full_soc.html), run on 2026-12-26
 - [Induction protected battery regeneration](../examples/control_im_battery_protected.html), run on 2026-12-26
 - [PMSM thermal feedback](../examples/control_pmsm_thermal_feedback.html), run on 2026-12-26
+- [Thermometer with alarm](../examples/beginner_temperature.html), run on 2026-12-26
 
 ## Limits
 The model is approximate. A real board needs its own measurements.
@@ -65185,6 +65195,7 @@ Do this before you close the page.
 
 ## What next?
 
+- [Ten circuits for beginners](beginner-circuits.md): Small Arduino circuits: a blinking LED, a button, a thermometer, a keypad
 - [All steps in more detail](how-to-use.md): Program an Arduino, check temperatures, cool a hot part, draw the board by hand
 - [Ready examples](tested-examples.md): Power supplies, chargers, motor drives
 - [User guide](user-guide.md): Every screen explained
@@ -75330,10 +75341,458 @@ Limits of the model: Same inductance at every current and frequency. The datashe
 The model is approximate. A real board needs its own measurements.
 
 
+<!-- reference/1550.md -->
+# Kingbright SC56-11EWA seven-segment display
+
+> In the parts library of Engineering Studio 1.1.0-rc4, checked on 2026-12-26. This page explains the part; it is not a rating of a real device.
+
+## What it is
+Kingbright SC56-11EWA seven-segment display. Red digit, 14.2 mm high, seven segments and a point. Common cathode: COM goes to ground, and a high signal lights a segment. Pins: A = segment a; B = segment b; C = segment c; D = segment d; E = segment e; F = segment f; G = segment g; DP = decimal point; COM = common cathode of all segments.
+
+## Where to find it
+Component Library, at the right of the Circuit and Schematic views. Press Ctrl + K and type the name.
+
+## Pins
+
+| Pin | Kind | Unit | What it is for |
+| --- | --- | --- | --- |
+| A | terminal | — | Segment a. To a board pin through a resistor of its own, 330 Ω at 5 V |
+| B | terminal | — | Segment b. To a board pin through a resistor of its own, 330 Ω at 5 V |
+| C | terminal | — | Segment c. To a board pin through a resistor of its own, 330 Ω at 5 V |
+| D | terminal | — | Segment d. To a board pin through a resistor of its own, 330 Ω at 5 V |
+| E | terminal | — | Segment e. To a board pin through a resistor of its own, 330 Ω at 5 V |
+| F | terminal | — | Segment f. To a board pin through a resistor of its own, 330 Ω at 5 V |
+| G | terminal | — | Segment g. To a board pin through a resistor of its own, 330 Ω at 5 V |
+| DP | terminal | — | Decimal point. To a board pin through a resistor of its own, 330 Ω at 5 V |
+| COM | terminal | — | Common cathode of all segments. To ground |
+
+## What the model is built from
+
+| Value | | From |
+| --- | --- | --- |
+| Forward voltage of a segment | 2.0 V at 20 mA | datasheet. Typical; 2.5 V at most. |
+| Highest steady current of a segment | 30 mA | datasheet |
+| Reverse voltage | 5 V | datasheet |
+| Capacitance | 15 pF | datasheet |
+| Shape of the curve | emission factor 2, 5 Ω in line | assumed. The curve goes through the 20 mA point of the datasheet. |
+
+Source: [Kingbright, SC56-11EWA, spec DSAA5198 V.2](https://www.komponenten.es.aau.dk/fileadmin/komponenten/Data_Sheet/LCD/SC56-11EWA.pdf).
+
+Limits of the model: The pins carry the letters of the segments, not the pin numbers of the package.
+
+## Tested examples with this part
+2 of the ready examples use it:
+
+- [Keypad and display](../examples/beginner_keypad.html), run on 2026-12-26
+- [Seven-segment counter](../examples/beginner_counter.html), run on 2026-12-26
+
+## Limits
+The model is approximate. A real board needs its own measurements.
+
+
+<!-- reference/1551.md -->
+# Luna NSL-19M51 light sensor (LDR)
+
+> In the parts library of Engineering Studio 1.1.0-rc4, checked on 2026-12-26. This page explains the part; it is not a rating of a real device.
+
+## What it is
+Luna NSL-19M51 light sensor (LDR). Light sensor: its resistance falls when it gets brighter. Pins: P = one side; N = other side; LUX = light on the sensor (1 V = 1 lux).
+
+## Where to find it
+Component Library, at the right of the Circuit and Schematic views. Press Ctrl + K and type the name.
+
+## Pins
+
+| Pin | Kind | Unit | What it is for |
+| --- | --- | --- | --- |
+| P | terminal | — | One side. To the supply or to the measuring point |
+| N | terminal | — | Other side. To the measuring point or to ground |
+| LUX | terminal | — | Light on the sensor (1 V = 1 lux). To a source that sets the light. The real part has no such wire |
+
+## Settings
+
+The values a new part starts with. They are not ratings of a real device.
+
+| Setting | Start value | Unit |
+| --- | --- | --- |
+| r100 | 5000 | — |
+| gamma | 0.7 | — |
+
+## What the model is built from
+
+| Value | | From |
+| --- | --- | --- |
+| Resistance at 100 lux | 5 kΩ | datasheet. Typical. |
+| Gamma, 1 to 100 lux | 0.7 | datasheet. How steeply the resistance falls. It gives 25 kΩ at 10 lux; the datasheet says 20 to 100 kΩ. |
+| Resistance in the dark | 20 MΩ | datasheet. At least. |
+| Highest voltage and power | 100 V, 50 mW | datasheet |
+
+Source: [Luna Optoelectronics, NSL-19M51, rev. 01-04-16](https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/6165/nsl-19m51.pdf).
+
+Limits of the model: It follows the light at once; the real part needs some milliseconds. Real parts differ a lot from each other.
+
+## Tested examples with this part
+1 of the ready examples uses it:
+
+- [Night light](../examples/beginner_night_light.html), run on 2026-12-26
+
+## Limits
+The model is approximate. A real board needs its own measurements.
+
+
+<!-- reference/1552.md -->
+# Murata PKM22EPPH4001-B0 buzzer
+
+> In the parts library of Engineering Studio 1.1.0-rc4, checked on 2026-12-26. This page explains the part; it is not a rating of a real device.
+
+## What it is
+Murata PKM22EPPH4001-B0 buzzer. Piezo buzzer without its own electronics: it sounds at the frequency the board sends. Loudest at 4 kHz. Pins: A = one wire; B = other wire.
+
+## Where to find it
+Component Library, at the right of the Circuit and Schematic views. Press Ctrl + K and type the name.
+
+## Pins
+
+| Pin | Kind | Unit | What it is for |
+| --- | --- | --- | --- |
+| A | terminal | — | One wire. To a board pin that gives the tone, through 100 Ω to 1 kΩ |
+| B | terminal | — | Other wire. To ground |
+
+## Settings
+
+The values a new part starts with. They are not ratings of a real device.
+
+| Setting | Start value | Unit |
+| --- | --- | --- |
+| cap | 1.2e-08 | — |
+
+## What the model is built from
+
+| Value | | From |
+| --- | --- | --- |
+| Capacitance | 12 nF, ±30 % | datasheet. At 1 kHz. |
+| Best frequency | 4 kHz | datasheet |
+| Loudness | 87 dB | datasheet. Typical, 10 cm away, ±1.5 V square wave. |
+| Highest input | ±15 V | datasheet |
+| Resistance in line, leakage | 100 Ω, 10 MΩ | assumed |
+
+Source: [Murata, PKM22EPPH4001-B0 data sheet, 2024-02-02](https://akizukidenshi.com/goodsaffix/PKM22EPPH4001-B0.pdf).
+
+Limits of the model: The electrical side only: the Studio plays no sound.
+
+## Tested examples with this part
+1 of the ready examples uses it:
+
+- [Doorbell](../examples/beginner_doorbell.html), run on 2026-12-26
+
+## Limits
+The model is approximate. A real board needs its own measurements.
+
+
+<!-- reference/1553.md -->
+# Omron B3F-1000 push button
+
+> In the parts library of Engineering Studio 1.1.0-rc4, checked on 2026-12-26. This page explains the part; it is not a rating of a real device.
+
+## What it is
+Omron B3F-1000 push button. Small push button, 6 x 6 mm. A and B are joined while it is pressed. Its settings say when a finger presses it. Pins: A = one side; B = other side.
+
+## Where to find it
+Component Library, at the right of the Circuit and Schematic views. Press Ctrl + K and type the name.
+
+## Pins
+
+| Pin | Kind | Unit | What it is for |
+| --- | --- | --- | --- |
+| A | terminal | — | One side. To a board pin with its pull-up on |
+| B | terminal | — | Other side. To ground |
+
+## Settings
+
+The values a new part starts with. They are not ratings of a real device.
+
+| Setting | Start value | Unit |
+| --- | --- | --- |
+| first | 1 | — |
+| hold | 1 | — |
+| every | 3 | — |
+
+## What the model is built from
+
+| Value | | From |
+| --- | --- | --- |
+| Force | 0.98 N | datasheet |
+| Contact resistance | 0.1 Ω | assumed |
+| Open resistance | 100 MΩ | assumed |
+| First press | 1 s after the start | assumed. Set first. |
+| Held for | 1 s | assumed. Set hold. |
+| Pressed again every | 3 s | assumed. Set every. |
+
+Source: [Omron, B3F tactile switch](https://omronfs.omron.com/en_US/ecb/products/pdf/en-b3f.pdf).
+
+Limits of the model: The contacts close cleanly. A real button bounces for some milliseconds, so programs wait a moment (debounce).
+
+## Tested examples with this part
+2 of the ready examples use it:
+
+- [Button switches an LED](../examples/beginner_button.html), run on 2026-12-26
+- [Doorbell](../examples/beginner_doorbell.html), run on 2026-12-26
+
+## Limits
+The model is approximate. A real board needs its own measurements.
+
+
+<!-- reference/1554.md -->
+# Parallax 27899 keypad, 4 x 4
+
+> In the parts library of Engineering Studio 1.1.0-rc4, checked on 2026-12-26. This page explains the part; it is not a rating of a real device.
+
+## What it is
+Parallax 27899 keypad, 4 x 4. Keypad with 16 keys. Each key joins one row to one column. Its settings say which six keys a finger presses, one after another. Pins: C1 = column 1; C2 = column 2; C3 = column 3; C4 = column 4; R1 = row 1; R2 = row 2; R3 = row 3; R4 = row 4.
+
+## Where to find it
+Component Library, at the right of the Circuit and Schematic views. Press Ctrl + K and type the name.
+
+## Pins
+
+| Pin | Kind | Unit | What it is for |
+| --- | --- | --- | --- |
+| C1 | terminal | — | Column 1. To a board pin |
+| C2 | terminal | — | Column 2. To a board pin |
+| C3 | terminal | — | Column 3. To a board pin |
+| C4 | terminal | — | Column 4. To a board pin |
+| R1 | terminal | — | Row 1. To a board pin |
+| R2 | terminal | — | Row 2. To a board pin |
+| R3 | terminal | — | Row 3. To a board pin |
+| R4 | terminal | — | Row 4. To a board pin |
+
+## Settings
+
+The values a new part starts with. They are not ratings of a real device.
+
+| Setting | Start value | Unit |
+| --- | --- | --- |
+| k1 | 1 | — |
+| k2 | 2 | — |
+| k3 | 3 | — |
+| k4 | 7 | — |
+| k5 | 8 | — |
+| k6 | 9 | — |
+| first | 0.5 | — |
+| hold | 0.4 | — |
+| gap | 0.4 | — |
+
+## What the model is built from
+
+| Value | | From |
+| --- | --- | --- |
+| Highest load | 30 mA at 24 V DC | datasheet |
+| Layout | 123A / 456B / 789C / *0#D | datasheet |
+| Contact resistance | 10 Ω | assumed |
+| Keys pressed | 1, 2, 3, 7, 8, 9 | assumed. Set k1 to k6: 0 to 9 for digits, 10 = A, 11 = B, 12 = C, 13 = D, 14 = *, 15 = #. |
+| Timing | first at 0.5 s, held 0.4 s, 0.4 s between keys | assumed. Set first, hold and gap. |
+
+Source: [Parallax, 4x4 Matrix Membrane Keypad (#27899), v1.2](https://www.ece.nus.edu.sg/ee3032/html/Common/4x4MembraneKeypad.pdf).
+
+Limits of the model: The contacts close cleanly, without bounce. One key at a time.
+
+## Tested examples with this part
+1 of the ready examples uses it:
+
+- [Keypad and display](../examples/beginner_keypad.html), run on 2026-12-26
+
+## Limits
+The model is approximate. A real board needs its own measurements.
+
+
+<!-- reference/1555.md -->
+# Vishay TLHG5400 green LED
+
+> In the parts library of Engineering Studio 1.1.0-rc4, checked on 2026-12-26. This page explains the part; it is not a rating of a real device.
+
+## What it is
+Vishay TLHG5400 green LED. Green LED, 5 mm. It lights when current flows from A to K. It always needs a resistor in line: 330 Ω at 5 V. Pins: A = anode, the longer leg; K = cathode, the shorter leg.
+
+## Where to find it
+Component Library, at the right of the Circuit and Schematic views. Press Ctrl + K and type the name.
+
+## Pins
+
+| Pin | Kind | Unit | What it is for |
+| --- | --- | --- | --- |
+| A | terminal | — | Anode, the longer leg. To the plus side, through a resistor |
+| K | terminal | — | Cathode, the shorter leg. To ground, or to the pin that switches it |
+
+## What the model is built from
+
+| Value | | From |
+| --- | --- | --- |
+| Forward voltage | 2.4 V at 20 mA | datasheet. Typical; 3 V at most. |
+| Highest steady current | 30 mA | datasheet. Up to 65 °C. |
+| Reverse voltage | 6 V | datasheet |
+| Brightness | 4 mcd at 10 mA | datasheet. Typical. Not part of the model. |
+| Shape of the curve | emission factor 2, 5 Ω in line | assumed. The curve goes through the 20 mA point of the datasheet. |
+| Capacitance | 50 pF | datasheet. Without voltage. |
+
+Source: [Vishay, TLHR / TLHY / TLHG540. LED in 5 mm tinted diffused package](https://assets.rs-online.com/v1698761100/Datasheets/4ef57de11096db791301f3b8fdcbd7a5.pdf).
+
+Limits of the model: The model gives current and voltage. The glow on the drawing shows only on, half on or off.
+
+## Tested examples with this part
+1 of the ready examples uses it:
+
+- [Traffic light](../examples/beginner_traffic.html), run on 2026-12-26
+
+## Limits
+The model is approximate. A real board needs its own measurements.
+
+
+<!-- reference/1556.md -->
+# Vishay TLHR5400 red LED
+
+> In the parts library of Engineering Studio 1.1.0-rc4, checked on 2026-12-26. This page explains the part; it is not a rating of a real device.
+
+## What it is
+Vishay TLHR5400 red LED. Red LED, 5 mm. It lights when current flows from A to K. It always needs a resistor in line: 330 Ω at 5 V. Pins: A = anode, the longer leg; K = cathode, the shorter leg.
+
+## Where to find it
+Component Library, at the right of the Circuit and Schematic views. Press Ctrl + K and type the name.
+
+## Pins
+
+| Pin | Kind | Unit | What it is for |
+| --- | --- | --- | --- |
+| A | terminal | — | Anode, the longer leg. To the plus side, through a resistor |
+| K | terminal | — | Cathode, the shorter leg. To ground, or to the pin that switches it |
+
+## What the model is built from
+
+| Value | | From |
+| --- | --- | --- |
+| Forward voltage | 2.0 V at 20 mA | datasheet. Typical; 3 V at most. |
+| Highest steady current | 30 mA | datasheet. Up to 65 °C. |
+| Reverse voltage | 6 V | datasheet |
+| Brightness | 3.5 mcd at 10 mA | datasheet. Typical. Not part of the model. |
+| Shape of the curve | emission factor 2, 5 Ω in line | assumed. The curve goes through the 20 mA point of the datasheet. |
+| Capacitance | 50 pF | datasheet. Without voltage. |
+
+Source: [Vishay, TLHR / TLHY / TLHG540. LED in 5 mm tinted diffused package](https://assets.rs-online.com/v1698761100/Datasheets/4ef57de11096db791301f3b8fdcbd7a5.pdf).
+
+Limits of the model: The model gives current and voltage. The glow on the drawing shows only on, half on or off.
+
+## Tested examples with this part
+6 of the ready examples use it:
+
+- [Blink an LED](../examples/beginner_blink.html), run on 2026-12-26
+- [Button switches an LED](../examples/beginner_button.html), run on 2026-12-26
+- [Night light](../examples/beginner_night_light.html), run on 2026-12-26
+- [Switch by text command](../examples/beginner_command.html), run on 2026-12-26
+- [Thermometer with alarm](../examples/beginner_temperature.html), run on 2026-12-26
+- [Traffic light](../examples/beginner_traffic.html), run on 2026-12-26
+
+## Limits
+The model is approximate. A real board needs its own measurements.
+
+
+<!-- reference/1557.md -->
+# Vishay TLHY5400 yellow LED
+
+> In the parts library of Engineering Studio 1.1.0-rc4, checked on 2026-12-26. This page explains the part; it is not a rating of a real device.
+
+## What it is
+Vishay TLHY5400 yellow LED. Yellow LED, 5 mm. It lights when current flows from A to K. It always needs a resistor in line: 330 Ω at 5 V. Pins: A = anode, the longer leg; K = cathode, the shorter leg.
+
+## Where to find it
+Component Library, at the right of the Circuit and Schematic views. Press Ctrl + K and type the name.
+
+## Pins
+
+| Pin | Kind | Unit | What it is for |
+| --- | --- | --- | --- |
+| A | terminal | — | Anode, the longer leg. To the plus side, through a resistor |
+| K | terminal | — | Cathode, the shorter leg. To ground, or to the pin that switches it |
+
+## What the model is built from
+
+| Value | | From |
+| --- | --- | --- |
+| Forward voltage | 2.4 V at 20 mA | datasheet. Typical; 3 V at most. |
+| Highest steady current | 30 mA | datasheet. Up to 65 °C. |
+| Reverse voltage | 6 V | datasheet |
+| Brightness | 3.5 mcd at 10 mA | datasheet. Typical. Not part of the model. |
+| Shape of the curve | emission factor 2, 5 Ω in line | assumed. The curve goes through the 20 mA point of the datasheet. |
+| Capacitance | 50 pF | datasheet. Without voltage. |
+
+Source: [Vishay, TLHR / TLHY / TLHG540. LED in 5 mm tinted diffused package](https://assets.rs-online.com/v1698761100/Datasheets/4ef57de11096db791301f3b8fdcbd7a5.pdf).
+
+Limits of the model: The model gives current and voltage. The glow on the drawing shows only on, half on or off.
+
+## Tested examples with this part
+1 of the ready examples uses it:
+
+- [Traffic light](../examples/beginner_traffic.html), run on 2026-12-26
+
+## Limits
+The model is approximate. A real board needs its own measurements.
+
+
+<!-- beginner-circuits.md -->
+# Ten circuits for beginners
+
+Never used a microcontroller? Start here. Each circuit is ready: open it, press **Run**, then change one thing and run it again. Nothing can break.
+
+All ten use an Arduino Uno and parts you can buy. So you can build them on a breadboard later, with the same program.
+
+## How to do it
+
+1. Sign in, then choose **File > Examples**. The circuits are at the top, under **Start here**.
+2. Click one, for example **Blink an LED**. Press **Circuit** at the bottom to see the parts as pictures.
+3. Press **Run**. The Studio asks if you trust the program of the example. Choose **I trust it, run**. The first run takes about half a minute, because the program is translated for the board.
+4. Look at **Waveforms** for the voltages, and at **Serial Monitor** for the text the Arduino writes.
+5. To read or change the program, click the Arduino and choose **Write code…**. To change a part, click it and type a new value in **Properties**.
+
+## The circuits
+
+| Circuit | What you learn | What you see | Try this |
+|---|---|---|---|
+| [Blink an LED](examples/beginner_blink.html) | Switch a pin on and off | Pin 8 changes every half second | Change `delay(500)` to `delay(200)` |
+| [Say Hi](examples/beginner_hello.html) | Write text | "Hi! I am an Arduino Uno." and a count of the seconds | Put your name in the text |
+| [Traffic light](examples/beginner_traffic.html) | Several pins, one after the other | Red, green, yellow | Make green last longer |
+| [Button switches an LED](examples/beginner_button.html) | Read a button | The LED is on while the button is pressed | Change **Hold** of the button |
+| [Thermometer with alarm](examples/beginner_temperature.html) | Measure a voltage and calculate with it | The temperature rises; above 30 °C the LED lights | Click **Room** and change **Start** and **Stop** |
+| [Night light](examples/beginner_night_light.html) | Use a light sensor | The LED comes on when it gets dark | Change the number 400 in the program |
+| [Seven-segment counter](examples/beginner_counter.html) | Show a digit | 0 to 9 | Count down |
+| [Keypad and display](examples/beginner_keypad.html) | Read 16 keys with 8 wires | The typed number appears on the display | Change **K1** to **K6** of the keypad to other keys |
+| [Doorbell](examples/beginner_doorbell.html) | Make a tone | Two tones: 1000 Hz, then 800 Hz | Add a third tone |
+| [Switch by text command](examples/beginner_command.html) | Receive commands | 1 switches the LED on, 0 switches it off | Type `110011` in the box under **Serial Monitor** |
+
+## Who presses the button?
+
+You decide before the run. Click the button, the keypad, **Room** (temperature) or **Daylight** (light) and set when and how it changes. For the button, **First** is the time of the first press, **Hold** is how long it stays pressed, and **Every** is the time until the next press, all in seconds.
+
+## From your phone, with Bluetooth
+
+The Studio does not simulate Bluetooth. The program of **Switch by text command** is made so that you can use it on a real Arduino: an HC-05 Bluetooth module on pins 0 and 1 passes on the text you send from a phone app. In the Studio, the box under **Serial Monitor** takes the place of the phone.
+
+The receive pin of the HC-05 works with 3.3 V. Put a voltage divider between pin 1 of the Arduino and that pin. Unplug the module while you load the program, because both use the same two pins.
+
+## Good to know
+
+- An LED always needs a resistor. At 5 V, 330 Ω gives about 9 mA. That is enough to see it well, and safe for the pin.
+- The buzzer makes no sound in the Studio. You see its signal as a curve.
+- A real button bounces: it closes several times within a few milliseconds. The button in the Studio does not, but the programs wait a moment, so they also work with a real one.
+
+## What next?
+
+- [First steps, with pictures](first-steps.md): draw a circuit yourself and make a circuit board
+- [Ready examples](tested-examples.md): a cooling fan, power supplies and motors
+- [All steps in more detail](how-to-use.md)
+
+
 <!-- tested-examples.md -->
 # Ready examples
 
-119 examples, all from real parts. 107 of them run a program on a real microcontroller board; the other 12 have nothing to control, such as plain rectifiers and motors on the mains. Open one with **File > Examples**, or let an AI assistant copy it with `get_example`. Change it, run it again, and see what happens.
+129 examples, all from real parts. 117 of them run a program on a real microcontroller board; the other 12 have nothing to control, such as plain rectifiers and motors on the mains. Open one with **File > Examples**, or let an AI assistant copy it with `get_example`. Change it, run it again, and see what happens.
 
 Every example was run on 2026-12-26 with the limits every visitor has. The table shows the first measured value: the average over the last quarter of the run. Click a name for the steps, all results with their curves, the parts and the wiring.
 
@@ -75356,6 +75815,16 @@ Small circuits to learn the Studio with.
 | Example | Result | Board | Parts |
 |---|---|---|---|
 | [Cooling controller](examples/cooling_fan.html) | Speed of Fan: 4910 rpm | Arduino Uno | 6 |
+| [Blink an LED](examples/beginner_blink.html) | Voltage at U1, pin D8: 1.6 V | Arduino Uno | 4 |
+| [Say Hi](examples/beginner_hello.html) | Voltage at U1, pin D13: 2.22 V | Arduino Uno | 2 |
+| [Traffic light](examples/beginner_traffic.html) | Voltage at U1, pin D8: 0 V | Arduino Uno | 8 |
+| [Button switches an LED](examples/beginner_button.html) | Voltage at U1, pin D2: 3.33 V | Arduino Uno | 5 |
+| [Thermometer with alarm](examples/beginner_temperature.html) | Temperature at Sensor: 39.7 °C | Arduino Uno | 6 |
+| [Night light](examples/beginner_night_light.html) | Light on Sensor: 2.85 lux | Arduino Uno | 7 |
+| [Seven-segment counter](examples/beginner_counter.html) | Voltage at Display, pin A: 1.9 V | Arduino Uno | 10 |
+| [Keypad and display](examples/beginner_keypad.html) | Voltage at Display, pin A: 1.9 V | Arduino Uno | 11 |
+| [Doorbell](examples/beginner_doorbell.html) | Voltage at U1, pin D2: 5 V | Arduino Uno | 5 |
+| [Switch by text command](examples/beginner_command.html) | Voltage at U1, pin D8: 4.78 V | Arduino Uno | 4 |
 
 ## DC converters
 One input supply and a program on a microcontroller board that measures the output and controls the switches.
@@ -75551,6 +76020,534 @@ Written in C++ (Arduino). From its first lines:
 ```
 Cooling controller: the warmer the LM35 sensor, the faster the fan.
 30 C and below: fan off.  50 C and above: full speed.
+```
+
+## Limits
+The result comes from part models, not from a built board. Check the design against the datasheets and measure a prototype before you use it.
+
+
+<!-- examples/beginner_blink.md -->
+# Blink an LED
+
+> Real parts, controlled by a program on an Arduino Uno. Tested on 2026-12-26.
+
+## What it is
+The first program of everyone who starts with electronics: an Arduino Uno switches a red LED on for half a second and off for half a second. Try it: change the two delay(500) lines to delay(200) and press Run again.
+
+## How to use it
+1. In the Studio choose **File > Examples > Start here > Blink an LED**. An AI assistant uses `get_example` with the key `beginner_blink`.
+2. Press **Run** and confirm that you trust the program. It simulates 3 s and can take up to about 15 seconds of computing.
+3. Read **Waveforms** and compare with the results below.
+4. Double-click the board to read or change its program, then run again.
+
+## What you should see
+Average over the last quarter of the run, with the lowest and highest value in brackets:
+
+- Voltage at U1, pin D8: 1.6 V (0 to 4.78)
+- Voltage at LED1, pin A: 0.634 V (0 to 1.9)
+
+## Why it is built this way
+These figures describe this design: its parts, values and filter. A noise or load figure over a limit is something to tune in the circuit, not an error of the calculation. How exactly the Studio calculates is measured separately in the [accuracy benchmark](../benchmark.html).
+
+- **Ratings:** The most heavily used rating is the power of R1: 8.39 mW of 250 mW, 3 %. All other parts have more reserve, which they need for peaks, heat and age.
+- **Run time and time step:** It simulates 3 s, in steps of at most 1 ms. A longer run shows slower changes and takes longer to calculate.
+
+## Why these parts, values and ratings
+"Used" is the highest load in the tested run. Parts with the same task share a row; the text then names the neighbours of the first one.
+
+| Part | Value or type | Why it is there and why this value | How hard it works |
+|---|---|---|---|
+| Supply | - | The input supply of the whole circuit: 5 V. Everything else, also the controller, gets its power from here. | - |
+| U1 | Arduino Uno / ATmega328P | Runs the control program. A ready board is used, because it can be bought and programmed as it is. | - |
+| R1 | 330 Ω | Limits the current of the LED: (5 V − 2 V) / 330 Ω is about 9 mA. Without a resistor the LED and the board pin would be damaged. | Rating: 250 mW power, 3 % used (8.39 mW) in the tested run. It is hardly loaded, so the smallest usual size is enough. |
+| LED1 | Vishay TLHR5400 red LED | Shows whether its pin is on. An LED needs only a few milliamperes, so a board pin can feed it directly. | - |
+
+## Parts
+4 parts: DC supply; Vishay TLHR5400 red LED; 1 resistor; Arduino Uno.
+
+## The program
+Written in C++ (Arduino). From its first lines:
+
+```
+Blink an LED
+Wiring: pin 8 - 330 ohm resistor - LED - ground
+```
+
+## Limits
+The result comes from part models, not from a built board. Check the design against the datasheets and measure a prototype before you use it.
+
+
+<!-- examples/beginner_hello.md -->
+# Say Hi
+
+> Real parts, controlled by a program on an Arduino Uno. Tested on 2026-12-26.
+
+## What it is
+An Arduino Uno writes "Hi!" and counts the seconds. Read it under Serial Monitor. Try it: put your own name in the text and press Run again.
+
+## How to use it
+1. In the Studio choose **File > Examples > Start here > Say Hi**. An AI assistant uses `get_example` with the key `beginner_hello`.
+2. Press **Run** and confirm that you trust the program. It simulates 4.5 s and can take up to about 10 seconds of computing.
+3. Read **Waveforms** and compare with the results below.
+4. Double-click the board to read or change its program, then run again.
+
+## What you should see
+Average over the last quarter of the run, with the lowest and highest value in brackets:
+
+- Voltage at U1, pin D13: 2.22 V (0 to 5)
+
+## Why it is built this way
+These figures describe this design: its parts, values and filter. A noise or load figure over a limit is something to tune in the circuit, not an error of the calculation. How exactly the Studio calculates is measured separately in the [accuracy benchmark](../benchmark.html).
+
+- **Run time and time step:** It simulates 4.5 s, in steps of at most 1 ms. A longer run shows slower changes and takes longer to calculate.
+
+## Why these parts, values and ratings
+"Used" is the highest load in the tested run. Parts with the same task share a row; the text then names the neighbours of the first one.
+
+| Part | Value or type | Why it is there and why this value | How hard it works |
+|---|---|---|---|
+| Supply | - | The input supply of the whole circuit: 5 V. Everything else, also the controller, gets its power from here. | - |
+| U1 | Arduino Uno / ATmega328P | Runs the control program. A ready board is used, because it can be bought and programmed as it is. | - |
+
+## Parts
+2 parts: DC supply; Arduino Uno.
+
+## The program
+Written in C++ (Arduino). From its first lines:
+
+```
+Say Hi
+Wiring: only the supply. Read the text under Serial Monitor.
+```
+
+## Limits
+The result comes from part models, not from a built board. Check the design against the datasheets and measure a prototype before you use it.
+
+
+<!-- examples/beginner_traffic.md -->
+# Traffic light
+
+> Real parts, controlled by a program on an Arduino Uno. Tested on 2026-12-26.
+
+## What it is
+Three LEDs change like a traffic light: red, green, yellow. Try it: make green last longer.
+
+## How to use it
+1. In the Studio choose **File > Examples > Start here > Traffic light**. An AI assistant uses `get_example` with the key `beginner_traffic`.
+2. Press **Run** and confirm that you trust the program. It simulates 7 s and can take up to about 15 seconds of computing.
+3. Read **Waveforms** and compare with the results below.
+4. Double-click the board to read or change its program, then run again.
+
+## What you should see
+Average over the last quarter of the run, with the lowest and highest value in brackets:
+
+- Voltage at U1, pin D8: 0 V
+- Voltage at U1, pin D9: 1.37 V (0 to 4.81)
+- Voltage at U1, pin D10: 3.43 V (0 to 4.81)
+
+## Why it is built this way
+These figures describe this design: its parts, values and filter. A noise or load figure over a limit is something to tune in the circuit, not an error of the calculation. How exactly the Studio calculates is measured separately in the [accuracy benchmark](../benchmark.html).
+
+- **Ratings:** The most heavily used rating is the power of R1: 10.8 mW of 250 mW, 4 %. All other parts have more reserve, which they need for peaks, heat and age.
+- **Run time and time step:** It simulates 7 s, in steps of at most 1 ms. A longer run shows slower changes and takes longer to calculate.
+
+## Why these parts, values and ratings
+"Used" is the highest load in the tested run. Parts with the same task share a row; the text then names the neighbours of the first one.
+
+| Part | Value or type | Why it is there and why this value | How hard it works |
+|---|---|---|---|
+| Supply | - | The input supply of the whole circuit: 5 V. Everything else, also the controller, gets its power from here. | - |
+| U1 | Arduino Uno / ATmega328P | Runs the control program. A ready board is used, because it can be bought and programmed as it is. | - |
+| R1 | 330 Ω | Limits the current of the LED: (5 V − 2 V) / 330 Ω is about 9 mA. Without a resistor the LED and the board pin would be damaged. | Rating: 250 mW power, 4 % used (10.8 mW) in the tested run. It is hardly loaded, so the smallest usual size is enough. |
+| Red | Vishay TLHR5400 red LED | Shows whether its pin is on. An LED needs only a few milliamperes, so a board pin can feed it directly. | - |
+| R2, R3 | 330 Ω | Limits the current of the LED: (5 V − 2.4 V) / 330 Ω is about 8 mA. Without a resistor the LED and the board pin would be damaged. | Rating: 250 mW power, 3 % used (8.24 mW) in the tested run. It is hardly loaded, so the smallest usual size is enough. |
+| Yellow | Vishay TLHY5400 yellow LED | Shows whether its pin is on. An LED needs only a few milliamperes, so a board pin can feed it directly. | - |
+| Green | Vishay TLHG5400 green LED | Shows whether its pin is on. An LED needs only a few milliamperes, so a board pin can feed it directly. | - |
+
+## Parts
+8 parts: DC supply; Vishay TLHR5400 red LED; Vishay TLHY5400 yellow LED; Vishay TLHG5400 green LED; 3 resistors; Arduino Uno.
+
+## The program
+Written in C++ (Arduino). From its first lines:
+
+```
+Traffic light
+Wiring: pin 8 - 330 ohm - red LED - ground, pin 9 yellow, pin 10 green
+```
+
+## Limits
+The result comes from part models, not from a built board. Check the design against the datasheets and measure a prototype before you use it.
+
+
+<!-- examples/beginner_button.md -->
+# Button switches an LED
+
+> Real parts, controlled by a program on an Arduino Uno. Tested on 2026-12-26.
+
+## What it is
+While the push button is pressed, the LED is on. The settings of the button say when a finger presses it: 1 s after the start, for 1 s, again every 3 s. Try it: change "hold" of the button, or make the LED light only while the button is NOT pressed.
+
+## How to use it
+1. In the Studio choose **File > Examples > Start here > Button switches an LED**. An AI assistant uses `get_example` with the key `beginner_button`.
+2. Press **Run** and confirm that you trust the program. It simulates 6 s and can take up to about 20 seconds of computing.
+3. Read **Waveforms** and compare with the results below.
+4. Double-click the board to read or change its program, then run again.
+
+## What you should see
+Average over the last quarter of the run, with the lowest and highest value in brackets:
+
+- Voltage at U1, pin D2: 3.33 V (0 to 5)
+- Voltage at U1, pin D8: 1.61 V (0 to 4.78)
+
+## Why it is built this way
+These figures describe this design: its parts, values and filter. A noise or load figure over a limit is something to tune in the circuit, not an error of the calculation. How exactly the Studio calculates is measured separately in the [accuracy benchmark](../benchmark.html).
+
+- **Ratings:** The most heavily used rating is the power of R1: 8.38 mW of 250 mW, 3 %. All other parts have more reserve, which they need for peaks, heat and age.
+- **Run time and time step:** It simulates 6 s, in steps of at most 1 ms. A longer run shows slower changes and takes longer to calculate.
+
+## Why these parts, values and ratings
+"Used" is the highest load in the tested run. Parts with the same task share a row; the text then names the neighbours of the first one.
+
+| Part | Value or type | Why it is there and why this value | How hard it works |
+|---|---|---|---|
+| Supply | - | The input supply of the whole circuit: 5 V. Everything else, also the controller, gets its power from here. | - |
+| U1 | Arduino Uno / ATmega328P | Runs the control program. A ready board is used, because it can be bought and programmed as it is. | - |
+| Button | Omron B3F-1000 push button | Switches the circuit with a contact. | - |
+| R1 | 330 Ω | Limits the current of the LED: (5 V − 2 V) / 330 Ω is about 9 mA. Without a resistor the LED and the board pin would be damaged. | Rating: 250 mW power, 3 % used (8.38 mW) in the tested run. It is hardly loaded, so the smallest usual size is enough. |
+| LED1 | Vishay TLHR5400 red LED | Shows whether its pin is on. An LED needs only a few milliamperes, so a board pin can feed it directly. | - |
+
+## Parts
+5 parts: DC supply; Omron B3F-1000 push button; Vishay TLHR5400 red LED; 1 resistor; Arduino Uno.
+
+## The program
+Written in C++ (Arduino). From its first lines:
+
+```
+Button switches an LED
+Wiring: pin 2 - push button - ground, pin 8 - 330 ohm resistor - LED - ground
+```
+
+## Limits
+The result comes from part models, not from a built board. Check the design against the datasheets and measure a prototype before you use it.
+
+
+<!-- examples/beginner_temperature.md -->
+# Thermometer with alarm
+
+> Real parts, controlled by a program on an Arduino Uno. Tested on 2026-12-26.
+
+## What it is
+An LM35DZ sensor measures the temperature, and an Arduino Uno writes it in Serial Monitor. Above 30 °C the red LED lights. The part "Room" sets the temperature: it rises from 20 to 40 °C in 5 seconds. Try it: click Room, change its start and stop, and press Run again.
+
+## How to use it
+1. In the Studio choose **File > Examples > Start here > Thermometer with alarm**. An AI assistant uses `get_example` with the key `beginner_temperature`.
+2. Press **Run** and confirm that you trust the program. It simulates 6 s and can take up to about 15 seconds of computing.
+3. Read **Waveforms** and compare with the results below.
+4. Double-click the board to read or change its program, then run again.
+
+## What you should see
+Average over the last quarter of the run, with the lowest and highest value in brackets:
+
+- Temperature at Sensor: 39.7 °C (38 to 40)
+- Temperature sensor signal (Sensor, pin VOUT): 0.397 V (0.38 to 0.4)
+- Voltage at U1, pin D8: 4.78 V
+
+## Why it is built this way
+These figures describe this design: its parts, values and filter. A noise or load figure over a limit is something to tune in the circuit, not an error of the calculation. How exactly the Studio calculates is measured separately in the [accuracy benchmark](../benchmark.html).
+
+- **Ratings:** The most heavily used rating is the power of R1: 25.1 mW of 250 mW, 10 %. All other parts have more reserve, which they need for peaks, heat and age.
+- **Run time and time step:** It simulates 6 s, in steps of at most 1 ms. A longer run shows slower changes and takes longer to calculate.
+
+## Why these parts, values and ratings
+"Used" is the highest load in the tested run. Parts with the same task share a row; the text then names the neighbours of the first one.
+
+| Part | Value or type | Why it is there and why this value | How hard it works |
+|---|---|---|---|
+| Supply | - | The input supply of the whole circuit: 5 V. Everything else, also the controller, gets its power from here. | - |
+| Room | Piecewise-linear voltage ramp | A test signal that stands for slowly changing temperature. Change its start, rise and stop values to try your own. | - |
+| Sensor | LM35DZ temperature sensor | Measures the temperature: 10 mV for every degree. | - |
+| U1 | Arduino Uno / ATmega328P | Runs the control program. A ready board is used, because it can be bought and programmed as it is. | - |
+| R1 | 330 Ω | Limits the current of the LED: (5 V − 2 V) / 330 Ω is about 9 mA. Without a resistor the LED and the board pin would be damaged. | Rating: 250 mW power, 10 % used (25.1 mW) in the tested run. |
+| LED1 | Vishay TLHR5400 red LED | Shows whether its pin is on. An LED needs only a few milliamperes, so a board pin can feed it directly. | - |
+
+## Parts
+6 parts: DC supply; Piecewise-linear voltage ramp; LM35DZ temperature sensor; Vishay TLHR5400 red LED; 1 resistor; Arduino Uno.
+
+## The program
+Written in C++ (Arduino). From its first lines:
+
+```
+Thermometer with alarm
+Wiring: LM35 output - A0, pin 8 - 330 ohm resistor - LED - ground
+```
+
+## Limits
+The result comes from part models, not from a built board. Check the design against the datasheets and measure a prototype before you use it.
+
+
+<!-- examples/beginner_night_light.md -->
+# Night light
+
+> Real parts, controlled by a program on an Arduino Uno. Tested on 2026-12-26.
+
+## What it is
+When it gets dark, the LED comes on by itself. The part "Daylight" sets the light: it falls from 300 to 1 lux in 4 seconds. Try it: change the number 400 in the program, so that the LED comes on earlier or later.
+
+## How to use it
+1. In the Studio choose **File > Examples > Start here > Night light**. An AI assistant uses `get_example` with the key `beginner_night_light`.
+2. Press **Run** and confirm that you trust the program. It simulates 5 s and can take up to about 15 seconds of computing.
+3. Read **Waveforms** and compare with the results below.
+4. Double-click the board to read or change its program, then run again.
+
+## What you should see
+Average over the last quarter of the run, with the lowest and highest value in brackets:
+
+- Light on Sensor: 2.85 lux (1 to 19.6)
+- Voltage at Sensor, pin N: 0.567 V (0.369 to 1.95)
+- Voltage at U1, pin D8: 4.77 V (0 to 4.78)
+
+## Why it is built this way
+These figures describe this design: its parts, values and filter. A noise or load figure over a limit is something to tune in the circuit, not an error of the calculation. How exactly the Studio calculates is measured separately in the [accuracy benchmark](../benchmark.html).
+
+- **Ratings:** The most heavily used rating is the power of R1: 12.5 mW of 250 mW, 5 %. All other parts have more reserve, which they need for peaks, heat and age.
+- **Run time and time step:** It simulates 5 s, in steps of at most 1 ms. A longer run shows slower changes and takes longer to calculate.
+
+## Why these parts, values and ratings
+"Used" is the highest load in the tested run. Parts with the same task share a row; the text then names the neighbours of the first one.
+
+| Part | Value or type | Why it is there and why this value | How hard it works |
+|---|---|---|---|
+| Supply | - | The input supply of the whole circuit: 5 V. Everything else, also the controller, gets its power from here. | - |
+| Daylight | Piecewise-linear voltage ramp | A test signal that stands for slowly changing light. Change its start, rise and stop values to try your own. | - |
+| Sensor | Luna NSL-19M51 light sensor (LDR) | Measures the light: its resistance falls when it gets brighter. | - |
+| R2 | 10 kΩ | Limits the current of the LED: (5 V − 2 V) / 10 kΩ is about 0 mA. Without a resistor the LED and the board pin would be damaged. | Rating: 250 mW power, under 1 % used (457 µW) in the tested run. It is hardly loaded, so the smallest usual size is enough. |
+| U1 | Arduino Uno / ATmega328P | Runs the control program. A ready board is used, because it can be bought and programmed as it is. | - |
+| R1 | 330 Ω | Limits the current of the LED: (5 V − 2 V) / 330 Ω is about 9 mA. Without a resistor the LED and the board pin would be damaged. | Rating: 250 mW power, 5 % used (12.5 mW) in the tested run. |
+| LED1 | Vishay TLHR5400 red LED | Shows whether its pin is on. An LED needs only a few milliamperes, so a board pin can feed it directly. | - |
+
+## Parts
+7 parts: DC supply; Piecewise-linear voltage ramp; Luna NSL-19M51 light sensor (LDR); Vishay TLHR5400 red LED; 2 resistors; Arduino Uno.
+
+## The program
+Written in C++ (Arduino). From its first lines:
+
+```
+Night light
+Wiring: 5 V - light sensor - A0 - 10 k resistor - ground, pin 8 - 330 ohm resistor - LED - ground
+```
+
+## Limits
+The result comes from part models, not from a built board. Check the design against the datasheets and measure a prototype before you use it.
+
+
+<!-- examples/beginner_counter.md -->
+# Seven-segment counter
+
+> Real parts, controlled by a program on an Arduino Uno. Tested on 2026-12-26.
+
+## What it is
+A digit counts from 0 to 9. Each of its seven segments is an LED with its own resistor. Try it: count down instead of up.
+
+## How to use it
+1. In the Studio choose **File > Examples > Start here > Seven-segment counter**. An AI assistant uses `get_example` with the key `beginner_counter`.
+2. Press **Run** and confirm that you trust the program. It simulates 5.4 s and can take up to about 15 seconds of computing.
+3. Read **Waveforms** and compare with the results below.
+4. Double-click the board to read or change its program, then run again.
+
+## What you should see
+Average over the last quarter of the run, with the lowest and highest value in brackets:
+
+- Voltage at Display, pin A: 1.9 V
+- Voltage at Display, pin B: 1.9 V
+- Voltage at Display, pin G: 1.34 V (0 to 1.9)
+
+## Why it is built this way
+These figures describe this design: its parts, values and filter. A noise or load figure over a limit is something to tune in the circuit, not an error of the calculation. How exactly the Studio calculates is measured separately in the [accuracy benchmark](../benchmark.html).
+
+- **Heat:** The hottest part for its limit is Display: about 31 °C, allowed are 150 °C, without a heat sink. Some values behind this are assumed. Type the datasheet values to make it reliable.
+- **Ratings:** The most heavily used rating is the power of R1: 25.1 mW of 250 mW, 10 %. All other parts have more reserve, which they need for peaks, heat and age.
+- **Run time and time step:** It simulates 5.4 s, in steps of at most 1 ms. A longer run shows slower changes and takes longer to calculate.
+
+## Why these parts, values and ratings
+"Used" is the highest load in the tested run. Parts with the same task share a row; the text then names the neighbours of the first one.
+
+| Part | Value or type | Why it is there and why this value | How hard it works |
+|---|---|---|---|
+| Supply | - | The input supply of the whole circuit: 5 V. Everything else, also the controller, gets its power from here. | - |
+| U1 | Arduino Uno / ATmega328P | Runs the control program. A ready board is used, because it can be bought and programmed as it is. | - |
+| Display | Kingbright SC56-11EWA seven-segment display | Shows one digit. It has a common cathode, so a high signal from the board lights a segment. | Heat: 91.6 mW, about 31 °C (allowed: 150 °C). Some values behind this are assumed, so it is only a first idea. |
+| R1, R2, R3, R4, R5, R6 and more | 330 Ω | Limits the current of the segment: (5 V − 2 V) / 330 Ω is about 9 mA. Without a resistor the LED and the board pin would be damaged. | Rating: 250 mW power, 10 % used (25.1 mW) in the tested run. |
+
+## Parts
+10 parts: DC supply; Kingbright SC56-11EWA seven-segment display; 7 resistors; Arduino Uno.
+
+## The program
+Written in C++ (Arduino). From its first lines:
+
+```
+Seven-segment counter
+Wiring: pins 2 to 8 - 330 ohm resistors - segments a to g, common cathode - ground
+
+segments             a  b  c  d  e  f  g
+```
+
+## Limits
+The result comes from part models, not from a built board. Check the design against the datasheets and measure a prototype before you use it.
+
+
+<!-- examples/beginner_keypad.md -->
+# Keypad and display
+
+> Real parts, controlled by a program on an Arduino Uno. Tested on 2026-12-26.
+
+## What it is
+Press a number on the keypad and it appears on the seven-segment display. The settings k1 to k6 of the keypad say which keys a finger presses: 1, 2, 3, 7, 8, 9. Try it: enter the digits of your birthday.
+
+## How to use it
+1. In the Studio choose **File > Examples > Start here > Keypad and display**. An AI assistant uses `get_example` with the key `beginner_keypad`.
+2. Press **Run** and confirm that you trust the program. It simulates 5.4 s and can take up to about 50 seconds of computing.
+3. Read **Waveforms** and compare with the results below.
+4. Double-click the board to read or change its program, then run again.
+
+## What you should see
+Average over the last quarter of the run, with the lowest and highest value in brackets:
+
+- Voltage at Display, pin A: 1.9 V
+- Voltage at Display, pin B: 1.9 V
+- Voltage at Display, pin G: 1.9 V
+
+## Why it is built this way
+These figures describe this design: its parts, values and filter. A noise or load figure over a limit is something to tune in the circuit, not an error of the calculation. How exactly the Studio calculates is measured separately in the [accuracy benchmark](../benchmark.html).
+
+- **Heat:** The hottest part for its limit is Display: about 30 °C, allowed are 150 °C, without a heat sink. Some values behind this are assumed. Type the datasheet values to make it reliable.
+- **Ratings:** The most heavily used rating is the power of R2: 25.1 mW of 250 mW, 10 %. All other parts have more reserve, which they need for peaks, heat and age.
+- **Run time and time step:** It simulates 5.4 s, in steps of at most 1 ms. A longer run shows slower changes and takes longer to calculate.
+
+## Why these parts, values and ratings
+"Used" is the highest load in the tested run. Parts with the same task share a row; the text then names the neighbours of the first one.
+
+| Part | Value or type | Why it is there and why this value | How hard it works |
+|---|---|---|---|
+| Supply | - | The input supply of the whole circuit: 5 V. Everything else, also the controller, gets its power from here. | - |
+| Keypad | Parallax 27899 keypad, 4 x 4 | Sixteen keys with only eight wires: every key joins one row to one column, and the program asks the rows one after another. | - |
+| U1 | Arduino Uno / ATmega328P | Runs the control program. A ready board is used, because it can be bought and programmed as it is. | - |
+| Display | Kingbright SC56-11EWA seven-segment display | Shows one digit. It has a common cathode, so a high signal from the board lights a segment. | Heat: 88.4 mW, about 30 °C (allowed: 150 °C). Some values behind this are assumed, so it is only a first idea. |
+| R1, R2, R3, R4, R5, R6 and more | 330 Ω | Limits the current of the segment: (5 V − 2 V) / 330 Ω is about 9 mA. Without a resistor the LED and the board pin would be damaged. | Rating: 250 mW power, 10 % used (25.1 mW) in the tested run. |
+
+## Parts
+11 parts: DC supply; Parallax 27899 keypad, 4 x 4; Kingbright SC56-11EWA seven-segment display; 7 resistors; Arduino Uno.
+
+## The program
+Written in C++ (Arduino). From its first lines:
+
+```
+Keypad and display
+Wiring: keypad rows - pins 9 to 12, columns - A0 to A3
+pins 2 to 8 - 330 ohm resistors - segments a to g, common cathode - ground
+```
+
+## Limits
+The result comes from part models, not from a built board. Check the design against the datasheets and measure a prototype before you use it.
+
+
+<!-- examples/beginner_doorbell.md -->
+# Doorbell
+
+> Real parts, controlled by a program on an Arduino Uno. Tested on 2026-12-26.
+
+## What it is
+Press the button and the buzzer plays "ding dong": 1000 Hz, then 800 Hz. The Studio shows the signal of the buzzer; it plays no sound. Try it: add a third tone.
+
+## How to use it
+1. In the Studio choose **File > Examples > Start here > Doorbell**. An AI assistant uses `get_example` with the key `beginner_doorbell`.
+2. Press **Run** and confirm that you trust the program. It simulates 600 ms and can take up to about 20 seconds of computing.
+3. Read **Waveforms** and compare with the results below.
+4. Double-click the board to read or change its program, then run again.
+
+## What you should see
+Average over the last quarter of the run, with the lowest and highest value in brackets:
+
+- Voltage at U1, pin D2: 5 V
+- Voltage at Buzzer, pin A: 0 V
+
+## Why it is built this way
+These figures describe this design: its parts, values and filter. A noise or load figure over a limit is something to tune in the circuit, not an error of the calculation. How exactly the Studio calculates is measured separately in the [accuracy benchmark](../benchmark.html).
+
+- **Ratings:** The most heavily used rating is the power of R1: 55.2 µW of 250 mW, 0 %. All other parts have more reserve, which they need for peaks, heat and age.
+- **Run time and time step:** It simulates 600 ms, in steps of at most 50 µs. A longer run shows slower changes and takes longer to calculate.
+
+## Why these parts, values and ratings
+"Used" is the highest load in the tested run. Parts with the same task share a row; the text then names the neighbours of the first one.
+
+| Part | Value or type | Why it is there and why this value | How hard it works |
+|---|---|---|---|
+| Supply | - | The input supply of the whole circuit: 5 V. Everything else, also the controller, gets its power from here. | - |
+| U1 | Arduino Uno / ATmega328P | Runs the control program. A ready board is used, because it can be bought and programmed as it is. | - |
+| Button | Omron B3F-1000 push button | Switches the circuit with a contact. | - |
+| R1 | 220 Ω | Limits the short current pulse each time the tone signal changes, because the buzzer behaves like a small capacitor. | Rating: 250 mW power, under 1 % used (55.2 µW) in the tested run. It is hardly loaded, so the smallest usual size is enough. |
+| Buzzer | Murata PKM22EPPH4001-B0 buzzer | Makes the sound. It has no electronics of its own, so the program chooses the tone. | - |
+
+## Parts
+5 parts: DC supply; Omron B3F-1000 push button; Murata PKM22EPPH4001-B0 buzzer; 1 resistor; Arduino Uno.
+
+## The program
+Written in C++ (Arduino). From its first lines:
+
+```
+Doorbell
+Wiring: pin 2 - push button - ground, pin 8 - 220 ohm resistor - buzzer - ground
+```
+
+## Limits
+The result comes from part models, not from a built board. Check the design against the datasheets and measure a prototype before you use it.
+
+
+<!-- examples/beginner_command.md -->
+# Switch by text command
+
+> Real parts, controlled by a program on an Arduino Uno. Tested on 2026-12-26.
+
+## What it is
+Send 1 to switch the LED on and 0 to switch it off. The text comes from the box under Serial Monitor, here 1 0 1. Try it: type 110011 in that box and press Run again. On a real board, an HC-05 Bluetooth module on pins 0 and 1 passes on the text you send from your phone, and the same program understands it. The Studio itself does not simulate Bluetooth.
+
+## How to use it
+1. In the Studio choose **File > Examples > Start here > Switch by text command**. An AI assistant uses `get_example` with the key `beginner_command`.
+2. Press **Run** and confirm that you trust the program. It simulates 4 s and can take up to about 50 seconds of computing.
+3. Read **Waveforms** and compare with the results below.
+4. Double-click the board to read or change its program, then run again.
+
+## What you should see
+Average over the last quarter of the run, with the lowest and highest value in brackets:
+
+- Voltage at U1, pin D8: 4.78 V
+- Voltage at LED1, pin A: 1.9 V
+
+## Why it is built this way
+These figures describe this design: its parts, values and filter. A noise or load figure over a limit is something to tune in the circuit, not an error of the calculation. How exactly the Studio calculates is measured separately in the [accuracy benchmark](../benchmark.html).
+
+- **Ratings:** The most heavily used rating is the power of R1: 25.1 mW of 250 mW, 10 %. All other parts have more reserve, which they need for peaks, heat and age.
+- **Run time and time step:** It simulates 4 s, in steps of at most 1 ms. A longer run shows slower changes and takes longer to calculate.
+
+## Why these parts, values and ratings
+"Used" is the highest load in the tested run. Parts with the same task share a row; the text then names the neighbours of the first one.
+
+| Part | Value or type | Why it is there and why this value | How hard it works |
+|---|---|---|---|
+| Supply | - | The input supply of the whole circuit: 5 V. Everything else, also the controller, gets its power from here. | - |
+| U1 | Arduino Uno / ATmega328P | Runs the control program. A ready board is used, because it can be bought and programmed as it is. | - |
+| R1 | 330 Ω | Limits the current of the LED: (5 V − 2 V) / 330 Ω is about 9 mA. Without a resistor the LED and the board pin would be damaged. | Rating: 250 mW power, 10 % used (25.1 mW) in the tested run. |
+| LED1 | Vishay TLHR5400 red LED | Shows whether its pin is on. An LED needs only a few milliamperes, so a board pin can feed it directly. | - |
+
+## Parts
+4 parts: DC supply; Vishay TLHR5400 red LED; 1 resistor; Arduino Uno.
+
+## The program
+Written in C++ (Arduino). From its first lines:
+
+```
+Switch by text command
+Wiring: pin 8 - 330 ohm resistor - LED - ground
+The commands come from the box under Serial Monitor.
 ```
 
 ## Limits

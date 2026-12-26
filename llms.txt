@@ -6,6 +6,7 @@
 Read https://studio.tumpudi.in/docs/how-to-use.md (one short page, complete on its own) and guide them from it: one step at a time, with the button names as written there. It covers getting an account, a first circuit, boards with code, checks, cooling, the circuit board, files for a board maker, saving, and what to do when something fails. No account is needed to read it. The user needs one to work in the Studio; during the beta it is requested at https://studio.tumpudi.in/contact.
 
 For a person who prefers to read: https://studio.tumpudi.in/docs/first-steps.html (pictures, for beginners).
+For a person who is new to Arduino: https://studio.tumpudi.in/docs/beginner-circuits.html (ten small ready circuits, each with one thing to try).
 
 In short: 1. sign in · 2. File > Examples, or place parts from the Component Library and drag wires from pin to pin · 3. add a ground · 4. press Run (F5) · 5. read Waveforms and Results · 6. choose PCB, then Automatic board or My board · 7. save under Make Files.
 
@@ -19,7 +20,7 @@ In short: 1. sign in · 2. File > Examples, or place parts from the Component Li
 - Final check on the built board: part temperatures with the copper and vias around them, conducted emissions per supply against CISPR 32, and radiated noise from switching loops.
 - Cooling: for a hot part, the surface area needed in still air, with a fan and with liquid, in aluminium or copper; a catalogue heat sink that fits; or a check of your own heat sink from an STL file, its sizes or its °C/W figure. It says so when no heat sink can do it.
 - Engineering calculators, magnetics design, curve fitting, circuit analysis, comparison with a measurement.
-- 119 ready examples, all built from real parts: DC converters, chargers, rectifiers, power factor correction, inverters, motors, generators and motor control. Where something is controlled, a program on a real microcontroller board does it. Each has a page with the steps, the tested results and the wiring: https://studio.tumpudi.in/docs/tested-examples.html (as data: https://studio.tumpudi.in/docs/tested-examples.json).
+- 129 ready examples, all built from real parts: DC converters, chargers, rectifiers, power factor correction, inverters, motors, generators and motor control. Where something is controlled, a program on a real microcontroller board does it. Each has a page with the steps, the tested results and the wiring: https://studio.tumpudi.in/docs/tested-examples.html (as data: https://studio.tumpudi.in/docs/tested-examples.json).
 
 ## Why use it, and how it compares with MATLAB/Simulink and Proteus
 Full comparison with sources: https://studio.tumpudi.in/docs/why-studio.md

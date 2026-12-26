@@ -2,6 +2,7 @@
 > Open to read without an account. A part in the catalogue has not always been simulated on its own; see the test results.
 - [How to use the Studio, step by step: read this first to guide a user](how-to-use.md)
 - [First steps for beginners, with pictures: send people here](first-steps.md)
+- [Ten circuits for beginners: small Arduino circuits, each with one thing to try](beginner-circuits.md)
 - [Why use it, and how it compares with MATLAB/Simulink and Proteus](why-studio.md)
 - [Real parts first: read before building anything](real-parts-first.md)
 - [Getting started](getting-started.md)

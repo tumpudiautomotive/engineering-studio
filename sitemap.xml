@@ -5,6 +5,7 @@
   <url><loc>https://studio.tumpudi.in/contact</loc></url>
   <url><loc>https://studio.tumpudi.in/llms.txt</loc></url>
   <url><loc>https://studio.tumpudi.in/docs/first-steps.html</loc></url>
+  <url><loc>https://studio.tumpudi.in/docs/beginner-circuits.html</loc></url>
   <url><loc>https://studio.tumpudi.in/docs/benchmark.html</loc></url>
   <url><loc>https://studio.tumpudi.in/docs/why-studio.html</loc></url>
   <url><loc>https://studio.tumpudi.in/docs/ai-access.html</loc></url>
@@ -1942,7 +1943,25 @@
   <url><loc>https://studio.tumpudi.in/docs/reference/1547.html</loc></url>
   <url><loc>https://studio.tumpudi.in/docs/reference/1548.html</loc></url>
   <url><loc>https://studio.tumpudi.in/docs/reference/1549.html</loc></url>
+  <url><loc>https://studio.tumpudi.in/docs/reference/1550.html</loc></url>
+  <url><loc>https://studio.tumpudi.in/docs/reference/1551.html</loc></url>
+  <url><loc>https://studio.tumpudi.in/docs/reference/1552.html</loc></url>
+  <url><loc>https://studio.tumpudi.in/docs/reference/1553.html</loc></url>
+  <url><loc>https://studio.tumpudi.in/docs/reference/1554.html</loc></url>
+  <url><loc>https://studio.tumpudi.in/docs/reference/1555.html</loc></url>
+  <url><loc>https://studio.tumpudi.in/docs/reference/1556.html</loc></url>
+  <url><loc>https://studio.tumpudi.in/docs/reference/1557.html</loc></url>
   <url><loc>https://studio.tumpudi.in/docs/examples/cooling_fan.html</loc></url>
+  <url><loc>https://studio.tumpudi.in/docs/examples/beginner_blink.html</loc></url>
+  <url><loc>https://studio.tumpudi.in/docs/examples/beginner_hello.html</loc></url>
+  <url><loc>https://studio.tumpudi.in/docs/examples/beginner_traffic.html</loc></url>
+  <url><loc>https://studio.tumpudi.in/docs/examples/beginner_button.html</loc></url>
+  <url><loc>https://studio.tumpudi.in/docs/examples/beginner_temperature.html</loc></url>
+  <url><loc>https://studio.tumpudi.in/docs/examples/beginner_night_light.html</loc></url>
+  <url><loc>https://studio.tumpudi.in/docs/examples/beginner_counter.html</loc></url>
+  <url><loc>https://studio.tumpudi.in/docs/examples/beginner_keypad.html</loc></url>
+  <url><loc>https://studio.tumpudi.in/docs/examples/beginner_doorbell.html</loc></url>
+  <url><loc>https://studio.tumpudi.in/docs/examples/beginner_command.html</loc></url>
   <url><loc>https://studio.tumpudi.in/docs/examples/converter_cccv_buck.html</loc></url>
   <url><loc>https://studio.tumpudi.in/docs/examples/converter_cccv_boost.html</loc></url>
   <url><loc>https://studio.tumpudi.in/docs/examples/converter_llc_frequency.html</loc></url>

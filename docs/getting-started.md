@@ -16,7 +16,7 @@ You need an account to work in the Studio. During the beta, accounts are made by
 Try a 5 V source, a 1 kΩ resistor and a 1 µF capacitor. After 1 ms the capacitor is at about 3.16 V.
 
 ## From circuit to board
-- **Start from an example.** File > Examples. See the [ready examples](tested-examples.html).
+- **Start from an example.** File > Examples. New to microcontrollers? Take the [ten circuits for beginners](beginner-circuits.html). See all [ready examples](tested-examples.html).
 - **Tidy the drawing.** Tools > Schematic layout > Auto organise circuit.
 - **Check it.** After each run, Results shows ratings, temperatures and noise. Use Upgrade for overloaded parts and [Cooling](gui/cooling.html) for hot ones.
 - **Make the board.** Switch to PCB at the bottom. **Automatic board** shows one made for you; **My board** is the one you build yourself. Look at it in 3D with the switch at the top right.

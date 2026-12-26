@@ -7594,6 +7594,16 @@
     ],
     "checked": "2026-12-26",
     "tested_in": [
+      "beginner_blink",
+      "beginner_button",
+      "beginner_command",
+      "beginner_counter",
+      "beginner_doorbell",
+      "beginner_hello",
+      "beginner_keypad",
+      "beginner_night_light",
+      "beginner_temperature",
+      "beginner_traffic",
       "control_bldc_hall",
       "control_bldc_hall_transfer",
       "control_bldc_sensorless_loaded",
@@ -7713,6 +7723,15 @@
       "ac_matrix_three",
       "ac_triac_phase",
       "ac_voltage_controller",
+      "beginner_blink",
+      "beginner_button",
+      "beginner_command",
+      "beginner_counter",
+      "beginner_doorbell",
+      "beginner_keypad",
+      "beginner_night_light",
+      "beginner_temperature",
+      "beginner_traffic",
       "control_bldc_hall",
       "control_bldc_hall_transfer",
       "control_bldc_sensorless_loaded",
@@ -8679,6 +8698,8 @@
     "tutorial_links": [],
     "checked": "2026-12-26",
     "tested_in": [
+      "beginner_night_light",
+      "beginner_temperature",
       "control_im_battery_full_soc",
       "control_im_battery_protected",
       "cooling_fan"
@@ -10356,6 +10377,16 @@
       "ac_matrix_resistive",
       "ac_triac_phase",
       "ac_voltage_controller",
+      "beginner_blink",
+      "beginner_button",
+      "beginner_command",
+      "beginner_counter",
+      "beginner_doorbell",
+      "beginner_hello",
+      "beginner_keypad",
+      "beginner_night_light",
+      "beginner_temperature",
+      "beginner_traffic",
       "cooling_fan",
       "rectifier_scr_center"
     ]
@@ -35635,6 +35666,7 @@
     "registry_status": "in_current_library",
     "access": "Component Library, at the right of the Circuit and Schematic views. Press Ctrl + K and type the name.",
     "tested_in": [
+      "beginner_temperature",
       "control_im_battery_full_soc",
       "control_im_battery_protected",
       "control_pmsm_thermal_feedback",
@@ -47265,6 +47297,652 @@
     "access": "Component Library, at the right of the Circuit and Schematic views. Press Ctrl + K and type the name.",
     "tested_in": [
       "vfd_three"
+    ],
+    "runtime_status": "used_in_tested_examples"
+  },
+  {
+    "id": "example:beginner_blink",
+    "title": "Blink an LED",
+    "kind": "schematic_example",
+    "category": "Start here",
+    "description": "The first program of everyone who starts with electronics: an Arduino Uno switches a red LED on for half a second and off for half a second. Try it: change the two delay(500) lines to delay(200) and press Run again.",
+    "access": "File > Examples > Start here > Blink an LED",
+    "registry_status": "present",
+    "runtime_status": "simulated_2026-12-26",
+    "html": "examples/beginner_blink.html",
+    "markdown": "examples/beginner_blink.md",
+    "component_count": 4,
+    "tutorial_links": []
+  },
+  {
+    "id": "example:beginner_hello",
+    "title": "Say Hi",
+    "kind": "schematic_example",
+    "category": "Start here",
+    "description": "An Arduino Uno writes \"Hi!\" and counts the seconds. Read it under Serial Monitor. Try it: put your own name in the text and press Run again.",
+    "access": "File > Examples > Start here > Say Hi",
+    "registry_status": "present",
+    "runtime_status": "simulated_2026-12-26",
+    "html": "examples/beginner_hello.html",
+    "markdown": "examples/beginner_hello.md",
+    "component_count": 2,
+    "tutorial_links": []
+  },
+  {
+    "id": "example:beginner_traffic",
+    "title": "Traffic light",
+    "kind": "schematic_example",
+    "category": "Start here",
+    "description": "Three LEDs change like a traffic light: red, green, yellow. Try it: make green last longer.",
+    "access": "File > Examples > Start here > Traffic light",
+    "registry_status": "present",
+    "runtime_status": "simulated_2026-12-26",
+    "html": "examples/beginner_traffic.html",
+    "markdown": "examples/beginner_traffic.md",
+    "component_count": 8,
+    "tutorial_links": []
+  },
+  {
+    "id": "example:beginner_button",
+    "title": "Button switches an LED",
+    "kind": "schematic_example",
+    "category": "Start here",
+    "description": "While the push button is pressed, the LED is on. The settings of the button say when a finger presses it: 1 s after the start, for 1 s, again every 3 s. Try it: change \"hold\" of the button, or make the LED light only while the button is NOT pressed.",
+    "access": "File > Examples > Start here > Button switches an LED",
+    "registry_status": "present",
+    "runtime_status": "simulated_2026-12-26",
+    "html": "examples/beginner_button.html",
+    "markdown": "examples/beginner_button.md",
+    "component_count": 5,
+    "tutorial_links": []
+  },
+  {
+    "id": "example:beginner_temperature",
+    "title": "Thermometer with alarm",
+    "kind": "schematic_example",
+    "category": "Start here",
+    "description": "An LM35DZ sensor measures the temperature, and an Arduino Uno writes it in Serial Monitor. Above 30 °C the red LED lights. The part \"Room\" sets the temperature: it rises from 20 to 40 °C in 5 seconds. Try it: click Room, change its start and stop, and press Run again.",
+    "access": "File > Examples > Start here > Thermometer with alarm",
+    "registry_status": "present",
+    "runtime_status": "simulated_2026-12-26",
+    "html": "examples/beginner_temperature.html",
+    "markdown": "examples/beginner_temperature.md",
+    "component_count": 6,
+    "tutorial_links": []
+  },
+  {
+    "id": "example:beginner_night_light",
+    "title": "Night light",
+    "kind": "schematic_example",
+    "category": "Start here",
+    "description": "When it gets dark, the LED comes on by itself. The part \"Daylight\" sets the light: it falls from 300 to 1 lux in 4 seconds. Try it: change the number 400 in the program, so that the LED comes on earlier or later.",
+    "access": "File > Examples > Start here > Night light",
+    "registry_status": "present",
+    "runtime_status": "simulated_2026-12-26",
+    "html": "examples/beginner_night_light.html",
+    "markdown": "examples/beginner_night_light.md",
+    "component_count": 7,
+    "tutorial_links": []
+  },
+  {
+    "id": "example:beginner_counter",
+    "title": "Seven-segment counter",
+    "kind": "schematic_example",
+    "category": "Start here",
+    "description": "A digit counts from 0 to 9. Each of its seven segments is an LED with its own resistor. Try it: count down instead of up.",
+    "access": "File > Examples > Start here > Seven-segment counter",
+    "registry_status": "present",
+    "runtime_status": "simulated_2026-12-26",
+    "html": "examples/beginner_counter.html",
+    "markdown": "examples/beginner_counter.md",
+    "component_count": 10,
+    "tutorial_links": []
+  },
+  {
+    "id": "example:beginner_keypad",
+    "title": "Keypad and display",
+    "kind": "schematic_example",
+    "category": "Start here",
+    "description": "Press a number on the keypad and it appears on the seven-segment display. The settings k1 to k6 of the keypad say which keys a finger presses: 1, 2, 3, 7, 8, 9. Try it: enter the digits of your birthday.",
+    "access": "File > Examples > Start here > Keypad and display",
+    "registry_status": "present",
+    "runtime_status": "simulated_2026-12-26",
+    "html": "examples/beginner_keypad.html",
+    "markdown": "examples/beginner_keypad.md",
+    "component_count": 11,
+    "tutorial_links": []
+  },
+  {
+    "id": "example:beginner_doorbell",
+    "title": "Doorbell",
+    "kind": "schematic_example",
+    "category": "Start here",
+    "description": "Press the button and the buzzer plays \"ding dong\": 1000 Hz, then 800 Hz. The Studio shows the signal of the buzzer; it plays no sound. Try it: add a third tone.",
+    "access": "File > Examples > Start here > Doorbell",
+    "registry_status": "present",
+    "runtime_status": "simulated_2026-12-26",
+    "html": "examples/beginner_doorbell.html",
+    "markdown": "examples/beginner_doorbell.md",
+    "component_count": 5,
+    "tutorial_links": []
+  },
+  {
+    "id": "example:beginner_command",
+    "title": "Switch by text command",
+    "kind": "schematic_example",
+    "category": "Start here",
+    "description": "Send 1 to switch the LED on and 0 to switch it off. The text comes from the box under Serial Monitor, here 1 0 1. Try it: type 110011 in that box and press Run again. On a real board, an HC-05 Bluetooth module on pins 0 and 1 passes on the text you send from your phone, and the same program understands it. The Studio itself does not simulate Bluetooth.",
+    "access": "File > Examples > Start here > Switch by text command",
+    "registry_status": "present",
+    "runtime_status": "simulated_2026-12-26",
+    "html": "examples/beginner_command.html",
+    "markdown": "examples/beginner_command.md",
+    "component_count": 4,
+    "tutorial_links": []
+  },
+  {
+    "id": "spice:studio_sc56_11ewa",
+    "title": "Kingbright SC56-11EWA seven-segment display",
+    "kind": "spice_part",
+    "category": "Displays and indicators",
+    "description": "Kingbright SC56-11EWA seven-segment display. Red digit, 14.2 mm high, seven segments and a point. Common cathode: COM goes to ground, and a high signal lights a segment. Pins: A = segment a; B = segment b; C = segment c; D = segment d; E = segment e; F = segment f; G = segment g; DP = decimal point; COM = common cathode of all segments.",
+    "html": "reference/1550.html",
+    "markdown": "reference/1550.md",
+    "checked": "2026-12-26",
+    "pins": {
+      "A": "terminal",
+      "B": "terminal",
+      "C": "terminal",
+      "D": "terminal",
+      "E": "terminal",
+      "F": "terminal",
+      "G": "terminal",
+      "DP": "terminal",
+      "COM": "terminal"
+    },
+    "parameters": {},
+    "built_from": [
+      {
+        "name": "Forward voltage of a segment",
+        "value": "2.0 V at 20 mA",
+        "kind": "datasheet",
+        "note": "Typical; 2.5 V at most."
+      },
+      {
+        "name": "Highest steady current of a segment",
+        "value": "30 mA",
+        "kind": "datasheet",
+        "note": ""
+      },
+      {
+        "name": "Reverse voltage",
+        "value": "5 V",
+        "kind": "datasheet",
+        "note": ""
+      },
+      {
+        "name": "Capacitance",
+        "value": "15 pF",
+        "kind": "datasheet",
+        "note": ""
+      },
+      {
+        "name": "Shape of the curve",
+        "value": "emission factor 2, 5 Ω in line",
+        "kind": "assumed",
+        "note": "The curve goes through the 20 mA point of the datasheet."
+      }
+    ],
+    "built_source": "Kingbright, SC56-11EWA, spec DSAA5198 V.2",
+    "built_url": "https://www.komponenten.es.aau.dk/fileadmin/komponenten/Data_Sheet/LCD/SC56-11EWA.pdf",
+    "built_limits": "The pins carry the letters of the segments, not the pin numbers of the package.",
+    "registry_status": "in_current_library",
+    "access": "Component Library, at the right of the Circuit and Schematic views. Press Ctrl + K and type the name.",
+    "tested_in": [
+      "beginner_counter",
+      "beginner_keypad"
+    ],
+    "runtime_status": "used_in_tested_examples"
+  },
+  {
+    "id": "spice:studio_nsl_19m51",
+    "title": "Luna NSL-19M51 light sensor (LDR)",
+    "kind": "spice_part",
+    "category": "Sensors",
+    "description": "Luna NSL-19M51 light sensor (LDR). Light sensor: its resistance falls when it gets brighter. Pins: P = one side; N = other side; LUX = light on the sensor (1 V = 1 lux).",
+    "html": "reference/1551.html",
+    "markdown": "reference/1551.md",
+    "checked": "2026-12-26",
+    "pins": {
+      "P": "terminal",
+      "N": "terminal",
+      "LUX": "terminal"
+    },
+    "parameters": {
+      "r100": 5000,
+      "gamma": 0.7
+    },
+    "built_from": [
+      {
+        "name": "Resistance at 100 lux",
+        "value": "5 kΩ",
+        "kind": "datasheet",
+        "note": "Typical."
+      },
+      {
+        "name": "Gamma, 1 to 100 lux",
+        "value": "0.7",
+        "kind": "datasheet",
+        "note": "How steeply the resistance falls. It gives 25 kΩ at 10 lux; the datasheet says 20 to 100 kΩ."
+      },
+      {
+        "name": "Resistance in the dark",
+        "value": "20 MΩ",
+        "kind": "datasheet",
+        "note": "At least."
+      },
+      {
+        "name": "Highest voltage and power",
+        "value": "100 V, 50 mW",
+        "kind": "datasheet",
+        "note": ""
+      }
+    ],
+    "built_source": "Luna Optoelectronics, NSL-19M51, rev. 01-04-16",
+    "built_url": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/6165/nsl-19m51.pdf",
+    "built_limits": "It follows the light at once; the real part needs some milliseconds. Real parts differ a lot from each other.",
+    "registry_status": "in_current_library",
+    "access": "Component Library, at the right of the Circuit and Schematic views. Press Ctrl + K and type the name.",
+    "tested_in": [
+      "beginner_night_light"
+    ],
+    "runtime_status": "used_in_tested_examples"
+  },
+  {
+    "id": "spice:studio_pkm22epph4001",
+    "title": "Murata PKM22EPPH4001-B0 buzzer",
+    "kind": "spice_part",
+    "category": "Actuators",
+    "description": "Murata PKM22EPPH4001-B0 buzzer. Piezo buzzer without its own electronics: it sounds at the frequency the board sends. Loudest at 4 kHz. Pins: A = one wire; B = other wire.",
+    "html": "reference/1552.html",
+    "markdown": "reference/1552.md",
+    "checked": "2026-12-26",
+    "pins": {
+      "A": "terminal",
+      "B": "terminal"
+    },
+    "parameters": {
+      "cap": 1.2e-08
+    },
+    "built_from": [
+      {
+        "name": "Capacitance",
+        "value": "12 nF, ±30 %",
+        "kind": "datasheet",
+        "note": "At 1 kHz."
+      },
+      {
+        "name": "Best frequency",
+        "value": "4 kHz",
+        "kind": "datasheet",
+        "note": ""
+      },
+      {
+        "name": "Loudness",
+        "value": "87 dB",
+        "kind": "datasheet",
+        "note": "Typical, 10 cm away, ±1.5 V square wave."
+      },
+      {
+        "name": "Highest input",
+        "value": "±15 V",
+        "kind": "datasheet",
+        "note": ""
+      },
+      {
+        "name": "Resistance in line, leakage",
+        "value": "100 Ω, 10 MΩ",
+        "kind": "assumed",
+        "note": ""
+      }
+    ],
+    "built_source": "Murata, PKM22EPPH4001-B0 data sheet, 2024-02-02",
+    "built_url": "https://akizukidenshi.com/goodsaffix/PKM22EPPH4001-B0.pdf",
+    "built_limits": "The electrical side only: the Studio plays no sound.",
+    "registry_status": "in_current_library",
+    "access": "Component Library, at the right of the Circuit and Schematic views. Press Ctrl + K and type the name.",
+    "tested_in": [
+      "beginner_doorbell"
+    ],
+    "runtime_status": "used_in_tested_examples"
+  },
+  {
+    "id": "spice:studio_b3f_1000",
+    "title": "Omron B3F-1000 push button",
+    "kind": "spice_part",
+    "category": "Switches",
+    "description": "Omron B3F-1000 push button. Small push button, 6 x 6 mm. A and B are joined while it is pressed. Its settings say when a finger presses it. Pins: A = one side; B = other side.",
+    "html": "reference/1553.html",
+    "markdown": "reference/1553.md",
+    "checked": "2026-12-26",
+    "pins": {
+      "A": "terminal",
+      "B": "terminal"
+    },
+    "parameters": {
+      "first": 1,
+      "hold": 1,
+      "every": 3
+    },
+    "built_from": [
+      {
+        "name": "Force",
+        "value": "0.98 N",
+        "kind": "datasheet",
+        "note": ""
+      },
+      {
+        "name": "Contact resistance",
+        "value": "0.1 Ω",
+        "kind": "assumed",
+        "note": ""
+      },
+      {
+        "name": "Open resistance",
+        "value": "100 MΩ",
+        "kind": "assumed",
+        "note": ""
+      },
+      {
+        "name": "First press",
+        "value": "1 s after the start",
+        "kind": "assumed",
+        "note": "Set first."
+      },
+      {
+        "name": "Held for",
+        "value": "1 s",
+        "kind": "assumed",
+        "note": "Set hold."
+      },
+      {
+        "name": "Pressed again every",
+        "value": "3 s",
+        "kind": "assumed",
+        "note": "Set every."
+      }
+    ],
+    "built_source": "Omron, B3F tactile switch",
+    "built_url": "https://omronfs.omron.com/en_US/ecb/products/pdf/en-b3f.pdf",
+    "built_limits": "The contacts close cleanly. A real button bounces for some milliseconds, so programs wait a moment (debounce).",
+    "registry_status": "in_current_library",
+    "access": "Component Library, at the right of the Circuit and Schematic views. Press Ctrl + K and type the name.",
+    "tested_in": [
+      "beginner_button",
+      "beginner_doorbell"
+    ],
+    "runtime_status": "used_in_tested_examples"
+  },
+  {
+    "id": "spice:studio_keypad_27899",
+    "title": "Parallax 27899 keypad, 4 x 4",
+    "kind": "spice_part",
+    "category": "Switches",
+    "description": "Parallax 27899 keypad, 4 x 4. Keypad with 16 keys. Each key joins one row to one column. Its settings say which six keys a finger presses, one after another. Pins: C1 = column 1; C2 = column 2; C3 = column 3; C4 = column 4; R1 = row 1; R2 = row 2; R3 = row 3; R4 = row 4.",
+    "html": "reference/1554.html",
+    "markdown": "reference/1554.md",
+    "checked": "2026-12-26",
+    "pins": {
+      "C1": "terminal",
+      "C2": "terminal",
+      "C3": "terminal",
+      "C4": "terminal",
+      "R1": "terminal",
+      "R2": "terminal",
+      "R3": "terminal",
+      "R4": "terminal"
+    },
+    "parameters": {
+      "k1": 1,
+      "k2": 2,
+      "k3": 3,
+      "k4": 7,
+      "k5": 8,
+      "k6": 9,
+      "first": 0.5,
+      "hold": 0.4,
+      "gap": 0.4
+    },
+    "built_from": [
+      {
+        "name": "Highest load",
+        "value": "30 mA at 24 V DC",
+        "kind": "datasheet",
+        "note": ""
+      },
+      {
+        "name": "Layout",
+        "value": "123A / 456B / 789C / *0#D",
+        "kind": "datasheet",
+        "note": ""
+      },
+      {
+        "name": "Contact resistance",
+        "value": "10 Ω",
+        "kind": "assumed",
+        "note": ""
+      },
+      {
+        "name": "Keys pressed",
+        "value": "1, 2, 3, 7, 8, 9",
+        "kind": "assumed",
+        "note": "Set k1 to k6: 0 to 9 for digits, 10 = A, 11 = B, 12 = C, 13 = D, 14 = *, 15 = #."
+      },
+      {
+        "name": "Timing",
+        "value": "first at 0.5 s, held 0.4 s, 0.4 s between keys",
+        "kind": "assumed",
+        "note": "Set first, hold and gap."
+      }
+    ],
+    "built_source": "Parallax, 4x4 Matrix Membrane Keypad (#27899), v1.2",
+    "built_url": "https://www.ece.nus.edu.sg/ee3032/html/Common/4x4MembraneKeypad.pdf",
+    "built_limits": "The contacts close cleanly, without bounce. One key at a time.",
+    "registry_status": "in_current_library",
+    "access": "Component Library, at the right of the Circuit and Schematic views. Press Ctrl + K and type the name.",
+    "tested_in": [
+      "beginner_keypad"
+    ],
+    "runtime_status": "used_in_tested_examples"
+  },
+  {
+    "id": "spice:studio_tlhg5400",
+    "title": "Vishay TLHG5400 green LED",
+    "kind": "spice_part",
+    "category": "Displays and indicators",
+    "description": "Vishay TLHG5400 green LED. Green LED, 5 mm. It lights when current flows from A to K. It always needs a resistor in line: 330 Ω at 5 V. Pins: A = anode, the longer leg; K = cathode, the shorter leg.",
+    "html": "reference/1555.html",
+    "markdown": "reference/1555.md",
+    "checked": "2026-12-26",
+    "pins": {
+      "A": "terminal",
+      "K": "terminal"
+    },
+    "parameters": {},
+    "built_from": [
+      {
+        "name": "Forward voltage",
+        "value": "2.4 V at 20 mA",
+        "kind": "datasheet",
+        "note": "Typical; 3 V at most."
+      },
+      {
+        "name": "Highest steady current",
+        "value": "30 mA",
+        "kind": "datasheet",
+        "note": "Up to 65 °C."
+      },
+      {
+        "name": "Reverse voltage",
+        "value": "6 V",
+        "kind": "datasheet",
+        "note": ""
+      },
+      {
+        "name": "Brightness",
+        "value": "4 mcd at 10 mA",
+        "kind": "datasheet",
+        "note": "Typical. Not part of the model."
+      },
+      {
+        "name": "Shape of the curve",
+        "value": "emission factor 2, 5 Ω in line",
+        "kind": "assumed",
+        "note": "The curve goes through the 20 mA point of the datasheet."
+      },
+      {
+        "name": "Capacitance",
+        "value": "50 pF",
+        "kind": "datasheet",
+        "note": "Without voltage."
+      }
+    ],
+    "built_source": "Vishay, TLHR / TLHY / TLHG540. LED in 5 mm tinted diffused package",
+    "built_url": "https://assets.rs-online.com/v1698761100/Datasheets/4ef57de11096db791301f3b8fdcbd7a5.pdf",
+    "built_limits": "The model gives current and voltage. The glow on the drawing shows only on, half on or off.",
+    "registry_status": "in_current_library",
+    "access": "Component Library, at the right of the Circuit and Schematic views. Press Ctrl + K and type the name.",
+    "tested_in": [
+      "beginner_traffic"
+    ],
+    "runtime_status": "used_in_tested_examples"
+  },
+  {
+    "id": "spice:studio_tlhr5400",
+    "title": "Vishay TLHR5400 red LED",
+    "kind": "spice_part",
+    "category": "Displays and indicators",
+    "description": "Vishay TLHR5400 red LED. Red LED, 5 mm. It lights when current flows from A to K. It always needs a resistor in line: 330 Ω at 5 V. Pins: A = anode, the longer leg; K = cathode, the shorter leg.",
+    "html": "reference/1556.html",
+    "markdown": "reference/1556.md",
+    "checked": "2026-12-26",
+    "pins": {
+      "A": "terminal",
+      "K": "terminal"
+    },
+    "parameters": {},
+    "built_from": [
+      {
+        "name": "Forward voltage",
+        "value": "2.0 V at 20 mA",
+        "kind": "datasheet",
+        "note": "Typical; 3 V at most."
+      },
+      {
+        "name": "Highest steady current",
+        "value": "30 mA",
+        "kind": "datasheet",
+        "note": "Up to 65 °C."
+      },
+      {
+        "name": "Reverse voltage",
+        "value": "6 V",
+        "kind": "datasheet",
+        "note": ""
+      },
+      {
+        "name": "Brightness",
+        "value": "3.5 mcd at 10 mA",
+        "kind": "datasheet",
+        "note": "Typical. Not part of the model."
+      },
+      {
+        "name": "Shape of the curve",
+        "value": "emission factor 2, 5 Ω in line",
+        "kind": "assumed",
+        "note": "The curve goes through the 20 mA point of the datasheet."
+      },
+      {
+        "name": "Capacitance",
+        "value": "50 pF",
+        "kind": "datasheet",
+        "note": "Without voltage."
+      }
+    ],
+    "built_source": "Vishay, TLHR / TLHY / TLHG540. LED in 5 mm tinted diffused package",
+    "built_url": "https://assets.rs-online.com/v1698761100/Datasheets/4ef57de11096db791301f3b8fdcbd7a5.pdf",
+    "built_limits": "The model gives current and voltage. The glow on the drawing shows only on, half on or off.",
+    "registry_status": "in_current_library",
+    "access": "Component Library, at the right of the Circuit and Schematic views. Press Ctrl + K and type the name.",
+    "tested_in": [
+      "beginner_blink",
+      "beginner_button",
+      "beginner_command",
+      "beginner_night_light",
+      "beginner_temperature",
+      "beginner_traffic"
+    ],
+    "runtime_status": "used_in_tested_examples"
+  },
+  {
+    "id": "spice:studio_tlhy5400",
+    "title": "Vishay TLHY5400 yellow LED",
+    "kind": "spice_part",
+    "category": "Displays and indicators",
+    "description": "Vishay TLHY5400 yellow LED. Yellow LED, 5 mm. It lights when current flows from A to K. It always needs a resistor in line: 330 Ω at 5 V. Pins: A = anode, the longer leg; K = cathode, the shorter leg.",
+    "html": "reference/1557.html",
+    "markdown": "reference/1557.md",
+    "checked": "2026-12-26",
+    "pins": {
+      "A": "terminal",
+      "K": "terminal"
+    },
+    "parameters": {},
+    "built_from": [
+      {
+        "name": "Forward voltage",
+        "value": "2.4 V at 20 mA",
+        "kind": "datasheet",
+        "note": "Typical; 3 V at most."
+      },
+      {
+        "name": "Highest steady current",
+        "value": "30 mA",
+        "kind": "datasheet",
+        "note": "Up to 65 °C."
+      },
+      {
+        "name": "Reverse voltage",
+        "value": "6 V",
+        "kind": "datasheet",
+        "note": ""
+      },
+      {
+        "name": "Brightness",
+        "value": "3.5 mcd at 10 mA",
+        "kind": "datasheet",
+        "note": "Typical. Not part of the model."
+      },
+      {
+        "name": "Shape of the curve",
+        "value": "emission factor 2, 5 Ω in line",
+        "kind": "assumed",
+        "note": "The curve goes through the 20 mA point of the datasheet."
+      },
+      {
+        "name": "Capacitance",
+        "value": "50 pF",
+        "kind": "datasheet",
+        "note": "Without voltage."
+      }
+    ],
+    "built_source": "Vishay, TLHR / TLHY / TLHG540. LED in 5 mm tinted diffused package",
+    "built_url": "https://assets.rs-online.com/v1698761100/Datasheets/4ef57de11096db791301f3b8fdcbd7a5.pdf",
+    "built_limits": "The model gives current and voltage. The glow on the drawing shows only on, half on or off.",
+    "registry_status": "in_current_library",
+    "access": "Component Library, at the right of the Circuit and Schematic views. Press Ctrl + K and type the name.",
+    "tested_in": [
+      "beginner_traffic"
     ],
     "runtime_status": "used_in_tested_examples"
   }
