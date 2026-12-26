@@ -1,13 +1,13 @@
 # Wound-field synchronous motor dq
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Speed control of an 11 kW synchronous motor with a field winding, at the low end: its heavy rotor on a 3 A inverter gains 40 rad/s in a second, so this short run only shows how it starts to turn. The field is already on at the start, because it needs 1 s to build up.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > Wound-field synchronous motor dq**. An AI assistant uses `get_example` with the key `control_wound_sync_motor`.
-2. Press **Run** and confirm that you trust the program. It simulates 25 ms and can take up to about 225 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 25 ms and can take up to about 190 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

@@ -1,13 +1,13 @@
 # Matrix converter, three-phase in, one out
 
-> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
+> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-26.
 
 ## What it is
 Turns three-phase 50 Hz directly into one 100 Hz output, without a DC bus: 10 V RMS mains with 1 mH chokes (each with a 10 ohm damping resistor) and 100 uF non-polar capacitors to the neutral, three two-way switches (six IRF540N) with UCC5390SC drivers and UCC14141-Q1 supplies, and a 20 ohm load. A NUCLEO-F401RE measures the three inputs and calculates the switching at 1 kHz (Venturini method). A 100 kohm resistor across each input switch keeps its middle point from floating while it is off. The LM7812 turns about 2 W into heat, so it has a small heat sink (Boyd (Aavid) 577202B00000G).
 
 ## How to use it
 1. In the Studio choose **File > Examples > Mains, rectifiers and inverters > Matrix converter, three-phase in, one out**. An AI assistant uses `get_example` with the key `ac_matrix_three`.
-2. Press **Run** and confirm that you trust the program. It simulates 24 ms and can take up to about 95 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 24 ms and can take up to about 115 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

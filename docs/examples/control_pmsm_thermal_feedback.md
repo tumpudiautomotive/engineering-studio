@@ -1,6 +1,6 @@
 # PMSM thermal feedback
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Full current heats the winding of a brushless motor. From 80 degrees the program takes the current down step by step, and above 98 it switches the motor off. The winding settles near 87 degrees with half the current. The heating is set 1000 times faster than in the real motor: 8 ms show what takes 8 s.

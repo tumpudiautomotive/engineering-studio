@@ -1,13 +1,13 @@
 # Four-switch buck-boost converter
 
-> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
+> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-26.
 
 ## What it is
 24 V to 30 V, 1 A four-switch buck-boost: two LM5109B half bridges around one 100 uH inductor. Both legs switch together: Q1 and Q4 on charge the inductor, Q2 and Q3 on pass its energy to the output.
 
 ## How to use it
 1. In the Studio choose **File > Examples > DC converters > Four-switch buck-boost converter**. An AI assistant uses `get_example` with the key `converter_four_switch`.
-2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 105 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 165 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

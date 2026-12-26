@@ -1,13 +1,13 @@
 # Vienna rectifier, three-phase
 
-> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
+> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-26.
 
 ## What it is
 Three-phase Vienna rectifier: draws sine-wave currents from the mains with only three switched points, and makes a DC bus split into two halves. The control runs at 10 kHz and the switching at 5 kHz. The two bus capacitors start at 20 V each, as when the rectifier is already running, so the run stays short.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Mains, rectifiers and inverters > Vienna rectifier, three-phase**. An AI assistant uses `get_example` with the key `rectifier_vienna`.
-2. Press **Run** and confirm that you trust the program. It simulates 25 ms and can take up to about 255 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 25 ms and can take up to about 225 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

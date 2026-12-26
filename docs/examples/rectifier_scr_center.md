@@ -1,13 +1,13 @@
 # SCR full-wave rectifier
 
-> Real parts, controlled by a program on an Arduino Uno. Tested on 2026-12-24.
+> Real parts, controlled by a program on an Arduino Uno. Tested on 2026-12-26.
 
 ## What it is
 Full-wave controlled rectifier from an 18-0-18 V centre-tapped secondary: two BT151-800R SCRs with their cathodes on the common ground (so the Arduino drives the gates directly), 10 ohm load from ground to the centre tap, firing angle 60 degrees.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Mains, rectifiers and inverters > SCR full-wave rectifier**. An AI assistant uses `get_example` with the key `rectifier_scr_center`.
-2. Press **Run** and confirm that you trust the program. It simulates 100 ms and can take up to about 25 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 100 ms and can take up to about 40 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

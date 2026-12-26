@@ -1,13 +1,13 @@
 # Linear PM
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Speed control of an ironless linear motor with magnets, as used in precise machines. An angle sensor turned by the slide gives the position.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > Linear PM**. An AI assistant uses `get_example` with the key `control_linear_pm`.
-2. Press **Run** and confirm that you trust the program. It simulates 10 ms and can take up to about 105 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 10 ms and can take up to about 145 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

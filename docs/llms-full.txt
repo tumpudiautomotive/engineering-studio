@@ -49,7 +49,7 @@ A good first circuit is a 5 V source, a 1 kΩ resistor and a 1 µF capacitor.
 7. **Design > Check the wiring** shows missing connections.
 8. Press **Run**. Tick the wire of the capacitor in **Waveforms** to see its voltage: after 1 ms it is at about 3.16 V.
 
-**Pick real parts.** Choose parts you can buy, with a part number. If a part is missing: **Design > Make a part…** makes it from its datasheet PDF, its ratings or the maker's SPICE model. **Upload Datasheet** in the Component Library is the short way. Type the values the Studio could not find; if you leave one empty, a typical value is used and marked as assumed.
+**Pick real parts.** Choose parts you can buy, with a part number. If a part is missing: **Design > Make a part…** makes it from its datasheet PDF, its ratings or the maker's SPICE model. **Upload Datasheet** in the Component Library is the short way. Type the values the Studio could not find; if you leave one empty, a typical value is used and marked as assumed. The Studio also reads the graphs of the datasheet, such as forward voltage, gate charge and on resistance with temperature, and shows them to you to check before the part is made.
 
 **Untidy drawing?** **Tools > Schematic layout > Auto organise circuit**.
 
@@ -70,7 +70,7 @@ Wi-Fi and Bluetooth are not simulated. If the Studio says that programs are swit
 After every run, open **Results**. The **Design check** shows:
 
 - **Stress:** each part's voltage, current and power against its ratings. Over 80 % is a warning, over 100 % is a problem.
-- **Temperatures:** how hot each part gets.
+- **Temperatures:** how hot each part gets. The heat is counted at every calculated step.
 - **Conducted emissions:** electrical noise against the CISPR 32 limits.
 
 Press **Upgrade…** to replace overloaded parts and widen narrow tracks. Press **Run** again after each change.
@@ -53926,6 +53926,14 @@ Verify compatible solver and parameter ranges; validate results against independ
 <!-- release-notes.md -->
 # Release notes
 
+## 26 December 2026
+
+- **Curves from datasheets.** Upload Datasheet now also reads the graphs: forward voltage and capacitance of diodes, current gain of transistors, and on resistance with temperature, gate charge, capacitance and body diode of MOSFETs. It shows each curve beside what the simulation will do, so you can check it and leave it out. See the [user guide](user-guide.html).
+- **Temperatures of more parts.** Diodes, and MOSFETs and transistors that come with a model of their own, now appear in the temperature check. Before, they were missing there. Their heat is voltage times current, added up at every calculated step. A design that showed no heat problem may now show one.
+- **Hot MOSFETs lose more.** When the datasheet has the on resistance curve, the temperature check uses it. The thermal values read from the datasheet are used too.
+- **Cooler examples.** In the zeta and the inverting buck-boost converter, two small transistors now push the gate of the MOSFET harder. It switches faster and loses about 0.2 W instead of more than 1 W. Parts that need a heat sink in an example now have one.
+- **Longer calculations are allowed.** Large control and converter circuits have more calculation time before they are stopped.
+
 ## 25 December 2026
 
 - **Drawings like in a textbook.** Organise has three ways: Traditional Wiring, Control Signals as Labels, and By Block (for PCB). Drivers stand in the power stage, parts stand in the middle, and Circuit and Schematic show each part in the same place.
@@ -57719,6 +57727,16 @@ Place a **live slider** (Component Library, Signals & test inputs) and press Run
 | From a SPICE model | A maker's model file (.lib, .mod, .cir, .txt). Check the pin order |
 | From datasheet values | A diode, an NTC thermistor or a simple op-amp |
 
+**Curves from the datasheet.** After the table, the Studio looks for these graphs and shows each one it could read, with its page:
+
+| Part | Graphs it can read | What they improve |
+|---|---|---|
+| MOSFET | On resistance with temperature, gate charge, capacitance, body diode | Loss when hot, switching speed, the voltage of the body diode |
+| Transistor | Current gain | The gain at small and large currents |
+| Diode or rectifier | Forward voltage, capacitance | The voltage drop at every current |
+
+The coloured lines are the datasheet, the dashed line is what the simulation will do, and the text below says how far apart they are. Compare them with the PDF, and take the tick away from a curve you do not want. A graph that is a picture, that is meant for another part, or that is not clear is left out, and the Studio says why. The part is then made from the table. Curves of IGBTs and Zener diodes are not read yet.
+
 **When the datasheet does not give a value.** The main ratings (voltage and current) must be typed in: the Studio never guesses what a part can take. For any other value, type it, or leave the box empty: the typical value shown in the box is used, and the part says which values were assumed. Never type a random number.
 
 **Design > Group into a block…** turns the selected parts into one block with a pin for each wire that leaves it, and for each named wire inside. Copy and paste the block to reuse it. **Design > Ungroup the block** puts the parts back.
@@ -57763,7 +57781,7 @@ After every run, **Results** has a **Design check** of the whole circuit:
 | Part | Shows |
 |---|---|
 | Stress | Each part against its ratings: voltage, current, power, gate voltage. Over 80 % is a warning, over 100 % a problem, with advice. **Show** selects the part |
-| Temperatures | An estimate of each part's temperature at the surrounding air temperature, and the heatsink needed if it is too hot |
+| Temperatures | An estimate of each part's temperature at the surrounding air temperature, and the heatsink needed if it is too hot. The heat is added up at every calculated step. A MOSFET made from a datasheet with an on resistance curve loses more as it warms up, and the check counts that |
 | Conducted emissions | The noise each supply sees, against the CISPR 32 limits, from 150 kHz to 30 MHz as a plot, with the filter needed. It is worked out from every calculated step of the run. Capacitors placed right across the supply count, with 15 nH for their leads |
 | Fast switching wires | The wires that switch fastest: keep them short on the board |
 
@@ -57898,6 +57916,20 @@ Many of the SPICE models in the Studio library come from the eSim project by FOS
 - Licence text: [GNU GPL-3.0](https://www.gnu.org/licenses/gpl-3.0.html)
 
 The model texts are served as they were published, including any copyright lines inside them. You may use, change and pass on these models under the same licence.
+
+## Reading datasheets
+
+Upload Datasheet reads the graphs of a PDF with these open packages, used unchanged:
+
+| Package | Licence |
+|---|---|
+| [pdfplumber](https://github.com/jsvine/pdfplumber) 0.11.9 | MIT |
+| [pdfminer.six](https://github.com/pdfminer/pdfminer.six) 20251230 | MIT |
+| [pypdfium2](https://github.com/pypdfium2-team/pypdfium2) 5.13.0, with PDFium | BSD-3-Clause and Apache-2.0; PDFium and its parts under their own licences, included in the package |
+| [charset-normalizer](https://github.com/jawah/charset_normalizer) 3.5.3 | MIT |
+| [cryptography](https://github.com/pyca/cryptography) 50.0.0 | Apache-2.0 or BSD-3-Clause |
+| [cffi](https://github.com/python-cffi/cffi) 2.1.1 | MIT-0 |
+| [pycparser](https://github.com/eliben/pycparser) 3.0 | BSD-3-Clause |
 
 
 <!-- benchmark.md -->
@@ -58143,7 +58175,7 @@ MATLAB and Simulink are trademarks of The MathWorks, Inc. Proteus is a product o
 
 119 examples, all from real parts. 107 of them run a program on a real microcontroller board; the other 12 have nothing to control, such as plain rectifiers and motors on the mains. Open one with **File > Examples**, or let an AI assistant copy it with `get_example`. Change it, run it again, and see what happens.
 
-Every example was run on 2026-12-25 with the limits every visitor has. The table shows the first measured value: the average over the last quarter of the run. Click a name for the steps, all results with their curves, the parts and the wiring.
+Every example was run on 2026-12-26 with the limits every visitor has. The table shows the first measured value: the average over the last quarter of the run. Click a name for the steps, all results with their curves, the parts and the wiring.
 
 ## The first circuit: RC
 Place a 5 V DC source, a 1 kΩ resistor and a 1 µF capacitor. Source negative and capacitor negative go to ground, source positive to the resistor, and the other end of the resistor to the capacitor. Run 4 ms. The capacitor reaches about 3.16 V after 1 ms, 4.32 V after 2 ms and 4.91 V after 4 ms.
@@ -58166,13 +58198,13 @@ One input supply and a program on a microcontroller board that measures the outp
 | [Asynchronous buck converter](examples/converter_buck.html) | Output voltage (Cout, pin P): 12 V | NUCLEO-F401RE | 24 |
 | [Asynchronous buck converter with the STM32 chip](examples/converter_buck_chip.html) | Output voltage (Cout, pin P): 12 V | STM32F401RE | 36 |
 | [Boost converter](examples/converter_boost.html) | Output voltage (Cout, pin P): 24 V | NUCLEO-F401RE | 18 |
-| [Inverting buck-boost converter](examples/converter_buck_boost.html) | Voltage at Cout, pin N: -12 V | NUCLEO-F401RE | 25 |
+| [Inverting buck-boost converter](examples/converter_buck_boost.html) | Voltage at Cout, pin N: -12 V | NUCLEO-F401RE | 28 |
 | [Synchronous buck converter](examples/converter_sync_buck.html) | Output voltage (Cout, pin P): 12 V | NUCLEO-F401RE | 25 |
 | [Synchronous boost converter](examples/converter_sync_boost.html) | Output voltage (Cout, pin P): 24.1 V | NUCLEO-F401RE | 22 |
 | [Four-switch buck-boost converter](examples/converter_four_switch.html) | Output voltage (Cout, pin P): 30 V | NUCLEO-F401RE | 35 |
 | [SEPIC converter](examples/converter_sepic.html) | Output voltage (Cout, pin P): 11.7 V | NUCLEO-F401RE | 23 |
 | [Ćuk converter](examples/converter_cuk.html) | Voltage at Cout, pin N: -12.2 V | NUCLEO-F401RE | 23 |
-| [Zeta converter](examples/converter_zeta.html) | Output voltage (Cout, pin P): 11.9 V | NUCLEO-F401RE | 27 |
+| [Zeta converter](examples/converter_zeta.html) | Output voltage (Cout, pin P): 11.8 V | NUCLEO-F401RE | 30 |
 | [Interleaved buck converter](examples/converter_interleaved_buck.html) | Output voltage (Cout, pin P): 12 V | NUCLEO-F401RE | 34 |
 | [Interleaved boost converter](examples/converter_interleaved_boost.html) | Output voltage (Cout, pin P): 23.9 V | NUCLEO-F401RE | 25 |
 | [Flyback converter](examples/converter_flyback.html) | Output voltage (Cout, pin P): 12 V | NUCLEO-F401RE | 33 |
@@ -58340,14 +58372,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/converter_cccv_buck.md -->
 # Battery charger, 24 V to 2 cells (buck)
 
-> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
+> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-26.
 
 ## What it is
 CC-CV charger for a 2S lithium-ion pack (two Molicel INR-18650-P28A, 8.4 V) from 24 V: buck with an IRLZ44N high-side switch through the LM5109B, a second IRLZ44N as the low-side switch (synchronous, 250 ns dead time), 50 mohm shunt + INA240A1 for the charge current. The pack starts half full, so the charger runs in its constant-current phase at 1.5 A. The output capacitor starts at the pack voltage (pack connected). Why synchronous here: the pack is only about 7.4 V and the charge current is 1.5 A, so a diode would carry the current for more than half of each cycle and waste about 0.4 W. The lower MOSFET drops far less voltage. The current loop measures the charge current all the time, so the program can keep it from flowing back out of the pack.
 
 ## How to use it
 1. In the Studio choose **File > Examples > DC converters > Battery charger, 24 V to 2 cells (buck)**. An AI assistant uses `get_example` with the key `converter_cccv_buck`.
-2. Press **Run** and confirm that you trust the program. It simulates 15 ms and can take up to about 150 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 15 ms and can take up to about 210 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -58378,14 +58410,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/converter_cccv_boost.md -->
 # Battery charger, 12 V to 4 cells (boost)
 
-> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
+> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-26.
 
 ## What it is
 CC-CV charger for a 4S lithium-ion pack (four Molicel INR-18650-P28A, 16.8 V) from 12 V: boost with an IRLZ44N low-side switch through the LM5109B, Schottky output diode, 50 mohm shunt + INA240A1. The pack starts nearly full (99 %), so the charger holds 16.8 V and the current is below the 1.5 A limit: the constant-voltage phase. The output capacitor starts at the pack voltage (pack connected). It is asynchronous: a Schottky diode leads to the pack, not a second MOSFET. Why: the diode lets current flow only towards the battery, so the pack cannot discharge back into the supply through the converter, and one low-side gate signal is enough. A synchronous version loses less power but must switch its upper MOSFET off in time to stop that reverse current.
 
 ## How to use it
 1. In the Studio choose **File > Examples > DC converters > Battery charger, 12 V to 4 cells (boost)**. An AI assistant uses `get_example` with the key `converter_cccv_boost`.
-2. Press **Run** and confirm that you trust the program. It simulates 15 ms and can take up to about 60 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 15 ms and can take up to about 110 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -58416,14 +58448,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/converter_llc_frequency.md -->
 # LLC converter, 8 V output
 
-> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
+> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-26.
 
 ## What it is
 Isolated 24 V to 8 V resonant converter. The switches always run at half and half; the program keeps the output steady by changing the frequency. The output is sent back across the isolation with a TL431 and an optocoupler. The output uses two diodes, not synchronous rectifiers. Why: MOSFETs in their place would need gate signals on the isolated side, timed to the switches on the input side. The price is about 0.7 W in the diodes, near 8 % of the output power; at higher currents or lower output voltages synchronous rectifiers pay off.
 
 ## How to use it
 1. In the Studio choose **File > Examples > DC converters > LLC converter, 8 V output**. An AI assistant uses `get_example` with the key `converter_llc_frequency`.
-2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 165 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 260 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -58453,14 +58485,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/converter_buck.md -->
 # Asynchronous buck converter
 
-> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
+> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-26.
 
 ## What it is
 Asynchronous (non-synchronous) buck converter: it steps 24 V down to 12 V at 1 A. One MOSFET (IRLZ44N) switches the input. When it turns off, the Schottky diode D1 carries the inductor current by itself, so one PWM signal is enough. How it differs from a synchronous buck: there a second MOSFET takes the place of D1. That wastes less power as heat, because a MOSFET that is on drops less voltage than a diode, but it needs a second gate signal and a short dead time so that both MOSFETs are never on together. Why asynchronous here: at 1 A the diode costs only about 0.2 W, under 2 % of the 12 W output, and there is no second MOSFET that could short the supply when the timing is wrong. That makes it the simpler and safer circuit to start with. Choose the synchronous form when the current is several amperes or the output voltage is low, because there the diode loss counts. The example "Synchronous buck converter" does the same job that way.
 
 ## How to use it
 1. In the Studio choose **File > Examples > DC converters > Asynchronous buck converter**. An AI assistant uses `get_example` with the key `converter_buck`.
-2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 45 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 55 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -58490,14 +58522,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/converter_buck_chip.md -->
 # Asynchronous buck converter with the STM32 chip
 
-> Real parts, controlled by a program on an STM32F401RE. Tested on 2026-12-25.
+> Real parts, controlled by a program on an STM32F401RE. Tested on 2026-12-26.
 
 ## What it is
 The asynchronous buck converter (24 V to 12 V, 1 A) with the bare STM32F401RET6 chip on the board instead of a NUCLEO board: same power stage, same program, same result. The chip needs what the NUCLEO board had on it: a capacitor at every supply pin, a 4.7 µF capacitor at VCAP1 for its core supply, a capacitor at the reset pin NRST, a resistor that holds BOOT0 low so that the program starts from flash, and a header to load the program. The reset capacitor charges through the resistor inside the chip, so the program starts about 5 ms after the supply. Why asynchronous here: at 1 A the diode costs only about 0.2 W, under 2 % of the 12 W output, and there is no second MOSFET that could short the supply when the timing is wrong. The example "Synchronous buck converter" does the same job with a second MOSFET.
 
 ## How to use it
 1. In the Studio choose **File > Examples > DC converters > Asynchronous buck converter with the STM32 chip**. An AI assistant uses `get_example` with the key `converter_buck_chip`.
-2. Press **Run** and confirm that you trust the program. It simulates 17 ms and can take up to about 85 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 17 ms and can take up to about 105 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -58527,14 +58559,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/converter_boost.md -->
 # Boost converter
 
-> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
+> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-26.
 
 ## What it is
 12 V to 24 V, 0.5 A boost: IRLZ44N low-side switch through the LM5109B low side, Schottky output diode. It is asynchronous: the Schottky diode D1 carries the current to the output, not a second MOSFET. Why: at 0.5 A output the diode costs only about 0.2 W of the 12 W output, and the one MOSFET has its source at ground, so its gate is easy to drive. A MOSFET in place of D1 would need a high-side drive with a bootstrap capacitor and a dead time. Choose the synchronous form when the current is several amperes or the output voltage is low, because there the diode loss counts. The example "Synchronous boost converter" shows it.
 
 ## How to use it
 1. In the Studio choose **File > Examples > DC converters > Boost converter**. An AI assistant uses `get_example` with the key `converter_boost`.
-2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 35 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 40 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -58564,32 +58596,32 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/converter_buck_boost.md -->
 # Inverting buck-boost converter
 
-> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
+> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-26.
 
 ## What it is
-24 V to -12 V, 1 A inverting buck-boost: high-side P-channel FQP27P06, 100 uH inductor to ground, Schottky diode. It is asynchronous: the Schottky diode D1 does the work of a second switch. Why: one gate signal is enough and no dead time is needed. The price is about 0.6 W in the diode, near 5 % of the 12 W output. A MOSFET in place of D1 would save most of that, but its source sits at the negative output, so it needs a gate drive that follows that voltage.
+24 V to -12 V, 1 A inverting buck-boost: high-side P-channel FQP27P06 with a transistor level shifter and a gate buffer, 100 uH inductor to ground, Schottky diode. It is asynchronous: the Schottky diode D1 does the work of a second switch. Why: one gate signal is enough and no dead time is needed. The price is about 0.6 W in the diode, near 5 % of the 12 W output. A MOSFET in place of D1 would save most of that, but its source sits at the negative output, so it needs a gate drive that follows that voltage.
 
 ## How to use it
 1. In the Studio choose **File > Examples > DC converters > Inverting buck-boost converter**. An AI assistant uses `get_example` with the key `converter_buck_boost`.
-2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 45 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 90 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
 ## What you should see
 Average over the last quarter of the run, with the lowest and highest value in brackets:
 
-- Voltage at Cout, pin N: -12 V (-12.1 to -11.9)
-- Voltage at Q1, pin D: -1.64 V (-12.8 to 23.9)
+- Voltage at Cout, pin N: -12 V (-12.3 to -11.8)
+- Voltage at Q1, pin D: 0.488 V (-12.9 to 24)
 
 ## Parts
-25 parts: DC supply; LM7812; TLV1117-33; PN2222A; 1N4742A; FQP27P06; SB360; 9 resistors, 7 capacitors, 1 inductor; NUCLEO-F401RE.
+28 parts: DC supply; LM7812; TLV1117-33; PN2222A; 1N4742A; BC337; BC327; FQP27P06; SB360; 10 resistors, 7 capacitors, 1 inductor; NUCLEO-F401RE.
 
 ## The program
 Written in C. From its first lines:
 
 ```
 Inverting buck-boost 24 V -> -12 V, 1 A, on a NUCLEO-F401RE (STM32F401RE, 16 MHz HSI clock after reset).
-TIM1 CH1 on PA8 (D7) -> PN2222A level shifter -> P-channel gate, 50 kHz. The output is negative: its divider is referred to 3.3 V.
+TIM1 CH1 on PA8 (D7) -> PN2222A level shifter -> BC337/BC327 gate buffer -> P-channel gate, 50 kHz. The output is negative: its divider is referred to 3.3 V.
 TIM2 interrupts every 100 us: read the output through its divider on PA0 (A0), integral control with
 feed-forward, active damping of the output filter (KD), and a 5 ms soft start.
 ```
@@ -58601,14 +58633,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/converter_sync_buck.md -->
 # Synchronous buck converter
 
-> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
+> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-26.
 
 ## What it is
 24 V to 12 V, 1 A synchronous buck: NUCLEO-F401RE + LM5109B + two IRLZ44N, closed loop on the output voltage. Why synchronous: the lower MOSFET takes the place of the diode in the asynchronous buck converter and drops far less voltage (22 mohm, about 0.02 V at 1 A, where a Schottky diode drops about 0.4 V). The program keeps a short dead time so that both MOSFETs are never on together. At 1 A this saves only about 0.2 W; at higher currents and low output voltages it is the normal choice.
 
 ## How to use it
 1. In the Studio choose **File > Examples > DC converters > Synchronous buck converter**. An AI assistant uses `get_example` with the key `converter_sync_buck`.
-2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 70 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 130 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -58642,14 +58674,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/converter_sync_boost.md -->
 # Synchronous boost converter
 
-> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
+> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-26.
 
 ## What it is
 12 V to 24 V, 0.5 A synchronous boost: LM5109B + two IRLZ44N; the upper MOSFET replaces the diode. Why synchronous: the upper MOSFET drops far less voltage than the diode of the asynchronous boost converter. It needs the high-side output of the driver with its bootstrap capacitor, and a short dead time so that both MOSFETs are never on together. At this small current it saves only about 0.2 W; at higher currents it is the normal choice.
 
 ## How to use it
 1. In the Studio choose **File > Examples > DC converters > Synchronous boost converter**. An AI assistant uses `get_example` with the key `converter_sync_boost`.
-2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 65 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 105 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -58679,14 +58711,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/converter_four_switch.md -->
 # Four-switch buck-boost converter
 
-> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
+> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-26.
 
 ## What it is
 24 V to 30 V, 1 A four-switch buck-boost: two LM5109B half bridges around one 100 uH inductor. Both legs switch together: Q1 and Q4 on charge the inductor, Q2 and Q3 on pass its energy to the output.
 
 ## How to use it
 1. In the Studio choose **File > Examples > DC converters > Four-switch buck-boost converter**. An AI assistant uses `get_example` with the key `converter_four_switch`.
-2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 105 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 165 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -58716,14 +58748,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/converter_sepic.md -->
 # SEPIC converter
 
-> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
+> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-26.
 
 ## What it is
 24 V to 12 V, 1 A SEPIC: low-side IRLZ44N, two 100 uH inductors, 10 uF coupling capacitor, Schottky diode. It is asynchronous: the Schottky diode D1 does the work of a second switch. Why: one low-side gate signal is enough and no dead time is needed. The price is about 0.6 W in the diode, near 5 % of the 12 W output. A MOSFET in place of D1 would save most of that, but it sits at the output side, so it needs a high-side gate drive.
 
 ## How to use it
 1. In the Studio choose **File > Examples > DC converters > SEPIC converter**. An AI assistant uses `get_example` with the key `converter_sepic`.
-2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 40 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 60 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -58753,14 +58785,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/converter_cuk.md -->
 # Ćuk converter
 
-> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
+> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-26.
 
 ## What it is
 24 V to -12 V, 1 A Cuk: low-side IRLZ44N, two 100 uH inductors, 10 uF transfer capacitor; the output is negative. It is asynchronous: the Schottky diode D1 does the work of a second switch. Why: one gate signal is enough and no dead time is needed. The price is about 0.6 W in the diode, near 5 % of the 12 W output. A MOSFET in place of D1 would save most of that, but its source is not at ground, so it needs a floating gate drive.
 
 ## How to use it
 1. In the Studio choose **File > Examples > DC converters > Ćuk converter**. An AI assistant uses `get_example` with the key `converter_cuk`.
-2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 40 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 80 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -58790,32 +58822,32 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/converter_zeta.md -->
 # Zeta converter
 
-> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
+> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-26.
 
 ## What it is
-24 V to 12 V, 1 A Zeta: high-side P-channel FQP27P06 with a transistor level shifter, two 100 uH inductors. It is asynchronous: the Schottky diode D1 does the work of a second switch. Why: one gate signal is enough and no dead time is needed. The price is about 0.6 W in the diode, near 5 % of the 12 W output. A MOSFET in place of D1 would save most of that, but it needs a second gate signal and a dead time.
+24 V to 12 V, 1 A Zeta: high-side P-channel FQP27P06 with a transistor level shifter and a gate buffer, two 100 uH inductors. It is asynchronous: the Schottky diode D1 does the work of a second switch. Why: one gate signal is enough and no dead time is needed. The price is about 0.6 W in the diode, near 5 % of the 12 W output. A MOSFET in place of D1 would save most of that, but it needs a second gate signal and a dead time.
 
 ## How to use it
 1. In the Studio choose **File > Examples > DC converters > Zeta converter**. An AI assistant uses `get_example` with the key `converter_zeta`.
-2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 50 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 105 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
 ## What you should see
 Average over the last quarter of the run, with the lowest and highest value in brackets:
 
-- Output voltage (Cout, pin P): 11.9 V
-- Voltage at Q1, pin D: -0.842 V (-12.8 to 24)
+- Output voltage (Cout, pin P): 11.8 V
+- Voltage at Q1, pin D: 1.21 V (-12.8 to 24)
 
 ## Parts
-27 parts: DC supply; LM7812; TLV1117-33; PN2222A; 1N4742A; FQP27P06; SB360; 9 resistors, 8 capacitors, 2 inductors; NUCLEO-F401RE.
+30 parts: DC supply; LM7812; TLV1117-33; PN2222A; 1N4742A; BC337; BC327; FQP27P06; SB360; 10 resistors, 8 capacitors, 2 inductors; NUCLEO-F401RE.
 
 ## The program
 Written in C. From its first lines:
 
 ```
 Zeta 24 V -> 12 V, 1 A, on a NUCLEO-F401RE (STM32F401RE, 16 MHz HSI clock after reset).
-TIM1 CH1 on PA8 (D7) -> PN2222A level shifter -> P-channel gate, 50 kHz. A bootstrap driver cannot be used: the switch node goes 12 V below ground.
+TIM1 CH1 on PA8 (D7) -> PN2222A level shifter -> BC337/BC327 gate buffer -> P-channel gate, 50 kHz. A bootstrap driver cannot be used: the switch node goes 12 V below ground.
 TIM2 interrupts every 100 us: read the output through its divider on PA0 (A0), integral control with
 feed-forward, active damping of the output filter (KD), and a 5 ms soft start.
 ```
@@ -58827,14 +58859,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/converter_interleaved_buck.md -->
 # Interleaved buck converter
 
-> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
+> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-26.
 
 ## What it is
 24 V to 12 V, 2 A two-phase buck: two LM5109B high sides, two IRLZ44N, two Schottky diodes, two 100 uH inductors, half a period apart, so the output ripple partly cancels and each phase carries half of the current. It is asynchronous: each phase has a Schottky diode, not a second MOSFET. Why: each phase carries only 1 A, so each diode costs about 0.2 W, under 2 % of the output in all, and two gate signals are enough. A synchronous version would need four, with dead times. Choose the synchronous form when the current is several amperes or the output voltage is low, because there the diode loss counts.
 
 ## How to use it
 1. In the Studio choose **File > Examples > DC converters > Interleaved buck converter**. An AI assistant uses `get_example` with the key `converter_interleaved_buck`.
-2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 90 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 125 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -58865,14 +58897,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/converter_interleaved_boost.md -->
 # Interleaved boost converter
 
-> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
+> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-26.
 
 ## What it is
 12 V to 24 V, 1 A two-phase boost: two LM5109B low sides, two IRLZ44N, two Schottky diodes, two 100 uH inductors, half a period apart. It is asynchronous: each phase has a Schottky diode, not a second MOSFET. Why: each diode costs only about 0.2 W, under 2 % of the output in all, and two low-side gate signals are enough. A synchronous version would need four, two of them high-side, with dead times. Choose the synchronous form when the current is several amperes or the output voltage is low, because there the diode loss counts.
 
 ## How to use it
 1. In the Studio choose **File > Examples > DC converters > Interleaved boost converter**. An AI assistant uses `get_example` with the key `converter_interleaved_boost`.
-2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 80 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 110 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -58903,14 +58935,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/converter_flyback.md -->
 # Flyback converter
 
-> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
+> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-26.
 
 ## What it is
 24 V to 12 V, 1 A isolated flyback: IRF640N with RCD clamp, custom 200 uH : 72 uH (1 : 0.6) transformer, TL431 + PC817 feedback. The output uses a Schottky diode, not a synchronous rectifier. Why: a MOSFET in its place would need a gate signal on the isolated side, timed to the switch on the input side. The price is about 0.7 W in the diode, near 6 % of the 12 W output; at higher currents a synchronous rectifier pays off.
 
 ## How to use it
 1. In the Studio choose **File > Examples > DC converters > Flyback converter**. An AI assistant uses `get_example` with the key `converter_flyback`.
-2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 235 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 305 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -58940,14 +58972,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/converter_forward.md -->
 # Forward converter
 
-> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
+> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-26.
 
 ## What it is
 24 V to 12 V, 1 A isolated forward: IRF640N (200 V), custom transformer with a 1:1 reset winding (1 : 1.5 to the output), two Schottky diodes and a 100 uH output inductor, TL431 + PC817 feedback. The output uses two Schottky diodes, not synchronous rectifiers. Why: MOSFETs in their place would need gate signals on the isolated side, timed to the switch on the input side. The price is about 0.7 W in the diodes, near 6 % of the 12 W output; at higher currents synchronous rectifiers pay off.
 
 ## How to use it
 1. In the Studio choose **File > Examples > DC converters > Forward converter**. An AI assistant uses `get_example` with the key `converter_forward`.
-2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 90 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 145 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -58977,14 +59009,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/converter_push_pull.md -->
 # Push-pull converter
 
-> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
+> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-26.
 
 ## What it is
 24 V to 12 V, 1 A isolated push-pull: two IRF640N (200 V) on a centre-tapped custom transformer, one LM5109B driving both (HS tied to ground, so HO is a second low-side output), full-wave rectifier with MUR120 ultrafast diodes, 100 uH, TL431 + PC817 feedback. The output uses two diodes, not synchronous rectifiers. Why: MOSFETs in their place would need gate signals on the isolated side, timed to the switches on the input side. The price is about 0.9 W in the diodes, near 7 % of the output power; at higher currents or lower output voltages synchronous rectifiers pay off.
 
 ## How to use it
 1. In the Studio choose **File > Examples > DC converters > Push-pull converter**. An AI assistant uses `get_example` with the key `converter_push_pull`.
-2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 160 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 295 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -59014,14 +59046,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/converter_half_bridge.md -->
 # Half-bridge converter
 
-> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
+> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-26.
 
 ## What it is
 24 V to 12 V, 1 A isolated half bridge: LM5109B with bootstrap and two IRLZ44N, two 10 uF film capacitors split the input, custom transformer 1 : 1.5 : 1.5, full-wave Schottky rectifier, TL431 + PC817 feedback. The output uses two diodes, not synchronous rectifiers. Why: MOSFETs in their place would need gate signals on the isolated side, timed to the switches on the input side. The price is about 0.7 W in the diodes, near 6 % of the output power; at higher currents or lower output voltages synchronous rectifiers pay off.
 
 ## How to use it
 1. In the Studio choose **File > Examples > DC converters > Half-bridge converter**. An AI assistant uses `get_example` with the key `converter_half_bridge`.
-2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 145 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 230 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -59051,14 +59083,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/converter_full_bridge.md -->
 # Full-bridge converter
 
-> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
+> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-26.
 
 ## What it is
 24 V to 12 V, 1 A isolated full bridge: two LM5109B half bridges (four IRLZ44N), custom transformer 1 : 0.75 : 0.75, full-wave Schottky rectifier, TL431 + PC817 feedback. Diagonal switches are on together. The output uses two diodes, not synchronous rectifiers. Why: MOSFETs in their place would need gate signals on the isolated side, timed to the switches on the input side. The price is about 0.7 W in the diodes, near 6 % of the output power; at higher currents or lower output voltages synchronous rectifiers pay off.
 
 ## How to use it
 1. In the Studio choose **File > Examples > DC converters > Full-bridge converter**. An AI assistant uses `get_example` with the key `converter_full_bridge`.
-2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 185 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 300 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -59088,14 +59120,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/converter_llc.md -->
 # LLC converter
 
-> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
+> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-26.
 
 ## What it is
 24 V to 12 V, 1 A isolated LLC half bridge: LM5109B + two IRLZ44N, resonant tank 10 uH + 390 nF (about 80 kHz), custom transformer with 60 uH magnetising inductance, centre-tapped output with MUR120 ultrafast diodes, TL431 + PC817 frequency control. The output uses two diodes, not synchronous rectifiers. Why: MOSFETs in their place would need gate signals on the isolated side, timed to the switches on the input side. The price is about 0.9 W in the diodes, near 7 % of the output power; at higher currents or lower output voltages synchronous rectifiers pay off.
 
 ## How to use it
 1. In the Studio choose **File > Examples > DC converters > LLC converter**. An AI assistant uses `get_example` with the key `converter_llc`.
-2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 165 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 250 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -59125,14 +59157,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/converter_series_resonant.md -->
 # Series resonant converter
 
-> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
+> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-26.
 
 ## What it is
 24 V to 12 V, 1 A isolated series resonant full bridge: two LM5109B half bridges, tank 20 uH + 470 nF (about 52 kHz), custom transformer 1 : 0.6 : 0.6 with a large magnetising inductance, run at or above resonance. The output uses two diodes, not synchronous rectifiers. Why: MOSFETs in their place would need gate signals on the isolated side, timed to the switches on the input side. The price is about 0.7 W in the diodes, near 6 % of the output power; at higher currents or lower output voltages synchronous rectifiers pay off.
 
 ## How to use it
 1. In the Studio choose **File > Examples > DC converters > Series resonant converter**. An AI assistant uses `get_example` with the key `converter_series_resonant`.
-2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 190 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 330 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -59162,14 +59194,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/converter_dab.md -->
 # Dual active bridge converter
 
-> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
+> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-26.
 
 ## What it is
 24 V to 12 V, 1 A dual active bridge: two LM5109B full bridges with eight IRLZ44N, and a custom 2 : 1 transformer whose 50 uH leakage inductance carries the energy across. Both bridges run at 20 kHz. A NUCLEO-F401RE measures the output and moves the timing of the second bridge to hold 12 V. Both sides share one ground, so this version is not isolated.
 
 ## How to use it
 1. In the Studio choose **File > Examples > DC converters > Dual active bridge converter**. An AI assistant uses `get_example` with the key `converter_dab`.
-2. Press **Run** and confirm that you trust the program. It simulates 10 ms and can take up to about 110 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 10 ms and can take up to about 195 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -59200,14 +59232,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/rectifier_single_phase.md -->
 # Bridge rectifier, single-phase
 
-> Real parts. Nothing in this circuit needs a controller. Tested on 2026-12-24.
+> Real parts. Nothing in this circuit needs a controller. Tested on 2026-12-26.
 
 ## What it is
 Full-wave bridge: 18 V RMS secondary, four 1N5408, 2200 uF, 20 ohm load. The DC minus is the bridge's own return.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Mains, rectifiers and inverters > Bridge rectifier, single-phase**. An AI assistant uses `get_example` with the key `rectifier_single_phase`.
-2. Press **Run**. It simulates 100 ms and can take up to about 5 seconds of computing.
+2. Press **Run**. It simulates 100 ms and can take up to about 10 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Select a part, change a value in **Properties**, and run again.
 
@@ -59227,14 +59259,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/rectifier_scr_center.md -->
 # SCR full-wave rectifier
 
-> Real parts, controlled by a program on an Arduino Uno. Tested on 2026-12-24.
+> Real parts, controlled by a program on an Arduino Uno. Tested on 2026-12-26.
 
 ## What it is
 Full-wave controlled rectifier from an 18-0-18 V centre-tapped secondary: two BT151-800R SCRs with their cathodes on the common ground (so the Arduino drives the gates directly), 10 ohm load from ground to the centre tap, firing angle 60 degrees.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Mains, rectifiers and inverters > SCR full-wave rectifier**. An AI assistant uses `get_example` with the key `rectifier_scr_center`.
-2. Press **Run** and confirm that you trust the program. It simulates 100 ms and can take up to about 25 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 100 ms and can take up to about 40 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -59263,14 +59295,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/ac_triac_phase.md -->
 # TRIAC lamp dimmer
 
-> Real parts, controlled by a program on an Arduino Uno. Tested on 2026-12-24.
+> Real parts, controlled by a program on an Arduino Uno. Tested on 2026-12-26.
 
 ## What it is
 24 V AC lamp dimmer: BT136-600E triac (made for direct microcontroller drive) with T1 on the common ground, 12 ohm 50 W load (a 24 V 50 W lamp), firing angle 60 degrees in both half waves. One divider sees the positive half; the end of the positive half starts the negative one.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Mains, rectifiers and inverters > TRIAC lamp dimmer**. An AI assistant uses `get_example` with the key `ac_triac_phase`.
-2. Press **Run** and confirm that you trust the program. It simulates 100 ms and can take up to about 25 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 100 ms and can take up to about 35 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -59299,14 +59331,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/ac_cyclo_resistive.md -->
 # Cycloconverter
 
-> Real parts, controlled by a program on an Arduino Uno. Tested on 2026-12-24.
+> Real parts, controlled by a program on an Arduino Uno. Tested on 2026-12-26.
 
 ## What it is
 Single-phase SCR cycloconverter: 18-0-18 V centre-tapped winding, four BT151-800R (two groups of two), 10 ohm load from the joined cathodes / anodes to the centre tap. Gates through UCC5390SC isolated drivers (470 ohm on and off, 1 kohm gate to cathode) on the +15 V side of UCC14141-Q1 supplies, one per cathode node (the gate is off at 0 V: a thyristor needs no negative bias); logic and 12 V from the winding itself. The LM7812 turns about 2 W into heat, so it has a small heat sink (Boyd (Aavid) 577202B00000G).
 
 ## How to use it
 1. In the Studio choose **File > Examples > Mains, rectifiers and inverters > Cycloconverter**. An AI assistant uses `get_example` with the key `ac_cyclo_resistive`.
-2. Press **Run** and confirm that you trust the program. It simulates 130 ms and can take up to about 95 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 130 ms and can take up to about 110 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -59337,14 +59369,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/ac_matrix_resistive.md -->
 # Matrix switching, three-phase
 
-> Real parts, controlled by a program on an Arduino Uno. Tested on 2026-12-24.
+> Real parts, controlled by a program on an Arduino Uno. Tested on 2026-12-26.
 
 ## What it is
 Matrix converter as a switch matrix: each output moves to the next input after 10 ms, at the moment the two input voltages are equal. Arduino Uno, nine UCC5390SC with UCC14141-Q1 supplies, 18 IRF540N.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Mains, rectifiers and inverters > Matrix switching, three-phase**. An AI assistant uses `get_example` with the key `ac_matrix_resistive`.
-2. Press **Run** and confirm that you trust the program. It simulates 30 ms and can take up to about 100 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 30 ms and can take up to about 90 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -59375,14 +59407,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/pfc_boost_feedback.md -->
 # Boost PFC with current loop
 
-> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
+> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-26.
 
 ## What it is
 Boost converter behind a rectifier with an inner current loop: the input current follows the input voltage, so the power factor is close to 1. It is asynchronous: a MUR460 diode leads to the output, not a second MOSFET. Why: the load takes only about 0.4 A, so the diode loss stays small, and one low-side gate signal per stage is enough. The synchronous way, without a diode bridge, is shown in the example "Totem-pole PFC".
 
 ## How to use it
 1. In the Studio choose **File > Examples > Mains, rectifiers and inverters > Boost PFC with current loop**. An AI assistant uses `get_example` with the key `pfc_boost_feedback`.
-2. Press **Run** and confirm that you trust the program. It simulates 50 ms and can take up to about 135 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 50 ms and can take up to about 220 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -59413,14 +59445,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/resonant_series_frequency.md -->
 # Series resonant load, frequency control
 
-> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
+> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-26.
 
 ## What it is
 Series resonant load (1 mH + 1 uF, about 5 kHz, 20 ohm) from a 24 V LM5109B half bridge with two IRLZ44N; the mid-point is two 47 uF capacitors. An INA240A1 on a 0.1 ohm shunt gives the load current to a NUCLEO-F401RE, which moves the frequency to hold 0.4 A RMS.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Mains, rectifiers and inverters > Series resonant load, frequency control**. An AI assistant uses `get_example` with the key `resonant_series_frequency`.
-2. Press **Run** and confirm that you trust the program. It simulates 20 ms and can take up to about 40 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 20 ms and can take up to about 55 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -59452,14 +59484,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/rectifier_half_single.md -->
 # Half-wave rectifier, single-phase
 
-> Real parts. Nothing in this circuit needs a controller. Tested on 2026-12-24.
+> Real parts. Nothing in this circuit needs a controller. Tested on 2026-12-26.
 
 ## What it is
 Half-wave rectifier: 18 V RMS secondary, one 1N5408, 2200 uF, 20 ohm load.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Mains, rectifiers and inverters > Half-wave rectifier, single-phase**. An AI assistant uses `get_example` with the key `rectifier_half_single`.
-2. Press **Run**. It simulates 100 ms and can take up to about 5 seconds of computing.
+2. Press **Run**. It simulates 100 ms and can take up to about 10 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Select a part, change a value in **Properties**, and run again.
 
@@ -59479,14 +59511,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/rectifier_half_three.md -->
 # Half-wave rectifier, three-phase
 
-> Real parts. Nothing in this circuit needs a controller. Tested on 2026-12-24.
+> Real parts. Nothing in this circuit needs a controller. Tested on 2026-12-26.
 
 ## What it is
 Three-phase half-wave (star point return): three 1N5408 from the phases to the DC plus, load back to neutral.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Mains, rectifiers and inverters > Half-wave rectifier, three-phase**. An AI assistant uses `get_example` with the key `rectifier_half_three`.
-2. Press **Run**. It simulates 100 ms and can take up to about 5 seconds of computing.
+2. Press **Run**. It simulates 100 ms and can take up to about 10 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Select a part, change a value in **Properties**, and run again.
 
@@ -59505,14 +59537,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/pfc_boost.md -->
 # Boost PFC, voltage loop only
 
-> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
+> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-26.
 
 ## What it is
 Boost converter behind a mains-type rectifier with a voltage loop only. The output is steady, but the input current follows the input voltage only roughly. Compare it with the closed-loop version. It is asynchronous: a MUR460 diode leads to the output, not a second MOSFET. Why: the load takes only about 0.4 A, so the diode loss stays small, and one low-side gate signal per stage is enough. The synchronous way, without a diode bridge, is shown in the example "Totem-pole PFC".
 
 ## How to use it
 1. In the Studio choose **File > Examples > Mains, rectifiers and inverters > Boost PFC, voltage loop only**. An AI assistant uses `get_example` with the key `pfc_boost`.
-2. Press **Run** and confirm that you trust the program. It simulates 50 ms and can take up to about 210 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 50 ms and can take up to about 340 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -59543,14 +59575,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/pfc_interleaved.md -->
 # Interleaved boost PFC
 
-> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
+> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-26.
 
 ## What it is
 Two boost stages that switch half a period apart. Their current ripples partly cancel, so the input current is smoother than with one stage. It is asynchronous: a MUR460 diode leads to the output, not a second MOSFET. Why: the load takes only about 0.4 A, so the diode loss stays small, and one low-side gate signal per stage is enough. The synchronous way, without a diode bridge, is shown in the example "Totem-pole PFC".
 
 ## How to use it
 1. In the Studio choose **File > Examples > Mains, rectifiers and inverters > Interleaved boost PFC**. An AI assistant uses `get_example` with the key `pfc_interleaved`.
-2. Press **Run** and confirm that you trust the program. It simulates 50 ms and can take up to about 190 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 50 ms and can take up to about 280 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -59581,14 +59613,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/pfc_totem_pole.md -->
 # Totem-pole PFC
 
-> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
+> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-26.
 
 ## What it is
 Bridgeless totem-pole PFC: fast leg and slow leg of IRLZ44N, each through an LM5109B with bootstrap; INA240A1 on a 10 mohm shunt in the line; 18 V RMS in, 32 V 13 W out.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Mains, rectifiers and inverters > Totem-pole PFC**. An AI assistant uses `get_example` with the key `pfc_totem_pole`.
-2. Press **Run** and confirm that you trust the program. It simulates 40 ms and can take up to about 175 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 40 ms and can take up to about 255 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -59620,14 +59652,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/rectifier_active_three.md -->
 # Active rectifier, three-phase
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Three-phase active rectifier: 10 V RMS per phase (star point left open), 2 mH line inductors, three LM5109B half bridges with six IRLZ44N, 1000 uF bus, 20 ohm load at 34 V. Two INA240A1 on 15 mohm shunts measure the phase currents; an STM32F4 Discovery runs a voltage loop and three current loops so the currents are sine waves in phase with the voltages. A 4.7 nF capacitor with 680 ohm from each line to the DC minus keeps the open mains side quiet when the switches change over.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Mains, rectifiers and inverters > Active rectifier, three-phase**. An AI assistant uses `get_example` with the key `rectifier_active_three`.
-2. Press **Run** and confirm that you trust the program. It simulates 35 ms and can take up to about 365 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 35 ms and can take up to about 295 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -59660,14 +59692,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/rectifier_vienna.md -->
 # Vienna rectifier, three-phase
 
-> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
+> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-26.
 
 ## What it is
 Three-phase Vienna rectifier: draws sine-wave currents from the mains with only three switched points, and makes a DC bus split into two halves. The control runs at 10 kHz and the switching at 5 kHz. The two bus capacitors start at 20 V each, as when the rectifier is already running, so the run stays short.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Mains, rectifiers and inverters > Vienna rectifier, three-phase**. An AI assistant uses `get_example` with the key `rectifier_vienna`.
-2. Press **Run** and confirm that you trust the program. It simulates 25 ms and can take up to about 255 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 25 ms and can take up to about 225 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -59701,14 +59733,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/ac_voltage_controller.md -->
 # AC heater controller
 
-> Real parts, controlled by a program on an Arduino Uno. Tested on 2026-12-24.
+> Real parts, controlled by a program on an Arduino Uno. Tested on 2026-12-26.
 
 ## What it is
 24 V AC heater controller: two IRLZ44N back to back (sources on the common ground) through the LM5109B low side, burst firing from an Arduino Uno (one cycle on, one off), 10 ohm 50 W heater.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Mains, rectifiers and inverters > AC heater controller**. An AI assistant uses `get_example` with the key `ac_voltage_controller`.
-2. Press **Run** and confirm that you trust the program. It simulates 100 ms and can take up to about 25 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 100 ms and can take up to about 35 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -59738,14 +59770,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/ac_matrix_three.md -->
 # Matrix converter, three-phase in, one out
 
-> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
+> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-26.
 
 ## What it is
 Turns three-phase 50 Hz directly into one 100 Hz output, without a DC bus: 10 V RMS mains with 1 mH chokes (each with a 10 ohm damping resistor) and 100 uF non-polar capacitors to the neutral, three two-way switches (six IRF540N) with UCC5390SC drivers and UCC14141-Q1 supplies, and a 20 ohm load. A NUCLEO-F401RE measures the three inputs and calculates the switching at 1 kHz (Venturini method). A 100 kohm resistor across each input switch keeps its middle point from floating while it is off. The LM7812 turns about 2 W into heat, so it has a small heat sink (Boyd (Aavid) 577202B00000G).
 
 ## How to use it
 1. In the Studio choose **File > Examples > Mains, rectifiers and inverters > Matrix converter, three-phase in, one out**. An AI assistant uses `get_example` with the key `ac_matrix_three`.
-2. Press **Run** and confirm that you trust the program. It simulates 24 ms and can take up to about 95 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 24 ms and can take up to about 115 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -59785,14 +59817,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/rectifier_three_phase.md -->
 # Bridge rectifier, three-phase
 
-> Real parts. Nothing in this circuit needs a controller. Tested on 2026-12-24.
+> Real parts. Nothing in this circuit needs a controller. Tested on 2026-12-26.
 
 ## What it is
 Three-phase six-diode bridge: six 1N5408, 1000 uF, 20 ohm load. The secondary's star point is left unconnected and the DC minus is the ground, as in a real supply.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Mains, rectifiers and inverters > Bridge rectifier, three-phase**. An AI assistant uses `get_example` with the key `rectifier_three_phase`.
-2. Press **Run**. It simulates 100 ms and can take up to about 5 seconds of computing.
+2. Press **Run**. It simulates 100 ms and can take up to about 10 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Select a part, change a value in **Properties**, and run again.
 
@@ -59811,14 +59843,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/npc_switching.md -->
 # Three-level (NPC) inverter leg
 
-> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
+> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-26.
 
 ## What it is
 One leg of a three-level (NPC) inverter: a 24 V bus split by two 2200 uF capacitors, four IRF540N with UCC5390SC isolated drivers and UCC14141-Q1 isolated supplies, two MUR460 clamp diodes, and a 10 ohm load to the middle point. A NUCLEO-F401RE makes a 50 Hz sine wave from three voltage levels at 1 kHz and keeps the middle point balanced.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Mains, rectifiers and inverters > Three-level (NPC) inverter leg**. An AI assistant uses `get_example` with the key `npc_switching`.
-2. Press **Run** and confirm that you trust the program. It simulates 24 ms and can take up to about 75 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 24 ms and can take up to about 80 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -59855,14 +59887,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/overmod_switching.md -->
 # Three-phase inverter in overmodulation
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Three-phase two-level inverter, 24 V bus, three LM5109B half bridges with six IRLZ44N, 10 ohm star load, driven in overmodulation (1.2 x the linear limit) by an STM32F4 Discovery.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Mains, rectifiers and inverters > Three-phase inverter in overmodulation**. An AI assistant uses `get_example` with the key `overmod_switching`.
-2. Press **Run** and confirm that you trust the program. It simulates 40 ms and can take up to about 155 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 40 ms and can take up to about 265 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -60068,14 +60100,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/vfd_single.md -->
 # V/f drive on single-phase mains
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Induction motor on an inverter fed from single-phase mains through a rectifier. Voltage and frequency rise together (constant V/f); the bus voltage shows the ripple of single-phase mains.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motors and drives > V/f drive on single-phase mains**. An AI assistant uses `get_example` with the key `vfd_single`.
-2. Press **Run** and confirm that you trust the program. It simulates 50 ms and can take up to about 175 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 50 ms and can take up to about 150 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -60105,14 +60137,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/vfd_three.md -->
 # V/f drive on three-phase mains
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Induction motor on an inverter fed from three-phase mains through a rectifier. Voltage and frequency rise together (constant V/f); the bus ripple is much smaller than with one phase.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motors and drives > V/f drive on three-phase mains**. An AI assistant uses `get_example` with the key `vfd_three`.
-2. Press **Run** and confirm that you trust the program. It simulates 50 ms and can take up to about 180 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 50 ms and can take up to about 155 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -60325,14 +60357,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/machine_dfig.md -->
 # Slip-ring motor with a rotor supply
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Slip-ring motor with a second three-phase supply of 5 Hz on its rotor. It then runs at exactly the difference of the two frequencies, 45 Hz or 900 rpm, whatever the load.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motors and drives > Slip-ring motor with a rotor supply**. An AI assistant uses `get_example` with the key `machine_dfig`.
-2. Press **Run** and confirm that you trust the program. It simulates 40 ms and can take up to about 220 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 40 ms and can take up to about 180 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -60364,14 +60396,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/machine_stepper.md -->
 # Stepper motor, full steps
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Moves a stepper motor ten full steps of 1.8 degrees and then holds it. Two H-bridges switch both windings from an STM32 board.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motors and drives > Stepper motor, full steps**. An AI assistant uses `get_example` with the key `machine_stepper`.
-2. Press **Run** and confirm that you trust the program. It simulates 160 ms and can take up to about 35 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 160 ms and can take up to about 30 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -60455,14 +60487,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/machine_linear_pm_example.md -->
 # Linear motor with magnets
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 A linear motor with magnets and a constant current, so a constant force pushes a free slide. The speed rises in a straight line, and so does the voltage the motor makes.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motors and drives > Linear motor with magnets**. An AI assistant uses `get_example` with the key `machine_linear_pm_example`.
-2. Press **Run** and confirm that you trust the program. It simulates 8 ms and can take up to about 95 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 8 ms and can take up to about 170 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -60519,14 +60551,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/machine_dc_hbridge.md -->
 # DC motor on an H-bridge
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Torque control of a DC motor: an H-bridge drives the motor for 8 ms and then brakes it, both at 6 A.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motors and drives > DC motor on an H-bridge**. An AI assistant uses `get_example` with the key `machine_dc_hbridge`.
-2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 160 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 130 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -60557,14 +60589,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/control_stepper_switching.md -->
 # Stepper switching
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Stepper motor in full steps, with the current held by fast switching instead of series resistors: the 24 V supply makes the current rise quickly.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > Stepper switching**. An AI assistant uses `get_example` with the key `control_stepper_switching`.
-2. Press **Run** and confirm that you trust the program. It simulates 14 ms and can take up to about 225 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 14 ms and can take up to about 205 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -60595,14 +60627,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/control_srm_switching.md -->
 # SRM switching
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Switched reluctance motor with a constant current in every phase in turn. Inside a phase only the upper switch works; the current falls slowly through the lower one.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > SRM switching**. An AI assistant uses `get_example` with the key `control_srm_switching`.
-2. Press **Run** and confirm that you trust the program. It simulates 40 ms and can take up to about 75 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 40 ms and can take up to about 60 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -60633,14 +60665,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/control_bldc_sinusoidal.md -->
 # BLDC sinusoidal
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Torque control of a brushless motor: a constant torque current, so the three phase currents are sine waves of constant size.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > BLDC sinusoidal**. An AI assistant uses `get_example` with the key `control_bldc_sinusoidal`.
-2. Press **Run** and confirm that you trust the program. It simulates 8 ms and can take up to about 200 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 8 ms and can take up to about 230 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -60671,14 +60703,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/control_ipmsm_foc.md -->
 # IPMSM FOC
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Speed control of a motor with its magnets inside the rotor. Its two inductances differ, so part of the torque comes from the iron as well as from the magnets.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > IPMSM FOC**. An AI assistant uses `get_example` with the key `control_ipmsm_foc`.
-2. Press **Run** and confirm that you trust the program. It simulates 16 ms and can take up to about 180 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 16 ms and can take up to about 165 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -60785,14 +60817,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/control_dc_position_servo.md -->
 # DC position servo
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Position control of a DC motor: a position loop around a speed loop around a current loop. The shaft turns 20 degrees and holds.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > DC position servo**. An AI assistant uses `get_example` with the key `control_dc_position_servo`.
-2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 150 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 160 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -60823,14 +60855,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/control_srm_torque_switching.md -->
 # SRM torque sharing (hard chop)
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Torque control of a switched reluctance motor in which both switches chop. The current falls quickly because energy goes back to the supply, at the price of more ripple.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > SRM torque sharing (hard chop)**. An AI assistant uses `get_example` with the key `control_srm_torque_switching`.
-2. Press **Run** and confirm that you trust the program. It simulates 50 ms and can take up to about 260 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 50 ms and can take up to about 225 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -60861,14 +60893,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/control_srm_torque_soft_switching.md -->
 # SRM torque sharing (soft chop)
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Torque control of a switched reluctance motor in which only the upper switch chops. The current falls slowly, so there is less switching and less ripple than with both switches.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > SRM torque sharing (soft chop)**. An AI assistant uses `get_example` with the key `control_srm_torque_soft_switching`.
-2. Press **Run** and confirm that you trust the program. It simulates 60 ms and can take up to about 85 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 60 ms and can take up to about 75 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -60899,14 +60931,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/control_srm_saturated_protected.md -->
 # SRM saturation and protection
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Switched reluctance motor whose iron saturates: near the end of the pull the inductance drops and the current jumps. The program watches for 2.6 A and then keeps everything off; the power modules also have their own shutdown input.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > SRM saturation and protection**. An AI assistant uses `get_example` with the key `control_srm_saturated_protected`.
-2. Press **Run** and confirm that you trust the program. It simulates 40 ms and can take up to about 50 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 40 ms and can take up to about 40 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -60937,14 +60969,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/control_universal_ac.md -->
 # Universal motor AC (TRIAC)
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Speed setting of a universal motor on 120 V, 60 Hz with a triac that switches on later or earlier in each half wave. The triac and the neutral wire sit on the +15 V rail, so the gate current flows out of the triac in both half waves. The electronics are connected to the mains: not safe to touch.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > Universal motor AC (TRIAC)**. An AI assistant uses `get_example` with the key `control_universal_ac`.
-2. Press **Run** and confirm that you trust the program. It simulates 500 ms and can take up to about 125 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 500 ms and can take up to about 190 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -60975,14 +61007,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/control_universal_dc.md -->
 # Universal motor DC (PWM)
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Speed setting of a universal (series) motor on 24 V DC with one transistor that switches fast, and a freewheel diode that keeps the current flowing in the pauses.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > Universal motor DC (PWM)**. An AI assistant uses `get_example` with the key `control_universal_dc`.
-2. Press **Run** and confirm that you trust the program. It simulates 150 ms and can take up to about 55 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 150 ms and can take up to about 50 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -61011,14 +61043,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/control_bldc_sensorless_start.md -->
 # BLDC sensorless start
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Starts a brushless motor without any sensor: the rotor is lined up first, then turned blindly faster and faster until the back-EMF is large enough to follow.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > BLDC sensorless start**. An AI assistant uses `get_example` with the key `control_bldc_sensorless_start`.
-2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 130 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 155 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -61050,14 +61082,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/control_bldc_hall_transfer.md -->
 # BLDC hall to BEMF
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Six-step brushless motor drive that starts on the Hall sensors and then takes over from the voltage of the open phase (back-EMF). Shows the moment of the change: speed and current should carry on without a jump.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > BLDC hall to BEMF**. An AI assistant uses `get_example` with the key `control_bldc_hall_transfer`.
-2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 150 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 170 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -61089,14 +61121,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/control_bldc_sine_switching.md -->
 # BLDC sine current
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Brushless motor in which each phase has its own current loop that follows a sine wave made from the shaft angle. It is simpler than field-oriented control; at high speed the currents fall a little behind their sine waves.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > BLDC sine current**. An AI assistant uses `get_example` with the key `control_bldc_sine_switching`.
-2. Press **Run** and confirm that you trust the program. It simulates 8 ms and can take up to about 200 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 8 ms and can take up to about 235 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -61127,14 +61159,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/control_stepper_closed_pm.md -->
 # Closed-loop PM stepper
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 A tin-can stepper motor moves one step, 7.5 degrees, and stops there without swinging. An angle sensor closes the loop: the currents always stand across the rotor, so it cannot lose steps.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > Closed-loop PM stepper**. An AI assistant uses `get_example` with the key `control_stepper_closed_pm`.
-2. Press **Run** and confirm that you trust the program. It simulates 14 ms and can take up to about 245 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 14 ms and can take up to about 230 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -61166,14 +61198,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/control_stepper_closed_hybrid.md -->
 # Closed-loop hybrid stepper
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 A hybrid stepper motor turns to a target angle and holds it. An angle sensor closes the loop: the currents always stand across the rotor, so it cannot lose steps.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > Closed-loop hybrid stepper**. An AI assistant uses `get_example` with the key `control_stepper_closed_hybrid`.
-2. Press **Run** and confirm that you trust the program. It simulates 14 ms and can take up to about 250 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 14 ms and can take up to about 240 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -61205,14 +61237,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/control_stepper_closed_vr.md -->
 # Closed-loop VR stepper
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 A reluctance motor with 12 stator and 8 rotor teeth moves 15 degrees when the next phase is switched on: it is a variable-reluctance stepper. Here it moves two steps and stops without swinging. The program picks the phase that pulls the right way, so it can push and brake.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > Closed-loop VR stepper**. An AI assistant uses `get_example` with the key `control_stepper_closed_vr`.
-2. Press **Run** and confirm that you trust the program. It simulates 70 ms and can take up to about 95 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 70 ms and can take up to about 85 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -61243,14 +61275,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/control_dc_pi.md -->
 # DC cascaded PI H-bridge
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Speed control of a maxon RE 40 motor: a speed loop around a current loop on an H-bridge. A second RE 40 works as a generator and is the load.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > DC cascaded PI H-bridge**. An AI assistant uses `get_example` with the key `control_dc_pi`.
-2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 150 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 170 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -61395,14 +61427,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/control_im_switching_regen.md -->
 # Induction motor switching / regeneration
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Induction motor that drives and then brakes. The bus is fed through a diode, so the braking energy cannot flow back to the supply: it charges the bus capacitor and the bus voltage rises.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > Induction motor switching / regeneration**. An AI assistant uses `get_example` with the key `control_im_switching_regen`.
-2. Press **Run** and confirm that you trust the program. It simulates 45 ms and can take up to about 230 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 45 ms and can take up to about 195 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -61433,7 +61465,7 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/control_im_start_capacitor.md -->
 # Induction motor switched start capacitor
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Single-phase motor with a start capacitor that a triac switches off once the motor runs. The triac and the neutral wire sit on the +15 V rail, so the gate current flows out of the triac and 50 mA are enough. The electronics are connected to the mains: not safe to touch.
@@ -61508,14 +61540,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/control_linear_pm_position.md -->
 # Linear PM position
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Linear motor with magnets that moves its slide 5 mm and holds it there. The wanted speed falls with the root of the way that is left, so the motor brakes just hard enough.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > Linear PM position**. An AI assistant uses `get_example` with the key `control_linear_pm_position`.
-2. Press **Run** and confirm that you trust the program. It simulates 20 ms and can take up to about 195 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 20 ms and can take up to about 175 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -61546,14 +61578,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/control_linear_pm_force.md -->
 # Linear PM force
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Linear motor with magnets that presses on a load cell bolted to the frame. The program trusts the force constant of the motor; the cell only shows the result.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > Linear PM force**. An AI assistant uses `get_example` with the key `control_linear_pm_force`.
-2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 140 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 230 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -61585,14 +61617,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/control_linear_pm_force_feedback.md -->
 # Linear PM measured force
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Linear motor that presses on a load cell, with a motor 10 % weaker than its datasheet says. The program reads the load cell and adds the current that is missing.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > Linear PM measured force**. An AI assistant uses `get_example` with the key `control_linear_pm_force_feedback`.
-2. Press **Run** and confirm that you trust the program. It simulates 25 ms and can take up to about 275 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 25 ms and can take up to about 245 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -61779,14 +61811,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/control_im_battery_protected.md -->
 # Induction protected battery regeneration
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Induction motor that brakes into a battery until the cells reach 60 degrees. Then a brake resistor takes the energy instead: the motor keeps braking, but the battery is no longer charged.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > Induction protected battery regeneration**. An AI assistant uses `get_example` with the key `control_im_battery_protected`.
-2. Press **Run** and confirm that you trust the program. It simulates 40 ms and can take up to about 260 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 40 ms and can take up to about 225 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -61820,14 +61852,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/control_im_battery_full_soc.md -->
 # Induction full SOC brake chopper
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Induction motor that brakes while its battery is full. The battery must not be charged, so the braking energy goes into a brake resistor.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > Induction full SOC brake chopper**. An AI assistant uses `get_example` with the key `control_im_battery_full_soc`.
-2. Press **Run** and confirm that you trust the program. It simulates 34 ms and can take up to about 230 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 34 ms and can take up to about 205 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -61899,14 +61931,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/control_bldc_sensorless_loaded.md -->
 # BLDC loaded sensorless startup
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Starts a brushless motor without any sensor while it carries three times the usual load: align, turn blindly faster and faster, then follow the back-EMF. Shows whether the start still succeeds.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > BLDC loaded sensorless startup**. An AI assistant uses `get_example` with the key `control_bldc_sensorless_loaded`.
-2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 130 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 155 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -61938,14 +61970,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/control_pmsm_if_startup.md -->
 # PMSM I/f startup and flux handover
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Starts a brushless motor without a sensor: a fixed current turns faster and faster, then the program hands over to the angle it calculates from voltages and currents.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > PMSM I/f startup and flux handover**. An AI assistant uses `get_example` with the key `control_pmsm_if_startup`.
-2. Press **Run** and confirm that you trust the program. It simulates 9 ms and can take up to about 190 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 9 ms and can take up to about 185 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -61976,7 +62008,7 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/control_pmsm_thermal_feedback.md -->
 # PMSM thermal feedback
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Full current heats the winding of a brushless motor. From 80 degrees the program takes the current down step by step, and above 98 it switches the motor off. The winding settles near 87 degrees with half the current. The heating is set 1000 times faster than in the real motor: 8 ms show what takes 8 s.
@@ -62016,14 +62048,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/control_linear_pm.md -->
 # Linear PM
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Speed control of an ironless linear motor with magnets, as used in precise machines. An angle sensor turned by the slide gives the position.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > Linear PM**. An AI assistant uses `get_example` with the key `control_linear_pm`.
-2. Press **Run** and confirm that you trust the program. It simulates 10 ms and can take up to about 105 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 10 ms and can take up to about 145 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -62092,14 +62124,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/control_dfig_power.md -->
 # DFIG power
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Doubly-fed generator: a loop measures the power of the stator and moves the rotor current until 120 W flow to the mains.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > DFIG power**. An AI assistant uses `get_example` with the key `control_dfig_power`.
-2. Press **Run** and confirm that you trust the program. It simulates 40 ms and can take up to about 235 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 40 ms and can take up to about 215 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -62132,14 +62164,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/control_wound_field_weakening.md -->
 # Wound field weakening
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Synchronous motor with a field winding at 130 rad/s on a 150 V bus: with 1 A of field its own voltage uses up the bus. A voltage loop takes the field current down until the current loops have room again, at the same torque. A resistor in the free-wheeling path makes the field current fall in 15 ms instead of 30 ms.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > Wound field weakening**. An AI assistant uses `get_example` with the key `control_wound_field_weakening`.
-2. Press **Run** and confirm that you trust the program. It simulates 25 ms and can take up to about 225 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 25 ms and can take up to about 190 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -62172,14 +62204,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/control_wound_rotor_starter.md -->
 # Wound rotor starter
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Starts a slip-ring motor with resistors in the rotor circuit. The program measures the speed and takes out the two sets of resistors one after the other with relays.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > Wound rotor starter**. An AI assistant uses `get_example` with the key `control_wound_rotor_starter`.
-2. Press **Run** and confirm that you trust the program. It simulates 500 ms and can take up to about 30 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 500 ms and can take up to about 25 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -62209,14 +62241,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/control_field_discharge.md -->
 # Field discharge
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Switching off a field winding that holds 13 J at 3 A. The current goes on through a diode and an 8.2 ohm resistor and dies out in 0.2 s instead of 0.43 s with the diode alone. The transistor sees 49 V; a larger resistor would be faster, but would go beyond its 55 V.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > Field discharge**. An AI assistant uses `get_example` with the key `control_field_discharge`.
-2. Press **Run** and confirm that you trust the program. It simulates 500 ms and can take up to about 55 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 500 ms and can take up to about 50 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -62244,14 +62276,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/control_wound_alternator_avr.md -->
 # Wound-field AVR
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Voltage regulator of an alternator: it changes the field current until the phases reach 195 V peak, and holds them there while the rotor slows down. The field circuit runs from 24 V.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > Wound-field AVR**. An AI assistant uses `get_example` with the key `control_wound_alternator_avr`.
-2. Press **Run** and confirm that you trust the program. It simulates 150 ms and can take up to about 95 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 150 ms and can take up to about 85 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -62281,14 +62313,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/control_wound_sync_motor.md -->
 # Wound-field synchronous motor dq
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Speed control of an 11 kW synchronous motor with a field winding, at the low end: its heavy rotor on a 3 A inverter gains 40 rad/s in a second, so this short run only shows how it starts to turn. The field is already on at the start, because it needs 1 s to build up.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > Wound-field synchronous motor dq**. An AI assistant uses `get_example` with the key `control_wound_sync_motor`.
-2. Press **Run** and confirm that you trust the program. It simulates 25 ms and can take up to about 225 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 25 ms and can take up to about 190 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -62321,14 +62353,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/control_dfig_rotor_current.md -->
 # DFIG rotor current control
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Doubly-fed machine with controlled rotor currents. The current across the field sets the torque: first none, then 2.5 A. The machine turns faster than its field (1030 rpm) and brakes, so it feeds the mains.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > DFIG rotor current control**. An AI assistant uses `get_example` with the key `control_dfig_rotor_current`.
-2. Press **Run** and confirm that you trust the program. It simulates 40 ms and can take up to about 215 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 40 ms and can take up to about 190 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -62360,14 +62392,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/control_pmsm_ip_torque.md -->
 # IPMSM torque / field weakening
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Torque control of a motor with interior magnets near its top speed: it already turns at 42 rad/s. Full torque first, then more current against the magnets, so that the speed can go beyond what 24 V allows.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > IPMSM torque / field weakening**. An AI assistant uses `get_example` with the key `control_pmsm_ip_torque`.
-2. Press **Run** and confirm that you trust the program. It simulates 16 ms and can take up to about 150 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 16 ms and can take up to about 165 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -62398,14 +62430,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/control_pmsm_sp_regen.md -->
 # SPMSM switching / regeneration
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 A brushless motor accelerates for 5 ms and then brakes with the current reversed: it feeds energy back to the supply.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > SPMSM switching / regeneration**. An AI assistant uses `get_example` with the key `control_pmsm_sp_regen`.
-2. Press **Run** and confirm that you trust the program. It simulates 8 ms and can take up to about 195 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 8 ms and can take up to about 190 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -62436,14 +62468,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/control_pmsm_hfi_axis.md -->
 # IPMSM HFI rotor axis
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Finds the direction of a rotor that stands still, 25 degrees from phase U, without using the angle sensor. The sensor only shows whether the answer is right: both are sent as text over USART3 (see Serial Monitor).
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > IPMSM HFI rotor axis**. An AI assistant uses `get_example` with the key `control_pmsm_hfi_axis`.
-2. Press **Run** and confirm that you trust the program. It simulates 24 ms and can take up to about 250 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 24 ms and can take up to about 240 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -62474,14 +62506,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/control_pmsm_flux_observer.md -->
 # SPMSM active flux observer
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Finds the rotor angle of a brushless motor from its voltages and currents by calculating the magnet flux, and compares it with the angle sensor on the shaft.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > SPMSM active flux observer**. An AI assistant uses `get_example` with the key `control_pmsm_flux_observer`.
-2. Press **Run** and confirm that you trust the program. It simulates 9 ms and can take up to about 210 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 9 ms and can take up to about 200 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -62512,14 +62544,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/control_pmsm_sensorless_foc.md -->
 # SPMSM sensorless FOC
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Speed control of a brushless motor with sine-wave currents and no angle sensor: the angle comes from a calculation with the motor voltages and currents.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > SPMSM sensorless FOC**. An AI assistant uses `get_example` with the key `control_pmsm_sensorless_foc`.
-2. Press **Run** and confirm that you trust the program. It simulates 9 ms and can take up to about 190 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 9 ms and can take up to about 195 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -62550,14 +62582,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/control_pmsm_foc.md -->
 # Sensored PMSM FOC switching
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Speed control of a brushless motor with sine-wave currents (field-oriented control): a speed loop around two current loops, with a magnetic angle sensor on the shaft.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > Sensored PMSM FOC switching**. An AI assistant uses `get_example` with the key `control_pmsm_foc`.
-2. Press **Run** and confirm that you trust the program. It simulates 8 ms and can take up to about 190 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 8 ms and can take up to about 180 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -62588,14 +62620,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/control_bldc_hall.md -->
 # Hall six-step BLDC switching
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Nanotec DB42S03 on a three-phase bridge of six IRLZ44N: six-step commutation from the Hall sensors, speed and current control.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > Hall six-step BLDC switching**. An AI assistant uses `get_example` with the key `control_bldc_hall`.
-2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 140 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 155 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -62626,14 +62658,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/control_stepper.md -->
 # Stepper phase current control
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Stepper motor in microsteps: sine and cosine currents turn the field smoothly instead of in steps, and the rotor follows.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > Stepper phase current control**. An AI assistant uses `get_example` with the key `control_stepper`.
-2. Press **Run** and confirm that you trust the program. It simulates 14 ms and can take up to about 230 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 14 ms and can take up to about 215 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
@@ -62664,14 +62696,14 @@ The result comes from part models, not from a built board. Check the design agai
 <!-- examples/control_srm.md -->
 # SRM position current control
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Speed control of a switched reluctance motor, which has no magnets and no rotor winding. The phases are switched on and off according to the rotor angle.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > SRM position current control**. An AI assistant uses `get_example` with the key `control_srm`.
-2. Press **Run** and confirm that you trust the program. It simulates 60 ms and can take up to about 85 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 60 ms and can take up to about 80 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

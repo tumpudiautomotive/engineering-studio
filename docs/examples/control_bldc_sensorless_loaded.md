@@ -1,13 +1,13 @@
 # BLDC loaded sensorless startup
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Starts a brushless motor without any sensor while it carries three times the usual load: align, turn blindly faster and faster, then follow the back-EMF. Shows whether the start still succeeds.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > BLDC loaded sensorless startup**. An AI assistant uses `get_example` with the key `control_bldc_sensorless_loaded`.
-2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 130 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 155 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

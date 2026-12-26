@@ -6906,294 +6906,294 @@
     "html": "examples/converter_cccv_buck.html",
     "markdown": "examples/converter_cccv_buck.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:converter_cccv_boost",
     "html": "examples/converter_cccv_boost.html",
     "markdown": "examples/converter_cccv_boost.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:converter_llc_frequency",
     "html": "examples/converter_llc_frequency.html",
     "markdown": "examples/converter_llc_frequency.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:converter_buck",
     "html": "examples/converter_buck.html",
     "markdown": "examples/converter_buck.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:converter_buck_chip",
     "html": "examples/converter_buck_chip.html",
     "markdown": "examples/converter_buck_chip.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-25"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:converter_boost",
     "html": "examples/converter_boost.html",
     "markdown": "examples/converter_boost.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:converter_buck_boost",
     "html": "examples/converter_buck_boost.html",
     "markdown": "examples/converter_buck_boost.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:converter_sync_buck",
     "html": "examples/converter_sync_buck.html",
     "markdown": "examples/converter_sync_buck.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:converter_sync_boost",
     "html": "examples/converter_sync_boost.html",
     "markdown": "examples/converter_sync_boost.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:converter_four_switch",
     "html": "examples/converter_four_switch.html",
     "markdown": "examples/converter_four_switch.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:converter_sepic",
     "html": "examples/converter_sepic.html",
     "markdown": "examples/converter_sepic.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:converter_cuk",
     "html": "examples/converter_cuk.html",
     "markdown": "examples/converter_cuk.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:converter_zeta",
     "html": "examples/converter_zeta.html",
     "markdown": "examples/converter_zeta.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:converter_interleaved_buck",
     "html": "examples/converter_interleaved_buck.html",
     "markdown": "examples/converter_interleaved_buck.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:converter_interleaved_boost",
     "html": "examples/converter_interleaved_boost.html",
     "markdown": "examples/converter_interleaved_boost.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:converter_flyback",
     "html": "examples/converter_flyback.html",
     "markdown": "examples/converter_flyback.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:converter_forward",
     "html": "examples/converter_forward.html",
     "markdown": "examples/converter_forward.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:converter_push_pull",
     "html": "examples/converter_push_pull.html",
     "markdown": "examples/converter_push_pull.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:converter_half_bridge",
     "html": "examples/converter_half_bridge.html",
     "markdown": "examples/converter_half_bridge.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:converter_full_bridge",
     "html": "examples/converter_full_bridge.html",
     "markdown": "examples/converter_full_bridge.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:converter_llc",
     "html": "examples/converter_llc.html",
     "markdown": "examples/converter_llc.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:converter_series_resonant",
     "html": "examples/converter_series_resonant.html",
     "markdown": "examples/converter_series_resonant.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:converter_dab",
     "html": "examples/converter_dab.html",
     "markdown": "examples/converter_dab.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:rectifier_single_phase",
     "html": "examples/rectifier_single_phase.html",
     "markdown": "examples/rectifier_single_phase.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:rectifier_scr_center",
     "html": "examples/rectifier_scr_center.html",
     "markdown": "examples/rectifier_scr_center.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:ac_triac_phase",
     "html": "examples/ac_triac_phase.html",
     "markdown": "examples/ac_triac_phase.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:ac_cyclo_resistive",
     "html": "examples/ac_cyclo_resistive.html",
     "markdown": "examples/ac_cyclo_resistive.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:ac_matrix_resistive",
     "html": "examples/ac_matrix_resistive.html",
     "markdown": "examples/ac_matrix_resistive.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:pfc_boost_feedback",
     "html": "examples/pfc_boost_feedback.html",
     "markdown": "examples/pfc_boost_feedback.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:resonant_series_frequency",
     "html": "examples/resonant_series_frequency.html",
     "markdown": "examples/resonant_series_frequency.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:rectifier_half_single",
     "html": "examples/rectifier_half_single.html",
     "markdown": "examples/rectifier_half_single.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:rectifier_half_three",
     "html": "examples/rectifier_half_three.html",
     "markdown": "examples/rectifier_half_three.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:pfc_boost",
     "html": "examples/pfc_boost.html",
     "markdown": "examples/pfc_boost.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:pfc_interleaved",
     "html": "examples/pfc_interleaved.html",
     "markdown": "examples/pfc_interleaved.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:pfc_totem_pole",
     "html": "examples/pfc_totem_pole.html",
     "markdown": "examples/pfc_totem_pole.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:rectifier_active_three",
     "html": "examples/rectifier_active_three.html",
     "markdown": "examples/rectifier_active_three.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:rectifier_vienna",
     "html": "examples/rectifier_vienna.html",
     "markdown": "examples/rectifier_vienna.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:ac_voltage_controller",
     "html": "examples/ac_voltage_controller.html",
     "markdown": "examples/ac_voltage_controller.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:ac_matrix_three",
     "html": "examples/ac_matrix_three.html",
     "markdown": "examples/ac_matrix_three.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:rectifier_three_phase",
     "html": "examples/rectifier_three_phase.html",
     "markdown": "examples/rectifier_three_phase.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:npc_switching",
     "html": "examples/npc_switching.html",
     "markdown": "examples/npc_switching.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:overmod_switching",
     "html": "examples/overmod_switching.html",
     "markdown": "examples/overmod_switching.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:motor",
@@ -7235,14 +7235,14 @@
     "html": "examples/vfd_single.html",
     "markdown": "examples/vfd_single.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:vfd_three",
     "html": "examples/vfd_three.html",
     "markdown": "examples/vfd_three.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:vfd_bootstrap",
@@ -7291,14 +7291,14 @@
     "html": "examples/machine_dfig.html",
     "markdown": "examples/machine_dfig.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:machine_stepper",
     "html": "examples/machine_stepper.html",
     "markdown": "examples/machine_stepper.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:machine_srm_coils",
@@ -7319,7 +7319,7 @@
     "html": "examples/machine_linear_pm_example.html",
     "markdown": "examples/machine_linear_pm_example.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:machine_linear_induction_example",
@@ -7333,35 +7333,35 @@
     "html": "examples/machine_dc_hbridge.html",
     "markdown": "examples/machine_dc_hbridge.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:control_stepper_switching",
     "html": "examples/control_stepper_switching.html",
     "markdown": "examples/control_stepper_switching.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:control_srm_switching",
     "html": "examples/control_srm_switching.html",
     "markdown": "examples/control_srm_switching.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:control_bldc_sinusoidal",
     "html": "examples/control_bldc_sinusoidal.html",
     "markdown": "examples/control_bldc_sinusoidal.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:control_ipmsm_foc",
     "html": "examples/control_ipmsm_foc.html",
     "markdown": "examples/control_ipmsm_foc.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:control_synrm_foc",
@@ -7382,91 +7382,91 @@
     "html": "examples/control_dc_position_servo.html",
     "markdown": "examples/control_dc_position_servo.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:control_srm_torque_switching",
     "html": "examples/control_srm_torque_switching.html",
     "markdown": "examples/control_srm_torque_switching.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:control_srm_torque_soft_switching",
     "html": "examples/control_srm_torque_soft_switching.html",
     "markdown": "examples/control_srm_torque_soft_switching.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:control_srm_saturated_protected",
     "html": "examples/control_srm_saturated_protected.html",
     "markdown": "examples/control_srm_saturated_protected.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:control_universal_ac",
     "html": "examples/control_universal_ac.html",
     "markdown": "examples/control_universal_ac.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:control_universal_dc",
     "html": "examples/control_universal_dc.html",
     "markdown": "examples/control_universal_dc.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:control_bldc_sensorless_start",
     "html": "examples/control_bldc_sensorless_start.html",
     "markdown": "examples/control_bldc_sensorless_start.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:control_bldc_hall_transfer",
     "html": "examples/control_bldc_hall_transfer.html",
     "markdown": "examples/control_bldc_hall_transfer.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:control_bldc_sine_switching",
     "html": "examples/control_bldc_sine_switching.html",
     "markdown": "examples/control_bldc_sine_switching.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:control_stepper_closed_pm",
     "html": "examples/control_stepper_closed_pm.html",
     "markdown": "examples/control_stepper_closed_pm.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:control_stepper_closed_hybrid",
     "html": "examples/control_stepper_closed_hybrid.html",
     "markdown": "examples/control_stepper_closed_hybrid.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:control_stepper_closed_vr",
     "html": "examples/control_stepper_closed_vr.html",
     "markdown": "examples/control_stepper_closed_vr.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:control_dc_pi",
     "html": "examples/control_dc_pi.html",
     "markdown": "examples/control_dc_pi.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:control_im_flux_torque",
@@ -7494,14 +7494,14 @@
     "html": "examples/control_im_switching_regen.html",
     "markdown": "examples/control_im_switching_regen.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:control_im_start_capacitor",
     "html": "examples/control_im_start_capacitor.html",
     "markdown": "examples/control_im_start_capacitor.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:control_im_dtc_switching",
@@ -7515,21 +7515,21 @@
     "html": "examples/control_linear_pm_position.html",
     "markdown": "examples/control_linear_pm_position.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:control_linear_pm_force",
     "html": "examples/control_linear_pm_force.html",
     "markdown": "examples/control_linear_pm_force.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:control_linear_pm_force_feedback",
     "html": "examples/control_linear_pm_force_feedback.html",
     "markdown": "examples/control_linear_pm_force_feedback.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:control_linear_induction_force_feedback",
@@ -7564,14 +7564,14 @@
     "html": "examples/control_im_battery_protected.html",
     "markdown": "examples/control_im_battery_protected.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:control_im_battery_full_soc",
     "html": "examples/control_im_battery_full_soc.html",
     "markdown": "examples/control_im_battery_full_soc.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:control_im_field_weakening_feedback",
@@ -7585,28 +7585,28 @@
     "html": "examples/control_bldc_sensorless_loaded.html",
     "markdown": "examples/control_bldc_sensorless_loaded.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:control_pmsm_if_startup",
     "html": "examples/control_pmsm_if_startup.html",
     "markdown": "examples/control_pmsm_if_startup.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:control_pmsm_thermal_feedback",
     "html": "examples/control_pmsm_thermal_feedback.html",
     "markdown": "examples/control_pmsm_thermal_feedback.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:control_linear_pm",
     "html": "examples/control_linear_pm.html",
     "markdown": "examples/control_linear_pm.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:control_linear_induction",
@@ -7620,111 +7620,111 @@
     "html": "examples/control_dfig_power.html",
     "markdown": "examples/control_dfig_power.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:control_wound_field_weakening",
     "html": "examples/control_wound_field_weakening.html",
     "markdown": "examples/control_wound_field_weakening.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:control_wound_rotor_starter",
     "html": "examples/control_wound_rotor_starter.html",
     "markdown": "examples/control_wound_rotor_starter.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:control_field_discharge",
     "html": "examples/control_field_discharge.html",
     "markdown": "examples/control_field_discharge.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:control_wound_alternator_avr",
     "html": "examples/control_wound_alternator_avr.html",
     "markdown": "examples/control_wound_alternator_avr.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:control_wound_sync_motor",
     "html": "examples/control_wound_sync_motor.html",
     "markdown": "examples/control_wound_sync_motor.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:control_dfig_rotor_current",
     "html": "examples/control_dfig_rotor_current.html",
     "markdown": "examples/control_dfig_rotor_current.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:control_pmsm_ip_torque",
     "html": "examples/control_pmsm_ip_torque.html",
     "markdown": "examples/control_pmsm_ip_torque.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:control_pmsm_sp_regen",
     "html": "examples/control_pmsm_sp_regen.html",
     "markdown": "examples/control_pmsm_sp_regen.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:control_pmsm_hfi_axis",
     "html": "examples/control_pmsm_hfi_axis.html",
     "markdown": "examples/control_pmsm_hfi_axis.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:control_pmsm_flux_observer",
     "html": "examples/control_pmsm_flux_observer.html",
     "markdown": "examples/control_pmsm_flux_observer.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:control_pmsm_sensorless_foc",
     "html": "examples/control_pmsm_sensorless_foc.html",
     "markdown": "examples/control_pmsm_sensorless_foc.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:control_pmsm_foc",
     "html": "examples/control_pmsm_foc.html",
     "markdown": "examples/control_pmsm_foc.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:control_bldc_hall",
     "html": "examples/control_bldc_hall.html",
     "markdown": "examples/control_bldc_hall.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:control_stepper",
     "html": "examples/control_stepper.html",
     "markdown": "examples/control_stepper.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   },
   {
     "id": "example:control_srm",
     "html": "examples/control_srm.html",
     "markdown": "examples/control_srm.md",
     "registry_status": "present",
-    "runtime_status": "simulated_2026-12-24"
+    "runtime_status": "simulated_2026-12-26"
   }
 ]

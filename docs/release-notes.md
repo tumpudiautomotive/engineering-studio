@@ -1,5 +1,13 @@
 # Release notes
 
+## 26 December 2026
+
+- **Curves from datasheets.** Upload Datasheet now also reads the graphs: forward voltage and capacitance of diodes, current gain of transistors, and on resistance with temperature, gate charge, capacitance and body diode of MOSFETs. It shows each curve beside what the simulation will do, so you can check it and leave it out. See the [user guide](user-guide.html).
+- **Temperatures of more parts.** Diodes, and MOSFETs and transistors that come with a model of their own, now appear in the temperature check. Before, they were missing there. Their heat is voltage times current, added up at every calculated step. A design that showed no heat problem may now show one.
+- **Hot MOSFETs lose more.** When the datasheet has the on resistance curve, the temperature check uses it. The thermal values read from the datasheet are used too.
+- **Cooler examples.** In the zeta and the inverting buck-boost converter, two small transistors now push the gate of the MOSFET harder. It switches faster and loses about 0.2 W instead of more than 1 W. Parts that need a heat sink in an example now have one.
+- **Longer calculations are allowed.** Large control and converter circuits have more calculation time before they are stopped.
+
 ## 25 December 2026
 
 - **Drawings like in a textbook.** Organise has three ways: Traditional Wiring, Control Signals as Labels, and By Block (for PCB). Drivers stand in the power stage, parts stand in the middle, and Circuit and Schematic show each part in the same place.

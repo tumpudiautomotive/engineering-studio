@@ -1,13 +1,13 @@
 # Induction protected battery regeneration
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Induction motor that brakes into a battery until the cells reach 60 degrees. Then a brake resistor takes the energy instead: the motor keeps braking, but the battery is no longer charged.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > Induction protected battery regeneration**. An AI assistant uses `get_example` with the key `control_im_battery_protected`.
-2. Press **Run** and confirm that you trust the program. It simulates 40 ms and can take up to about 260 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 40 ms and can take up to about 225 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

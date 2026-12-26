@@ -1,13 +1,13 @@
 # Asynchronous buck converter with the STM32 chip
 
-> Real parts, controlled by a program on an STM32F401RE. Tested on 2026-12-25.
+> Real parts, controlled by a program on an STM32F401RE. Tested on 2026-12-26.
 
 ## What it is
 The asynchronous buck converter (24 V to 12 V, 1 A) with the bare STM32F401RET6 chip on the board instead of a NUCLEO board: same power stage, same program, same result. The chip needs what the NUCLEO board had on it: a capacitor at every supply pin, a 4.7 µF capacitor at VCAP1 for its core supply, a capacitor at the reset pin NRST, a resistor that holds BOOT0 low so that the program starts from flash, and a header to load the program. The reset capacitor charges through the resistor inside the chip, so the program starts about 5 ms after the supply. Why asynchronous here: at 1 A the diode costs only about 0.2 W, under 2 % of the 12 W output, and there is no second MOSFET that could short the supply when the timing is wrong. The example "Synchronous buck converter" does the same job with a second MOSFET.
 
 ## How to use it
 1. In the Studio choose **File > Examples > DC converters > Asynchronous buck converter with the STM32 chip**. An AI assistant uses `get_example` with the key `converter_buck_chip`.
-2. Press **Run** and confirm that you trust the program. It simulates 17 ms and can take up to about 85 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 17 ms and can take up to about 105 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

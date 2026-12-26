@@ -1,13 +1,13 @@
 # Stepper motor, full steps
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Moves a stepper motor ten full steps of 1.8 degrees and then holds it. Two H-bridges switch both windings from an STM32 board.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motors and drives > Stepper motor, full steps**. An AI assistant uses `get_example` with the key `machine_stepper`.
-2. Press **Run** and confirm that you trust the program. It simulates 160 ms and can take up to about 35 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 160 ms and can take up to about 30 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

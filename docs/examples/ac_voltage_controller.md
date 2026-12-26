@@ -1,13 +1,13 @@
 # AC heater controller
 
-> Real parts, controlled by a program on an Arduino Uno. Tested on 2026-12-24.
+> Real parts, controlled by a program on an Arduino Uno. Tested on 2026-12-26.
 
 ## What it is
 24 V AC heater controller: two IRLZ44N back to back (sources on the common ground) through the LM5109B low side, burst firing from an Arduino Uno (one cycle on, one off), 10 ohm 50 W heater.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Mains, rectifiers and inverters > AC heater controller**. An AI assistant uses `get_example` with the key `ac_voltage_controller`.
-2. Press **Run** and confirm that you trust the program. It simulates 100 ms and can take up to about 25 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 100 ms and can take up to about 35 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

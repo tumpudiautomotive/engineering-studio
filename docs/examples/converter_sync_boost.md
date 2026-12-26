@@ -1,13 +1,13 @@
 # Synchronous boost converter
 
-> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
+> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-26.
 
 ## What it is
 12 V to 24 V, 0.5 A synchronous boost: LM5109B + two IRLZ44N; the upper MOSFET replaces the diode. Why synchronous: the upper MOSFET drops far less voltage than the diode of the asynchronous boost converter. It needs the high-side output of the driver with its bootstrap capacitor, and a short dead time so that both MOSFETs are never on together. At this small current it saves only about 0.2 W; at higher currents it is the normal choice.
 
 ## How to use it
 1. In the Studio choose **File > Examples > DC converters > Synchronous boost converter**. An AI assistant uses `get_example` with the key `converter_sync_boost`.
-2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 65 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 105 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

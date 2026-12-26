@@ -159,6 +159,16 @@ Place a **live slider** (Component Library, Signals & test inputs) and press Run
 | From a SPICE model | A maker's model file (.lib, .mod, .cir, .txt). Check the pin order |
 | From datasheet values | A diode, an NTC thermistor or a simple op-amp |
 
+**Curves from the datasheet.** After the table, the Studio looks for these graphs and shows each one it could read, with its page:
+
+| Part | Graphs it can read | What they improve |
+|---|---|---|
+| MOSFET | On resistance with temperature, gate charge, capacitance, body diode | Loss when hot, switching speed, the voltage of the body diode |
+| Transistor | Current gain | The gain at small and large currents |
+| Diode or rectifier | Forward voltage, capacitance | The voltage drop at every current |
+
+The coloured lines are the datasheet, the dashed line is what the simulation will do, and the text below says how far apart they are. Compare them with the PDF, and take the tick away from a curve you do not want. A graph that is a picture, that is meant for another part, or that is not clear is left out, and the Studio says why. The part is then made from the table. Curves of IGBTs and Zener diodes are not read yet.
+
 **When the datasheet does not give a value.** The main ratings (voltage and current) must be typed in: the Studio never guesses what a part can take. For any other value, type it, or leave the box empty: the typical value shown in the box is used, and the part says which values were assumed. Never type a random number.
 
 **Design > Group into a block…** turns the selected parts into one block with a pin for each wire that leaves it, and for each named wire inside. Copy and paste the block to reuse it. **Design > Ungroup the block** puts the parts back.
@@ -203,7 +213,7 @@ After every run, **Results** has a **Design check** of the whole circuit:
 | Part | Shows |
 |---|---|
 | Stress | Each part against its ratings: voltage, current, power, gate voltage. Over 80 % is a warning, over 100 % a problem, with advice. **Show** selects the part |
-| Temperatures | An estimate of each part's temperature at the surrounding air temperature, and the heatsink needed if it is too hot |
+| Temperatures | An estimate of each part's temperature at the surrounding air temperature, and the heatsink needed if it is too hot. The heat is added up at every calculated step. A MOSFET made from a datasheet with an on resistance curve loses more as it warms up, and the check counts that |
 | Conducted emissions | The noise each supply sees, against the CISPR 32 limits, from 150 kHz to 30 MHz as a plot, with the filter needed. It is worked out from every calculated step of the run. Capacitors placed right across the supply count, with 15 nH for their leads |
 | Fast switching wires | The wires that switch fastest: keep them short on the board |
 

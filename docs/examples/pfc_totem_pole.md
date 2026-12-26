@@ -1,13 +1,13 @@
 # Totem-pole PFC
 
-> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
+> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-26.
 
 ## What it is
 Bridgeless totem-pole PFC: fast leg and slow leg of IRLZ44N, each through an LM5109B with bootstrap; INA240A1 on a 10 mohm shunt in the line; 18 V RMS in, 32 V 13 W out.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Mains, rectifiers and inverters > Totem-pole PFC**. An AI assistant uses `get_example` with the key `pfc_totem_pole`.
-2. Press **Run** and confirm that you trust the program. It simulates 40 ms and can take up to about 175 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 40 ms and can take up to about 255 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

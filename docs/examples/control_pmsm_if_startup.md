@@ -1,13 +1,13 @@
 # PMSM I/f startup and flux handover
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Starts a brushless motor without a sensor: a fixed current turns faster and faster, then the program hands over to the angle it calculates from voltages and currents.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > PMSM I/f startup and flux handover**. An AI assistant uses `get_example` with the key `control_pmsm_if_startup`.
-2. Press **Run** and confirm that you trust the program. It simulates 9 ms and can take up to about 190 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 9 ms and can take up to about 185 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

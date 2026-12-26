@@ -1,13 +1,13 @@
 # V/f drive on three-phase mains
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Induction motor on an inverter fed from three-phase mains through a rectifier. Voltage and frequency rise together (constant V/f); the bus ripple is much smaller than with one phase.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motors and drives > V/f drive on three-phase mains**. An AI assistant uses `get_example` with the key `vfd_three`.
-2. Press **Run** and confirm that you trust the program. It simulates 50 ms and can take up to about 180 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 50 ms and can take up to about 155 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

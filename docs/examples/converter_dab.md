@@ -1,13 +1,13 @@
 # Dual active bridge converter
 
-> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
+> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-26.
 
 ## What it is
 24 V to 12 V, 1 A dual active bridge: two LM5109B full bridges with eight IRLZ44N, and a custom 2 : 1 transformer whose 50 uH leakage inductance carries the energy across. Both bridges run at 20 kHz. A NUCLEO-F401RE measures the output and moves the timing of the second bridge to hold 12 V. Both sides share one ground, so this version is not isolated.
 
 ## How to use it
 1. In the Studio choose **File > Examples > DC converters > Dual active bridge converter**. An AI assistant uses `get_example` with the key `converter_dab`.
-2. Press **Run** and confirm that you trust the program. It simulates 10 ms and can take up to about 110 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 10 ms and can take up to about 195 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

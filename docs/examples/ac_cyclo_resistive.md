@@ -1,13 +1,13 @@
 # Cycloconverter
 
-> Real parts, controlled by a program on an Arduino Uno. Tested on 2026-12-24.
+> Real parts, controlled by a program on an Arduino Uno. Tested on 2026-12-26.
 
 ## What it is
 Single-phase SCR cycloconverter: 18-0-18 V centre-tapped winding, four BT151-800R (two groups of two), 10 ohm load from the joined cathodes / anodes to the centre tap. Gates through UCC5390SC isolated drivers (470 ohm on and off, 1 kohm gate to cathode) on the +15 V side of UCC14141-Q1 supplies, one per cathode node (the gate is off at 0 V: a thyristor needs no negative bias); logic and 12 V from the winding itself. The LM7812 turns about 2 W into heat, so it has a small heat sink (Boyd (Aavid) 577202B00000G).
 
 ## How to use it
 1. In the Studio choose **File > Examples > Mains, rectifiers and inverters > Cycloconverter**. An AI assistant uses `get_example` with the key `ac_cyclo_resistive`.
-2. Press **Run** and confirm that you trust the program. It simulates 130 ms and can take up to about 95 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 130 ms and can take up to about 110 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

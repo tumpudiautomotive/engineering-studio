@@ -1,13 +1,13 @@
 # IPMSM HFI rotor axis
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Finds the direction of a rotor that stands still, 25 degrees from phase U, without using the angle sensor. The sensor only shows whether the answer is right: both are sent as text over USART3 (see Serial Monitor).
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > IPMSM HFI rotor axis**. An AI assistant uses `get_example` with the key `control_pmsm_hfi_axis`.
-2. Press **Run** and confirm that you trust the program. It simulates 24 ms and can take up to about 250 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 24 ms and can take up to about 240 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

@@ -1,6 +1,6 @@
 # Induction motor switched start capacitor
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Single-phase motor with a start capacitor that a triac switches off once the motor runs. The triac and the neutral wire sit on the +15 V rail, so the gate current flows out of the triac and 50 mA are enough. The electronics are connected to the mains: not safe to touch.

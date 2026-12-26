@@ -1,13 +1,13 @@
 # DFIG power
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Doubly-fed generator: a loop measures the power of the stator and moves the rotor current until 120 W flow to the mains.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > DFIG power**. An AI assistant uses `get_example` with the key `control_dfig_power`.
-2. Press **Run** and confirm that you trust the program. It simulates 40 ms and can take up to about 235 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 40 ms and can take up to about 215 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

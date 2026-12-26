@@ -1,13 +1,13 @@
 # SRM torque sharing (hard chop)
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Torque control of a switched reluctance motor in which both switches chop. The current falls quickly because energy goes back to the supply, at the price of more ripple.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > SRM torque sharing (hard chop)**. An AI assistant uses `get_example` with the key `control_srm_torque_switching`.
-2. Press **Run** and confirm that you trust the program. It simulates 50 ms and can take up to about 260 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 50 ms and can take up to about 225 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

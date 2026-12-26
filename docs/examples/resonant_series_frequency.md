@@ -1,13 +1,13 @@
 # Series resonant load, frequency control
 
-> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
+> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-26.
 
 ## What it is
 Series resonant load (1 mH + 1 uF, about 5 kHz, 20 ohm) from a 24 V LM5109B half bridge with two IRLZ44N; the mid-point is two 47 uF capacitors. An INA240A1 on a 0.1 ohm shunt gives the load current to a NUCLEO-F401RE, which moves the frequency to hold 0.4 A RMS.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Mains, rectifiers and inverters > Series resonant load, frequency control**. An AI assistant uses `get_example` with the key `resonant_series_frequency`.
-2. Press **Run** and confirm that you trust the program. It simulates 20 ms and can take up to about 40 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 20 ms and can take up to about 55 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

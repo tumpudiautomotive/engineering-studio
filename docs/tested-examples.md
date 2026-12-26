@@ -2,7 +2,7 @@
 
 119 examples, all from real parts. 107 of them run a program on a real microcontroller board; the other 12 have nothing to control, such as plain rectifiers and motors on the mains. Open one with **File > Examples**, or let an AI assistant copy it with `get_example`. Change it, run it again, and see what happens.
 
-Every example was run on 2026-12-25 with the limits every visitor has. The table shows the first measured value: the average over the last quarter of the run. Click a name for the steps, all results with their curves, the parts and the wiring.
+Every example was run on 2026-12-26 with the limits every visitor has. The table shows the first measured value: the average over the last quarter of the run. Click a name for the steps, all results with their curves, the parts and the wiring.
 
 ## The first circuit: RC
 Place a 5 V DC source, a 1 kΩ resistor and a 1 µF capacitor. Source negative and capacitor negative go to ground, source positive to the resistor, and the other end of the resistor to the capacitor. Run 4 ms. The capacitor reaches about 3.16 V after 1 ms, 4.32 V after 2 ms and 4.91 V after 4 ms.
@@ -25,13 +25,13 @@ One input supply and a program on a microcontroller board that measures the outp
 | [Asynchronous buck converter](examples/converter_buck.html) | Output voltage (Cout, pin P): 12 V | NUCLEO-F401RE | 24 |
 | [Asynchronous buck converter with the STM32 chip](examples/converter_buck_chip.html) | Output voltage (Cout, pin P): 12 V | STM32F401RE | 36 |
 | [Boost converter](examples/converter_boost.html) | Output voltage (Cout, pin P): 24 V | NUCLEO-F401RE | 18 |
-| [Inverting buck-boost converter](examples/converter_buck_boost.html) | Voltage at Cout, pin N: -12 V | NUCLEO-F401RE | 25 |
+| [Inverting buck-boost converter](examples/converter_buck_boost.html) | Voltage at Cout, pin N: -12 V | NUCLEO-F401RE | 28 |
 | [Synchronous buck converter](examples/converter_sync_buck.html) | Output voltage (Cout, pin P): 12 V | NUCLEO-F401RE | 25 |
 | [Synchronous boost converter](examples/converter_sync_boost.html) | Output voltage (Cout, pin P): 24.1 V | NUCLEO-F401RE | 22 |
 | [Four-switch buck-boost converter](examples/converter_four_switch.html) | Output voltage (Cout, pin P): 30 V | NUCLEO-F401RE | 35 |
 | [SEPIC converter](examples/converter_sepic.html) | Output voltage (Cout, pin P): 11.7 V | NUCLEO-F401RE | 23 |
 | [Ćuk converter](examples/converter_cuk.html) | Voltage at Cout, pin N: -12.2 V | NUCLEO-F401RE | 23 |
-| [Zeta converter](examples/converter_zeta.html) | Output voltage (Cout, pin P): 11.9 V | NUCLEO-F401RE | 27 |
+| [Zeta converter](examples/converter_zeta.html) | Output voltage (Cout, pin P): 11.8 V | NUCLEO-F401RE | 30 |
 | [Interleaved buck converter](examples/converter_interleaved_buck.html) | Output voltage (Cout, pin P): 12 V | NUCLEO-F401RE | 34 |
 | [Interleaved boost converter](examples/converter_interleaved_boost.html) | Output voltage (Cout, pin P): 23.9 V | NUCLEO-F401RE | 25 |
 | [Flyback converter](examples/converter_flyback.html) | Output voltage (Cout, pin P): 12 V | NUCLEO-F401RE | 33 |

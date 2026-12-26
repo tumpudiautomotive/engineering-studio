@@ -1,13 +1,13 @@
 # Closed-loop VR stepper
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 A reluctance motor with 12 stator and 8 rotor teeth moves 15 degrees when the next phase is switched on: it is a variable-reluctance stepper. Here it moves two steps and stops without swinging. The program picks the phase that pulls the right way, so it can push and brake.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > Closed-loop VR stepper**. An AI assistant uses `get_example` with the key `control_stepper_closed_vr`.
-2. Press **Run** and confirm that you trust the program. It simulates 70 ms and can take up to about 95 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 70 ms and can take up to about 85 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

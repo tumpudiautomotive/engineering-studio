@@ -1,13 +1,13 @@
 # Hall six-step BLDC switching
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Nanotec DB42S03 on a three-phase bridge of six IRLZ44N: six-step commutation from the Hall sensors, speed and current control.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > Hall six-step BLDC switching**. An AI assistant uses `get_example` with the key `control_bldc_hall`.
-2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 140 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 155 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

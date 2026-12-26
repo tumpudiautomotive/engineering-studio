@@ -1,13 +1,13 @@
 # SRM saturation and protection
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Switched reluctance motor whose iron saturates: near the end of the pull the inductance drops and the current jumps. The program watches for 2.6 A and then keeps everything off; the power modules also have their own shutdown input.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > SRM saturation and protection**. An AI assistant uses `get_example` with the key `control_srm_saturated_protected`.
-2. Press **Run** and confirm that you trust the program. It simulates 40 ms and can take up to about 50 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 40 ms and can take up to about 40 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

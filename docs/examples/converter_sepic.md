@@ -1,13 +1,13 @@
 # SEPIC converter
 
-> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
+> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-26.
 
 ## What it is
 24 V to 12 V, 1 A SEPIC: low-side IRLZ44N, two 100 uH inductors, 10 uF coupling capacitor, Schottky diode. It is asynchronous: the Schottky diode D1 does the work of a second switch. Why: one low-side gate signal is enough and no dead time is needed. The price is about 0.6 W in the diode, near 5 % of the 12 W output. A MOSFET in place of D1 would save most of that, but it sits at the output side, so it needs a high-side gate drive.
 
 ## How to use it
 1. In the Studio choose **File > Examples > DC converters > SEPIC converter**. An AI assistant uses `get_example` with the key `converter_sepic`.
-2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 40 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 60 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

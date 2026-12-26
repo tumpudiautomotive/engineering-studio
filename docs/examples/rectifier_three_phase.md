@@ -1,13 +1,13 @@
 # Bridge rectifier, three-phase
 
-> Real parts. Nothing in this circuit needs a controller. Tested on 2026-12-24.
+> Real parts. Nothing in this circuit needs a controller. Tested on 2026-12-26.
 
 ## What it is
 Three-phase six-diode bridge: six 1N5408, 1000 uF, 20 ohm load. The secondary's star point is left unconnected and the DC minus is the ground, as in a real supply.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Mains, rectifiers and inverters > Bridge rectifier, three-phase**. An AI assistant uses `get_example` with the key `rectifier_three_phase`.
-2. Press **Run**. It simulates 100 ms and can take up to about 5 seconds of computing.
+2. Press **Run**. It simulates 100 ms and can take up to about 10 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Select a part, change a value in **Properties**, and run again.
 

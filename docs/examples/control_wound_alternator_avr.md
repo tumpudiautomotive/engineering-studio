@@ -1,13 +1,13 @@
 # Wound-field AVR
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Voltage regulator of an alternator: it changes the field current until the phases reach 195 V peak, and holds them there while the rotor slows down. The field circuit runs from 24 V.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > Wound-field AVR**. An AI assistant uses `get_example` with the key `control_wound_alternator_avr`.
-2. Press **Run** and confirm that you trust the program. It simulates 150 ms and can take up to about 95 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 150 ms and can take up to about 85 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

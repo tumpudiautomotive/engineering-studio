@@ -1,13 +1,13 @@
 # TRIAC lamp dimmer
 
-> Real parts, controlled by a program on an Arduino Uno. Tested on 2026-12-24.
+> Real parts, controlled by a program on an Arduino Uno. Tested on 2026-12-26.
 
 ## What it is
 24 V AC lamp dimmer: BT136-600E triac (made for direct microcontroller drive) with T1 on the common ground, 12 ohm 50 W load (a 24 V 50 W lamp), firing angle 60 degrees in both half waves. One divider sees the positive half; the end of the positive half starts the negative one.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Mains, rectifiers and inverters > TRIAC lamp dimmer**. An AI assistant uses `get_example` with the key `ac_triac_phase`.
-2. Press **Run** and confirm that you trust the program. It simulates 100 ms and can take up to about 25 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 100 ms and can take up to about 35 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

@@ -1,13 +1,13 @@
 # IPMSM torque / field weakening
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Torque control of a motor with interior magnets near its top speed: it already turns at 42 rad/s. Full torque first, then more current against the magnets, so that the speed can go beyond what 24 V allows.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > IPMSM torque / field weakening**. An AI assistant uses `get_example` with the key `control_pmsm_ip_torque`.
-2. Press **Run** and confirm that you trust the program. It simulates 16 ms and can take up to about 150 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 16 ms and can take up to about 165 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

@@ -1,13 +1,13 @@
 # DC position servo
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Position control of a DC motor: a position loop around a speed loop around a current loop. The shaft turns 20 degrees and holds.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > DC position servo**. An AI assistant uses `get_example` with the key `control_dc_position_servo`.
-2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 150 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 160 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

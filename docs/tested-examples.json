@@ -60,7 +60,7 @@
     "end": -0.012083
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/converter_cccv_buck.html"
  },
  {
@@ -88,7 +88,7 @@
     "end": 17.222
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/converter_cccv_boost.html"
  },
  {
@@ -116,7 +116,7 @@
     "end": 23.769
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/converter_llc_frequency.html"
  },
  {
@@ -144,7 +144,7 @@
     "end": 23.964
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/converter_buck.html"
  },
  {
@@ -172,7 +172,7 @@
     "end": 23.974
    }
   ],
-  "tested": "2026-12-25",
+  "tested": "2026-12-26",
   "page": "examples/converter_buck_chip.html"
  },
  {
@@ -200,7 +200,7 @@
     "end": 0.042151
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/converter_boost.html"
  },
  {
@@ -208,27 +208,27 @@
   "name": "Inverting buck-boost converter",
   "group": "DC converters",
   "board": "NUCLEO-F401RE",
-  "parts": 25,
+  "parts": 28,
   "run_seconds": 0.012,
   "result": [
    {
     "label": "Voltage at Cout, pin N",
     "unit": "V",
-    "mean": -11.999,
-    "low": -12.117,
-    "high": -11.875,
-    "end": -11.934
+    "mean": -11.992,
+    "low": -12.273,
+    "high": -11.766,
+    "end": -11.888
    },
    {
     "label": "Voltage at Q1, pin D",
     "unit": "V",
-    "mean": -1.6368,
-    "low": -12.752,
-    "high": 23.946,
-    "end": 23.886
+    "mean": 0.48803,
+    "low": -12.914,
+    "high": 23.966,
+    "end": 23.883
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/converter_buck_boost.html"
  },
  {
@@ -288,7 +288,7 @@
     "end": 3.3
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/converter_sync_buck.html"
  },
  {
@@ -316,7 +316,7 @@
     "end": 24.149
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/converter_sync_boost.html"
  },
  {
@@ -344,7 +344,7 @@
     "end": 23.914
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/converter_four_switch.html"
  },
  {
@@ -372,7 +372,7 @@
     "end": 0.066448
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/converter_sepic.html"
  },
  {
@@ -400,7 +400,7 @@
     "end": 0.054496
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/converter_cuk.html"
  },
  {
@@ -408,27 +408,27 @@
   "name": "Zeta converter",
   "group": "DC converters",
   "board": "NUCLEO-F401RE",
-  "parts": 27,
+  "parts": 30,
   "run_seconds": 0.012,
   "result": [
    {
     "label": "Output voltage (Cout, pin P)",
     "unit": "V",
-    "mean": 11.883,
-    "low": 11.809,
-    "high": 11.975,
-    "end": 11.941
+    "mean": 11.85,
+    "low": 11.77,
+    "high": 11.997,
+    "end": 11.853
    },
    {
     "label": "Voltage at Q1, pin D",
     "unit": "V",
-    "mean": -0.84198,
-    "low": -12.806,
-    "high": 23.995,
-    "end": 23.878
+    "mean": 1.2145,
+    "low": -12.831,
+    "high": 24.001,
+    "end": 23.867
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/converter_zeta.html"
  },
  {
@@ -464,7 +464,7 @@
     "end": -0.41872
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/converter_interleaved_buck.html"
  },
  {
@@ -500,7 +500,7 @@
     "end": 24.261
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/converter_interleaved_boost.html"
  },
  {
@@ -528,7 +528,7 @@
     "end": 0.081183
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/converter_flyback.html"
  },
  {
@@ -556,7 +556,7 @@
     "end": 0.30515
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/converter_forward.html"
  },
  {
@@ -584,7 +584,7 @@
     "end": 24.039
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/converter_push_pull.html"
  },
  {
@@ -612,7 +612,7 @@
     "end": 9.7544
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/converter_half_bridge.html"
  },
  {
@@ -640,7 +640,7 @@
     "end": 10.43
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/converter_full_bridge.html"
  },
  {
@@ -668,7 +668,7 @@
     "end": 0.08326
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/converter_llc.html"
  },
  {
@@ -696,7 +696,7 @@
     "end": -0.031972
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/converter_series_resonant.html"
  },
  {
@@ -724,7 +724,7 @@
     "end": 23.985
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/converter_dab.html"
  },
  {
@@ -752,7 +752,7 @@
     "end": -10.758
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/rectifier_single_phase.html"
  },
  {
@@ -780,7 +780,7 @@
     "end": -2.011e-08
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/rectifier_scr_center.html"
  },
  {
@@ -808,7 +808,7 @@
     "end": 1.1196e-06
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/ac_triac_phase.html"
  },
  {
@@ -836,7 +836,7 @@
     "end": 2.0399e-08
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/ac_cyclo_resistive.html"
  },
  {
@@ -864,7 +864,7 @@
     "end": 10.636
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/ac_matrix_resistive.html"
  },
  {
@@ -900,7 +900,7 @@
     "end": 0.16419
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/pfc_boost_feedback.html"
  },
  {
@@ -936,7 +936,7 @@
     "end": -6.7208
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/resonant_series_frequency.html"
  },
  {
@@ -964,7 +964,7 @@
     "end": -1.7495e-12
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/rectifier_half_single.html"
  },
  {
@@ -984,7 +984,7 @@
     "end": 23.2
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/rectifier_half_three.html"
  },
  {
@@ -1020,7 +1020,7 @@
     "end": 0.012199
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/pfc_boost.html"
  },
  {
@@ -1056,7 +1056,7 @@
     "end": 0.008057
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/pfc_interleaved.html"
  },
  {
@@ -1092,7 +1092,7 @@
     "end": 30.098
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/pfc_totem_pole.html"
  },
  {
@@ -1120,7 +1120,7 @@
     "end": -12.846
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/rectifier_active_three.html"
  },
  {
@@ -1148,7 +1148,7 @@
     "end": 20.936
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/rectifier_vienna.html"
  },
  {
@@ -1176,7 +1176,7 @@
     "end": -0.00038378
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/ac_voltage_controller.html"
  },
  {
@@ -1204,7 +1204,7 @@
     "end": 10.195
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/ac_matrix_three.html"
  },
  {
@@ -1224,7 +1224,7 @@
     "end": 41.48
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/rectifier_three_phase.html"
  },
  {
@@ -1252,7 +1252,7 @@
     "end": 11.684
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/npc_switching.html"
  },
  {
@@ -1280,7 +1280,7 @@
     "end": 7.9996
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/overmod_switching.html"
  },
  {
@@ -1496,7 +1496,7 @@
     "end": 1.4207e-05
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/vfd_single.html"
  },
  {
@@ -1532,7 +1532,7 @@
     "end": 1.5939e-05
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/vfd_three.html"
  },
  {
@@ -1760,7 +1760,7 @@
     "end": 1.5129
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/machine_dfig.html"
  },
  {
@@ -1796,7 +1796,7 @@
     "end": 8.9121
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/machine_stepper.html"
  },
  {
@@ -1896,7 +1896,7 @@
     "end": 1.8585
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/machine_linear_pm_example.html"
  },
  {
@@ -1952,7 +1952,7 @@
     "end": 24.192
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/machine_dc_hbridge.html"
  },
  {
@@ -1988,7 +1988,7 @@
     "end": 1.4954
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/control_stepper_switching.html"
  },
  {
@@ -2024,7 +2024,7 @@
     "end": 0.20252
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/control_srm_switching.html"
  },
  {
@@ -2060,7 +2060,7 @@
     "end": 1.8163
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/control_bldc_sinusoidal.html"
  },
  {
@@ -2096,7 +2096,7 @@
     "end": 1.6753
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/control_ipmsm_foc.html"
  },
  {
@@ -2204,7 +2204,7 @@
     "end": 24.017
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/control_dc_position_servo.html"
  },
  {
@@ -2240,7 +2240,7 @@
     "end": 0.00012566
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/control_srm_torque_switching.html"
  },
  {
@@ -2276,7 +2276,7 @@
     "end": 0.00023366
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/control_srm_torque_soft_switching.html"
  },
  {
@@ -2312,7 +2312,7 @@
     "end": 0.00021368
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/control_srm_saturated_protected.html"
  },
  {
@@ -2348,7 +2348,7 @@
     "end": 7.4291e-09
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/control_universal_ac.html"
  },
  {
@@ -2384,7 +2384,7 @@
     "end": 0.15605
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/control_universal_dc.html"
  },
  {
@@ -2428,7 +2428,7 @@
     "end": 1.7197
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/control_bldc_sensorless_start.html"
  },
  {
@@ -2472,7 +2472,7 @@
     "end": 0.0
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/control_bldc_hall_transfer.html"
  },
  {
@@ -2508,7 +2508,7 @@
     "end": 1.8296
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/control_bldc_sine_switching.html"
  },
  {
@@ -2544,7 +2544,7 @@
     "end": 1.6503
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/control_stepper_closed_pm.html"
  },
  {
@@ -2580,7 +2580,7 @@
     "end": 1.6608
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/control_stepper_closed_hybrid.html"
  },
  {
@@ -2616,7 +2616,7 @@
     "end": 0.028896
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/control_stepper_closed_vr.html"
  },
  {
@@ -2652,7 +2652,7 @@
     "end": 23.93
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/control_dc_pi.html"
  },
  {
@@ -2796,7 +2796,7 @@
     "end": 2.3229
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/control_im_switching_regen.html"
  },
  {
@@ -2832,7 +2832,7 @@
     "end": 7.4292e-09
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/control_im_start_capacitor.html"
  },
  {
@@ -2904,7 +2904,7 @@
     "end": 1.6539
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/control_linear_pm_position.html"
  },
  {
@@ -2948,7 +2948,7 @@
     "end": 1.8802
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/control_linear_pm_force.html"
  },
  {
@@ -2992,7 +2992,7 @@
     "end": 1.9268
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/control_linear_pm_force_feedback.html"
  },
  {
@@ -3196,7 +3196,7 @@
     "end": 11.999
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/control_im_battery_protected.html"
  },
  {
@@ -3240,7 +3240,7 @@
     "end": 11.999
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/control_im_battery_full_soc.html"
  },
  {
@@ -3320,7 +3320,7 @@
     "end": 0.68705
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/control_bldc_sensorless_loaded.html"
  },
  {
@@ -3356,7 +3356,7 @@
     "end": 1.654
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/control_pmsm_if_startup.html"
  },
  {
@@ -3400,7 +3400,7 @@
     "end": 0.86745
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/control_pmsm_thermal_feedback.html"
  },
  {
@@ -3436,7 +3436,7 @@
     "end": 1.6559
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/control_linear_pm.html"
  },
  {
@@ -3516,7 +3516,7 @@
     "end": 2.1628
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/control_dfig_power.html"
  },
  {
@@ -3560,7 +3560,7 @@
     "end": 1.7319
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/control_wound_field_weakening.html"
  },
  {
@@ -3604,7 +3604,7 @@
     "end": 0.0097039
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/control_wound_rotor_starter.html"
  },
  {
@@ -3640,7 +3640,7 @@
     "end": 27.55
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/control_field_discharge.html"
  },
  {
@@ -3676,7 +3676,7 @@
     "end": 1.8544
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/control_wound_alternator_avr.html"
  },
  {
@@ -3720,7 +3720,7 @@
     "end": 1.7432
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/control_wound_sync_motor.html"
  },
  {
@@ -3756,7 +3756,7 @@
     "end": 1.491
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/control_dfig_rotor_current.html"
  },
  {
@@ -3792,7 +3792,7 @@
     "end": 1.389
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/control_pmsm_ip_torque.html"
  },
  {
@@ -3828,7 +3828,7 @@
     "end": 1.5918
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/control_pmsm_sp_regen.html"
  },
  {
@@ -3864,7 +3864,7 @@
     "end": 1.6535
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/control_pmsm_hfi_axis.html"
  },
  {
@@ -3900,7 +3900,7 @@
     "end": 1.6276
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/control_pmsm_flux_observer.html"
  },
  {
@@ -3936,7 +3936,7 @@
     "end": 1.6358
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/control_pmsm_sensorless_foc.html"
  },
  {
@@ -3972,7 +3972,7 @@
     "end": 1.6555
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/control_pmsm_foc.html"
  },
  {
@@ -4016,7 +4016,7 @@
     "end": 1.0819e-14
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/control_bldc_hall.html"
  },
  {
@@ -4052,7 +4052,7 @@
     "end": 1.4658
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/control_stepper.html"
  },
  {
@@ -4088,7 +4088,7 @@
     "end": 1.4366e-06
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/control_srm.html"
  }
 ]

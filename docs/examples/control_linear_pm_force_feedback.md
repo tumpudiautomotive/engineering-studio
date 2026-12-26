@@ -1,13 +1,13 @@
 # Linear PM measured force
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Linear motor that presses on a load cell, with a motor 10 % weaker than its datasheet says. The program reads the load cell and adds the current that is missing.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > Linear PM measured force**. An AI assistant uses `get_example` with the key `control_linear_pm_force_feedback`.
-2. Press **Run** and confirm that you trust the program. It simulates 25 ms and can take up to about 275 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 25 ms and can take up to about 245 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

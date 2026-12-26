@@ -1,13 +1,13 @@
 # Wound field weakening
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Synchronous motor with a field winding at 130 rad/s on a 150 V bus: with 1 A of field its own voltage uses up the bus. A voltage loop takes the field current down until the current loops have room again, at the same torque. A resistor in the free-wheeling path makes the field current fall in 15 ms instead of 30 ms.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > Wound field weakening**. An AI assistant uses `get_example` with the key `control_wound_field_weakening`.
-2. Press **Run** and confirm that you trust the program. It simulates 25 ms and can take up to about 225 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 25 ms and can take up to about 190 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

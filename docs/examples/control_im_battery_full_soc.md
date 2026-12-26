@@ -1,13 +1,13 @@
 # Induction full SOC brake chopper
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Induction motor that brakes while its battery is full. The battery must not be charged, so the braking energy goes into a brake resistor.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > Induction full SOC brake chopper**. An AI assistant uses `get_example` with the key `control_im_battery_full_soc`.
-2. Press **Run** and confirm that you trust the program. It simulates 34 ms and can take up to about 230 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 34 ms and can take up to about 205 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

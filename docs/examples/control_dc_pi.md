@@ -1,13 +1,13 @@
 # DC cascaded PI H-bridge
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Speed control of a maxon RE 40 motor: a speed loop around a current loop on an H-bridge. A second RE 40 works as a generator and is the load.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > DC cascaded PI H-bridge**. An AI assistant uses `get_example` with the key `control_dc_pi`.
-2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 150 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 170 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

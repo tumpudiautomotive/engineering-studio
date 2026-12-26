@@ -1,13 +1,13 @@
 # Three-phase inverter in overmodulation
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Three-phase two-level inverter, 24 V bus, three LM5109B half bridges with six IRLZ44N, 10 ohm star load, driven in overmodulation (1.2 x the linear limit) by an STM32F4 Discovery.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Mains, rectifiers and inverters > Three-phase inverter in overmodulation**. An AI assistant uses `get_example` with the key `overmod_switching`.
-2. Press **Run** and confirm that you trust the program. It simulates 40 ms and can take up to about 155 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 40 ms and can take up to about 265 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

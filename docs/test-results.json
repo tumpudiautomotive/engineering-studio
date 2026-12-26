@@ -1,14 +1,14 @@
 {
  "about": "Automated software tests of Engineering Studio, run on a Windows computer. They are not measurements on hardware.",
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "version": "1.1.0-rc4",
  "python_tests": {
-  "passed": 1272,
-  "failed": 38,
+  "passed": 1325,
+  "failed": 0,
   "skipped": 50
  },
  "window_test_files": {
-  "passed": 31,
+  "passed": 33,
   "failed": 0,
   "assertions": 87
  },
@@ -17,7 +17,7 @@
  "examples": {
   "tested": 119,
   "with_a_board": 107,
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "results": "tested-examples.json"
  },
  "files": [
@@ -29,7 +29,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 5.5,
+   "seconds": 5.9,
    "skip_reasons": []
   },
   {
@@ -40,7 +40,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 47.6,
+   "seconds": 49.7,
    "skip_reasons": []
   },
   {
@@ -51,23 +51,18 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 6.8,
+   "seconds": 7.6,
    "skip_reasons": []
   },
   {
    "file": "app/tests/test_admin_policy.py",
    "kind": "python",
-   "passed": 1,
-   "failed": 4,
+   "passed": 6,
+   "failed": 0,
    "skipped": 0,
    "timed_out": false,
-   "problems": [
-    "test_admin_roles_csrf_and_locked: AssertionError: 403 != 200",
-    "test_durable_allow_and_block: AssertionError: False is not true",
-    "test_no_db_readonly: AssertionError: False is not true",
-    "test_revoke_session_and_job: AssertionError: 403 != 202"
-   ],
-   "seconds": 5.9,
+   "problems": [],
+   "seconds": 10.9,
    "skip_reasons": []
   },
   {
@@ -78,7 +73,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 4.8,
+   "seconds": 5.6,
    "skip_reasons": []
   },
   {
@@ -89,38 +84,29 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 6.1,
+   "seconds": 6.7,
    "skip_reasons": []
   },
   {
    "file": "app/tests/test_ai_link.py",
    "kind": "python",
-   "passed": 4,
-   "failed": 6,
+   "passed": 10,
+   "failed": 0,
    "skipped": 0,
    "timed_out": false,
-   "problems": [
-    "test_access: AssertionError: 403 != 404",
-    "test_account_page: AssertionError: '(test key)' unexpectedly found in '<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,ini",
-    "test_circuit: AssertionError: 'Simulations are switched off on this server. Ask its owner to finish the set-up' is not None",
-    "test_example_and_field: AssertionError: 'Simulations are switched off on this server. Ask its owner to finish the set-up' is not None",
-    "test_job_environment_and_limits: AssertionError: Refused not raised",
-    "test_no_foreign_code: KeyError: 'check'"
-   ],
-   "seconds": 42.6,
+   "problems": [],
+   "seconds": 46.7,
    "skip_reasons": []
   },
   {
    "file": "app/tests/test_ai_live.py",
    "kind": "python",
-   "passed": 2,
-   "failed": 1,
+   "passed": 3,
+   "failed": 0,
    "skipped": 0,
    "timed_out": false,
-   "problems": [
-    "test_every_action_reaches_the_screen: ValueError: Simulations are switched off on this server. Ask its owner to finish the set-up"
-   ],
-   "seconds": 14.0,
+   "problems": [],
+   "seconds": 29.2,
    "skip_reasons": []
   },
   {
@@ -131,7 +117,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 2.6,
+   "seconds": 3.0,
    "skip_reasons": []
   },
   {
@@ -142,7 +128,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 14.1,
+   "seconds": 13.5,
    "skip_reasons": []
   },
   {
@@ -153,7 +139,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 4.4,
+   "seconds": 5.3,
    "skip_reasons": []
   },
   {
@@ -164,7 +150,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 3.2,
+   "seconds": 3.8,
    "skip_reasons": []
   },
   {
@@ -175,7 +161,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 13.8,
+   "seconds": 15.7,
    "skip_reasons": []
   },
   {
@@ -186,7 +172,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 4.9,
+   "seconds": 5.6,
    "skip_reasons": []
   },
   {
@@ -197,7 +183,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 7.3,
+   "seconds": 8.6,
    "skip_reasons": []
   },
   {
@@ -208,7 +194,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 4.6,
+   "seconds": 5.9,
    "skip_reasons": []
   },
   {
@@ -219,7 +205,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 24.9,
+   "seconds": 19.1,
    "skip_reasons": []
   },
   {
@@ -230,7 +216,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 296.7,
+   "seconds": 330.2,
    "skip_reasons": []
   },
   {
@@ -241,7 +227,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 215.3,
+   "seconds": 247.6,
    "skip_reasons": []
   },
   {
@@ -252,7 +238,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 31.4,
+   "seconds": 36.7,
    "skip_reasons": []
   },
   {
@@ -267,7 +253,7 @@
     "Host C compiler unavailable",
     "POSIX host compiler required"
    ],
-   "seconds": 3.2
+   "seconds": 3.9
   },
   {
    "file": "app/tests/test_circuit_analysis.py",
@@ -277,7 +263,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 8.2,
+   "seconds": 11.1,
    "skip_reasons": []
   },
   {
@@ -288,7 +274,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 6.4,
+   "seconds": 8.2,
    "skip_reasons": []
   },
   {
@@ -299,7 +285,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 4.9,
+   "seconds": 6.9,
    "skip_reasons": []
   },
   {
@@ -310,7 +296,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 4.3,
+   "seconds": 5.4,
    "skip_reasons": []
   },
   {
@@ -321,7 +307,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 5.3,
+   "seconds": 6.5,
    "skip_reasons": []
   },
   {
@@ -332,7 +318,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 3.6,
+   "seconds": 4.3,
    "skip_reasons": []
   },
   {
@@ -343,7 +329,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 4.5,
+   "seconds": 5.4,
    "skip_reasons": []
   },
   {
@@ -354,18 +340,18 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 6.0,
+   "seconds": 7.1,
    "skip_reasons": []
   },
   {
    "file": "app/tests/test_cooling.py",
    "kind": "python",
-   "passed": 30,
+   "passed": 32,
    "failed": 0,
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 22.8,
+   "seconds": 64.9,
    "skip_reasons": []
   },
   {
@@ -379,7 +365,7 @@
    "skip_reasons": [
     "Configure separate simavr adapter"
    ],
-   "seconds": 19.3
+   "seconds": 24.7
   },
   {
    "file": "app/tests/test_custom_runtime.py",
@@ -393,22 +379,31 @@
     "no g++",
     "no gcc"
    ],
-   "seconds": 5.2
+   "seconds": 6.8
   },
   {
    "file": "app/tests/test_datasheet_advanced.py",
    "kind": "python",
-   "passed": 22,
-   "failed": 1,
+   "passed": 23,
+   "failed": 0,
    "skipped": 7,
    "timed_out": false,
-   "problems": [
-    "test_drawing: IndexError: list index out of range"
-   ],
+   "problems": [],
    "skip_reasons": [
     "ngspice CLI missing; actual generated-model runtime not verified"
    ],
-   "seconds": 7.0
+   "seconds": 9.5
+  },
+  {
+   "file": "app/tests/test_datasheet_curves.py",
+   "kind": "python",
+   "passed": 11,
+   "failed": 0,
+   "skipped": 0,
+   "timed_out": false,
+   "problems": [],
+   "seconds": 8.6,
+   "skip_reasons": []
   },
   {
    "file": "app/tests/test_datasheet_package.py",
@@ -418,36 +413,32 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 3.6,
+   "seconds": 8.1,
    "skip_reasons": []
   },
   {
    "file": "app/tests/test_deep_engineering.py",
    "kind": "python",
-   "passed": 16,
-   "failed": 1,
+   "passed": 17,
+   "failed": 0,
    "skipped": 2,
    "timed_out": false,
-   "problems": [
-    "test_pdf_table: studio_pdf.LayoutUnavailable: PDF layout support not installed; install requirements-pdf-layout.txt"
-   ],
+   "problems": [],
    "skip_reasons": [
     "ARM clang/lld and readelf required",
     "host compiler unavailable"
    ],
-   "seconds": 6.6
+   "seconds": 10.5
   },
   {
    "file": "app/tests/test_deployment.py",
    "kind": "python",
-   "passed": 6,
-   "failed": 1,
+   "passed": 7,
+   "failed": 0,
    "skipped": 0,
    "timed_out": false,
-   "problems": [
-    "test_access_is_denied_unless_allowed: AssertionError: False is not true"
-   ],
-   "seconds": 9.8,
+   "problems": [],
+   "seconds": 11.2,
    "skip_reasons": []
   },
   {
@@ -458,7 +449,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 9.4,
+   "seconds": 11.1,
    "skip_reasons": []
   },
   {
@@ -469,7 +460,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 7.7,
+   "seconds": 11.8,
    "skip_reasons": []
   },
   {
@@ -480,7 +471,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 26.9,
+   "seconds": 30.3,
    "skip_reasons": []
   },
   {
@@ -491,7 +482,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 23.1,
+   "seconds": 26.6,
    "skip_reasons": []
   },
   {
@@ -502,7 +493,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 32.3,
+   "seconds": 36.9,
    "skip_reasons": []
   },
   {
@@ -513,37 +504,29 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 28.6,
+   "seconds": 32.0,
    "skip_reasons": []
   },
   {
    "file": "app/tests/test_diagnostic_converter.py",
    "kind": "python",
-   "passed": 18,
-   "failed": 5,
+   "passed": 23,
+   "failed": 0,
    "skipped": 0,
    "timed_out": false,
-   "problems": [
-    "test_native_startup_is_not_steady: FileNotFoundError: [Errno 2] No such file or directory: '(path)'",
-    "test_native_dcm: FileNotFoundError: [Errno 2] No such file or directory: '(path)'",
-    "test_native_ccm[buck]: FileNotFoundError: [Errno 2] No such file or directory: '(path)'",
-    "test_native_ccm[boost]: FileNotFoundError: [Errno 2] No such file or directory: '(path)'",
-    "test_native_ccm[buck_boost]: FileNotFoundError: [Errno 2] No such file or directory: '(path)'"
-   ],
-   "seconds": 27.1,
+   "problems": [],
+   "seconds": 101.8,
    "skip_reasons": []
   },
   {
    "file": "app/tests/test_diagnostic_converter_step26.py",
    "kind": "python",
-   "passed": 14,
-   "failed": 1,
+   "passed": 15,
+   "failed": 0,
    "skipped": 0,
    "timed_out": false,
-   "problems": [
-    "test_dcm_native_opt_in: FileNotFoundError: [Errno 2] No such file or directory: '(path)'"
-   ],
-   "seconds": 41.6,
+   "problems": [],
+   "seconds": 72.9,
    "skip_reasons": []
   },
   {
@@ -554,7 +537,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 27.0,
+   "seconds": 32.2,
    "skip_reasons": []
   },
   {
@@ -565,7 +548,8 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 295.4,
+   "seconds": 317.0,
+   "note": "run again on its own: the computer was busy in the full run",
    "skip_reasons": []
   },
   {
@@ -576,7 +560,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 48.5,
+   "seconds": 54.6,
    "skip_reasons": []
   },
   {
@@ -587,7 +571,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 97.3,
+   "seconds": 104.3,
    "skip_reasons": []
   },
   {
@@ -598,7 +582,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 50.2,
+   "seconds": 54.9,
    "skip_reasons": []
   },
   {
@@ -609,7 +593,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 36.4,
+   "seconds": 39.5,
    "skip_reasons": []
   },
   {
@@ -620,20 +604,18 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 41.6,
+   "seconds": 44.8,
    "skip_reasons": []
   },
   {
    "file": "app/tests/test_diagnostic_waveform_requirements.py",
    "kind": "python",
-   "passed": 9,
-   "failed": 1,
+   "passed": 10,
+   "failed": 0,
    "skipped": 0,
    "timed_out": false,
-   "problems": [
-    "test_automatic_pwm_windows: FileNotFoundError: [Errno 2] No such file or directory: 'evidence\\\\cycle_examples\\\\semiconductor_buck_request.json'"
-   ],
-   "seconds": 44.7,
+   "problems": [],
+   "seconds": 55.2,
    "skip_reasons": []
   },
   {
@@ -644,7 +626,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 33.0,
+   "seconds": 38.4,
    "skip_reasons": []
   },
   {
@@ -655,7 +637,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 2.2,
+   "seconds": 2.5,
    "skip_reasons": []
   },
   {
@@ -666,7 +648,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 9.5,
+   "seconds": 10.6,
    "skip_reasons": []
   },
   {
@@ -677,7 +659,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 4.8,
+   "seconds": 6.8,
    "skip_reasons": []
   },
   {
@@ -688,7 +670,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 4.8,
+   "seconds": 5.7,
    "skip_reasons": []
   },
   {
@@ -699,7 +681,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 13.2,
+   "seconds": 16.2,
    "skip_reasons": []
   },
   {
@@ -710,7 +692,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 3.2,
+   "seconds": 3.9,
    "skip_reasons": []
   },
   {
@@ -721,7 +703,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 4.0,
+   "seconds": 4.6,
    "skip_reasons": []
   },
   {
@@ -732,7 +714,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 2.6,
+   "seconds": 2.9,
    "skip_reasons": []
   },
   {
@@ -746,7 +728,7 @@
    "skip_reasons": [
     "gcc unavailable"
    ],
-   "seconds": 2.2
+   "seconds": 2.7
   },
   {
    "file": "app/tests/test_external_native_engine.py",
@@ -760,7 +742,7 @@
     "separate engine not configured",
     "separate simavr adapter not configured"
    ],
-   "seconds": 3.0
+   "seconds": 3.7
   },
   {
    "file": "app/tests/test_fast_copy.py",
@@ -770,7 +752,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 2.5,
+   "seconds": 3.0,
    "skip_reasons": []
   },
   {
@@ -781,7 +763,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 346.4,
+   "seconds": 393.0,
    "skip_reasons": []
   },
   {
@@ -792,36 +774,29 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 4.7,
+   "seconds": 5.3,
    "skip_reasons": []
   },
   {
    "file": "app/tests/test_final_eight.py",
    "kind": "python",
-   "passed": 20,
-   "failed": 1,
+   "passed": 21,
+   "failed": 0,
    "skipped": 0,
    "timed_out": false,
-   "problems": [
-    "test_pdf_legend: studio_pdf.LayoutUnavailable: PDF layout support not installed; install requirements-pdf-layout.txt"
-   ],
-   "seconds": 7.9,
+   "problems": [],
+   "seconds": 9.6,
    "skip_reasons": []
   },
   {
    "file": "app/tests/test_finalisation.py",
    "kind": "python",
-   "passed": 1,
-   "failed": 4,
+   "passed": 5,
+   "failed": 0,
    "skipped": 0,
    "timed_out": false,
-   "problems": [
-    "test_bootstrap_and_catalog: AssertionError: 403 != 200",
-    "test_disabled_and_continuous: AssertionError: 403 != 503",
-    "test_job_submit_reconnect_cancel_and_expiration: AssertionError: 403 != 202",
-    "test_origin_token_and_policy: AssertionError: 403 != 501"
-   ],
-   "seconds": 18.4,
+   "problems": [],
+   "seconds": 22.6,
    "skip_reasons": []
   },
   {
@@ -832,7 +807,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 9.5,
+   "seconds": 5.8,
    "skip_reasons": []
   },
   {
@@ -843,7 +818,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 128.8,
+   "seconds": 136.5,
    "skip_reasons": []
   },
   {
@@ -854,7 +829,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 2.7,
+   "seconds": 3.0,
    "skip_reasons": []
   },
   {
@@ -865,7 +840,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 9.6,
+   "seconds": 10.9,
    "skip_reasons": []
   },
   {
@@ -876,7 +851,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 9.0,
+   "seconds": 9.8,
    "skip_reasons": []
   },
   {
@@ -887,7 +862,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 24.7,
+   "seconds": 26.0,
    "skip_reasons": []
   },
   {
@@ -898,7 +873,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 187.7,
+   "seconds": 225.7,
    "skip_reasons": []
   },
   {
@@ -909,7 +884,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 5.7,
+   "seconds": 6.6,
    "skip_reasons": []
   },
   {
@@ -920,7 +895,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 7.5,
+   "seconds": 8.5,
    "skip_reasons": []
   },
   {
@@ -931,7 +906,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 5.1,
+   "seconds": 5.9,
    "skip_reasons": []
   },
   {
@@ -945,7 +920,7 @@
    "skip_reasons": [
     "gcc unavailable"
    ],
-   "seconds": 5.6
+   "seconds": 6.3
   },
   {
    "file": "app/tests/test_hosted_gateway.py",
@@ -955,7 +930,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 2.9,
+   "seconds": 3.7,
    "skip_reasons": []
   },
   {
@@ -966,20 +941,18 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 2.6,
+   "seconds": 3.6,
    "skip_reasons": []
   },
   {
    "file": "app/tests/test_hosted_live_preview.py",
    "kind": "python",
-   "passed": 1,
-   "failed": 1,
+   "passed": 2,
+   "failed": 0,
    "skipped": 0,
    "timed_out": false,
-   "problems": [
-    "test_gate_and_queue_ownership: RuntimeError: Execution disabled"
-   ],
-   "seconds": 8.5,
+   "problems": [],
+   "seconds": 11.3,
    "skip_reasons": []
   },
   {
@@ -990,20 +963,18 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 7.2,
+   "seconds": 9.1,
    "skip_reasons": []
   },
   {
    "file": "app/tests/test_hosted_workspace.py",
    "kind": "python",
-   "passed": 3,
-   "failed": 1,
+   "passed": 4,
+   "failed": 0,
    "skipped": 0,
    "timed_out": false,
-   "problems": [
-    "test_assets: AssertionError: unexpectedly None"
-   ],
-   "seconds": 2.9,
+   "problems": [],
+   "seconds": 3.6,
    "skip_reasons": []
   },
   {
@@ -1014,7 +985,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 3.2,
+   "seconds": 4.0,
    "skip_reasons": []
   },
   {
@@ -1025,7 +996,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 11.0,
+   "seconds": 13.1,
    "skip_reasons": []
   },
   {
@@ -1039,7 +1010,7 @@
    "skip_reasons": [
     "host C compiler absent"
    ],
-   "seconds": 6.9
+   "seconds": 8.0
   },
   {
    "file": "app/tests/test_integrations.py",
@@ -1049,7 +1020,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 8.2,
+   "seconds": 9.7,
    "skip_reasons": []
   },
   {
@@ -1060,7 +1031,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 3.3,
+   "seconds": 4.0,
    "skip_reasons": []
   },
   {
@@ -1071,7 +1042,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 5.4,
+   "seconds": 6.8,
    "skip_reasons": []
   },
   {
@@ -1082,7 +1053,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 5.3,
+   "seconds": 7.0,
    "skip_reasons": []
   },
   {
@@ -1093,7 +1064,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 4.8,
+   "seconds": 6.8,
    "skip_reasons": []
   },
   {
@@ -1104,7 +1075,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 5.4,
+   "seconds": 7.1,
    "skip_reasons": []
   },
   {
@@ -1115,7 +1086,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 8.1,
+   "seconds": 10.5,
    "skip_reasons": []
   },
   {
@@ -1126,7 +1097,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 5.1,
+   "seconds": 7.2,
    "skip_reasons": []
   },
   {
@@ -1137,7 +1108,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 5.1,
+   "seconds": 6.3,
    "skip_reasons": []
   },
   {
@@ -1148,7 +1119,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 53.0,
+   "seconds": 63.8,
    "skip_reasons": []
   },
   {
@@ -1159,22 +1130,18 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 9.6,
+   "seconds": 12.4,
    "skip_reasons": []
   },
   {
    "file": "app/tests/test_license_pdf.py",
    "kind": "python",
-   "passed": 2,
-   "failed": 3,
+   "passed": 5,
+   "failed": 0,
    "skipped": 0,
    "timed_out": false,
-   "problems": [
-    "test_blank_visual_no_inference: studio_pdf.LayoutUnavailable: PDF layout support not installed; install requirements-pdf-layout.txt",
-    "test_plot: studio_pdf.LayoutUnavailable: PDF layout support not installed; install requirements-pdf-layout.txt",
-    "test_table_dimensions_pins: studio_pdf.LayoutUnavailable: PDF layout support not installed; install requirements-pdf-layout.txt"
-   ],
-   "seconds": 6.5,
+   "problems": [],
+   "seconds": 8.6,
    "skip_reasons": []
   },
   {
@@ -1185,7 +1152,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 22.5,
+   "seconds": 25.2,
    "skip_reasons": []
   },
   {
@@ -1196,7 +1163,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 11.5,
+   "seconds": 14.0,
    "skip_reasons": []
   },
   {
@@ -1207,7 +1174,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 2.7,
+   "seconds": 3.4,
    "skip_reasons": []
   },
   {
@@ -1221,7 +1188,7 @@
    "skip_reasons": [
     "C compiler unavailable"
    ],
-   "seconds": 2.9
+   "seconds": 3.7
   },
   {
    "file": "app/tests/test_mcu_lab.py",
@@ -1231,7 +1198,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 3.0,
+   "seconds": 3.7,
    "skip_reasons": []
   },
   {
@@ -1242,7 +1209,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 3.7,
+   "seconds": 3.8,
    "skip_reasons": []
   },
   {
@@ -1253,7 +1220,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 6.9,
+   "seconds": 7.2,
    "skip_reasons": []
   },
   {
@@ -1264,7 +1231,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 6.7,
+   "seconds": 7.6,
    "skip_reasons": []
   },
   {
@@ -1275,7 +1242,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 164.5,
+   "seconds": 163.2,
    "skip_reasons": []
   },
   {
@@ -1286,7 +1253,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 58.2,
+   "seconds": 62.3,
    "skip_reasons": []
   },
   {
@@ -1297,7 +1264,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 6.5,
+   "seconds": 8.0,
    "skip_reasons": []
   },
   {
@@ -1308,7 +1275,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 4.7,
+   "seconds": 5.6,
    "skip_reasons": []
   },
   {
@@ -1319,7 +1286,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 7.6,
+   "seconds": 9.3,
    "skip_reasons": []
   },
   {
@@ -1330,7 +1297,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 7.6,
+   "seconds": 9.5,
    "skip_reasons": []
   },
   {
@@ -1341,7 +1308,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 85.4,
+   "seconds": 85.1,
    "skip_reasons": []
   },
   {
@@ -1352,7 +1319,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 130.7,
+   "seconds": 127.5,
    "skip_reasons": []
   },
   {
@@ -1363,7 +1330,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 9.6,
+   "seconds": 9.8,
    "skip_reasons": []
   },
   {
@@ -1374,7 +1341,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 7.9,
+   "seconds": 7.2,
    "skip_reasons": []
   },
   {
@@ -1388,7 +1355,7 @@
    "skip_reasons": [
     "host compiler unavailable"
    ],
-   "seconds": 6.7
+   "seconds": 6.6
   },
   {
    "file": "app/tests/test_motor_step15.py",
@@ -1412,7 +1379,7 @@
    "skip_reasons": [
     "host compiler unavailable"
    ],
-   "seconds": 6.7
+   "seconds": 7.0
   },
   {
    "file": "app/tests/test_motor_step17.py",
@@ -1422,7 +1389,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 13.3,
+   "seconds": 13.2,
    "skip_reasons": []
   },
   {
@@ -1433,7 +1400,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 5.7,
+   "seconds": 6.0,
    "skip_reasons": []
   },
   {
@@ -1447,7 +1414,7 @@
    "skip_reasons": [
     "gcc unavailable"
    ],
-   "seconds": 3.3
+   "seconds": 3.4
   },
   {
    "file": "app/tests/test_native_drc_preview.py",
@@ -1460,7 +1427,7 @@
    "skip_reasons": [
     "KiCad CLI not available"
    ],
-   "seconds": 2.5
+   "seconds": 2.7
   },
   {
    "file": "app/tests/test_native_external_bridge.py",
@@ -1473,7 +1440,7 @@
    "skip_reasons": [
     "C compiler unavailable"
    ],
-   "seconds": 6.8
+   "seconds": 7.0
   },
   {
    "file": "app/tests/test_native_peripheral_cpu.py",
@@ -1486,7 +1453,7 @@
    "skip_reasons": [
     "separate engine not configured"
    ],
-   "seconds": 2.5
+   "seconds": 2.8
   },
   {
    "file": "app/tests/test_native_peripheral_fixture.py",
@@ -1499,7 +1466,7 @@
    "skip_reasons": [
     "host GCC required"
    ],
-   "seconds": 2.6
+   "seconds": 2.7
   },
   {
    "file": "app/tests/test_native_prebeta_cpu.py",
@@ -1512,7 +1479,7 @@
    "skip_reasons": [
     "separate engine not configured"
    ],
-   "seconds": 2.9
+   "seconds": 2.7
   },
   {
    "file": "app/tests/test_numeric_physical_preview.py",
@@ -1522,7 +1489,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 6.4,
+   "seconds": 5.3,
    "skip_reasons": []
   },
   {
@@ -1533,7 +1500,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 7.8,
+   "seconds": 6.4,
    "skip_reasons": []
   },
   {
@@ -1544,18 +1511,18 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 6.3,
+   "seconds": 5.9,
    "skip_reasons": []
   },
   {
    "file": "app/tests/test_pcb_boards.py",
    "kind": "python",
-   "passed": 12,
+   "passed": 13,
    "failed": 0,
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 233.3,
+   "seconds": 318.1,
    "skip_reasons": []
   },
   {
@@ -1566,7 +1533,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 29.0,
+   "seconds": 30.9,
    "skip_reasons": []
   },
   {
@@ -1577,7 +1544,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 13.5,
+   "seconds": 13.3,
    "skip_reasons": []
   },
   {
@@ -1588,20 +1555,18 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 5.1,
+   "seconds": 5.9,
    "skip_reasons": []
   },
   {
    "file": "app/tests/test_phase2_magnetic_completion.py",
    "kind": "python",
-   "passed": 8,
-   "failed": 1,
+   "passed": 9,
+   "failed": 0,
    "skipped": 0,
    "timed_out": false,
-   "problems": [
-    "test_all_isolated_converters: ValueError: Magnetic implicit evaluation/time budget exceeded"
-   ],
-   "seconds": 65.4,
+   "problems": [],
+   "seconds": 86.9,
    "skip_reasons": []
   },
   {
@@ -1612,7 +1577,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 11.0,
+   "seconds": 10.1,
    "skip_reasons": []
   },
   {
@@ -1645,7 +1610,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 9.2,
+   "seconds": 8.7,
    "skip_reasons": []
   },
   {
@@ -1656,7 +1621,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 4.6,
+   "seconds": 4.3,
    "skip_reasons": []
   },
   {
@@ -1667,7 +1632,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 4.3,
+   "seconds": 3.9,
    "skip_reasons": []
   },
   {
@@ -1678,7 +1643,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 5.3,
+   "seconds": 5.6,
    "skip_reasons": []
   },
   {
@@ -1689,7 +1654,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 15.4,
+   "seconds": 14.8,
    "skip_reasons": []
   },
   {
@@ -1700,7 +1665,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 250.3,
+   "seconds": 231.2,
    "skip_reasons": []
   },
   {
@@ -1714,7 +1679,7 @@
    "skip_reasons": [
     "separate engine not configured"
    ],
-   "seconds": 3.0
+   "seconds": 2.9
   },
   {
    "file": "app/tests/test_prebeta_import.py",
@@ -1727,7 +1692,7 @@
    "skip_reasons": [
     "KiCad standard footprint library not installed"
    ],
-   "seconds": 6.2
+   "seconds": 5.8
   },
   {
    "file": "app/tests/test_probe_example.py",
@@ -1737,7 +1702,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 6.2,
+   "seconds": 6.1,
    "skip_reasons": []
   },
   {
@@ -1748,24 +1713,18 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 55.9,
+   "seconds": 52.1,
    "skip_reasons": []
   },
   {
    "file": "app/tests/test_queue.py",
    "kind": "python",
-   "passed": 1,
-   "failed": 5,
+   "passed": 6,
+   "failed": 0,
    "skipped": 0,
    "timed_out": false,
-   "problems": [
-    "test_cancel_block_and_limit_for_one_account: ValueError: Durable access policy not configured",
-    "test_failure_frees_the_place: ValueError: Durable access policy not configured",
-    "test_fair_order: ValueError: Durable access policy not configured",
-    "test_small_requests_have_their_own_places: ValueError: Durable access policy not configured",
-    "test_two_hundred_accounts: ValueError: Durable access policy not configured"
-   ],
-   "seconds": 3.2,
+   "problems": [],
+   "seconds": 14.3,
    "skip_reasons": []
   },
   {
@@ -1776,7 +1735,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 12.3,
+   "seconds": 10.7,
    "skip_reasons": []
   },
   {
@@ -1787,7 +1746,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 12.2,
+   "seconds": 10.2,
    "skip_reasons": []
   },
   {
@@ -1798,7 +1757,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 8.2,
+   "seconds": 7.1,
    "skip_reasons": []
   },
   {
@@ -1809,7 +1768,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 103.2,
+   "seconds": 93.9,
    "skip_reasons": []
   },
   {
@@ -1820,7 +1779,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 9.8,
+   "seconds": 7.6,
    "skip_reasons": []
   },
   {
@@ -1831,7 +1790,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 6.8,
+   "seconds": 5.4,
    "skip_reasons": []
   },
   {
@@ -1842,7 +1801,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 7.7,
+   "seconds": 5.9,
    "skip_reasons": []
   },
   {
@@ -1853,7 +1812,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 7.2,
+   "seconds": 5.8,
    "skip_reasons": []
   },
   {
@@ -1864,7 +1823,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 7.9,
+   "seconds": 6.8,
    "skip_reasons": []
   },
   {
@@ -1875,7 +1834,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 6.7,
+   "seconds": 6.0,
    "skip_reasons": []
   },
   {
@@ -1886,7 +1845,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 7.7,
+   "seconds": 7.3,
    "skip_reasons": []
   },
   {
@@ -1901,7 +1860,7 @@
     "needs fork",
     "needs the engine image: compiled search and fork"
    ],
-   "seconds": 5.5
+   "seconds": 4.5
   },
   {
    "file": "app/tests/test_rp2040_feedback.py",
@@ -1911,7 +1870,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 26.6,
+   "seconds": 22.7,
    "skip_reasons": []
   },
   {
@@ -1922,7 +1881,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 5.9,
+   "seconds": 5.3,
    "skip_reasons": []
   },
   {
@@ -1933,7 +1892,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 6.1,
+   "seconds": 5.3,
    "skip_reasons": []
   },
   {
@@ -1944,7 +1903,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 7.4,
+   "seconds": 6.5,
    "skip_reasons": []
   },
   {
@@ -1955,7 +1914,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 17.7,
+   "seconds": 15.4,
    "skip_reasons": []
   },
   {
@@ -1966,7 +1925,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 75.6,
+   "seconds": 69.9,
    "skip_reasons": []
   },
   {
@@ -1977,7 +1936,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 17.1,
+   "seconds": 15.6,
    "skip_reasons": []
   },
   {
@@ -1988,7 +1947,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 93.6,
+   "seconds": 84.3,
    "skip_reasons": []
   },
   {
@@ -1999,7 +1958,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 5.7,
+   "seconds": 5.2,
    "skip_reasons": []
   },
   {
@@ -2010,7 +1969,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 104.6,
+   "seconds": 95.5,
    "skip_reasons": []
   },
   {
@@ -2021,23 +1980,21 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 4.4,
+   "seconds": 4.1,
    "skip_reasons": []
   },
   {
    "file": "app/tests/test_switching_machines.py",
    "kind": "python",
-   "passed": 12,
-   "failed": 1,
+   "passed": 13,
+   "failed": 0,
    "skipped": 1,
    "timed_out": false,
-   "problems": [
-    "test_three_phase_rectifier_vfd: ValueError: Machine implicit evaluation/time budget exceeded; increase budget or adjust timestep"
-   ],
+   "problems": [],
    "skip_reasons": [
     "Host C compiler unavailable"
    ],
-   "seconds": 382.2
+   "seconds": 471.7
   },
   {
    "file": "app/tests/test_system_diagnostic_replay.py",
@@ -2047,7 +2004,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 66.9,
+   "seconds": 60.4,
    "skip_reasons": []
   },
   {
@@ -2061,7 +2018,7 @@
    "skip_reasons": [
     "host compiler and addr2line unavailable"
    ],
-   "seconds": 7.7
+   "seconds": 7.2
   },
   {
    "file": "app/tests/test_thermal_vias.py",
@@ -2071,7 +2028,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 37.6,
+   "seconds": 30.5,
    "skip_reasons": []
   },
   {
@@ -2082,7 +2039,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 86.0,
+   "seconds": 78.7,
    "skip_reasons": []
   },
   {
@@ -2096,7 +2053,7 @@
    "skip_reasons": [
     "Native compilers unavailable"
    ],
-   "seconds": 11.6
+   "seconds": 10.7
   },
   {
    "file": "app/tests/test_upgrade.py",
@@ -2106,7 +2063,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 19.0,
+   "seconds": 18.6,
    "skip_reasons": []
   },
   {
@@ -2117,7 +2074,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 6.9,
+   "seconds": 5.8,
    "skip_reasons": []
   },
   {
@@ -2128,7 +2085,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 5.7,
+   "seconds": 5.0,
    "skip_reasons": []
   },
   {
@@ -2139,7 +2096,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 8.1,
+   "seconds": 7.6,
    "skip_reasons": []
   },
   {
@@ -2150,7 +2107,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 7.0,
+   "seconds": 7.9,
    "skip_reasons": []
   },
   {
@@ -2161,7 +2118,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 5.7,
+   "seconds": 6.6,
    "skip_reasons": []
   },
   {
@@ -2172,7 +2129,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 5.6,
+   "seconds": 5.8,
    "skip_reasons": []
   },
   {
@@ -2183,7 +2140,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 2.1,
+   "seconds": 2.4,
    "skip_reasons": []
   },
   {
@@ -2194,7 +2151,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 4.3,
+   "seconds": 5.0,
    "skip_reasons": []
   },
   {
@@ -2205,7 +2162,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 4.4,
+   "seconds": 4.8,
    "skip_reasons": []
   },
   {
@@ -2216,7 +2173,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 2.2,
+   "seconds": 2.3,
    "skip_reasons": []
   },
   {
@@ -2227,7 +2184,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 4.1,
+   "seconds": 3.9,
    "skip_reasons": []
   },
   {
@@ -2238,7 +2195,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 6.0,
+   "seconds": 5.5,
    "skip_reasons": []
   },
   {
@@ -2249,7 +2206,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 6.0,
+   "seconds": 5.9,
    "skip_reasons": []
   },
   {
@@ -2260,7 +2217,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 6.3,
+   "seconds": 6.4,
    "skip_reasons": []
   },
   {
@@ -2326,7 +2283,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 2.4,
+   "seconds": 2.5,
    "skip_reasons": []
   },
   {
@@ -2337,7 +2294,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 2.4,
+   "seconds": 2.5,
    "skip_reasons": []
   },
   {
@@ -2348,7 +2305,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 2.4,
+   "seconds": 2.5,
    "skip_reasons": []
   },
   {
@@ -2370,7 +2327,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 5.8,
+   "seconds": 5.9,
    "skip_reasons": []
   },
   {
@@ -2381,7 +2338,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 4.2,
+   "seconds": 4.3,
    "skip_reasons": []
   },
   {
@@ -2392,7 +2349,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 6.2,
+   "seconds": 6.3,
    "skip_reasons": []
   },
   {
@@ -2403,7 +2360,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 4.2,
+   "seconds": 4.3,
    "skip_reasons": []
   },
   {
@@ -2414,7 +2371,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 4.1,
+   "seconds": 4.4,
    "skip_reasons": []
   },
   {
@@ -2425,7 +2382,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 4.2,
+   "seconds": 4.5,
    "skip_reasons": []
   },
   {
@@ -2436,7 +2393,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 4.7,
+   "seconds": 4.9,
    "skip_reasons": []
   },
   {
@@ -2450,7 +2407,7 @@
    "skip_reasons": [
     "separate engine not configured"
    ],
-   "seconds": 2.2
+   "seconds": 2.3
   },
   {
    "file": "app/tests/test_waveform_analysis.py",
@@ -2460,7 +2417,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 5.0,
+   "seconds": 4.9,
    "skip_reasons": []
   },
   {
@@ -2471,7 +2428,7 @@
    "skipped": 0,
    "timed_out": false,
    "problems": [],
-   "seconds": 7.3,
+   "seconds": 6.8,
    "skip_reasons": []
   },
   {
@@ -2483,7 +2440,7 @@
    "timed_out": false,
    "problems": [],
    "checks": null,
-   "seconds": 0.3,
+   "seconds": 0.2,
    "skip_reasons": []
   },
   {
@@ -2495,7 +2452,7 @@
    "timed_out": false,
    "problems": [],
    "checks": null,
-   "seconds": 0.3,
+   "seconds": 0.2,
    "skip_reasons": []
   },
   {
@@ -2543,7 +2500,7 @@
    "timed_out": false,
    "problems": [],
    "checks": null,
-   "seconds": 1.8,
+   "seconds": 1.4,
    "skip_reasons": []
   },
   {
@@ -2571,6 +2528,18 @@
    "skip_reasons": []
   },
   {
+   "file": "gui/tests/datasheet-curves.cjs",
+   "kind": "window",
+   "passed": 1,
+   "failed": 0,
+   "skipped": 0,
+   "timed_out": false,
+   "problems": [],
+   "checks": null,
+   "seconds": 0.2,
+   "skip_reasons": []
+  },
+  {
    "file": "gui/tests/design.cjs",
    "kind": "window",
    "passed": 1,
@@ -2579,7 +2548,7 @@
    "timed_out": false,
    "problems": [],
    "checks": 6,
-   "seconds": 0.1,
+   "seconds": 0.2,
    "skip_reasons": []
   },
   {
@@ -2591,7 +2560,7 @@
    "timed_out": false,
    "problems": [],
    "checks": 7,
-   "seconds": 0.1,
+   "seconds": 0.2,
    "skip_reasons": []
   },
   {
@@ -2615,7 +2584,7 @@
    "timed_out": false,
    "problems": [],
    "checks": 6,
-   "seconds": 0.1,
+   "seconds": 0.2,
    "skip_reasons": []
   },
   {
@@ -2628,6 +2597,18 @@
    "problems": [],
    "checks": null,
    "seconds": 0.2,
+   "skip_reasons": []
+  },
+  {
+   "file": "gui/tests/gate-buffer.cjs",
+   "kind": "window",
+   "passed": 1,
+   "failed": 0,
+   "skipped": 0,
+   "timed_out": false,
+   "problems": [],
+   "checks": null,
+   "seconds": 0.7,
    "skip_reasons": []
   },
   {
@@ -2651,7 +2632,7 @@
    "timed_out": false,
    "problems": [],
    "checks": 7,
-   "seconds": 0.2,
+   "seconds": 0.1,
    "skip_reasons": []
   },
   {
@@ -2663,7 +2644,7 @@
    "timed_out": false,
    "problems": [],
    "checks": null,
-   "seconds": 93.3,
+   "seconds": 98.8,
    "skip_reasons": []
   },
   {
@@ -2675,7 +2656,7 @@
    "timed_out": false,
    "problems": [],
    "checks": null,
-   "seconds": 1.1,
+   "seconds": 0.9,
    "skip_reasons": []
   },
   {
@@ -2687,7 +2668,7 @@
    "timed_out": false,
    "problems": [],
    "checks": null,
-   "seconds": 2.4,
+   "seconds": 2.3,
    "skip_reasons": []
   },
   {
@@ -2699,7 +2680,7 @@
    "timed_out": false,
    "problems": [],
    "checks": null,
-   "seconds": 49.8,
+   "seconds": 52.2,
    "skip_reasons": []
   },
   {
@@ -2723,7 +2704,7 @@
    "timed_out": false,
    "problems": [],
    "checks": null,
-   "seconds": 0.3,
+   "seconds": 0.2,
    "skip_reasons": []
   },
   {
@@ -2735,7 +2716,7 @@
    "timed_out": false,
    "problems": [],
    "checks": null,
-   "seconds": 0.6,
+   "seconds": 0.4,
    "skip_reasons": []
   },
   {
@@ -2747,7 +2728,7 @@
    "timed_out": false,
    "problems": [],
    "checks": null,
-   "seconds": 16.2,
+   "seconds": 16.3,
    "skip_reasons": []
   },
   {
@@ -2759,7 +2740,7 @@
    "timed_out": false,
    "problems": [],
    "checks": null,
-   "seconds": 10.6,
+   "seconds": 10.5,
    "skip_reasons": []
   },
   {
@@ -2807,7 +2788,7 @@
    "timed_out": false,
    "problems": [],
    "checks": null,
-   "seconds": 1.2,
+   "seconds": 1.1,
    "skip_reasons": []
   },
   {
@@ -2819,7 +2800,7 @@
    "timed_out": false,
    "problems": [],
    "checks": 6,
-   "seconds": 0.2,
+   "seconds": 0.1,
    "skip_reasons": []
   },
   {

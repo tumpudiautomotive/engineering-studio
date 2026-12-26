@@ -1,13 +1,13 @@
 # LLC converter
 
-> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
+> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-26.
 
 ## What it is
 24 V to 12 V, 1 A isolated LLC half bridge: LM5109B + two IRLZ44N, resonant tank 10 uH + 390 nF (about 80 kHz), custom transformer with 60 uH magnetising inductance, centre-tapped output with MUR120 ultrafast diodes, TL431 + PC817 frequency control. The output uses two diodes, not synchronous rectifiers. Why: MOSFETs in their place would need gate signals on the isolated side, timed to the switches on the input side. The price is about 0.9 W in the diodes, near 7 % of the output power; at higher currents or lower output voltages synchronous rectifiers pay off.
 
 ## How to use it
 1. In the Studio choose **File > Examples > DC converters > LLC converter**. An AI assistant uses `get_example` with the key `converter_llc`.
-2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 165 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 250 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

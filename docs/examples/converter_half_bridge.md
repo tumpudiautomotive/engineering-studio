@@ -1,13 +1,13 @@
 # Half-bridge converter
 
-> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-24.
+> Real parts, controlled by a program on a NUCLEO-F401RE. Tested on 2026-12-26.
 
 ## What it is
 24 V to 12 V, 1 A isolated half bridge: LM5109B with bootstrap and two IRLZ44N, two 10 uF film capacitors split the input, custom transformer 1 : 1.5 : 1.5, full-wave Schottky rectifier, TL431 + PC817 feedback. The output uses two diodes, not synchronous rectifiers. Why: MOSFETs in their place would need gate signals on the isolated side, timed to the switches on the input side. The price is about 0.7 W in the diodes, near 6 % of the output power; at higher currents or lower output voltages synchronous rectifiers pay off.
 
 ## How to use it
 1. In the Studio choose **File > Examples > DC converters > Half-bridge converter**. An AI assistant uses `get_example` with the key `converter_half_bridge`.
-2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 145 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 230 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

@@ -48,7 +48,7 @@ A good first circuit is a 5 V source, a 1 kΩ resistor and a 1 µF capacitor.
 7. **Design > Check the wiring** shows missing connections.
 8. Press **Run**. Tick the wire of the capacitor in **Waveforms** to see its voltage: after 1 ms it is at about 3.16 V.
 
-**Pick real parts.** Choose parts you can buy, with a part number. If a part is missing: **Design > Make a part…** makes it from its datasheet PDF, its ratings or the maker's SPICE model. **Upload Datasheet** in the Component Library is the short way. Type the values the Studio could not find; if you leave one empty, a typical value is used and marked as assumed.
+**Pick real parts.** Choose parts you can buy, with a part number. If a part is missing: **Design > Make a part…** makes it from its datasheet PDF, its ratings or the maker's SPICE model. **Upload Datasheet** in the Component Library is the short way. Type the values the Studio could not find; if you leave one empty, a typical value is used and marked as assumed. The Studio also reads the graphs of the datasheet, such as forward voltage, gate charge and on resistance with temperature, and shows them to you to check before the part is made.
 
 **Untidy drawing?** **Tools > Schematic layout > Auto organise circuit**.
 
@@ -69,7 +69,7 @@ Wi-Fi and Bluetooth are not simulated. If the Studio says that programs are swit
 After every run, open **Results**. The **Design check** shows:
 
 - **Stress:** each part's voltage, current and power against its ratings. Over 80 % is a warning, over 100 % is a problem.
-- **Temperatures:** how hot each part gets.
+- **Temperatures:** how hot each part gets. The heat is counted at every calculated step.
 - **Conducted emissions:** electrical noise against the CISPR 32 limits.
 
 Press **Upgrade…** to replace overloaded parts and widen narrow tracks. Press **Run** again after each change.

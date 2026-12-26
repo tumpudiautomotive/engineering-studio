@@ -1,13 +1,13 @@
 # Linear PM force
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Linear motor with magnets that presses on a load cell bolted to the frame. The program trusts the force constant of the motor; the cell only shows the result.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > Linear PM force**. An AI assistant uses `get_example` with the key `control_linear_pm_force`.
-2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 140 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 230 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
