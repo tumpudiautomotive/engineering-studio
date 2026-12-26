@@ -6,10 +6,10 @@ Automated software tests of Engineering Studio, version 1.1.0-rc4, run on 2026-1
 
 | Group | Passed | Failed | Skipped |
 |---|---|---|---|
-| Python tests | 1325 | 0 | 50 |
+| Python tests | 1357 | 0 | 50 |
 | Window test files | 33 | 0 | 0 |
 
-0 test files did not finish within 900 s and are not counted as passed. Skipped tests need tools or hardware that this computer does not have, or were switched off. 1 files were run again on their own with a longer limit, because the computer was busy in the full run: `app/tests/test_diagnostic_cycle_loop.py`.
+0 test files did not finish within 900 s and are not counted as passed. Skipped tests need tools or hardware that this computer does not have, or were switched off.
 
 ## What failed
 

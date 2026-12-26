@@ -70,6 +70,7 @@ After every run, open **Results**. The **Design check** shows:
 
 - **Stress:** each part's voltage, current and power against its ratings. Over 80 % is a warning, over 100 % is a problem.
 - **Temperatures:** how hot each part gets. The heat is counted at every calculated step.
+- **Assumed:** a result with this mark uses a typical value, because the real one is not known. The text says which value, what you get with it, and how to give the real one. Do not rely on the result until then. Emissions and part sizes in the **Parts Table** are marked in the same way.
 - **Conducted emissions:** electrical noise against the CISPR 32 limits.
 
 Press **Upgrade…** to replace overloaded parts and widen narrow tracks. Press **Run** again after each change.

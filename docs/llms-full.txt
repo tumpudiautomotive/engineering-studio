@@ -71,6 +71,7 @@ After every run, open **Results**. The **Design check** shows:
 
 - **Stress:** each part's voltage, current and power against its ratings. Over 80 % is a warning, over 100 % is a problem.
 - **Temperatures:** how hot each part gets. The heat is counted at every calculated step.
+- **Assumed:** a result with this mark uses a typical value, because the real one is not known. The text says which value, what you get with it, and how to give the real one. Do not rely on the result until then. Emissions and part sizes in the **Parts Table** are marked in the same way.
 - **Conducted emissions:** electrical noise against the CISPR 32 limits.
 
 Press **Upgrade…** to replace overloaded parts and widen narrow tracks. Press **Run** again after each change.
@@ -53932,6 +53933,8 @@ Verify compatible solver and parameter ranges; validate results against independ
 - **Temperatures of more parts.** Diodes, and MOSFETs and transistors that come with a model of their own, now appear in the temperature check. Before, they were missing there. Their heat is voltage times current, added up at every calculated step. A design that showed no heat problem may now show one.
 - **Hot MOSFETs lose more.** When the datasheet has the on resistance curve, the temperature check uses it. The thermal values read from the datasheet are used too.
 - **Cooler examples.** In the zeta and the inverting buck-boost converter, two small transistors now push the gate of the MOSFET harder. It switches faster and loses about 0.2 W instead of more than 1 W. Parts that need a heat sink in an example now have one.
+- **Real or assumed.** Temperatures, emissions and part sizes on the board now say which values they depend on. A result that uses a typical value is marked **Assumed**, with the value, what you get with it, and how to give the real one. You can type a part's thermal values in **Properties**.
+- **Real diode sizes.** Known diodes now get the package of their datasheet on the board: SMA, SMB and DO-35 are new, and the 1N5408 has its larger DO-201AD. Where a part is sold in several packages, the Studio asks you to confirm the one you buy.
 - **Longer calculations are allowed.** Large control and converter circuits have more calculation time before they are stopped.
 
 ## 25 December 2026
@@ -57786,6 +57789,23 @@ After every run, **Results** has a **Design check** of the whole circuit:
 | Fast switching wires | The wires that switch fastest: keep them short on the board |
 
 After the board is routed (PCB view), the next run checks the board as well: each switching loop's area gives an estimate of the radiated field at 3 m, against the class A or class B limit you chose. The Studio follows the current back through the ground copper: where another track or a row of pins cuts the ground, the current must go around it and the loop grows. The table names the place and the track that makes the cut, and an orange dashed circle marks it on the board. The copper around each part, with the vias under it, lowers its temperature. The heading then says **with the routed board**.
+
+**Real or assumed.** Temperatures, emissions and the sizes of parts on the board depend on values that are not always known. The Studio marks each result that uses a typical value with **Assumed**. It says which value was assumed, what result you get with it, and that the result is not reliable until the real value is used. Open **What this depends on** under a result to see every value behind it:
+
+| Mark | Meaning |
+|---|---|
+| Real | From the datasheet, known for this part, or given by you |
+| Assumed | A usual value, because the real one was not given |
+| Calculated | Worked out from your circuit, the run or your board |
+| Setting | Chosen in Simulation settings or Cooling |
+
+To replace an assumed value:
+
+- **Temperature:** select the part. In **Properties**, under **Real values for the temperature**, type the thermal resistance and the highest temperature from its datasheet. Then run again.
+- **Switching speed and noise:** make the part from its datasheet with its curves (**Design > Make a part…**), or type the ESR of an input capacitor in **Properties**.
+- **Size on the board:** compare the size with the datasheet of the part you buy. In the PCB view, select the part. Press **I checked it** in **Properties** if the size is right, or choose another **Package**. Some parts are sold in several packages under one name, such as the STPS1H100 (SMA, SMB or SMA Flat): the Studio uses one and asks you to confirm it. **Parts Table** marks every assumed size.
+
+Some values, such as the wiring inductance of a capacitor, have no box to type them in. They stay marked as assumed.
 
 These are screening estimates to find problems early, not a test lab result. Emissions cover differential noise only (no common mode). Noise that leaves on the cables (common mode) is often what fails a real test, so keep switching copper small and the ground under it whole. The radiated estimate treats each track as a small loop over the reflecting floor of a test site, with the switching edges of the run. Temperatures use typical package values.
 

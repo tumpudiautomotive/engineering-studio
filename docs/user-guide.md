@@ -219,6 +219,23 @@ After every run, **Results** has a **Design check** of the whole circuit:
 
 After the board is routed (PCB view), the next run checks the board as well: each switching loop's area gives an estimate of the radiated field at 3 m, against the class A or class B limit you chose. The Studio follows the current back through the ground copper: where another track or a row of pins cuts the ground, the current must go around it and the loop grows. The table names the place and the track that makes the cut, and an orange dashed circle marks it on the board. The copper around each part, with the vias under it, lowers its temperature. The heading then says **with the routed board**.
 
+**Real or assumed.** Temperatures, emissions and the sizes of parts on the board depend on values that are not always known. The Studio marks each result that uses a typical value with **Assumed**. It says which value was assumed, what result you get with it, and that the result is not reliable until the real value is used. Open **What this depends on** under a result to see every value behind it:
+
+| Mark | Meaning |
+|---|---|
+| Real | From the datasheet, known for this part, or given by you |
+| Assumed | A usual value, because the real one was not given |
+| Calculated | Worked out from your circuit, the run or your board |
+| Setting | Chosen in Simulation settings or Cooling |
+
+To replace an assumed value:
+
+- **Temperature:** select the part. In **Properties**, under **Real values for the temperature**, type the thermal resistance and the highest temperature from its datasheet. Then run again.
+- **Switching speed and noise:** make the part from its datasheet with its curves (**Design > Make a part…**), or type the ESR of an input capacitor in **Properties**.
+- **Size on the board:** compare the size with the datasheet of the part you buy. In the PCB view, select the part. Press **I checked it** in **Properties** if the size is right, or choose another **Package**. Some parts are sold in several packages under one name, such as the STPS1H100 (SMA, SMB or SMA Flat): the Studio uses one and asks you to confirm it. **Parts Table** marks every assumed size.
+
+Some values, such as the wiring inductance of a capacitor, have no box to type them in. They stay marked as assumed.
+
 These are screening estimates to find problems early, not a test lab result. Emissions cover differential noise only (no common mode). Noise that leaves on the cables (common mode) is often what fails a real test, so keep switching copper small and the ground under it whole. The radiated estimate treats each track as a small loop over the reflecting floor of a test site, with the switching edges of the run. Temperatures use typical package values.
 
 After a run with ideal switches, **Results** also lists how often each switch turned on and off, and how many turn-ons were at almost zero voltage.

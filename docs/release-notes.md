@@ -6,6 +6,8 @@
 - **Temperatures of more parts.** Diodes, and MOSFETs and transistors that come with a model of their own, now appear in the temperature check. Before, they were missing there. Their heat is voltage times current, added up at every calculated step. A design that showed no heat problem may now show one.
 - **Hot MOSFETs lose more.** When the datasheet has the on resistance curve, the temperature check uses it. The thermal values read from the datasheet are used too.
 - **Cooler examples.** In the zeta and the inverting buck-boost converter, two small transistors now push the gate of the MOSFET harder. It switches faster and loses about 0.2 W instead of more than 1 W. Parts that need a heat sink in an example now have one.
+- **Real or assumed.** Temperatures, emissions and part sizes on the board now say which values they depend on. A result that uses a typical value is marked **Assumed**, with the value, what you get with it, and how to give the real one. You can type a part's thermal values in **Properties**.
+- **Real diode sizes.** Known diodes now get the package of their datasheet on the board: SMA, SMB and DO-35 are new, and the 1N5408 has its larger DO-201AD. Where a part is sold in several packages, the Studio asks you to confirm the one you buy.
 - **Longer calculations are allowed.** Large control and converter circuits have more calculation time before they are stopped.
 
 ## 25 December 2026
