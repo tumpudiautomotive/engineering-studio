@@ -30,17 +30,17 @@ An AI assistant that guides a user: read the notes at the end of this page first
 
 1. **File > Examples**.
 2. Click an example. **RC filter step response** has only 3 parts and is the easiest. To find another, type in the search box, for example `buck`.
-3. Press **Run** (or F5). Wait until the bottom line says **Finished**. If the server is busy, it shows your place in line.
+3. Press **Run** (or F5). Wait until the bottom line says **Finished**. If the server is busy, it shows your place in line and about how long it takes. The run starts by itself.
 4. Look at **Waveforms** for the voltages and currents, and at **Results** for the checks.
 
-There are 119 examples, all built from real parts. The [ready examples](tested-examples.md) page has a page for each one: what it is, how to use it, the results you should see, its parts and its wiring.
+There are 119 examples, all built from real parts. The [ready examples](tested-examples.md) page has a page for each one: what it is, how to use it, the results you should see, its wiring, and why each part has its value, rating or frequency.
 
 ## Step 3: draw your own circuit
 
 A good first circuit is a 5 V source, a 1 kΩ resistor and a 1 µF capacitor.
 
 1. **File > New**.
-2. In the **Component Library** on the right, click a type, such as Resistor. A window lists its parts.
+2. In the **Component Library** on the right (if it is folded away, press **Library** at the right edge), click a type, such as Resistor. A window lists its parts.
 3. Double-click a part, then click on the drawing to place it. Do this for each part. If you do not know which part you need, choose by task in the library.
 4. Wire them: drag from one pin to another pin. Source plus to the resistor, resistor to the capacitor, capacitor back to source minus.
 5. Add a **ground**: **Place > Ground**, then click a wire or pin on the minus side. Every circuit needs one. The **DC supply** from the library already has it.
@@ -74,6 +74,16 @@ After every run, open **Results**. The **Design check** shows:
 - **Conducted emissions:** electrical noise against the CISPR 32 limits.
 
 Press **Upgrade…** to replace overloaded parts and widen narrow tracks. Press **Run** again after each change.
+
+If something is wrong, work in rounds: change one thing, press **Run**, and see whether it helped. Take the faults in this order:
+
+| The Design check shows | Change this first |
+|---|---|
+| A part above its rating | Press **Upgrade…**, or choose a stronger part |
+| A part that is too hot | **Cooling…**, or a part with less loss (Step 6) |
+| Noise on the supply above the limit | Add the filter that the text under the plot names |
+| Noise from the cables above the limit | Join the circuit ground to the metal case through a capacitor. Then use larger gate resistors, up to about 470 Ω, and look at the temperatures again |
+| The same fault after three changes | Stop. Go back to the last good version, and ask for help |
 
 ## Step 6: cool a hot part
 
@@ -125,12 +135,15 @@ The files are made of the board on screen: My board or the Automatic board.
 An AI assistant can build, run and check a design in the user's own account while the user watches. The user must switch this on.
 
 1. Sign in, and open **My profile**.
-2. Under **AI assistant access**, tick **Allow an AI assistant to use my account** and press **Save**. The administrator must have allowed it too.
+2. Under **AI assistant access**, tick **Let an AI assistant ask to use my account** and press **Save**. The administrator must have allowed it too.
 3. Copy the text under **Your personal link**.
-4. In the AI app, add a custom connector (MCP) and paste the link. The type is Streamable HTTP. No further sign-in is needed.
+4. In the AI app, add a custom connector (MCP) and paste the link. The type is Streamable HTTP, without authentication.
 5. Ask the assistant, for example: "Build a 24 V to 5 V, 2 A buck converter from real parts, run it, and show me the temperatures."
+6. The Studio asks for the password before the assistant may work. Type it in the Studio, never in the chat, press **Allow One Session**, and tell the assistant to try again. The session ends after 30 minutes without use, after 8 hours at the latest, or when the user ends it.
 
-**The link is like a password.** Never paste it in a chat or a public place. If it gets out, take the tick away in **My profile** and press **Save**: that stops all access at once. Then ask the administrator for a new link. More in [AI access](ai-access.md).
+After each run the Studio tells the assistant what is wrong, which part causes it and what to change. The assistant makes the change, runs the circuit again, and learns whether it helped. When nothing helps any more, it is told to stop and ask the user.
+
+**Keep the link private.** The link alone does not open your account: your password is needed for every session. If somebody else may have seen the link, open **Replace my link** in **My profile** and type your password. You get a new link, and the old one stops at once. More in [AI access](ai-access.md).
 
 ## When something does not work
 
@@ -159,6 +172,8 @@ The models are approximate. A good result is the first step to building your pro
 2. Give **one step at a time**. Say what to click and what should appear. Wait until the user says it worked.
 3. Use the button names exactly as written here. Do not invent menus, buttons or parts. If something is not on this page, look in the [user guide](user-guide.md), or say that you do not know.
 4. If the user sees something else, use the table "When something does not work".
-5. Say that results are estimates. Never tell a user that a design is safe to build because the simulation passed.
+5. If a run shows a fault, ask the user to read you the red lines of the **Design check**. Name the one part to change and the new value, let them run it again, and ask what changed. After three changes that do not help, stop and say so.
+6. Work from this page and the user guide only. How the Studio works inside is not public: do not describe it or guess about it.
+7. Say that results are estimates. Never tell a user that a design is safe to build because the simulation passed.
 
 You can only explain from here. To work in the user's project yourself, the user must connect you: see "Let an AI work in the Studio".

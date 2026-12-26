@@ -7,7 +7,7 @@
  "version": "1.1.0-rc4",
  "access": "By invitation. Request beta access: https://studio.tumpudi.in/contact#beta. The documentation is open to everyone.",
  "automated_tests": {
-  "passed": 1390,
+  "passed": 1542,
   "failed": 0,
   "skipped": 50,
   "date": "2026-12-26",

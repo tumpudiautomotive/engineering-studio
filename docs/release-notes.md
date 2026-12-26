@@ -2,8 +2,20 @@
 
 ## 26 December 2026
 
-- **Results repeated on the current engine.** All 119 ready examples were run again: every one finished, and no measured value moved by more than 0.1 %. See [ready examples](tested-examples.md) and the [accuracy benchmark](benchmark.md).
-- **Guides checked against the screens.** Menu names, part counts and the steps for AI access are corrected. If your AI link gets out: switch access off in **My profile**, then ask the administrator for a new link.
+### The software
+
+- **Examples explain themselves.** The [page of every ready example](tested-examples.md) now gives the reason for each part, its value and its rating, for the switching frequency and for the noise filter, and shows how hard each part worked in our tested run. AI assistants have the same reasons.
+- **More room for the drawing.** The Component Library folds away when you finish placing parts, open a circuit or press Run. **Library** at the right edge, or Ctrl+K, opens it again.
+- **The Studio shares out its own work.** Runs start side by side only while the computer has room for them, otherwise one after the other. Short runs do not wait behind long ones, and a calculation that hangs is ended and never blocks the others. A waiting run shows about how long it will take.
+- **AI assistants get the next step.** After each test an assistant hears which part is wrong, what to change and by how much, and can apply the change, until the goals are met or it is clear that they cannot be.
+- **Noise from the cables.** The EMI/EMC check now also calculates the noise that fast wires push over to earth (common mode): in the supply wires, and as the field of the longest cable. It names the strongest way to earth and the filter that helps. The capacitances behind it are often assumed, and the check says so.
+- **Your password for every AI session.** The personal link alone no longer opens your account. When an assistant wants to work, the Studio asks for your password and allows one session. It ends after 30 minutes without use, after 8 hours at the latest, or when you end it.
+- **Replace your AI link yourself** in **My profile**, with your password.
+- **Better gate charge.** MOSFETs that come with their main ratings only now need the gate charge of their datasheet, within about 7 % (before, most needed about 35 % too much or more). Their switching times and losses change with it.
+- **More real values to type:** the thickness of the board, the lead inductance of a capacitor, the cable length and the capacitance of a motor winding to its frame.
+- **A page for every library part.** 273 more parts have a page of their own in the documentation.
+- **Results repeated on the current engine.** All 119 ready examples were run again: every one finished, and before the input filters were added no measured value moved by more than 0.1 %. See [ready examples](tested-examples.md) and the [accuracy benchmark](benchmark.md).
+- **Guides checked against the screens.** Menu names, part counts and the steps for AI access are corrected.
 - **Benchmark repeated.** The [accuracy benchmark](benchmark.html) was run again on the current version, with the same results.
 - **Better parts pages.** Each part now has a plain explanation, the job of every pin, and the tested examples that use it. Parts built from datasheets have a page of their own, with the values they are built from.
 - **Curves from datasheets.** Upload Datasheet now also reads the graphs: forward voltage and capacitance of diodes, current gain of transistors, and on resistance with temperature, gate charge, capacitance and body diode of MOSFETs. It shows each curve beside what the simulation will do, so you can check it and leave it out. See the [user guide](user-guide.html).
@@ -13,6 +25,14 @@
 - **Real or assumed.** Temperatures, emissions and part sizes on the board now say which values they depend on. A result that uses a typical value is marked **Assumed**, with the value, what you get with it, and how to give the real one. You can type a part's thermal values in **Properties**.
 - **Real diode sizes.** Known diodes now get the package of their datasheet on the board: SMA, SMB and DO-35 are new, and the 1N5408 has its larger DO-201AD. Where a part is sold in several packages, the Studio asks you to confirm the one you buy.
 - **Longer calculations are allowed.** Large control and converter circuits have more calculation time before they are stopped.
+
+### The design of the ready examples
+
+These points are about parts and values in our example circuits. They do not change how the Studio calculates.
+
+- **Input filters in the converter examples.** All 24 converter examples now have a small filter at the input. The isolated ones also have a capacitor from the circuit ground to the earthed case, which gives the noise over earth a short way back. All 24 now stay inside the conducted limits (CISPR 32) in our own check. The filters moved some measured voltages by up to 3 %.
+- **Input filters in the drives and power factor circuits.** Almost all motor drives, mains inverters and power factor examples now have an input filter too, those on the mains also a choke against noise over earth. In our own check 113 of the 119 examples stay inside the conducted limits. Six still need tuning: the interleaved power factor circuit, both field weakening drives, the synchronous reluctance drive, the DC motor speed control and the DC motor on an H-bridge.
+- **Motor cables.** In 36 drives and motor test circuits the calculated field of the unshielded motor cable above 30 MHz is over the limit, by up to 6 dB at 24 V and by 25 dB or more at high voltage. Real drives use a shielded motor cable for this. The Studio cannot calculate a shield yet, so this step cannot be tried in it.
 
 ## 25 December 2026
 

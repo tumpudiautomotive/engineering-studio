@@ -18,6 +18,24 @@ Average over the last quarter of the run, with the lowest and highest value in b
 - Temperature sensor signal (Sensor, pin VOUT): 0.55 V
 - Voltage at U1, pin D9: 5 V
 
+## Why it is built this way
+These figures describe this design: its parts, values and filter. A noise or load figure over a limit is something to tune in the circuit, not an error of the calculation. How exactly the Studio calculates is measured separately in the [accuracy benchmark](../benchmark.html).
+
+- **Ratings:** The most heavily used rating is the voltage of Cin: 5 V of 16 V, 31 %. All other parts have more reserve, which they need for peaks, heat and age.
+- **Run time and time step:** It simulates 150 ms, in steps of at most 4 µs. A longer run shows slower changes and takes longer to calculate.
+
+## Why these parts, values and ratings
+"Used" is the highest load in the tested run. Parts with the same task share a row; the text then names the neighbours of the first one.
+
+| Part | Value or type | Why it is there and why this value | How hard it works |
+|---|---|---|---|
+| Supply | - | The input supply of the whole circuit: 5 V. Everything else, also the controller, gets its power from here. | - |
+| Cin | 100 µF | Delivers the current pulses of the switches, so that the supply sees an almost steady current. | Rating: 16 V voltage, 31 % used (5 V) in the tested run. |
+| Heat | Piecewise-linear voltage ramp | A test signal that stands for a slowly changing temperature. | - |
+| Sensor | LM35DZ temperature sensor | Measures the temperature: 10 mV for every degree. | - |
+| U1 | Arduino Uno / ATmega328P | Runs the control program. A ready board is used, because it can be bought and programmed as it is. | - |
+| Fan | Noctua NF-A4x20 5V PWM fan | The fan whose speed is controlled. | - |
+
 ## Parts
 6 parts: DC supply; Piecewise-linear voltage ramp; LM35DZ temperature sensor; Noctua NF-A4x20 5V PWM fan; 1 capacitor; Arduino Uno.
 

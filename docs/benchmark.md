@@ -2,6 +2,8 @@
 
 We took 23 circuits whose exact answer can be calculated with a textbook formula, ran them in the Studio, and compared. This page shows every result, including the poor ones.
 
+**This page is about the calculation only:** does the Studio solve a circuit correctly? Whether a circuit is a good design (quiet, cool, no overloaded part) is a different question. It depends on the parts and values somebody chose, and the [Design check](user-guide.md) answers it after each run. A part that is too hot or a drive that is too noisy is not an error of the calculation: the calculation found it.
+
 **In short:** with the settings you get when you just press Run, 22 of the 23 circuits are within 0.30 % of the exact answer. The remaining one is a coil and capacitor swinging almost without loss for 30 swings. The conserving solver, which the Studio chooses for this circuit, is 0.37 % off. ngspice, the other engine, is 24.2 % off with its default method.
 
 ## Summary
@@ -12,6 +14,8 @@ We took 23 circuits whose exact answer can be calculated with a textbook formula
 | 0.01 to 0.1 % | 8 | 4 |
 | 0.1 to 1 % | 4 | 1 |
 | over 1 % | 1 | 0 |
+
+Each circuit counts once. When both engines calculated it, the worse result counts. The one circuit over 1 % is the coil and capacitor swinging almost without loss, calculated by ngspice. With the engine the Studio chooses for it, it is 0.37 % off.
 
 Two circuits have no result with the smaller step: the frequency response needs no time step, and the generator stopped at the Studio's limit for the amount of calculation in one run.
 

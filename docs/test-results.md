@@ -6,8 +6,8 @@ Automated software tests of Engineering Studio, version 1.1.0-rc4, run on 2026-1
 
 | Group | Passed | Failed | Skipped |
 |---|---|---|---|
-| Python tests | 1357 | 0 | 50 |
-| Window test files | 33 | 0 | 0 |
+| Python tests | 1507 | 0 | 50 |
+| Window test files | 35 | 0 | 0 |
 
 0 test files did not finish within 900 s and are not counted as passed. Skipped tests need tools or hardware that this computer does not have, or were switched off.
 
@@ -23,7 +23,7 @@ None.
 
 All 119 ready examples were run on 2026-12-26 in the calculation container of the server, with the limits every visitor has, and all finished. 107 run a program on a microcontroller board. The measured values of each are in [tested-examples.json](tested-examples.json), and on [a page of its own](tested-examples.md).
 
-How close results are to exact answers is measured separately: [accuracy benchmark](benchmark.md).
+These runs show that every example runs to its end. They do not judge the design of the examples: noise, heat and load are on the page of each example and depend on its parts and values. How close results are to exact answers is measured separately: [accuracy benchmark](benchmark.md).
 
 ## Limits
 

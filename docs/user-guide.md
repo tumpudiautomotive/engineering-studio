@@ -6,7 +6,7 @@ Engineering Studio ver. β: draw a circuit, run it, make its board, and check it
 
 Open the address you were given and sign in with the username and temporary password from your administrator. At the first sign-in the Studio asks you to set your own password: at least 10 characters, using three of small letters, capital letters, digits and symbols.
 
-**My profile** (top right) shows your account, changes your password, and has **AI assistant access**. It is off until you switch it on. Only then does your personal link appear, and only then can an AI chat use your account, and only if the administrator allows AI access on the server. Switch it off and the assistant stops at once. Sessions end after 8 hours.
+**My profile** (top right) shows your account, changes your password, and has **AI assistant access**. It is off until you switch it on. Only then does your personal link appear, and only if the administrator allows AI access on the server can an AI chat use it. The link alone does not open your account. When an assistant wants to work, the Studio asks for your password and allows **one session**. The session ends after 30 minutes without use, after 8 hours at the latest, or when you press **Assistant Allowed · End** at the bottom of the window. **Replace my link** gives you a new link at any time. Your own sign-in ends after 8 hours.
 
 Administrators also have **Users & access**: create accounts (the temporary password is shown once), set how long an account lasts, block, reset a password, and read the **Activity log** of sign-ins, failed attempts, password changes, AI assistant use and administrator actions.
 
@@ -15,7 +15,7 @@ Administrators also have **Users & access**: create accounts (the temporary pass
 | Where | What |
 |---|---|
 | Bottom bar | Switch between **Circuit** (real-looking parts), **Schematic** (symbols) and **PCB** (the board) |
-| Right side | **Component Library**, which folds away with **»**, and the drawing tools beside it, sorted by kind |
+| Right side | **Component Library**. It folds away by itself when you finish placing parts, open a circuit or press Run. **Library** or Ctrl+K opens it again. Next to it are the drawing tools, sorted by kind |
 | Left side | A small overview, **Parts in Use**, and the values of the selected part. In PCB: the layers and the parts still to place |
 | Bottom panel | Waveforms, Console, Cooling, Results and the text printed by boards |
 | Small **i** buttons | What a part is, what each pin does, how to use it |
@@ -33,6 +33,8 @@ Circuit, Schematic and PCB show the same project. A change in one appears in the
 Try it: a 5 V source, a 1 kΩ resistor and a 1 µF capacitor. After 1 ms the capacitor is at about 3.16 V, and after 5 ms at 4.97 V.
 
 **File > Examples** has 119 ready circuits: converters, rectifiers, AC controllers, motors and control loops. All are built from real parts. Where something is controlled, a program on a real microcontroller board does it (Arduino Uno, NUCLEO-F401RE or STM32F4 Discovery); plain rectifiers and motors straight on a supply need none. [See what each one should show](https://studio.tumpudi.in/docs/tested-examples.html).
+
+Every example has its own page in the documentation, under **Ready examples**. It says what the circuit is, why this switching frequency, noise filter, run time and time step were chosen, and which part runs hottest. A table gives the reason for every part, its value and its rating, and how hard the part worked in our tested run.
 
 Large examples (over 40 parts) open with labels for the control signals, and with ground and supply symbols at each pin, so fewer wires cross. A label shows the name of its connection; click it to see every pin it joins. To see every connection as a wire, use **Organise** and choose **Traditional Wiring**.
 
@@ -117,7 +119,15 @@ When a drawing is already in blocks, changing the way moves no part, unless you 
 
 **Simulation > Settings** has the run time and the longest step. For switching circuits use a step of at most 1/50 of the switching period. A 100 kHz converter therefore needs 0.2 µs or less. Keep the run short: 2 to 3 ms is often enough.
 
-If many people press Run at once, your run waits in line and starts by itself. The status bar shows your place.
+If many people press Run at once, your run waits in line and starts by itself. The status bar shows your place and about how long it will take.
+
+The Studio shares out the work of its computer by itself:
+
+- It starts runs side by side only while there is processor time and memory left for them. Otherwise they go one after the other.
+- One place is kept for short runs, so a small circuit does not have to wait behind a long motor drive.
+- You can start a second run while your first one is going, as long as nobody else is waiting.
+- A run that has waited for 5 minutes goes first.
+- A calculation that hangs is ended at its time limit, with a message that says what to change. It never blocks the runs of others.
 
 **Simulation > Settings** also has the surrounding air temperature and the emission limits (CISPR 32 class B for homes, class A for business use) used by the design check.
 
@@ -208,13 +218,14 @@ Tick a signal on the left to draw it. Drag across the curves to zoom in; double-
 
 ## Design check after each run
 
-After every run, **Results** has a **Design check** of the whole circuit:
+After every run, **Results** has a **Design check** of the whole circuit. It judges your **design**, not the calculation. A warning about noise, heat or load means: choose another part or value, such as a filter, a gate resistor, a larger capacitor or a heat sink, and run again. How exactly the Studio calculates is a separate question, answered by the [accuracy benchmark](https://studio.tumpudi.in/docs/benchmark.html).
 
 | Part | Shows |
 |---|---|
 | Stress | Each part against its ratings: voltage, current, power, gate voltage. Over 80 % is a warning, over 100 % a problem, with advice. **Show** selects the part |
 | Temperatures | An estimate of each part's temperature at the surrounding air temperature, and the heatsink needed if it is too hot. The heat is added up at every calculated step. A MOSFET made from a datasheet with an on resistance curve loses more as it warms up, and the check counts that |
-| Conducted emissions | The noise each supply sees, against the CISPR 32 limits, from 150 kHz to 30 MHz as a plot, with the filter needed. It is worked out from every calculated step of the run. Capacitors placed right across the supply count, with 15 nH for their leads |
+| Conducted emissions | The noise each supply sees, against the CISPR 32 limits, from 150 kHz to 30 MHz as a plot, with the filter needed. It is worked out from every calculated step of the run, and has two parts: the pulsed current in the supply wires (differential) and the noise that fast wires push over to earth (common mode, the dotted line). The check says which of the two is larger. Capacitors placed right across the supply count, with their lead inductance: 15 nH, or the value you type |
+| Noise from the cables | The field of the longest cable at 3 m, from 30 MHz to 1 GHz, caused by the noise over earth. The check names the strongest way to earth, such as the metal tab of a MOSFET on its heat sink or the winding of a motor to its frame, and the size of a common mode choke or of capacitors to earth that would help |
 | Fast switching wires | The wires that switch fastest: keep them short on the board |
 
 After the board is routed (PCB view), the next run checks the board as well: each switching loop's area gives an estimate of the radiated field at 3 m, against the class A or class B limit you chose. The Studio follows the current back through the ground copper: where another track or a row of pins cuts the ground, the current must go around it and the loop grows. The table names the place and the track that makes the cut, and an orange dashed circle marks it on the board. The copper around each part, with the vias under it, lowers its temperature. The heading then says **with the routed board**.
@@ -231,12 +242,12 @@ After the board is routed (PCB view), the next run checks the board as well: eac
 To replace an assumed value:
 
 - **Temperature:** select the part. In **Properties**, under **Real values for the temperature**, type the thermal resistance and the highest temperature from its datasheet. Then run again.
-- **Switching speed and noise:** make the part from its datasheet with its curves (**Design > Make a part…**), or type the ESR of an input capacitor in **Properties**.
+- **Switching speed and noise:** make the part from its datasheet with its curves (**Design > Make a part…**), or type the ESR and the **Inductance with leads (ESL)** of an input capacitor in **Properties**.
+- **Board:** select nothing in the PCB view and type the **Thickness** of the board in **Properties**. 1.6 mm is used when it is empty.
+- **Cables:** in **Simulation settings**, type the cable length, and the capacitance between motor winding and frame when there is a motor. Say there too if the heat sinks are not connected to earth.
 - **Size on the board:** compare the size with the datasheet of the part you buy. In the PCB view, select the part. Press **I checked it** in **Properties** if the size is right, or choose another **Package**. Some parts are sold in several packages under one name, such as the STPS1H100 (SMA, SMB or SMA Flat): the Studio uses one and asks you to confirm it. **Parts Table** marks every assumed size.
 
-Some values, such as the wiring inductance of a capacitor, have no box to type them in. They stay marked as assumed.
-
-These are screening estimates to find problems early, not a test lab result. Emissions cover differential noise only (no common mode). Noise that leaves on the cables (common mode) is often what fails a real test, so keep switching copper small and the ground under it whole. The radiated estimate treats each track as a small loop over the reflecting floor of a test site, with the switching edges of the run. Temperatures use typical package values.
+These are screening estimates to find problems early, not a test lab result. The noise over earth depends on small capacitances that nobody can read from a circuit: the copper to its surroundings, tabs to heat sinks, windings to a frame. The Studio works them out or uses usual values, and marks those as assumed, so the real noise over earth can easily be 10 dB higher or lower. It is often what fails a real test: keep switching copper small and the ground under it whole. The radiated estimate treats each track as a small loop over the reflecting floor of a test site, with the switching edges of the run. Temperatures use typical package values.
 
 After a run with ideal switches, **Results** also lists how often each switch turned on and off, and how many turn-ons were at almost zero voltage.
 
