@@ -135,15 +135,15 @@ The files are made of the board on screen: My board or the Automatic board.
 An AI assistant can build, run and check a design in the user's own account while the user watches. The user must switch this on.
 
 1. Sign in, and open **My profile**.
-2. Under **AI assistant access**, tick **Let an AI assistant ask to use my account** and press **Save**. The administrator must have allowed it too.
-3. Copy the text under **Your personal link**.
+2. Under **AI assistant access**, tick **Let an AI assistant work in my account** and press **Save**. The administrator must have allowed it too.
+3. Copy the text under **Your link for this sign-in**.
 4. In the AI app, add a custom connector (MCP) and paste the link. The type is Streamable HTTP, without authentication.
 5. Ask the assistant, for example: "Build a 24 V to 5 V, 2 A buck converter from real parts, run it, and show me the temperatures."
-6. The Studio asks for the password before the assistant may work. Type it in the Studio, never in the chat, press **Allow One Session**, and tell the assistant to try again. The session ends after 30 minutes without use, after 8 hours at the latest, or when the user ends it.
+6. The link belongs to this sign-in. It stops when you sign out, after 8 hours at the latest. The next time you sign in you get another link: put it in place of the old address in your AI app.
 
 After each run the Studio tells the assistant what is wrong, which part causes it and what to change. The assistant makes the change, runs the circuit again, and learns whether it helped. When nothing helps any more, it is told to stop and ask the user.
 
-**Keep the link private.** The link alone does not open your account: your password is needed for every session. If somebody else may have seen the link, open **Replace my link** in **My profile** and type your password. You get a new link, and the old one stops at once. More in [AI access](ai-access.md).
+**Keep the link private.** No password is asked, so whoever has the link can use your account until you sign out. If somebody else may have seen it, open **Get a new link** in **My profile**: the old one stops at once. Sign out when the work is done. More in [AI access](ai-access.md).
 
 ## When something does not work
 

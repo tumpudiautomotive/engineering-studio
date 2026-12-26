@@ -10,13 +10,12 @@
 
 ### The software
 
+- **A link for every sign-in.** The link for your AI assistant now belongs to your sign-in. No password is asked any more. The link stops when you sign out, after 8 hours at the latest, and the next sign-in gives another one. Links from before no longer work: copy the new one from **My profile** and put it in your AI app.
 - **Examples explain themselves.** The [page of every ready example](tested-examples.md) now gives the reason for each part, its value and its rating, for the switching frequency and for the noise filter, and shows how hard each part worked in our tested run. AI assistants have the same reasons.
 - **More room for the drawing.** The Component Library folds away when you finish placing parts, open a circuit or press Run. **Library** at the right edge, or Ctrl+K, opens it again.
 - **The Studio shares out its own work.** Runs start side by side only while the computer has room for them, otherwise one after the other. Short runs do not wait behind long ones, and a calculation that hangs is ended and never blocks the others. A waiting run shows about how long it will take.
 - **AI assistants get the next step.** After each test an assistant hears which part is wrong, what to change and by how much, and can apply the change, until the goals are met or it is clear that they cannot be.
 - **Noise from the cables.** The EMI/EMC check now also calculates the noise that fast wires push over to earth (common mode): in the supply wires, and as the field of the longest cable. It names the strongest way to earth and the filter that helps. The capacitances behind it are often assumed, and the check says so.
-- **Your password for every AI session.** The personal link alone no longer opens your account. When an assistant wants to work, the Studio asks for your password and allows one session. It ends after 30 minutes without use, after 8 hours at the latest, or when you end it.
-- **Replace your AI link yourself** in **My profile**, with your password.
 - **Better gate charge.** MOSFETs that come with their main ratings only now need the gate charge of their datasheet, within about 7 % (before, most needed about 35 % too much or more). Their switching times and losses change with it.
 - **More real values to type:** the thickness of the board, the lead inductance of a capacitor, the cable length and the capacitance of a motor winding to its frame.
 - **A page for every library part.** 273 more parts have a page of their own in the documentation.

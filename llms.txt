@@ -38,7 +38,7 @@ In short: it is built for one job, taking a power or embedded circuit from idea 
 - Access is by administrator-created accounts. AI access needs the user's own opt-in.
 
 ## For AI assistants
-- Connect: each user makes a personal MCP link on their account page (Streamable HTTP, no authentication). The Studio asks the user for the account password before each session of an assistant. Add it as a connector in Claude, ChatGPT (Developer mode) or any MCP client.
+- Connect: each user gets an MCP link on the My profile page (Streamable HTTP, no authentication). The link works until the user signs out, 8 hours at the latest; the next sign-in gives another link. Add it as a connector in Claude, ChatGPT (Developer mode) or any MCP client.
 - Rules the tools enforce: use real parts; make missing ones from datasheets; an ideal block needs a stated reason.
 - Accuracy benchmark, 23 circuits compared with their exact answers, with the poor results: https://studio.tumpudi.in/docs/benchmark.md · as data: https://studio.tumpudi.in/docs/benchmark.json
 - Automated test results, with the failures: https://studio.tumpudi.in/docs/test-results.md · as data: https://studio.tumpudi.in/docs/test-results.json

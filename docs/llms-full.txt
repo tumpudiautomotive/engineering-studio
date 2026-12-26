@@ -136,15 +136,15 @@ The files are made of the board on screen: My board or the Automatic board.
 An AI assistant can build, run and check a design in the user's own account while the user watches. The user must switch this on.
 
 1. Sign in, and open **My profile**.
-2. Under **AI assistant access**, tick **Let an AI assistant ask to use my account** and press **Save**. The administrator must have allowed it too.
-3. Copy the text under **Your personal link**.
+2. Under **AI assistant access**, tick **Let an AI assistant work in my account** and press **Save**. The administrator must have allowed it too.
+3. Copy the text under **Your link for this sign-in**.
 4. In the AI app, add a custom connector (MCP) and paste the link. The type is Streamable HTTP, without authentication.
 5. Ask the assistant, for example: "Build a 24 V to 5 V, 2 A buck converter from real parts, run it, and show me the temperatures."
-6. The Studio asks for the password before the assistant may work. Type it in the Studio, never in the chat, press **Allow One Session**, and tell the assistant to try again. The session ends after 30 minutes without use, after 8 hours at the latest, or when the user ends it.
+6. The link belongs to this sign-in. It stops when you sign out, after 8 hours at the latest. The next time you sign in you get another link: put it in place of the old address in your AI app.
 
 After each run the Studio tells the assistant what is wrong, which part causes it and what to change. The assistant makes the change, runs the circuit again, and learns whether it helped. When nothing helps any more, it is told to stop and ask the user.
 
-**Keep the link private.** The link alone does not open your account: your password is needed for every session. If somebody else may have seen the link, open **Replace my link** in **My profile** and type your password. You get a new link, and the old one stops at once. More in [AI access](ai-access.md).
+**Keep the link private.** No password is asked, so whoever has the link can use your account until you sign out. If somebody else may have seen it, open **Get a new link** in **My profile**: the old one stops at once. Sign out when the work is done. More in [AI access](ai-access.md).
 
 ## When something does not work
 
@@ -316,13 +316,15 @@ All pages under https://studio.tumpudi.in/docs/ are open. An assistant can start
 Accounts are made by an administrator during the beta. With an account, an assistant can build a circuit, run it, check it and lay out the board, while you watch in the Studio.
 
 1. Sign in at https://studio.tumpudi.in/login and open **My profile**.
-2. Under **AI assistant access**, tick **Let an AI assistant ask to use my account** and press **Save**. It is off until you do. The administrator must have allowed it too.
-3. Copy your personal link and add it to your assistant as a connector (MCP, Streamable HTTP, no authentication).
-4. When the assistant starts to work, the Studio asks for your password. Type it there, never in the chat, and press **Allow One Session**. Then tell the assistant to try again.
+2. Under **AI assistant access**, tick **Let an AI assistant work in my account** and press **Save**. It is off until you do. The administrator must have allowed it too.
+3. Copy **Your link for this sign-in** and add it to your assistant as a connector (MCP, Streamable HTTP, no authentication).
+4. Ask the assistant to do something. No password is needed.
 
-A session ends after 30 minutes without use, after 8 hours at the latest, or when you end it. Then the password is needed again.
+The link belongs to this sign-in. It stops when you sign out, after 8 hours at the latest. The next time you sign in you get another link: put it in place of the old address in your AI app.
 
-Keep the link private. The link alone does not open your account: your password is needed for every session. If somebody else may have seen the link, open **Replace my link** in **My profile** and type your password. You get a new link, and the old one stops at once.
+Add the link as a connector. An assistant that only gets the link as a chat message often cannot use it.
+
+**Keep the link private.** No password is asked, so whoever has the link can use your account until you sign out. If somebody else may have seen it, open **Get a new link** in **My profile**: the old one stops at once. Sign out when the work is done. Never type your password in a chat.
 
 ## What an assistant can do
 - find real parts, build and change circuits, and copy the [ready examples](tested-examples.html)
@@ -56939,13 +56941,12 @@ Verify compatible solver and parameter ranges; validate results against independ
 
 ### The software
 
+- **A link for every sign-in.** The link for your AI assistant now belongs to your sign-in. No password is asked any more. The link stops when you sign out, after 8 hours at the latest, and the next sign-in gives another one. Links from before no longer work: copy the new one from **My profile** and put it in your AI app.
 - **Examples explain themselves.** The [page of every ready example](tested-examples.md) now gives the reason for each part, its value and its rating, for the switching frequency and for the noise filter, and shows how hard each part worked in our tested run. AI assistants have the same reasons.
 - **More room for the drawing.** The Component Library folds away when you finish placing parts, open a circuit or press Run. **Library** at the right edge, or Ctrl+K, opens it again.
 - **The Studio shares out its own work.** Runs start side by side only while the computer has room for them, otherwise one after the other. Short runs do not wait behind long ones, and a calculation that hangs is ended and never blocks the others. A waiting run shows about how long it will take.
 - **AI assistants get the next step.** After each test an assistant hears which part is wrong, what to change and by how much, and can apply the change, until the goals are met or it is clear that they cannot be.
 - **Noise from the cables.** The EMI/EMC check now also calculates the noise that fast wires push over to earth (common mode): in the supply wires, and as the field of the longest cable. It names the strongest way to earth and the filter that helps. The capacitances behind it are often assumed, and the check says so.
-- **Your password for every AI session.** The personal link alone no longer opens your account. When an assistant wants to work, the Studio asks for your password and allows one session. It ends after 30 minutes without use, after 8 hours at the latest, or when you end it.
-- **Replace your AI link yourself** in **My profile**, with your password.
 - **Better gate charge.** MOSFETs that come with their main ratings only now need the gate charge of their datasheet, within about 7 % (before, most needed about 35 % too much or more). Their switching times and losses change with it.
 - **More real values to type:** the thickness of the board, the lead inductance of a capacitor, the cable length and the capacitance of a motor winding to its frame.
 - **A page for every library part.** 273 more parts have a page of their own in the documentation.
@@ -60374,7 +60375,7 @@ Engineering Studio ver. β: draw a circuit, run it, make its board, and check it
 
 Open the address you were given and sign in with the username and temporary password from your administrator. At the first sign-in the Studio asks you to set your own password: at least 10 characters, using three of small letters, capital letters, digits and symbols.
 
-**My profile** (top right) shows your account, changes your password, and has **AI assistant access**. It is off until you switch it on. Only then does your personal link appear, and only if the administrator allows AI access on the server can an AI chat use it. The link alone does not open your account. When an assistant wants to work, the Studio asks for your password and allows **one session**. The session ends after 30 minutes without use, after 8 hours at the latest, or when you press **Assistant Allowed · End** at the bottom of the window. **Replace my link** gives you a new link at any time. Your own sign-in ends after 8 hours.
+**My profile** (top right) shows your account, changes your password, and has **AI assistant access**. It is off until you switch it on. Only then does your link appear, and only if the administrator allows AI access on the server. An AI chat with the link works in your account without a password. The link belongs to **this sign-in**: it stops when you sign out, and the next sign-in gives another one. **Get a new link** replaces it at any time, and **AI Link in Use · End** at the bottom of the window stops it. Your own sign-in ends after 8 hours.
 
 Administrators also have **Users & access**: create accounts (the temporary password is shown once), set how long an account lasts, block, reset a password, and read the **Activity log** of sign-ins, failed attempts, password changes, AI assistant use and administrator actions.
 

@@ -18,13 +18,15 @@ All pages under https://studio.tumpudi.in/docs/ are open. An assistant can start
 Accounts are made by an administrator during the beta. With an account, an assistant can build a circuit, run it, check it and lay out the board, while you watch in the Studio.
 
 1. Sign in at https://studio.tumpudi.in/login and open **My profile**.
-2. Under **AI assistant access**, tick **Let an AI assistant ask to use my account** and press **Save**. It is off until you do. The administrator must have allowed it too.
-3. Copy your personal link and add it to your assistant as a connector (MCP, Streamable HTTP, no authentication).
-4. When the assistant starts to work, the Studio asks for your password. Type it there, never in the chat, and press **Allow One Session**. Then tell the assistant to try again.
+2. Under **AI assistant access**, tick **Let an AI assistant work in my account** and press **Save**. It is off until you do. The administrator must have allowed it too.
+3. Copy **Your link for this sign-in** and add it to your assistant as a connector (MCP, Streamable HTTP, no authentication).
+4. Ask the assistant to do something. No password is needed.
 
-A session ends after 30 minutes without use, after 8 hours at the latest, or when you end it. Then the password is needed again.
+The link belongs to this sign-in. It stops when you sign out, after 8 hours at the latest. The next time you sign in you get another link: put it in place of the old address in your AI app.
 
-Keep the link private. The link alone does not open your account: your password is needed for every session. If somebody else may have seen the link, open **Replace my link** in **My profile** and type your password. You get a new link, and the old one stops at once.
+Add the link as a connector. An assistant that only gets the link as a chat message often cannot use it.
+
+**Keep the link private.** No password is asked, so whoever has the link can use your account until you sign out. If somebody else may have seen it, open **Get a new link** in **My profile**: the old one stops at once. Sign out when the work is done. Never type your password in a chat.
 
 ## What an assistant can do
 - find real parts, build and change circuits, and copy the [ready examples](tested-examples.html)
