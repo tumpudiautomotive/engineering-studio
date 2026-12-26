@@ -32,7 +32,7 @@
     "end": 5.0
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/cooling_fan.html"
  },
  {
@@ -1316,7 +1316,7 @@
     "end": 3.2959
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/motor.html"
  },
  {
@@ -1352,7 +1352,7 @@
     "end": 0.79323
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/machine_dc.html"
  },
  {
@@ -1388,7 +1388,7 @@
     "end": -0.0021211
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/machine_vf.html"
  },
  {
@@ -1424,7 +1424,7 @@
     "end": 0.043752
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/machine_vf_closed.html"
  },
  {
@@ -1460,7 +1460,7 @@
     "end": -0.0023161
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/vfd_dc.html"
  },
  {
@@ -1568,7 +1568,7 @@
     "end": 5.8908
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/vfd_bootstrap.html"
  },
  {
@@ -1604,7 +1604,7 @@
     "end": 0.0020792
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/vfd_c.html"
  },
  {
@@ -1632,7 +1632,7 @@
     "end": 387.54
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/machine_generator.html"
  },
  {
@@ -1660,7 +1660,7 @@
     "end": -20.03
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/machine_universal_ac.html"
  },
  {
@@ -1696,7 +1696,7 @@
     "end": 0.90555
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/machine_capacitor_run.html"
  },
  {
@@ -1724,7 +1724,7 @@
     "end": -2.3517
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/machine_wound_rotor.html"
  },
  {
@@ -1824,7 +1824,7 @@
     "end": 23.422
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/machine_srm_coils.html"
  },
  {
@@ -1860,7 +1860,7 @@
     "end": 38.231
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/machine_sync_alternator.html"
  },
  {
@@ -1916,7 +1916,7 @@
     "end": 4.1851
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/machine_linear_induction_example.html"
  },
  {
@@ -2132,7 +2132,7 @@
     "end": 2.6045
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/control_synrm_foc.html"
  },
  {
@@ -2168,7 +2168,7 @@
     "end": 2.5837
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/control_induction_foc.html"
  },
  {
@@ -2688,7 +2688,7 @@
     "end": 2.3393
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/control_im_flux_torque.html"
  },
  {
@@ -2724,7 +2724,7 @@
     "end": 2.5815
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/control_im_voltage_observer.html"
  },
  {
@@ -2760,7 +2760,7 @@
     "end": 2.5095
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/control_im_field_weakening.html"
  },
  {
@@ -2868,7 +2868,7 @@
     "end": 2.3578
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/control_im_dtc_switching.html"
  },
  {
@@ -3036,7 +3036,7 @@
     "end": 2.2549
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/control_linear_induction_force_feedback.html"
  },
  {
@@ -3072,7 +3072,7 @@
     "end": 2.6214
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/control_linear_induction_position.html"
  },
  {
@@ -3116,7 +3116,7 @@
     "end": 2.6601
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/control_linear_induction_force.html"
  },
  {
@@ -3152,7 +3152,7 @@
     "end": 309.64
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/control_im_battery_regen.html"
  },
  {
@@ -3276,7 +3276,7 @@
     "end": 2.487
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/control_im_field_weakening_feedback.html"
  },
  {
@@ -3472,7 +3472,7 @@
     "end": 2.3855
    }
   ],
-  "tested": "2026-12-24",
+  "tested": "2026-12-26",
   "page": "examples/control_linear_induction.html"
  },
  {

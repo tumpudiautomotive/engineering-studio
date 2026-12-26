@@ -7,7 +7,7 @@ Three-phase active rectifier: 10 V RMS per phase (star point left open), 2 mH li
 
 ## How to use it
 1. In the Studio choose **File > Examples > Mains, rectifiers and inverters > Active rectifier, three-phase**. An AI assistant uses `get_example` with the key `rectifier_active_three`.
-2. Press **Run** and confirm that you trust the program. It simulates 35 ms and can take up to about 295 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 35 ms and can take up to about 215 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

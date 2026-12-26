@@ -2,6 +2,8 @@
 
 ## 26 December 2026
 
+- **Results repeated on the current engine.** All 119 ready examples were run again: every one finished, and no measured value moved by more than 0.1 %. See [ready examples](tested-examples.md) and the [accuracy benchmark](benchmark.md).
+- **Guides checked against the screens.** Menu names, part counts and the steps for AI access are corrected. If your AI link gets out: switch access off in **My profile**, then ask the administrator for a new link.
 - **Benchmark repeated.** The [accuracy benchmark](benchmark.html) was run again on the current version, with the same results.
 - **Better parts pages.** Each part now has a plain explanation, the job of every pin, and the tested examples that use it. Parts built from datasheets have a page of their own, with the values they are built from.
 - **Curves from datasheets.** Upload Datasheet now also reads the graphs: forward voltage and capacitance of diodes, current gain of transistors, and on resistance with temperature, gate charge, capacitance and body diode of MOSFETs. It shows each curve beside what the simulation will do, so you can check it and leave it out. See the [user guide](user-guide.html).

@@ -7,7 +7,7 @@ Induction motor that drives and then brakes. The bus is fed through a diode, so 
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > Induction motor switching / regeneration**. An AI assistant uses `get_example` with the key `control_im_switching_regen`.
-2. Press **Run** and confirm that you trust the program. It simulates 45 ms and can take up to about 195 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 45 ms and can take up to about 230 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

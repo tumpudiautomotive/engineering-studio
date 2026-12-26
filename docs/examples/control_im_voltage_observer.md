@@ -1,13 +1,13 @@
 # Induction motor terminal voltage observer
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Induction motor control that finds the angle of the flux from the voltages and currents of the stator, not from the slip. It does not depend on the rotor resistance, which changes with heat.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > Induction motor terminal voltage observer**. An AI assistant uses `get_example` with the key `control_im_voltage_observer`.
-2. Press **Run** and confirm that you trust the program. It simulates 45 ms and can take up to about 215 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 45 ms and can take up to about 205 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

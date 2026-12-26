@@ -7,7 +7,7 @@ Single-phase SCR cycloconverter: 18-0-18 V centre-tapped winding, four BT151-800
 
 ## How to use it
 1. In the Studio choose **File > Examples > Mains, rectifiers and inverters > Cycloconverter**. An AI assistant uses `get_example` with the key `ac_cyclo_resistive`.
-2. Press **Run** and confirm that you trust the program. It simulates 130 ms and can take up to about 110 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 130 ms and can take up to about 115 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

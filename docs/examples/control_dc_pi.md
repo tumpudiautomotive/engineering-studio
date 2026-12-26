@@ -7,7 +7,7 @@ Speed control of a maxon RE 40 motor: a speed loop around a current loop on an H
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > DC cascaded PI H-bridge**. An AI assistant uses `get_example` with the key `control_dc_pi`.
-2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 170 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 180 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

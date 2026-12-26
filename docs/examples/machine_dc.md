@@ -1,6 +1,6 @@
 # DC motor straight on a supply
 
-> Real parts. Nothing in this circuit needs a controller. Tested on 2026-12-24.
+> Real parts. Nothing in this circuit needs a controller. Tested on 2026-12-26.
 
 ## What it is
 A maxon RE 40 motor is switched straight onto 12 V. You see the starting current, the speed and the shaft torque. A second RE 40 on 3 ohm is the load.

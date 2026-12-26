@@ -1,13 +1,13 @@
 # Induction field weakening torque feedback
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Induction motor above its rated speed: a control loop watches the motor voltage and lowers the flux just as far as needed, instead of a fixed 1 / speed rule.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > Induction field weakening torque feedback**. An AI assistant uses `get_example` with the key `control_im_field_weakening_feedback`.
-2. Press **Run** and confirm that you trust the program. It simulates 60 ms and can take up to about 285 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 60 ms and can take up to about 300 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

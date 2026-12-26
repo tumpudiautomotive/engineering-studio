@@ -1,13 +1,13 @@
 # Induction motor field weakening
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Induction motor above its rated speed: the voltage is used up, so the program lowers the flux in proportion to 1 / speed. More speed, less torque.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > Induction motor field weakening**. An AI assistant uses `get_example` with the key `control_im_field_weakening`.
-2. Press **Run** and confirm that you trust the program. It simulates 60 ms and can take up to about 285 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 60 ms and can take up to about 300 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

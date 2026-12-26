@@ -1,13 +1,13 @@
 # Induction motor, closed-loop V/f
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Induction motor on an inverter with a fixed ratio of voltage to frequency. A tachometer closes the loop: the program raises the frequency until the shaft itself turns at 450 rpm, whatever the slip.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motors and drives > Induction motor, closed-loop V/f**. An AI assistant uses `get_example` with the key `machine_vf_closed`.
-2. Press **Run** and confirm that you trust the program. It simulates 65 ms and can take up to about 160 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 65 ms and can take up to about 140 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

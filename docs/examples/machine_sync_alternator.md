@@ -1,6 +1,6 @@
 # Alternator with a field winding
 
-> Real parts. Nothing in this circuit needs a controller. Tested on 2026-12-24.
+> Real parts. Nothing in this circuit needs a controller. Tested on 2026-12-26.
 
 ## What it is
 Three-phase alternator with a field winding fed from 24 V: 3.6 A through 6.7 ohm. The output voltage follows the field current and the speed.

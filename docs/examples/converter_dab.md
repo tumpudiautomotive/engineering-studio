@@ -7,7 +7,7 @@
 
 ## How to use it
 1. In the Studio choose **File > Examples > DC converters > Dual active bridge converter**. An AI assistant uses `get_example` with the key `converter_dab`.
-2. Press **Run** and confirm that you trust the program. It simulates 10 ms and can take up to about 195 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 10 ms and can take up to about 125 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

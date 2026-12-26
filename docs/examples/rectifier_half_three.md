@@ -7,7 +7,7 @@ Three-phase half-wave (star point return): three 1N5408 from the phases to the D
 
 ## How to use it
 1. In the Studio choose **File > Examples > Mains, rectifiers and inverters > Half-wave rectifier, three-phase**. An AI assistant uses `get_example` with the key `rectifier_half_three`.
-2. Press **Run**. It simulates 100 ms and can take up to about 10 seconds of computing.
+2. Press **Run**. It simulates 100 ms and can take up to about 5 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Select a part, change a value in **Properties**, and run again.
 

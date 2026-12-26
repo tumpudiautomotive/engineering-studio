@@ -7,7 +7,7 @@ Slip-ring motor with a second three-phase supply of 5 Hz on its rotor. It then r
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motors and drives > Slip-ring motor with a rotor supply**. An AI assistant uses `get_example` with the key `machine_dfig`.
-2. Press **Run** and confirm that you trust the program. It simulates 40 ms and can take up to about 180 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 40 ms and can take up to about 195 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

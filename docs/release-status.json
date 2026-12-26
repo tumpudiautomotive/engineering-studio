@@ -16,7 +16,7 @@
  "ready_examples": {
   "count": 119,
   "all_finished": true,
-  "run": "between 2026-12-24 and 2026-12-26",
+  "run": "on 2026-12-26",
   "with_a_microcontroller_board": 107,
   "details": "tested-examples.md"
  },

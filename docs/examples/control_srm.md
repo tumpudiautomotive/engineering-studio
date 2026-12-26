@@ -7,7 +7,7 @@ Speed control of a switched reluctance motor, which has no magnets and no rotor 
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > SRM position current control**. An AI assistant uses `get_example` with the key `control_srm`.
-2. Press **Run** and confirm that you trust the program. It simulates 60 ms and can take up to about 80 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 60 ms and can take up to about 75 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

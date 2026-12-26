@@ -265,7 +265,7 @@ After a run with ideal switches, **Results** also lists how often each switch tu
 | Question | Choices |
 |---|---|
 | How many copper layers? | **1**: copper only at the bottom, the simplest to make yourself; where tracks cross you solder a short wire on top. **2** (usual): tracks on top and ground at the bottom. **4**: a full ground layer inside, and one more for tracks. **6**: for very dense boards |
-| How is the controller fitted? | **An external module**: the whole board plugs in. **Built in, only the chip**: the bare chip is soldered on your PCB, with the parts it needs added for you. **Off the board**: only a pin header |
+| How is the controller fitted? | **An external module**: the whole board plugs in. **Built in: only the chip**: the bare chip is soldered on your PCB, with the parts it needs added for you. **Off the board**: only a pin header |
 
 The example **Asynchronous buck converter with the STM32 chip** shows the same converter drawn with the bare chip.
 

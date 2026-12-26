@@ -7,7 +7,7 @@ Bridgeless totem-pole PFC: fast leg and slow leg of IRLZ44N, each through an LM5
 
 ## How to use it
 1. In the Studio choose **File > Examples > Mains, rectifiers and inverters > Totem-pole PFC**. An AI assistant uses `get_example` with the key `pfc_totem_pole`.
-2. Press **Run** and confirm that you trust the program. It simulates 40 ms and can take up to about 255 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 40 ms and can take up to about 160 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

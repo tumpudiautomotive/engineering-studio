@@ -7,7 +7,7 @@ Starts a slip-ring motor with resistors in the rotor circuit. The program measur
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > Wound rotor starter**. An AI assistant uses `get_example` with the key `control_wound_rotor_starter`.
-2. Press **Run** and confirm that you trust the program. It simulates 500 ms and can take up to about 25 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 500 ms and can take up to about 30 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

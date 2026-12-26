@@ -130,7 +130,7 @@ An AI assistant can build, run and check a design in the user's own account whil
 4. In the AI app, add a custom connector (MCP) and paste the link. The type is Streamable HTTP. No further sign-in is needed.
 5. Ask the assistant, for example: "Build a 24 V to 5 V, 2 A buck converter from real parts, run it, and show me the temperatures."
 
-**The link is like a password.** Never paste it in a chat or a public place. If it gets out, make a new one in My profile. More in [AI access](ai-access.md).
+**The link is like a password.** Never paste it in a chat or a public place. If it gets out, take the tick away in **My profile** and press **Save**: that stops all access at once. Then ask the administrator for a new link. More in [AI access](ai-access.md).
 
 ## When something does not work
 

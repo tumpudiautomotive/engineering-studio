@@ -1,6 +1,6 @@
 # Alternator with a resistive load
 
-> Real parts. Nothing in this circuit needs a controller. Tested on 2026-12-24.
+> Real parts. Nothing in this circuit needs a controller. Tested on 2026-12-26.
 
 ## What it is
 DB42S03 turned by a RE 40 and used as a three-phase alternator on three 10 ohm resistors, with a power meter on phase U.

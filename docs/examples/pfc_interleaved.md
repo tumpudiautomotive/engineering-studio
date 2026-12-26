@@ -7,7 +7,7 @@ Two boost stages that switch half a period apart. Their current ripples partly c
 
 ## How to use it
 1. In the Studio choose **File > Examples > Mains, rectifiers and inverters > Interleaved boost PFC**. An AI assistant uses `get_example` with the key `pfc_interleaved`.
-2. Press **Run** and confirm that you trust the program. It simulates 50 ms and can take up to about 280 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 50 ms and can take up to about 175 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

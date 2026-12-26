@@ -7,7 +7,7 @@ Single-phase motor with a start capacitor that a triac switches off once the mot
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > Induction motor switched start capacitor**. An AI assistant uses `get_example` with the key `control_im_start_capacitor`.
-2. Press **Run** and confirm that you trust the program. It simulates 250 ms and can take up to about 20 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 250 ms and can take up to about 25 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

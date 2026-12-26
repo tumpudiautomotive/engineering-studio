@@ -7,7 +7,7 @@ A brushless motor accelerates for 5 ms and then brakes with the current reversed
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > SPMSM switching / regeneration**. An AI assistant uses `get_example` with the key `control_pmsm_sp_regen`.
-2. Press **Run** and confirm that you trust the program. It simulates 8 ms and can take up to about 190 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 8 ms and can take up to about 185 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

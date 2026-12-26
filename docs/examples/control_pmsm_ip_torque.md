@@ -7,7 +7,7 @@ Torque control of a motor with interior magnets near its top speed: it already t
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > IPMSM torque / field weakening**. An AI assistant uses `get_example` with the key `control_pmsm_ip_torque`.
-2. Press **Run** and confirm that you trust the program. It simulates 16 ms and can take up to about 165 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 16 ms and can take up to about 170 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

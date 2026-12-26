@@ -7,7 +7,7 @@ Switching off a field winding that holds 13 J at 3 A. The current goes on throug
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > Field discharge**. An AI assistant uses `get_example` with the key `control_field_discharge`.
-2. Press **Run** and confirm that you trust the program. It simulates 500 ms and can take up to about 50 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 500 ms and can take up to about 65 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

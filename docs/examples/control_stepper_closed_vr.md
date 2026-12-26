@@ -7,7 +7,7 @@ A reluctance motor with 12 stator and 8 rotor teeth moves 15 degrees when the ne
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > Closed-loop VR stepper**. An AI assistant uses `get_example` with the key `control_stepper_closed_vr`.
-2. Press **Run** and confirm that you trust the program. It simulates 70 ms and can take up to about 85 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 70 ms and can take up to about 100 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

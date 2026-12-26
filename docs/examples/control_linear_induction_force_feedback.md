@@ -1,13 +1,13 @@
 # Linear induction measured force
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Linear induction motor that presses on a load cell, with a larger air gap than the program believes: the magnetising inductance and the force are 12 % lower. The program reads the load cell and adds what is missing.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > Linear induction measured force**. An AI assistant uses `get_example` with the key `control_linear_induction_force_feedback`.
-2. Press **Run** and confirm that you trust the program. It simulates 42 ms and can take up to about 210 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 42 ms and can take up to about 180 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

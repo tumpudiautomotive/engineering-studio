@@ -7,7 +7,7 @@ One leg of a three-level (NPC) inverter: a 24 V bus split by two 2200 uF capacit
 
 ## How to use it
 1. In the Studio choose **File > Examples > Mains, rectifiers and inverters > Three-level (NPC) inverter leg**. An AI assistant uses `get_example` with the key `npc_switching`.
-2. Press **Run** and confirm that you trust the program. It simulates 24 ms and can take up to about 80 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 24 ms and can take up to about 65 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

@@ -7,7 +7,7 @@ Speed setting of a universal (series) motor on 24 V DC with one transistor that 
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > Universal motor DC (PWM)**. An AI assistant uses `get_example` with the key `control_universal_dc`.
-2. Press **Run** and confirm that you trust the program. It simulates 150 ms and can take up to about 50 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 150 ms and can take up to about 60 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

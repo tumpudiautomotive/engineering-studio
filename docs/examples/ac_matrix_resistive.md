@@ -7,7 +7,7 @@ Matrix converter as a switch matrix: each output moves to the next input after 1
 
 ## How to use it
 1. In the Studio choose **File > Examples > Mains, rectifiers and inverters > Matrix switching, three-phase**. An AI assistant uses `get_example` with the key `ac_matrix_resistive`.
-2. Press **Run** and confirm that you trust the program. It simulates 30 ms and can take up to about 90 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 30 ms and can take up to about 120 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

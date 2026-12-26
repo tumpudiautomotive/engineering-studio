@@ -1,6 +1,6 @@
 # Slip-ring motor with rotor resistors
 
-> Real parts. Nothing in this circuit needs a controller. Tested on 2026-12-24.
+> Real parts. Nothing in this circuit needs a controller. Tested on 2026-12-26.
 
 ## What it is
 Slip-ring motor on the mains with fixed resistors in the rotor circuit: more torque and less current at the start, but more slip when it runs.

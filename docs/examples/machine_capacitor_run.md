@@ -1,6 +1,6 @@
 # Single-phase motor with run capacitor
 
-> Real parts. Nothing in this circuit needs a controller. Tested on 2026-12-24.
+> Real parts. Nothing in this circuit needs a controller. Tested on 2026-12-26.
 
 ## What it is
 Single-phase induction motor on 115 V, 60 Hz. The capacitor stays in the circuit: it makes the current of the auxiliary winding lead, so the field turns and the motor starts by itself.

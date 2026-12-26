@@ -7,7 +7,7 @@
 
 ## How to use it
 1. In the Studio choose **File > Examples > DC converters > Zeta converter**. An AI assistant uses `get_example` with the key `converter_zeta`.
-2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 105 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 60 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

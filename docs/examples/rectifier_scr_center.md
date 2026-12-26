@@ -7,7 +7,7 @@ Full-wave controlled rectifier from an 18-0-18 V centre-tapped secondary: two BT
 
 ## How to use it
 1. In the Studio choose **File > Examples > Mains, rectifiers and inverters > SCR full-wave rectifier**. An AI assistant uses `get_example` with the key `rectifier_scr_center`.
-2. Press **Run** and confirm that you trust the program. It simulates 100 ms and can take up to about 40 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 100 ms and can take up to about 25 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

@@ -7,7 +7,7 @@ Asynchronous (non-synchronous) buck converter: it steps 24 V down to 12 V at 1 A
 
 ## How to use it
 1. In the Studio choose **File > Examples > DC converters > Asynchronous buck converter**. An AI assistant uses `get_example` with the key `converter_buck`.
-2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 55 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 45 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

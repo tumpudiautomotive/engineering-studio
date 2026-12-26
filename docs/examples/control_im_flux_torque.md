@@ -1,13 +1,13 @@
 # Induction motor torque and flux control
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Induction motor with field-oriented control: the program sets torque and flux separately. The torque command changes its sign, so the motor drives and then brakes.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > Induction motor torque and flux control**. An AI assistant uses `get_example` with the key `control_im_flux_torque`.
-2. Press **Run** and confirm that you trust the program. It simulates 45 ms and can take up to about 205 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 45 ms and can take up to about 210 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

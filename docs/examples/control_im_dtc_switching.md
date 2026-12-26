@@ -1,13 +1,13 @@
 # Induction motor direct torque control
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Direct torque control: no current loops and no PWM pattern. Every 100 us the program compares torque and flux with their bands and picks one of the eight states of the inverter.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > Induction motor direct torque control**. An AI assistant uses `get_example` with the key `control_im_dtc_switching`.
-2. Press **Run** and confirm that you trust the program. It simulates 45 ms and can take up to about 240 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 45 ms and can take up to about 260 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

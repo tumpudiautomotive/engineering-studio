@@ -11,7 +11,7 @@ In short: 1. sign in · 2. File > Examples, or place parts from the Component Li
 
 ## What it does
 - Circuit simulation: transient, DC and AC with a physical (conserving) solver and ngspice; switching converters, magnetics, motors, sensors and control loops.
-- Real parts first: a library of 2,241 entries, from resistors and 412 N-channel MOSFETs with their ratings to motors, sensors, meters and boards. Ideal blocks are hidden unless no real part exists; missing parts can be made from a datasheet.
+- Real parts first: a library of more than 1,700 entries, from resistors and over 400 N-channel MOSFETs with their ratings to motors, sensors, meters and boards. Ideal blocks are hidden unless no real part exists; missing parts can be made from a datasheet.
 - Microcontrollers: 16 board profiles you can simulate (Arduino Uno/Nano/Pro Mini, ESP32 family, STM32 Nucleo/Discovery/Blue Pill, Raspberry Pi Pico) and 61 board definitions in total; Arduino/C/C++ and MicroPython code runs against the circuit. An Arduino can go on the PCB as the bare ATmega328P chip with its crystal, decoupling and ISP header.
 - Design check after every run: each part's voltage, current, power and temperature against its ratings, track width against current, and a list of any ideal blocks still in the design.
 - One-click Upgrade: overstressed parts move to the next standard rating (or a real library MOSFET), and narrow tracks are widened for the current they carry.

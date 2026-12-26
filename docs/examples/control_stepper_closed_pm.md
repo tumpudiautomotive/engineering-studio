@@ -7,7 +7,7 @@ A tin-can stepper motor moves one step, 7.5 degrees, and stops there without swi
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > Closed-loop PM stepper**. An AI assistant uses `get_example` with the key `control_stepper_closed_pm`.
-2. Press **Run** and confirm that you trust the program. It simulates 14 ms and can take up to about 230 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 14 ms and can take up to about 265 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

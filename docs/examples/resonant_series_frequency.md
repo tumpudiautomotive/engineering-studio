@@ -7,7 +7,7 @@ Series resonant load (1 mH + 1 uF, about 5 kHz, 20 ohm) from a 24 V LM5109B half
 
 ## How to use it
 1. In the Studio choose **File > Examples > Mains, rectifiers and inverters > Series resonant load, frequency control**. An AI assistant uses `get_example` with the key `resonant_series_frequency`.
-2. Press **Run** and confirm that you trust the program. It simulates 20 ms and can take up to about 55 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 20 ms and can take up to about 35 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

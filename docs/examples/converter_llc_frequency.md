@@ -7,7 +7,7 @@ Isolated 24 V to 8 V resonant converter. The switches always run at half and hal
 
 ## How to use it
 1. In the Studio choose **File > Examples > DC converters > LLC converter, 8 V output**. An AI assistant uses `get_example` with the key `converter_llc_frequency`.
-2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 260 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 155 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

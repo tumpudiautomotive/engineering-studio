@@ -1,13 +1,13 @@
 # V/f drive set by a potentiometer
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Induction motor drive whose speed is set by hand: the program in C reads a potentiometer and follows it, 0 to 3.3 V for 0 to 25 Hz.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motors and drives > V/f drive set by a potentiometer**. An AI assistant uses `get_example` with the key `vfd_c`.
-2. Press **Run** and confirm that you trust the program. It simulates 65 ms and can take up to about 155 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 65 ms and can take up to about 135 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

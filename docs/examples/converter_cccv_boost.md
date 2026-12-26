@@ -7,7 +7,7 @@ CC-CV charger for a 4S lithium-ion pack (four Molicel INR-18650-P28A, 16.8 V) fr
 
 ## How to use it
 1. In the Studio choose **File > Examples > DC converters > Battery charger, 12 V to 4 cells (boost)**. An AI assistant uses `get_example` with the key `converter_cccv_boost`.
-2. Press **Run** and confirm that you trust the program. It simulates 15 ms and can take up to about 110 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 15 ms and can take up to about 60 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

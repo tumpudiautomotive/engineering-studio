@@ -1,13 +1,13 @@
 # Linear induction position
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 Moves a linear induction motor to a set position and holds it there: a position loop around the speed and current loops.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > Linear induction position**. An AI assistant uses `get_example` with the key `control_linear_induction_position`.
-2. Press **Run** and confirm that you trust the program. It simulates 50 ms and can take up to about 275 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 50 ms and can take up to about 240 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

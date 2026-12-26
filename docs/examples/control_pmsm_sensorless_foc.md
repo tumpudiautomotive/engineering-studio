@@ -7,7 +7,7 @@ Speed control of a brushless motor with sine-wave currents and no angle sensor: 
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > SPMSM sensorless FOC**. An AI assistant uses `get_example` with the key `control_pmsm_sensorless_foc`.
-2. Press **Run** and confirm that you trust the program. It simulates 9 ms and can take up to about 195 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 9 ms and can take up to about 185 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

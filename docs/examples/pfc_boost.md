@@ -7,7 +7,7 @@ Boost converter behind a mains-type rectifier with a voltage loop only. The outp
 
 ## How to use it
 1. In the Studio choose **File > Examples > Mains, rectifiers and inverters > Boost PFC, voltage loop only**. An AI assistant uses `get_example` with the key `pfc_boost`.
-2. Press **Run** and confirm that you trust the program. It simulates 50 ms and can take up to about 340 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 50 ms and can take up to about 195 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

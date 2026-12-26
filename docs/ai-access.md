@@ -21,7 +21,7 @@ Accounts are made by an administrator during the beta. With an account, an assis
 2. Under **AI assistant access**, tick **Allow an AI assistant to use my account** and press **Save**. It is off until you do. The administrator must have allowed it too.
 3. Copy your personal link and add it to your assistant as a connector (MCP, Streamable HTTP, no further sign-in).
 
-The link is like a password. Anyone who has it can open and change your projects. Do not share it. If it gets out, make a new one in My profile.
+The link is like a password. Anyone who has it can open and change your projects. Do not share it. If it gets out, take the tick away in **My profile** and press **Save**: that stops all access at once. Then ask the administrator for a new link.
 
 ## What an assistant can do
 - find real parts, build and change circuits, and copy the [ready examples](tested-examples.html)

@@ -7,7 +7,7 @@ CC-CV charger for a 2S lithium-ion pack (two Molicel INR-18650-P28A, 8.4 V) from
 
 ## How to use it
 1. In the Studio choose **File > Examples > DC converters > Battery charger, 24 V to 2 cells (buck)**. An AI assistant uses `get_example` with the key `converter_cccv_buck`.
-2. Press **Run** and confirm that you trust the program. It simulates 15 ms and can take up to about 210 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 15 ms and can take up to about 120 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

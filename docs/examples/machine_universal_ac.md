@@ -1,6 +1,6 @@
 # Universal motor on AC
 
-> Real parts. Nothing in this circuit needs a controller. Tested on 2026-12-24.
+> Real parts. Nothing in this circuit needs a controller. Tested on 2026-12-26.
 
 ## What it is
 Universal (series) motor on 60 V AC, a low voltage so that the small generator and the tachometer stay below their speed limits. Field and armature current reverse together, so the torque always points the same way.

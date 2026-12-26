@@ -4,7 +4,7 @@
 
 ## What it does for you
 - **It tells you whether the circuit would survive.** After each run it compares every part's voltage, current, power and temperature with its ratings, and says what to change. One click moves an overloaded part to the next suitable size.
-- **You draw with parts you can buy.** The library has 2,241 entries. If a part is missing, you can make it from its datasheet. Ideal blocks stay hidden, so a circuit does not work on the screen only because its parts are perfect.
+- **You draw with parts you can buy.** The library has more than 1,700 parts that are shown at once, and about 490 ideal blocks that stay hidden. If a part is missing, you can make it from its datasheet. Ideal blocks are hidden so that a circuit does not work on the screen only because its parts are perfect.
 - **The program and the power circuit run together.** Your Arduino, STM32, ESP32 or Raspberry Pi Pico program switches the real gate driver, and you see the result in the circuit.
 - **It sizes the cooling.** For a hot part it shows the surface needed in still air, with a fan and with liquid, in aluminium or copper, and a ready-made heat sink that fits. You can also test your own heat sink file.
 - **It checks the finished board.** Part temperatures with the copper and vias around them, and an estimate of electrical noise against the CISPR 32 limits.

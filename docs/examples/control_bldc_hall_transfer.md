@@ -7,7 +7,7 @@ Six-step brushless motor drive that starts on the Hall sensors and then takes ov
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > BLDC hall to BEMF**. An AI assistant uses `get_example` with the key `control_bldc_hall_transfer`.
-2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 170 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 180 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

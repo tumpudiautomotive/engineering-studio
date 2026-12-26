@@ -7,7 +7,7 @@
 
 ## How to use it
 1. In the Studio choose **File > Examples > DC converters > Forward converter**. An AI assistant uses `get_example` with the key `converter_forward`.
-2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 145 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 12 ms and can take up to about 110 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

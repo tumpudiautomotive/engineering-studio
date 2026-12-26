@@ -1,6 +1,6 @@
 # Reluctance motor, one phase
 
-> Real parts. Nothing in this circuit needs a controller. Tested on 2026-12-24.
+> Real parts. Nothing in this circuit needs a controller. Tested on 2026-12-26.
 
 ## What it is
 One phase of a switched reluctance motor on 24 V: it pulls the nearest rotor teeth in line. The rotor swings past and comes to rest there.

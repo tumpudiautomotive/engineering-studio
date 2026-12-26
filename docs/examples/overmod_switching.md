@@ -7,7 +7,7 @@ Three-phase two-level inverter, 24 V bus, three LM5109B half bridges with six IR
 
 ## How to use it
 1. In the Studio choose **File > Examples > Mains, rectifiers and inverters > Three-phase inverter in overmodulation**. An AI assistant uses `get_example` with the key `overmod_switching`.
-2. Press **Run** and confirm that you trust the program. It simulates 40 ms and can take up to about 265 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 40 ms and can take up to about 140 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

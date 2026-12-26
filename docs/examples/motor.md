@@ -1,13 +1,13 @@
 # DC motor with a switched load
 
-> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-24.
+> Real parts, controlled by a program on an STM32F4 Discovery. Tested on 2026-12-26.
 
 ## What it is
 A maxon RE 40 motor turns a second one that works as a generator. An STM32 board watches the tachometer and switches a second load resistor on once the motor is up to speed, so you see how a load step lowers the speed.
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motors and drives > DC motor with a switched load**. An AI assistant uses `get_example` with the key `motor`.
-2. Press **Run** and confirm that you trust the program. It simulates 80 ms and can take up to about 20 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 80 ms and can take up to about 15 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

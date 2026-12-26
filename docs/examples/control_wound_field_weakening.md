@@ -7,7 +7,7 @@ Synchronous motor with a field winding at 130 rad/s on a 150 V bus: with 1 A of 
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > Wound field weakening**. An AI assistant uses `get_example` with the key `control_wound_field_weakening`.
-2. Press **Run** and confirm that you trust the program. It simulates 25 ms and can take up to about 190 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 25 ms and can take up to about 210 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

@@ -7,7 +7,7 @@ Turns three-phase 50 Hz directly into one 100 Hz output, without a DC bus: 10 V 
 
 ## How to use it
 1. In the Studio choose **File > Examples > Mains, rectifiers and inverters > Matrix converter, three-phase in, one out**. An AI assistant uses `get_example` with the key `ac_matrix_three`.
-2. Press **Run** and confirm that you trust the program. It simulates 24 ms and can take up to about 115 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 24 ms and can take up to about 120 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

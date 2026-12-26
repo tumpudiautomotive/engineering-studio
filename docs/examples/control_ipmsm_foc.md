@@ -7,7 +7,7 @@ Speed control of a motor with its magnets inside the rotor. Its two inductances 
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > IPMSM FOC**. An AI assistant uses `get_example` with the key `control_ipmsm_foc`.
-2. Press **Run** and confirm that you trust the program. It simulates 16 ms and can take up to about 165 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 16 ms and can take up to about 170 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

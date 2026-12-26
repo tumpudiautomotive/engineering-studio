@@ -7,7 +7,7 @@ Speed setting of a universal motor on 120 V, 60 Hz with a triac that switches on
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > Universal motor AC (TRIAC)**. An AI assistant uses `get_example` with the key `control_universal_ac`.
-2. Press **Run** and confirm that you trust the program. It simulates 500 ms and can take up to about 190 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 500 ms and can take up to about 130 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

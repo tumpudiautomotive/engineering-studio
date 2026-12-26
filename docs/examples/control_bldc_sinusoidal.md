@@ -7,7 +7,7 @@ Torque control of a brushless motor: a constant torque current, so the three pha
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > BLDC sinusoidal**. An AI assistant uses `get_example` with the key `control_bldc_sinusoidal`.
-2. Press **Run** and confirm that you trust the program. It simulates 8 ms and can take up to about 230 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 8 ms and can take up to about 260 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

@@ -7,7 +7,7 @@ A linear motor with magnets and a constant current, so a constant force pushes a
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motors and drives > Linear motor with magnets**. An AI assistant uses `get_example` with the key `machine_linear_pm_example`.
-2. Press **Run** and confirm that you trust the program. It simulates 8 ms and can take up to about 170 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 8 ms and can take up to about 85 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

@@ -7,7 +7,7 @@ Induction motor on an inverter fed from three-phase mains through a rectifier. V
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motors and drives > V/f drive on three-phase mains**. An AI assistant uses `get_example` with the key `vfd_three`.
-2. Press **Run** and confirm that you trust the program. It simulates 50 ms and can take up to about 155 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 50 ms and can take up to about 150 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

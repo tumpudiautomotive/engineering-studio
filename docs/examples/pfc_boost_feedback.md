@@ -7,7 +7,7 @@ Boost converter behind a rectifier with an inner current loop: the input current
 
 ## How to use it
 1. In the Studio choose **File > Examples > Mains, rectifiers and inverters > Boost PFC with current loop**. An AI assistant uses `get_example` with the key `pfc_boost_feedback`.
-2. Press **Run** and confirm that you trust the program. It simulates 50 ms and can take up to about 220 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 50 ms and can take up to about 125 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

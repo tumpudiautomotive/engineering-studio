@@ -7,7 +7,7 @@ The asynchronous buck converter (24 V to 12 V, 1 A) with the bare STM32F401RET6 
 
 ## How to use it
 1. In the Studio choose **File > Examples > DC converters > Asynchronous buck converter with the STM32 chip**. An AI assistant uses `get_example` with the key `converter_buck_chip`.
-2. Press **Run** and confirm that you trust the program. It simulates 17 ms and can take up to about 105 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 17 ms and can take up to about 65 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 

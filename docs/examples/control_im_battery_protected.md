@@ -7,7 +7,7 @@ Induction motor that brakes into a battery until the cells reach 60 degrees. The
 
 ## How to use it
 1. In the Studio choose **File > Examples > Motor control > Induction protected battery regeneration**. An AI assistant uses `get_example` with the key `control_im_battery_protected`.
-2. Press **Run** and confirm that you trust the program. It simulates 40 ms and can take up to about 225 seconds of computing.
+2. Press **Run** and confirm that you trust the program. It simulates 40 ms and can take up to about 300 seconds of computing.
 3. Read **Waveforms** and compare with the results below.
 4. Double-click the board to read or change its program, then run again.
 
