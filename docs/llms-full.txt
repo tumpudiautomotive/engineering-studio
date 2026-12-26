@@ -165,11 +165,6 @@ The models are approximate. A good result is the first step to building your pro
 You can only explain from here. To work in the user's project yourself, the user must connect you: see "Let an AI work in the Studio".
 
 
-<!-- HOSTING.md -->
-# Static documentation preview
-This bundle contains only user-facing documentation. Serve the extracted public root on a local test machine with `python -m http.server 8000 --bind 127.0.0.1`. Browse http://127.0.0.1:8000/. The static site may be reviewed independently from the simulator. Do not combine it with the private archive or Studio backend. External publication requires separate approval; no live deployment performed.
-
-
 <!-- ai/availability.md -->
 # Feature availability and evidence
 
@@ -53994,6 +53989,7 @@ Both the current component catalogue and retained educational guides are aligned
 
 The full local Studio and static browser demo are separate. Hosted beta, all-vendor native MCU execution, complete model/pin extraction, production PCB closure, full thermal/EMI/multiphysics acceptance and public/commercial distribution remain pending. The documentation archive is static; it does not install, start, or publish the simulator.
 
+Engineering Studio is a tested system, open for candidate trials. See [testing examples](tested-examples.html).
 
 ## Server package update (20 December 2026)
 

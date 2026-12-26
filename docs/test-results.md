@@ -21,7 +21,7 @@ None.
 
 ## Ready examples
 
-All 119 ready examples were run on 2026-12-26 in the calculation container of the server, with the limits every visitor has, and all finished. 107 run a program on a microcontroller board. The measured values of each are in [tested-examples.json](tested-examples.json), and on [a page of its own](tested-examples.md).
+All 119 ready examples were run between 2026-12-24 and 2026-12-26 in the calculation container of the server, with the limits every visitor has, and all finished. 107 run a program on a microcontroller board. The measured values of each are in [tested-examples.json](tested-examples.json), and on [a page of its own](tested-examples.md).
 
 How close results are to exact answers is measured separately: [accuracy benchmark](benchmark.md).
 

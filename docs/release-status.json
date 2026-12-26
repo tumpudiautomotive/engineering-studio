@@ -1,0 +1,26 @@
+{
+ "product": "Engineering Studio",
+ "website": "https://studio.tumpudi.in",
+ "status": "Tested system, open for candidate trials",
+ "stage": "beta",
+ "as_of": "2026-12-26",
+ "version": "1.1.0-rc4",
+ "access": "By invitation. Request beta access: https://studio.tumpudi.in/contact#beta. The documentation is open to everyone.",
+ "automated_tests": {
+  "passed": 1390,
+  "failed": 0,
+  "skipped": 50,
+  "date": "2026-12-26",
+  "details": "test-results.md"
+ },
+ "ready_examples": {
+  "count": 119,
+  "all_finished": true,
+  "run": "between 2026-12-24 and 2026-12-26",
+  "with_a_microcontroller_board": 107,
+  "details": "tested-examples.md"
+ },
+ "accuracy": "benchmark.md",
+ "guide": "how-to-use.md",
+ "limits": "Results are estimates from models. They were not measured on hardware and are not a certification. A real board needs its own measurements."
+}

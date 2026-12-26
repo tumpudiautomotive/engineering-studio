@@ -18,6 +18,7 @@
   "tested": 119,
   "with_a_board": 107,
   "date": "2026-12-26",
+  "first_date": "2026-12-24",
   "results": "tested-examples.json"
  },
  "files": [

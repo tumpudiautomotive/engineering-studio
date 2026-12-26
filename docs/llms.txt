@@ -12,6 +12,7 @@
 - [Automated test results, with the failures](test-results.md) ([data](test-results.json))
 - [AI access](ai-access.md)
 - [Release notes](release-notes.md)
+- [Status: a tested system, open for candidate trials](release-status.json)
 - [Catalogue](catalog.json)
 - [Full text](llms-full.txt)
 - [Analog electronics](analog/index.md)

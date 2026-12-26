@@ -67,6 +67,7 @@ Both the current component catalogue and retained educational guides are aligned
 
 The full local Studio and static browser demo are separate. Hosted beta, all-vendor native MCU execution, complete model/pin extraction, production PCB closure, full thermal/EMI/multiphysics acceptance and public/commercial distribution remain pending. The documentation archive is static; it does not install, start, or publish the simulator.
 
+Engineering Studio is a tested system, open for candidate trials. See [testing examples](tested-examples.html).
 
 ## Server package update (20 December 2026)
 
