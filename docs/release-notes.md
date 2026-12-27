@@ -4,6 +4,16 @@
 
 These changes follow an outside test of the Studio by an AI assistant.
 
+### After a second outside test
+
+- **Still settling.** If an output still changes when the run ends, the Studio no longer says **Finished**. It says **Still settling** and names the signals, because averages, temperatures and noise are not final yet. Set a longer run time. An AI assistant gets the same answer and is told not to report the run as complete.
+- **The package you give is the package on the board.** A diode imported as SOD-123 got a larger DO-41 footprint. The board now uses exactly the package that came with the part. If the Studio has no footprint for it, it says so and puts a connector there, never another size.
+- **New footprints.** SOD-123, SOD-323 and SMC, from the pad drawings of the maker.
+- **Route right after place.** An AI assistant that asked for routing before it had collected the placement was refused. The placement is now saved first, then the routing starts.
+- **The screen keeps up with a fast assistant.** The blue bar could go on although the assistant had finished. An assistant often does several things at once, and the screen played them one after another. Now the bar follows each action by itself, older work is shown at once without playing it, and a long calculation ends on the screen by itself. A lost connection no longer stops the screen, and the Studio no longer asks its **Board Setup** question while it shows the assistant's work.
+- **Field of a track on several layers.** The board field calculation follows a track through vias and plated holes. The return current changes layers at the nearest ground via. Tracks with branches are still refused.
+- **Corrected explanation.** Thirteen converter examples said that the resistor Rbot belongs to a circuit with a negative output. That was wrong. The circuits themselves did not change.
+
 ### How the Studio calculates and reports
 
 - **False overload errors are gone.** One of the checks after a run averaged the power of a resistor over the calculated points, not over time. A circuit that switches has many points at each edge, so small gate resistors were reported as overloaded when they were not. In the Vienna rectifier the message said 1.88 W; the real figure is 0.009 W for a 0.25 W resistor. The waveforms and the **Design check** were right before and have not changed.
