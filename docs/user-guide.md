@@ -147,6 +147,14 @@ Place an Arduino or another board, select it and choose **Write code…**. The f
 
 The program runs on the Studio computer, not on a copy of the chip, so the timing is close but not exact to the clock cycle. Wi-Fi, Bluetooth and the Pico's PIO are not simulated. An Uno, Nano or Pro Mini can also run a compiled HEX file.
 
+**Program file for the real board.** Open **Tools > MCU / firmware / HIL workbench**, choose the board, press **Build file** and then **Download file**. This works for the Arduino Uno, Nano and Pro Mini, for the STM32 boards (Blue Pill, Black Pill, F401RE, NUCLEO-F401RE and F446RE, F407VG and F4DISCOVERY) and for the ESP32, S3, C3 and C6. The makers' own compilers build the file, which takes about a minute.
+
+- **STM32:** a program with `main()` and ST's HAL functions gets the start-up code it needs: clocks, pins and interrupts, on the same pins as in the simulation. Write the file to address 0x08000000 with STM32CubeProgrammer.
+- **ESP32:** write the file to address 0x0, for example with esptool.
+- **Mistakes** in the program are shown with their line number.
+
+The file is built for the real chip but is not tested on hardware. The simulation runs the program itself, not this file. Test the board first with the power stage off, or on a supply with a current limit.
+
 On a server with accounts, the owner may have switched programs off. The Studio then says so when you press Run.
 
 **Follow your program step by step.** Put `STUDIO_WATCH(speed);` in a C or Arduino program, or `from studio import watch` and `watch(speed)` in MicroPython. After a run, the **Debug** tab lists every time the program passed that line: the time, the value, the code around it and the state of every pin. `STUDIO_CHECKPOINT();` or `checkpoint()` only records that the line was reached. Choose one watched value to draw it against time.

@@ -1,5 +1,35 @@
 # Release notes
 
+## 27 December 2026
+
+These changes follow an outside test of the Studio by an AI assistant.
+
+### How the Studio calculates and reports
+
+- **False overload errors are gone.** One of the checks after a run averaged the power of a resistor over the calculated points, not over time. A circuit that switches has many points at each edge, so small gate resistors were reported as overloaded when they were not. In the Vienna rectifier the message said 1.88 W; the real figure is 0.009 W for a 0.25 W resistor. The waveforms and the **Design check** were right before and have not changed.
+- **One verdict.** If a run reports an error, the Design check now shows it as a problem too. An AI assistant is never told that a circuit is finished while an error is open.
+
+### Boards
+
+- **The best layout decides the board size.** Automatic no longer starts from a size. It draws several complete layouts, measures each one and keeps the best. It compares switching loops, gate paths, loops to ground, the heat path of hot parts, the resistance of power tracks, track length, vias and area. The board is then as large as that layout needs.
+- **You see the comparison.** After Auto, open **Layouts compared** in the Routing tab. It lists every layout with its numbers.
+- **Smallest board.** If only the size matters, choose **The smallest board**. The parts are pushed together as long as every net still connects. The Studio also says what that costs, for example longer switching loops.
+- **No fixed sizes.** A new board opens with a size calculated from its parts, and the size is no longer rounded to steps of 5 mm.
+
+### Programs for real boards
+
+- **STM32 and ESP32 files.** The Studio now builds the program file for a real STM32 or ESP32 board, as it did for the Arduino Uno. Open **Tools > MCU / firmware / HIL workbench**, choose the board, press **Build file**, then **Download file**. It takes about a minute. The simulation runs the program as before and does not need the file.
+- **Ready for ST's HAL.** Programs with `main()` and HAL functions, as in the STM32 examples, get the clocks, pins and interrupts they need. The files are not tested on hardware: try yours first with the power stage off.
+
+### For AI assistants
+
+- **One step to a finished board.** The new `best` operation of `pcb_project` places, routes and compares.
+- **Your cooling target counts.** Ask for 80 °C, and the cooling is chosen for 80 °C. Each choice says whether it meets the target.
+- **Noise from a run.** The test receiver now takes the uneven time steps of a run, estimates its own error, and says which step to use when there are too few points.
+- **Parts from datasheets go straight into the circuit,** with their name, pins and package.
+- **Pins left open on purpose.** Give a pin the net "NC" and it is no longer reported.
+- **Clearer answers.** The board noise study lists what it needs. Names of subsystems may hold spaces.
+
 ## 26 December 2026
 
 ### For beginners
