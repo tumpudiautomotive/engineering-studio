@@ -145,7 +145,33 @@ Place an Arduino or another board, select it and choose **Write code…**. The f
 
 **Start from a sample…** has a blink and more in each language. Wire, SPI, EEPROM, SoftwareSerial, LiquidCrystal, Stepper and Servo work, and their signals appear on the pins. Text from `Serial`, `printf` or `print` appears in the Serial Monitor.
 
-The program runs on the Studio computer, not on a copy of the chip, so the timing is close but not exact to the clock cycle. Wi-Fi, Bluetooth and the Pico's PIO are not simulated. An Uno, Nano or Pro Mini can also run a compiled HEX file.
+The program runs on the Studio computer, not on a copy of the chip, so the timing is close but not exact to the clock cycle. The Pico's PIO is not simulated. An Uno, Nano or Pro Mini can also run a compiled HEX file.
+
+### Wi-Fi and Bluetooth
+
+ESP32 programs can use Wi-Fi and Bluetooth inside the simulation, and ESP8266 programs can use Wi-Fi. Nothing reaches your real network or the internet.
+
+Open **Serial Monitor > Wi-Fi and Bluetooth around the board** to set:
+
+- **Network name, Password, Signal.** The usual network is `Studio` with the password `studio123` at -55 dBm. A wrong name or password fails as on a real board. Below -90 dBm no board can join.
+- **Phone.** What a phone does and at which time: open a web page of the board, send Bluetooth text, or send an MQTT message.
+- **Answers from the internet.** What a web address answers when the program asks for it. Every other address fails.
+
+After the run, the Serial Monitor shows the record under **Wireless**: who joined, what the phone sent and what the board answered. Several boards in one circuit can talk to each other.
+
+| Language | What works |
+|---|---|
+| Arduino sketch | WiFi, own network (access point), WebServer, ESPAsyncWebServer, HTTPClient, WiFiClient and WiFiServer, PubSubClient (MQTT), ESP-NOW, BluetoothSerial (original ESP32 only), BLE as a server |
+| ESP-IDF | Wi-Fi station and access point, events, HTTP server and HTTP client |
+| MicroPython | network, socket, requests, umqtt, espnow, bluetooth (BLE) |
+
+What is simplified:
+
+- A board joins after 0.3 s and a message takes 3 ms. A real board usually needs 1 to 3 s to join.
+- `https` addresses work, but nothing is encrypted and no certificate is checked.
+- The extra supply current of the radio and its interference are not simulated. Plan the supply from the datasheet: an ESP32 takes short peaks of several hundred mA when it sends.
+- UDP, WebSocket and a BLE client are not simulated.
+- On the original ESP32 the ADC2 pins (GPIO 0, 2, 4, 12 to 15, 25 to 27) cannot measure while Wi-Fi is on. The simulation does the same; use GPIO32 to GPIO39.
 
 **Program file for the real board.** Open **Tools > MCU / firmware / HIL workbench**, choose the board, press **Build file** and then **Download file**. This works for the Arduino Uno, Nano and Pro Mini, for the STM32 boards (Blue Pill, Black Pill, F401RE, NUCLEO-F401RE and F446RE, F407VG and F4DISCOVERY) and for the ESP32, S3, C3 and C6. The makers' own compilers build the file, which takes about a minute.
 
@@ -309,6 +335,12 @@ The example **Asynchronous buck converter with the STM32 chip** shows the same c
 Always compare the files with the rules of your board maker before you order.
 
 **Design > Make the board for me (Auto)** does placing and routing in one go. **Design > Final check of the board** then runs the circuit with the board as built: part stress, temperatures with the copper around each part, and EMI/EMC.
+
+### Parts list, prices and stock
+
+**Parts list** shows every part once, with its quantity. Type a unit price and the stock, or load a price list as a CSV file. Its first row names the columns: a part number, and a price or the stock. Only an exact part number counts, never a similar one. The total covers the number of boards you set, and says how many lines still have no price. **Save as spreadsheet** keeps all of it. The Studio does not know prices or stock itself.
+
+If the router leaves a net open, it says so. Let the Studio choose the board size, or give the board more room. Boards with one layer need the most room.
 
 ## Saving
 

@@ -34,7 +34,7 @@ You decide before the run. Click the button, the keypad, **Room** (temperature) 
 
 ## From your phone, with Bluetooth
 
-The Studio does not simulate Bluetooth. The program of **Switch by text command** is made so that you can use it on a real Arduino: an HC-05 Bluetooth module on pins 0 and 1 passes on the text you send from a phone app. In the Studio, the box under **Serial Monitor** takes the place of the phone.
+An Arduino Uno has no Bluetooth of its own. The program of **Switch by text command** is made so that you can use it on a real Arduino: an HC-05 Bluetooth module on pins 0 and 1 passes on the text you send from a phone app. In the Studio, the box under **Serial Monitor** takes the place of the phone. With an ESP32 you can simulate the phone itself: see [Wi-Fi and Bluetooth](user-guide.html).
 
 The receive pin of the HC-05 works with 3.3 V. Put a voltage divider between pin 1 of the Arduino and that pin. Unplug the module while you load the program, because both use the same two pins.
 

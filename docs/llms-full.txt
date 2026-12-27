@@ -63,7 +63,9 @@ Useful keys: R rotates, M mirrors, W draws wires, F fits the drawing, Delete rem
 4. Write the program, or use **Start from a sample…**. The file name gives the language: `.ino` for Arduino, `.c` or `.cpp` for C, `.py` for MicroPython.
 5. Press **Run**. Text printed by the program appears in **Serial Monitor**.
 
-Wi-Fi and Bluetooth are not simulated. If the Studio says that programs are switched off on this server, the administrator decides that.
+**Wi-Fi and Bluetooth** work on ESP32 boards, and Wi-Fi on the ESP8266, inside the simulation. Open **Serial Monitor > Wi-Fi and Bluetooth around the board**. There you set the network name and password, what a phone does and when, and what an internet address answers. The usual network is called `Studio` with the password `studio123`. A board joins after 0.3 s, so set the run time to 1 s or more. The record of what happened appears in the Serial Monitor under **Wireless**.
+
+If the Studio says that programs are switched off on this server, the administrator decides that.
 
 ## Step 5: see if the design is good
 
@@ -125,6 +127,10 @@ Your own heat sink can be tested with **Check my own heat sink**. Small parts so
 
 The files are made of the board on screen: My board or the Automatic board.
 
+## Prices and stock
+
+Press **Parts list**. Type the price and stock of each part, or press **Load a price list…** and choose a CSV file saved from a shop. Set the number of boards: the Studio adds up the cost and marks parts with too little stock in red. **Mouser** and **Digi-Key** open the shop's search for that part number. The Studio does not know prices itself and never fills one in.
+
 ## Step 9: keep your work
 
 - **File > Save** (Ctrl + S) downloads the project file to your computer. Keep that file.
@@ -133,7 +139,7 @@ The files are made of the board on screen: My board or the Automatic board.
 
 ## Let an AI work in the Studio
 
-An AI assistant can build, run and check a design in the user's own account while the user watches. The user must switch this on.
+An AI assistant can build, run and check a design in the user's own account while the user watches: every step shows on the open Studio screen by itself. The user must switch this on.
 
 1. Sign in, and open **My profile**.
 2. Under **AI assistant access**, tick **Let an AI assistant work in my account** and press **Save**. The administrator must have allowed it too.
@@ -56940,8 +56946,30 @@ These changes follow an outside test of the Studio by an AI assistant.
 - **False overload errors are gone.** One of the checks after a run averaged the power of a resistor over the calculated points, not over time. A circuit that switches has many points at each edge, so small gate resistors were reported as overloaded when they were not. In the Vienna rectifier the message said 1.88 W; the real figure is 0.009 W for a 0.25 W resistor. The waveforms and the **Design check** were right before and have not changed.
 - **One verdict.** If a run reports an error, the Design check now shows it as a problem too. An AI assistant is never told that a circuit is finished while an error is open.
 
+### Watching an AI assistant
+
+- **Every step shows on your screen.** Keep the Studio open while your assistant works. A blue bar says what it is doing now, and circuits, runs, boards, cooling, calculations and program files appear by themselves. Before, only some of the steps were shown.
+- **You see the assistant's own board.** The parts and tracks on the screen are the ones the assistant made. Before, the Studio drew a board of its own at that point.
+- **The screen keeps up.** Large circuits are drawn faster, and a Studio tab in the background is up to date when you come back.
+- **What fails is shown too.** The Console keeps the list of all steps.
+
+### Wi-Fi and Bluetooth for the ESP32
+
+- **Programs can go online inside the simulation.** Wi-Fi, web servers, web requests, MQTT, ESP-NOW and Bluetooth work in Arduino sketches. ESP-IDF and MicroPython programs have the most used parts of it. The ESP8266 has Wi-Fi.
+- **A phone and the internet, as you set them.** In **Serial Monitor** you choose the network, what a phone does and when, and what an internet address answers. Nothing reaches your real network. The [User guide](user-guide.html) lists what is simplified.
+- **Boards talk to each other.** Two ESP boards in one circuit also no longer share variables. Before, that could happen with some libraries.
+
+### Programs on boards
+
+- **Variable names.** A sketch with a variable called `link` could stop the simulation, because the server has a system function with that name. Our own test with SoftwareSerial between two boards showed it. A sketch now always uses its own names.
+
+### Parts list with prices and stock
+
+- **Your prices.** Type the price and stock of each part or load a price list from a shop. The Studio adds up the cost for the number of boards you want and marks parts with too little stock. It never fills in a price itself.
+
 ### Boards
 
+- **Crowded boards.** If a connection is still open after routing, the Studio now repairs the best try: it moves the tracks that are in the way. On our hardest two-layer test board the open nets went from 14 to 2. A one-layer board with a fixed, small size can still stay incomplete; the Studio then says what to do.
 - **The best layout decides the board size.** Automatic no longer starts from a size. It draws several complete layouts, measures each one and keeps the best. It compares switching loops, gate paths, loops to ground, the heat path of hot parts, the resistance of power tracks, track length, vias and area. The board is then as large as that layout needs.
 - **You see the comparison.** After Auto, open **Layouts compared** in the Routing tab. It lists every layout with its numbers.
 - **Smallest board.** If only the size matters, choose **The smallest board**. The parts are pushed together as long as every net still connects. The Studio also says what that costs, for example longer switching loops.
@@ -60544,7 +60572,33 @@ Place an Arduino or another board, select it and choose **Write code…**. The f
 
 **Start from a sample…** has a blink and more in each language. Wire, SPI, EEPROM, SoftwareSerial, LiquidCrystal, Stepper and Servo work, and their signals appear on the pins. Text from `Serial`, `printf` or `print` appears in the Serial Monitor.
 
-The program runs on the Studio computer, not on a copy of the chip, so the timing is close but not exact to the clock cycle. Wi-Fi, Bluetooth and the Pico's PIO are not simulated. An Uno, Nano or Pro Mini can also run a compiled HEX file.
+The program runs on the Studio computer, not on a copy of the chip, so the timing is close but not exact to the clock cycle. The Pico's PIO is not simulated. An Uno, Nano or Pro Mini can also run a compiled HEX file.
+
+### Wi-Fi and Bluetooth
+
+ESP32 programs can use Wi-Fi and Bluetooth inside the simulation, and ESP8266 programs can use Wi-Fi. Nothing reaches your real network or the internet.
+
+Open **Serial Monitor > Wi-Fi and Bluetooth around the board** to set:
+
+- **Network name, Password, Signal.** The usual network is `Studio` with the password `studio123` at -55 dBm. A wrong name or password fails as on a real board. Below -90 dBm no board can join.
+- **Phone.** What a phone does and at which time: open a web page of the board, send Bluetooth text, or send an MQTT message.
+- **Answers from the internet.** What a web address answers when the program asks for it. Every other address fails.
+
+After the run, the Serial Monitor shows the record under **Wireless**: who joined, what the phone sent and what the board answered. Several boards in one circuit can talk to each other.
+
+| Language | What works |
+|---|---|
+| Arduino sketch | WiFi, own network (access point), WebServer, ESPAsyncWebServer, HTTPClient, WiFiClient and WiFiServer, PubSubClient (MQTT), ESP-NOW, BluetoothSerial (original ESP32 only), BLE as a server |
+| ESP-IDF | Wi-Fi station and access point, events, HTTP server and HTTP client |
+| MicroPython | network, socket, requests, umqtt, espnow, bluetooth (BLE) |
+
+What is simplified:
+
+- A board joins after 0.3 s and a message takes 3 ms. A real board usually needs 1 to 3 s to join.
+- `https` addresses work, but nothing is encrypted and no certificate is checked.
+- The extra supply current of the radio and its interference are not simulated. Plan the supply from the datasheet: an ESP32 takes short peaks of several hundred mA when it sends.
+- UDP, WebSocket and a BLE client are not simulated.
+- On the original ESP32 the ADC2 pins (GPIO 0, 2, 4, 12 to 15, 25 to 27) cannot measure while Wi-Fi is on. The simulation does the same; use GPIO32 to GPIO39.
 
 **Program file for the real board.** Open **Tools > MCU / firmware / HIL workbench**, choose the board, press **Build file** and then **Download file**. This works for the Arduino Uno, Nano and Pro Mini, for the STM32 boards (Blue Pill, Black Pill, F401RE, NUCLEO-F401RE and F446RE, F407VG and F4DISCOVERY) and for the ESP32, S3, C3 and C6. The makers' own compilers build the file, which takes about a minute.
 
@@ -60708,6 +60762,12 @@ The example **Asynchronous buck converter with the STM32 chip** shows the same c
 Always compare the files with the rules of your board maker before you order.
 
 **Design > Make the board for me (Auto)** does placing and routing in one go. **Design > Final check of the board** then runs the circuit with the board as built: part stress, temperatures with the copper around each part, and EMI/EMC.
+
+### Parts list, prices and stock
+
+**Parts list** shows every part once, with its quantity. Type a unit price and the stock, or load a price list as a CSV file. Its first row names the columns: a part number, and a price or the stock. Only an exact part number counts, never a similar one. The total covers the number of boards you set, and says how many lines still have no price. **Save as spreadsheet** keeps all of it. The Studio does not know prices or stock itself.
+
+If the router leaves a net open, it says so. Let the Studio choose the board size, or give the board more room. Boards with one layer need the most room.
 
 ## Saving
 
@@ -75825,7 +75885,7 @@ You decide before the run. Click the button, the keypad, **Room** (temperature) 
 
 ## From your phone, with Bluetooth
 
-The Studio does not simulate Bluetooth. The program of **Switch by text command** is made so that you can use it on a real Arduino: an HC-05 Bluetooth module on pins 0 and 1 passes on the text you send from a phone app. In the Studio, the box under **Serial Monitor** takes the place of the phone.
+An Arduino Uno has no Bluetooth of its own. The program of **Switch by text command** is made so that you can use it on a real Arduino: an HC-05 Bluetooth module on pins 0 and 1 passes on the text you send from a phone app. In the Studio, the box under **Serial Monitor** takes the place of the phone. With an ESP32 you can simulate the phone itself: see [Wi-Fi and Bluetooth](user-guide.html).
 
 The receive pin of the HC-05 works with 3.3 V. Put a voltage divider between pin 1 of the Arduino and that pin. Unplug the module while you load the program, because both use the same two pins.
 

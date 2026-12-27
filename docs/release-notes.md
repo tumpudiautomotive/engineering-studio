@@ -9,8 +9,30 @@ These changes follow an outside test of the Studio by an AI assistant.
 - **False overload errors are gone.** One of the checks after a run averaged the power of a resistor over the calculated points, not over time. A circuit that switches has many points at each edge, so small gate resistors were reported as overloaded when they were not. In the Vienna rectifier the message said 1.88 W; the real figure is 0.009 W for a 0.25 W resistor. The waveforms and the **Design check** were right before and have not changed.
 - **One verdict.** If a run reports an error, the Design check now shows it as a problem too. An AI assistant is never told that a circuit is finished while an error is open.
 
+### Watching an AI assistant
+
+- **Every step shows on your screen.** Keep the Studio open while your assistant works. A blue bar says what it is doing now, and circuits, runs, boards, cooling, calculations and program files appear by themselves. Before, only some of the steps were shown.
+- **You see the assistant's own board.** The parts and tracks on the screen are the ones the assistant made. Before, the Studio drew a board of its own at that point.
+- **The screen keeps up.** Large circuits are drawn faster, and a Studio tab in the background is up to date when you come back.
+- **What fails is shown too.** The Console keeps the list of all steps.
+
+### Wi-Fi and Bluetooth for the ESP32
+
+- **Programs can go online inside the simulation.** Wi-Fi, web servers, web requests, MQTT, ESP-NOW and Bluetooth work in Arduino sketches. ESP-IDF and MicroPython programs have the most used parts of it. The ESP8266 has Wi-Fi.
+- **A phone and the internet, as you set them.** In **Serial Monitor** you choose the network, what a phone does and when, and what an internet address answers. Nothing reaches your real network. The [User guide](user-guide.html) lists what is simplified.
+- **Boards talk to each other.** Two ESP boards in one circuit also no longer share variables. Before, that could happen with some libraries.
+
+### Programs on boards
+
+- **Variable names.** A sketch with a variable called `link` could stop the simulation, because the server has a system function with that name. Our own test with SoftwareSerial between two boards showed it. A sketch now always uses its own names.
+
+### Parts list with prices and stock
+
+- **Your prices.** Type the price and stock of each part or load a price list from a shop. The Studio adds up the cost for the number of boards you want and marks parts with too little stock. It never fills in a price itself.
+
 ### Boards
 
+- **Crowded boards.** If a connection is still open after routing, the Studio now repairs the best try: it moves the tracks that are in the way. On our hardest two-layer test board the open nets went from 14 to 2. A one-layer board with a fixed, small size can still stay incomplete; the Studio then says what to do.
 - **The best layout decides the board size.** Automatic no longer starts from a size. It draws several complete layouts, measures each one and keeps the best. It compares switching loops, gate paths, loops to ground, the heat path of hot parts, the resistance of power tracks, track length, vias and area. The board is then as large as that layout needs.
 - **You see the comparison.** After Auto, open **Layouts compared** in the Routing tab. It lists every layout with its numbers.
 - **Smallest board.** If only the size matters, choose **The smallest board**. The parts are pushed together as long as every net still connects. The Studio also says what that costs, for example longer switching loops.

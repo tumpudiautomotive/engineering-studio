@@ -62,7 +62,9 @@ Useful keys: R rotates, M mirrors, W draws wires, F fits the drawing, Delete rem
 4. Write the program, or use **Start from a sample…**. The file name gives the language: `.ino` for Arduino, `.c` or `.cpp` for C, `.py` for MicroPython.
 5. Press **Run**. Text printed by the program appears in **Serial Monitor**.
 
-Wi-Fi and Bluetooth are not simulated. If the Studio says that programs are switched off on this server, the administrator decides that.
+**Wi-Fi and Bluetooth** work on ESP32 boards, and Wi-Fi on the ESP8266, inside the simulation. Open **Serial Monitor > Wi-Fi and Bluetooth around the board**. There you set the network name and password, what a phone does and when, and what an internet address answers. The usual network is called `Studio` with the password `studio123`. A board joins after 0.3 s, so set the run time to 1 s or more. The record of what happened appears in the Serial Monitor under **Wireless**.
+
+If the Studio says that programs are switched off on this server, the administrator decides that.
 
 ## Step 5: see if the design is good
 
@@ -124,6 +126,10 @@ Your own heat sink can be tested with **Check my own heat sink**. Small parts so
 
 The files are made of the board on screen: My board or the Automatic board.
 
+## Prices and stock
+
+Press **Parts list**. Type the price and stock of each part, or press **Load a price list…** and choose a CSV file saved from a shop. Set the number of boards: the Studio adds up the cost and marks parts with too little stock in red. **Mouser** and **Digi-Key** open the shop's search for that part number. The Studio does not know prices itself and never fills one in.
+
 ## Step 9: keep your work
 
 - **File > Save** (Ctrl + S) downloads the project file to your computer. Keep that file.
@@ -132,7 +138,7 @@ The files are made of the board on screen: My board or the Automatic board.
 
 ## Let an AI work in the Studio
 
-An AI assistant can build, run and check a design in the user's own account while the user watches. The user must switch this on.
+An AI assistant can build, run and check a design in the user's own account while the user watches: every step shows on the open Studio screen by itself. The user must switch this on.
 
 1. Sign in, and open **My profile**.
 2. Under **AI assistant access**, tick **Let an AI assistant work in my account** and press **Save**. The administrator must have allowed it too.

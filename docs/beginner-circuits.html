@@ -8,7 +8,7 @@
 <h2>Who presses the button?</h2>
 <p>You decide before the run. Click the button, the keypad, <b>Room</b> (temperature) or <b>Daylight</b> (light) and set when and how it changes. For the button, <b>First</b> is the time of the first press, <b>Hold</b> is how long it stays pressed, and <b>Every</b> is the time until the next press, all in seconds.</p>
 <h2>From your phone, with Bluetooth</h2>
-<p>The Studio does not simulate Bluetooth. The program of <b>Switch by text command</b> is made so that you can use it on a real Arduino: an HC-05 Bluetooth module on pins 0 and 1 passes on the text you send from a phone app. In the Studio, the box under <b>Serial Monitor</b> takes the place of the phone.</p>
+<p>An Arduino Uno has no Bluetooth of its own. The program of <b>Switch by text command</b> is made so that you can use it on a real Arduino: an HC-05 Bluetooth module on pins 0 and 1 passes on the text you send from a phone app. In the Studio, the box under <b>Serial Monitor</b> takes the place of the phone. With an ESP32 you can simulate the phone itself: see <a href="user-guide.html">Wi-Fi and Bluetooth</a>.</p>
 <p>The receive pin of the HC-05 works with 3.3 V. Put a voltage divider between pin 1 of the Arduino and that pin. Unplug the module while you load the program, because both use the same two pins.</p>
 <h2>Good to know</h2>
 <ul><li>An LED always needs a resistor. At 5 V, 330 Ω gives about 9 mA. That is enough to see it well, and safe for the pin.</li><li>The buzzer makes no sound in the Studio. You see its signal as a curve.</li><li>A real button bounces: it closes several times within a few milliseconds. The button in the Studio does not, but the programs wait a moment, so they also work with a real one.</li></ul>
