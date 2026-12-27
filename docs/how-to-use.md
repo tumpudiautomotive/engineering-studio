@@ -15,6 +15,9 @@ An AI assistant that guides a user: read the notes at the end of this page first
 | make a circuit board | Step 7 |
 | get files for a board maker | Step 8 |
 | keep the work | Step 9 |
+| build a control panel with a PLC | [PLC / SCADA projects](plc-scada.md) |
+| write a PLC program for a ready machine | [PLC and machines](plc.md) |
+| use my program in another simulation program, or the other way round | [Working with other simulation programs (FMU)](fmu.md) |
 | let an AI do the work | Let an AI work in the Studio |
 
 ## Step 1: get in

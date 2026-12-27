@@ -16,6 +16,9 @@ An AI assistant that guides a user: read the notes at the end of this page first
 | make a circuit board | Step 7 |
 | get files for a board maker | Step 8 |
 | keep the work | Step 9 |
+| build a control panel with a PLC | [PLC / SCADA projects](plc-scada.md) |
+| write a PLC program for a ready machine | [PLC and machines](plc.md) |
+| use my program in another simulation program, or the other way round | [Working with other simulation programs (FMU)](fmu.md) |
 | let an AI do the work | Let an AI work in the Studio |
 
 ## Step 1: get in
@@ -56937,6 +56940,41 @@ Verify compatible solver and parameter ranges; validate results against independ
 <!-- release-notes.md -->
 # Release notes
 
+## Working with other simulation programs (FMU)
+
+- **Export.** The program of a board, a PLC or your own C or C++ code becomes an FMU, a file that other simulation programs can run on Windows and Linux. Select the part and press **Export as FMU…**.
+- **Made for control programs.** Sensors get their own unit and scale, and each output gives the exact time it switched on and off, also inside a step.
+- **Import.** **Design > Make a part… > From an FMU** puts a module from another program into your circuit.
+- **For AI assistants.** The tool `fmu` does both, and you see each step on your screen.
+- **Limits.** An exported module holds the program, not the circuit around it. Python programs and wireless programs cannot be exported yet.
+
+The guide: [Working with other simulation programs](fmu.html).
+
+## Sketches on one line
+
+A sketch was refused when a variable and `void setup()` stood on the same line. It now runs.
+
+## PLC / SCADA projects
+
+- **A new kind of project.** **File > New PLC / SCADA Project** is for control panels. You place real panel parts, wire them, write the program and make the operator screen. Electronics projects work as before.
+- **One project, three views.** **Plant** looks like the real panel, **Wiring** is the drawing for the electrician with the ladder beside it, and **SCADA** is the operator screen, also on the whole screen.
+- **Tidy wires.** The wires in the plant run in straight lines, side by side around the devices, and follow when you move one.
+- **Checks for the wiring.** Missing earth wires, loads without a breaker, short circuits, an overloaded supply and many more.
+- **Faults to try.** Cut a wire, weld a contact or block a motor while it runs.
+- **Connections.** A view-only page for your phone, Modbus TCP and MQTT. All are off until you switch them on.
+- **Lists and prints.** Wiring sheets, wire, terminal and parts lists as PDF or CSV.
+- **For AI assistants.** An assistant can build, check and test a whole panel while you watch.
+
+The guide: [PLC / SCADA projects](plc-scada.html).
+
+## PLC and machines
+
+- **PLC programs.** **Tools > PLC and machines** opens a page where you write a PLC program as a ladder or as Structured Text, and operate a simulated machine with it. There are eight machines, from a motor starter to a pump with a drive over Modbus. Their contactors, breakers and relays behave like real parts from their datasheets.
+- **Operator screen.** Every machine has a screen with lamps, buttons, values, a trend and alarms. You can change it or make your own.
+- **A PLC in your circuit.** The library has the **Arduino Opta PLC**, built from its datasheet. Its program runs together with your circuit.
+- **For AI assistants.** An assistant can read a machine, write a program, test it step by step and correct it. You see every test on your screen.
+- **Limits.** Programs are not loaded into real PLCs, and project files of other makers are not opened. A simulation does not prove that a machine is safe.
+
 ## 27 December 2026
 
 These changes follow an outside test of the Studio by an AI assistant.
@@ -60624,13 +60662,25 @@ On a server with accounts, the owner may have switched programs off. The Studio 
 
 **Test with a real board** (Tools menu): your own board runs its control program while the Studio plays the circuit around it, step by step over USB. Download the test firmware from that window and flash it first. Connect only the board: no motors or power stages.
 
+## PLC / SCADA projects
+
+**File > New PLC / SCADA Project** starts a project for a control panel instead of a circuit board. You place real panel parts, wire them, write the PLC program as a ladder or as text, make the operator screen, and run everything together with the plant. Five examples are ready. More: [PLC / SCADA projects](https://studio.tumpudi.in/docs/plc-scada.html).
+
+## PLC and machines
+
+**Tools > PLC and machines** opens a page of its own. There you write a PLC program as a ladder drawing or as text (Structured Text) and operate a simulated machine with it: motor starters, a conveyor, a tank, a pump with a drive, and Modbus. Each machine comes with a ready program and an operator screen.
+
+**A PLC in your circuit.** Place the **Arduino Opta PLC** from the library, wire real parts to its inputs and relays, and choose **Write code…**. Its program runs together with the circuit when you press Run.
+
+The simulation tests the logic of a program. It does not prove that a machine is safe: emergency stops and guards need certified safety parts. More: [PLC and machines](https://studio.tumpudi.in/docs/plc.html).
+
 ## Live inputs
 
 Place a **live slider** (Component Library, Signals & test inputs) and press Run. A box with a slider appears over the drawing; move it while the run goes. Short runs are slowed to at least 10 seconds so you have time.
 
 ## Your own parts and blocks
 
-**Design > Make a part…** has five ways in. When a search in the Component Library finds nothing, **New component? Upload Datasheet** there opens the first one directly:
+**Design > Make a part…** has six ways in. When a search in the Component Library finds nothing, **New component? Upload Datasheet** there opens the first one directly:
 
 | Way | For |
 |---|---|
@@ -60639,6 +60689,7 @@ Place a **live slider** (Component Library, Signals & test inputs) and press Run
 | From the datasheet ratings | A MOSFET or transistor not in the library: its voltage, current, on resistance and gate charge. It stays in your Component Library, in this browser |
 | From a SPICE model | A maker's model file (.lib, .mod, .cir, .txt). Check the pin order |
 | From datasheet values | A diode, an NTC thermistor or a simple op-amp |
+| From an FMU | A module from another simulation program, such as an engine or a pump. Each signal becomes a pin, 1 V for 1 unit |
 
 **Curves from the datasheet.** After the table, the Studio looks for these graphs and shows each one it could read, with its page:
 
@@ -60657,6 +60708,14 @@ The coloured lines are the datasheet, the dashed line is what the simulation wil
 **Your own code** blocks (Python, C or C++) open a code window with a double-click or **Write code…**: name the inputs and outputs, write the `step`, and press **Check**. Samples: gain, PI controller, low-pass filter, look-up table, signal over time. A part made from code opens the same window; its pins stay fixed.
 
 Block diagrams (gains, sums, transfer functions, state space, PID and more than 500 other blocks) are drawn in the Schematic like any part. Files from the earlier System studio open with File > Open.
+
+## Other simulation programs (FMU)
+
+The program of a board, a PLC or your own C code can run inside another simulation program. Select the part and press **Export as FMU…** in Properties. Name the signals, press **Make the FMU**, then **Download file**. The file holds the program, not the circuit around it.
+
+The other way round, **Design > Make a part… > From an FMU** puts a module from another program into your circuit.
+
+More: [Working with other simulation programs](https://studio.tumpudi.in/docs/fmu.html).
 
 ## Analysis and calculators
 
@@ -60879,6 +60938,23 @@ Upload Datasheet reads the graphs of a PDF with these open packages, used unchan
 | [Arduino core for ESP32](https://github.com/espressif/arduino-esp32) 4.0.0, with ESP-IDF | LGPL-2.1; ESP-IDF mainly Apache-2.0 |
 | [Espressif GCC](https://github.com/espressif/crosstool-NG) 15.2.0 | GPL-3.0 with the GCC runtime exception |
 | [esptool](https://github.com/espressif/esptool) 5.3.1 | GPL-2.0 or later |
+
+## Modules for other simulation programs (FMU)
+
+An exported FMU follows the open FMI 2.0 standard of the Modelica Association. The file contains parts of these packages, unchanged. Their licence notes are inside each file.
+
+| Package | Licence |
+|---|---|
+| [GCC](https://gcc.gnu.org/) runtime libraries 14.2 | GPL-3.0 with the GCC runtime exception |
+| [MinGW-w64](https://www.mingw-w64.org/) 12.0 with winpthreads, for Windows | Zope Public License 2.1, MIT and others |
+
+## PLC programs
+
+PLC programs are compiled with this package, unchanged:
+
+| Package | Licence |
+|---|---|
+| [STruC++](https://github.com/Autonomy-Logic/STruCpp) 1.0.1-rc4 by Autonomy Logic, part of the OpenPLC project | GPL-3.0 with a runtime exception for the programs it makes |
 
 
 <!-- benchmark.md -->
@@ -75910,6 +75986,394 @@ The receive pin of the HC-05 works with 3.3 V. Put a voltage divider between pin
 - [First steps, with pictures](first-steps.md): draw a circuit yourself and make a circuit board
 - [Ready examples](tested-examples.md): a cooling fan, power supplies and motors
 - [All steps in more detail](how-to-use.md)
+
+
+<!-- plc-scada.md -->
+# PLC / SCADA projects
+
+Build a control panel with real parts, wire it, write the PLC program, make the operator screen, and run it all together with the plant. Open it with **File > New PLC / SCADA Project**. Electronics projects stay as they are.
+
+## First steps
+
+1. Choose **File > Examples > Water tank**.
+2. Press **Run**. Loading the program takes a few seconds.
+3. Click the green button **S3** to reset the safety relay, then **S2** to start. The pump runs until the tank is 80 % full.
+4. Open **Wiring** and switch to **Ladder** at the top right. Green lines carry power.
+5. Press **Operator View** to see what the person at the machine sees. The Esc key closes it.
+
+## The three views
+
+- **Plant:** the devices as they look in a real panel, with their wires, pipes and shafts. Here you build the plant and operate it.
+- **Wiring:** the drawing for the electrician, power and control on one sheet. The switch at the top right shows the **Ladder** instead.
+- **SCADA:** the operator screen. You arrange it here, and **Operator View** shows it on the whole screen.
+
+All three show the same project. A change in one is in the others at once.
+
+## Build a panel
+
+1. Pick a part in the **Component Library** and click in the plant to place it.
+2. Drag from one terminal to another to connect them. The wires arrange themselves in straight lines around the devices. Point at a terminal to see its name, its purpose and its rating.
+3. Click a device to give it a name and set its values. Each value shows where it comes from: a datasheet, or "assumed".
+4. Connect a pump to its tank, a motor to its load and a sensor to its place in the same way.
+5. Press **Check**. It finds open terminals, short circuits, missing earth wires, loads without a breaker, a wrong breaker setting, an overloaded 24 V supply, a sensor on the wrong kind of input, and more.
+
+A click on a wire shows its number, its cross-section and both ends.
+
+## Write the program
+
+1. In **Ladder**, add a tag for each input and output. The list shows what is wired to each address.
+2. Click an element from the **Ladder Library** to add it: contacts, comparing, timers, counters, outputs, copying and scaling a value.
+3. Click an element in the ladder to change its tag or its time.
+4. Tick **kept without power** for a value that must survive a power cut, such as a counter.
+
+Choose **as text** to write Structured Text (IEC 61131-3) instead. The addresses are the same as in [PLC and machines](plc.md).
+
+## Run and look for faults
+
+- **Pause** and **One scan** show the program step by step. The speed can be 1, 5 or 20 times real time.
+- **Force an input** holds an input on or off, whatever is wired to it. A forced input is clearly marked.
+- Every device has faults to try: a contactor that does not close, welded contacts, a blocked motor, a broken sensor. **Cut this wire** breaks one wire.
+- **What happened** lists tripped breakers, blown fuses and drive faults with their time.
+
+## The operator screen
+
+Add lamps, buttons, switches, values, gauges, tanks, trends and alarms in **SCADA**, and give each a tag. An alarm stays in the list until its cause is gone and somebody has acknowledged it.
+
+A stop button on a screen is not a safety stop. The emergency stop needs its own wires and a safety relay, as in the water tank example. There the drive stops even when the PLC program does not.
+
+## Print and export
+
+- **Wiring and lists as PDF:** the sheets, wire list, terminal list and parts list. If a drawing takes more pages, each page names the wires that go on.
+- **Ladder as PDF:** the tags and the program.
+- **Lists as CSV:** wires, terminals, parts, tags, the history of a run and its alarms.
+- **Save as a file** or **Save to my account.** An account keeps 50 PLC projects.
+
+## Connect other programs
+
+Everything here is off until you switch it on in the tab **Connections**, and it works only while the project runs and its page is open.
+
+- **Phone:** a link to a view-only page with the operator screen. Anyone with the link can look, nobody can switch anything. The link ends when you switch it off or sign out.
+- **Modbus TCP:** another program on your computer reads and writes the tags. Download the small bridge program, start it with Python, and connect to `127.0.0.1`, port 5020. **Register list** shows the number of each tag. The bridge contains the key to your running project, so do not pass it on.
+- **MQTT:** your browser sends each tag to your own broker when it changes, at most once a second. The address starts with `wss://`, or with `ws://localhost` for a broker on this computer. The password is never stored.
+
+These connections are for learning and testing. Do not control a real plant with them.
+
+## Your own PLC
+
+You can design the electronics of a PLC as an electronics project, with its circuit and board. The library has one made this way: **Compact PLC, designed in the Studio**, with 8 inputs, 4 relay outputs and RS485. Its input limits, relay times and own consumption come from the simulation of that board. The board has not been built and measured yet.
+
+## Let an AI assistant do it
+
+An assistant connected with your AI link uses the tool `plc_project`. It can read a project, make one, change the wiring and the program, check it, and test it step by step, also with faults. You see each step on this page while it works. **Undo** takes its change back.
+
+## How exactly it calculates
+
+This is about the calculation, not about how good a panel is.
+
+| Checked against | Result |
+|---|---|
+| Timers TON, TOF and TP | right to the scan |
+| Counters up, down and both | exact |
+| Order of the rungs within a scan | exact |
+| Level of a tank after 60 s of flow | within 1 % |
+| Heating of water, 20 s and 420 s | within 3 % |
+
+The plant is calculated every millisecond. An input must be steady for 3 ms before the PLC sees it.
+
+## What it is not
+
+- Motors, pumps, tanks and belts are simple models for testing a control. They do not size a motor, a cable or a fuse.
+- Programs are not loaded into a real PLC, and project files of other makers are not opened.
+- **It does not prove that a machine is safe.** A qualified person must check the wiring before anything is built.
+
+
+<!-- plc.md -->
+# PLC and machines
+
+Write a PLC program, press Run, and operate a simulated machine with it. It is part of the Engineering Studio: open it with **Tools > PLC and machines**. To build a whole control panel with your own parts and wiring, use a [PLC / SCADA project](plc-scada.md).
+
+## First steps
+
+1. Choose a machine at the top. Each machine comes with a ready program.
+2. Press **Run**. It takes a few seconds to load the program into the PLC.
+3. Press the buttons under the machine picture, as an operator would.
+4. Watch the ladder. Green wires carry power, and round outputs turn green when they are on.
+5. Try a fault: block the motor, break the sensor wire, or press the emergency stop.
+
+## The machines
+
+- **Motor starter:** start, stop, overload relay and a check that the contactor really closed.
+- **Star-delta starter:** starts with a third of the current, with a safe pause before delta.
+- **Forward and reverse:** a carriage between two limit switches.
+- **Conveyor with sensors:** stops at the end sensor and counts boxes.
+- **Tank with a pump:** a 4–20 mA level sensor, on and off levels, and an alarm for a broken wire.
+- **Pump with a V/f drive:** a PI controller gives the drive a speed from 0 to 10 V. This program is written as text.
+- **Pump drive over Modbus:** the same pump, but the PLC and the drive talk over a two-wire line.
+- **Arduino Opta by hand:** the real small PLC with eight inputs and four relays. You set each input yourself.
+
+## The operator screen
+
+**Operator screen** shows what the person at the machine sees: lamps, buttons, values, a trend and alarms. Every ready program has one, and you can change it.
+
+1. Press **Edit the screen**. Pick an item to change its text, colour, width or variable, or add a new one.
+2. A **lamp** or **value** shows a variable of the program. A **button**, **switch** or **number to set** writes one.
+3. An alarm belongs to a BOOL variable. It stays in the list until the cause is gone and the operator has seen it.
+
+A button on the screen writes to the program only. A real stop button also needs its own wire to the PLC.
+
+## A PLC in your circuit
+
+The library of the Studio has the **Arduino Opta PLC**. Place it like any part and wire real parts to it.
+
+1. Give VIN and GND a supply of 12 to 24 V.
+2. Wire buttons and sensors to I1 to I8. Wire each load through a relay contact, O1A and O1B to O4A and O4B.
+3. Pick the part and press **Write code…**. This page opens with its program. Write it, then press **Put into** the part.
+4. Press **Run** in the Studio. The program runs together with the circuit.
+
+`%IX0.0` to `%IX0.7` are the inputs I1 to I8 as on or off, and `%IW0` to `%IW7` the same inputs as 0 to 10000 mV. `%QX0.0` to `%QX0.3` are the four relays.
+
+## Let an AI assistant do it
+
+An assistant connected with your AI link can read the machines, write a program, run it step by step and see what went wrong. Its tests show up in **Results** in the Studio, with a link to this page. Your own program stays as it is until you press the button that takes over the assistant's program.
+
+## Real parts
+
+**Parts in this panel** lists the part numbers of each machine, with the datasheet the values come from. The machine behaves like these parts:
+
+- The contactor needs 63 ms to close and 20 ms to open. These are the middle of the datasheet's ranges.
+- The breaker Q1 trips at once on a short circuit. Where it also protects the motor, it follows the curve in its datasheet, cold and warm.
+- The overload relay trips above 1.14 × its setting and keeps the limits of class 10 A. Its datasheet has no curve, so the exact time between these limits is a typical value.
+- The 24 V supply feeds the coils. If it is too small, its voltage falls and contactors stay open.
+- A blocked pump: the drive holds 150 % of the motor current for 60 seconds and then trips.
+
+In **Machine settings** each value shows its origin: a part number, "example", "assumed" or "your value". Red means the value does not fit the part.
+
+## Modbus
+
+Choose **Pump drive over Modbus**. The box **Modbus line** has a table that the PLC works through again and again, without a line of program:
+
+1. Write PLC word `%QW8` to register 1 of the drive: 1 = run, 4 = clear the fault.
+2. Write `%QW9` to register 2: the wanted frequency in 0.1 Hz.
+3. Read registers 6 to 8 into `%IW8` to `%IW10`: status with fault code, frequency and current.
+
+Below the table you see every telegram as it goes over the line, with its meaning. Press **Pause** to read them in peace. Things to try:
+
+- **Break the Modbus cable:** the drive trips by itself after 300 ms, and the PLC gives an alarm after one second.
+- **Disturb the line:** some telegrams arrive damaged. The checksum finds them and they are thrown away.
+- Ask for the wrong address, or for a register that does not exist.
+- Choose 9600 baud and see how much longer one round takes.
+
+The registers are numbered as in the drive's manual. On the line the number is one lower, as the Modbus standard says. Registers 1 to 8 of the drive, reading (03) and writing one register (06) are included.
+
+## Change a ladder program
+
+1. Click an element. The line above the ladder shows what you can change.
+2. **+ Contact, + Compare, + Timer** and **+ Counter** add an element after the one you picked.
+3. **+ Branch** puts a second way beside the picked element.
+4. Click the number or the empty part of a rung to move it, delete it or give it one more output.
+5. Press **Run** again to load the change. **Undo** or Ctrl + Z takes back a step.
+
+New variables come from the list under the program. A variable with an address belongs to a wire; one without an address stays inside the PLC.
+
+## Write text
+
+**Text** shows the same program in Structured Text, the language of the standard IEC 61131-3. Press **Edit as text** to go on in text. The ladder does not follow changes in the text.
+
+## Addresses
+
+- `%IX0.0` to `%IX1.7`: 24 V inputs
+- `%QX0.0` to `%QX1.7`: 24 V outputs
+- `%IW0` to `%IW3`: analog inputs. 0–10 V reads as 0 to 10000, and 4–20 mA as 4000 to 20000.
+- `%QW0` to `%QW3`: analog outputs. 0 to 10000 gives 0–10 V.
+- `%IW4` to `%IW15` and `%QW4` to `%QW15`: words for Modbus.
+
+## How it calculates
+
+- The PLC works like a real one: read the inputs, run the program, write the outputs, again and again. You choose the scan time.
+- Its clock is the simulated time, so timers are right to the millisecond at every speed.
+- The machine is calculated every millisecond. An input must be steady for 3 ms before the PLC sees it.
+- Modbus telegrams take their real time: 1 start, 8 data and 1 stop bit for each byte, the pauses of the standard, and 8 ms for the drive to answer, the longest time in its manual.
+- The program itself takes no time. On a real PLC it takes a part of the scan.
+- If one scan never ends, the watchdog stops the PLC and says so.
+
+## What it is not
+
+- The parts are real, but the motors, loads and pumps are simple models with example values. They are for learning and for testing the logic of a program, not for sizing a motor or a fuse.
+- Apart from the Arduino Opta, it is a general PLC. It does not open project files from Siemens, Allen-Bradley or others, and it does not load programs into a real PLC.
+- **It does not prove that a machine is safe.** Emergency stops and guards need certified safety parts and a check by a qualified person.
+- Modbus works between the PLC and the simulated drive. It is not connected to real devices. Modbus TCP and MQTT are part of [PLC / SCADA projects](plc-scada.md).
+
+## Your programs
+
+Your programs are kept in your account, one for each machine. Use **Save** to keep one as a file too.
+
+The programs are compiled with STruC++ 1.0.1-rc4 by Autonomy Logic, part of the OpenPLC project. Its licence is on the page of third-party licences.
+
+
+<!-- fmu.md -->
+# Working with other simulation programs (FMU)
+
+An FMU is a file that holds one module of a simulation, such as an engine, a pump or a controller. Many simulation programs can read and write it. The rules for the file are an open standard called FMI.
+
+The Studio works in both directions:
+
+- **Export:** the program of your board, your PLC or your own code becomes an FMU. Another program runs it together with its model of the machine.
+- **Import:** an FMU from another program becomes a part in your circuit.
+
+Example: you write the control program of a fuel injection here. The other program simulates the engine. The FMU gets the crank signal and the pressure from the engine, and gives back when each injector opens and closes.
+
+## Export a program
+
+1. Select the part in the circuit. It can be a board with an Arduino, C or C++ program, a PLC, or a part or block made from C or C++ code.
+2. In **Properties**, press **Export as FMU…**.
+3. Tick the pins the other program needs, and give each signal a clear name.
+4. For a sensor, enter its unit, its **volts per unit** and its **volts at 0**. The other program then sends kPa or °C, and your program sees the voltage of the sensor.
+5. For an output that drives something slow, enter an **on delay** and an **off delay**, for example for an injector that opens 1 ms late.
+6. Press **Make the FMU**. The Studio builds it for Windows and Linux and tries it for up to 200 steps.
+7. Press **Download file** and open the file in the other program.
+
+Your choices stay in the project for the next time.
+
+### What the other program gets
+
+Each on/off output has four signals:
+
+| Signal | Meaning |
+|---|---|
+| `injector` | 1 when the output is on at the end of the step, 0 when it is off |
+| `injector_share` | The part of the step it was on, from 0 to 1. Use this for PWM |
+| `injector_on_at` | The time of the last switch-on, in seconds |
+| `injector_off_at` | The time of the last switch-off, in seconds |
+
+**Use the two times for short pulses.** An injection can start and end within one step. The times are exact inside the step; the value at the end of the step alone would miss it.
+
+The sensor values and the delays are settings of the FMU. You can change them in the other program without exporting again.
+
+### Choose the step
+
+The inputs are read once per step. Your program notices a change at an input up to one step late, so choose a step that is short enough for your signals. For a crank signal, 0.1 ms or less is a good start. Inside a step the program itself runs with its own timing.
+
+## Import a module
+
+1. Choose **Design > Make a part… > From an FMU**, and choose the file.
+2. Tick the inputs and outputs you need: up to 15 inputs and 16 outputs. Each becomes a pin.
+3. Press **Place it**, then click in the drawing.
+4. Connect **GND** and the pins, and press **Run**.
+5. Change its settings with **Settings of the FMU…** in Properties.
+
+**1 V stands for 1 unit**, measured from the pin GND. An output of 300 K is 300 V in the circuit. Do not connect such a pin to a real part: scale it first with a **Your own code** block. The pins draw no current, and the outputs are ideal voltage sources.
+
+The project keeps the file inside, so it also works on another computer.
+
+## Let an AI assistant do it
+
+An assistant connected with your AI link uses the tool `fmu`:
+
+| Operation | What it does |
+|---|---|
+| `signals` | Lists the inputs and outputs that the program of a part can offer |
+| `export` | Builds the FMU, tries it, and keeps your signals in the project. You download the file in the Studio |
+| `inspect` | Shows what an FMU holds |
+| `import` | Puts an FMU into the circuit as a part |
+| `set` | Changes the settings or the step of an imported FMU |
+
+Ask it, for example: "Export the program of U1 as an FMU. The crank signal is on D2, the pressure sensor on A0 gives 0.2 V at 0 kPa and 0.04 V per kPa, the injector is on D9."
+
+## How exactly it calculates
+
+| Checked | Result |
+|---|---|
+| Imported reference modules of the FMI project, FMI 2.0 and 3.0: BouncingBall, Dahlquist, Feedthrough, Resource, VanDerPol | the same numbers as the official results |
+| Imported reference module Roberts | within 0.00014 (this result depends on the step) |
+| The same fuel injection program in an exported FMU and in the full circuit: length of the pulse | 3.132 ms against 3.117 to 3.134 ms |
+| The same program: start of the pulse, at a step of 0.1 ms | up to 0.12 ms apart, about one step |
+| Exported files, checked with the independent program FMPy | no problems found |
+
+## Limits
+
+- **An exported FMU holds the program, not the circuit.** There are no currents, no heat and no noise in it. Test those here, with the full circuit.
+- Programs in Python (MicroPython, CircuitPython) and programs that use Wi-Fi or Bluetooth cannot be exported.
+- Exported files follow FMI 2.0 for co-simulation. They run on 64-bit Windows and on a recent 64-bit Linux.
+- Use one copy of an exported module at a time in a simulation. For two boards, export each one.
+- A PLC program that divides by zero or never ends stops with a clear message. An Arduino or C program that crashes can end the other program too, so test it here first.
+- An imported FMU needs FMI 2.0 or 3.0 for co-simulation and a program for 64-bit Linux inside, because the simulation runs on the server. Ask the other program to include Linux. Files for model exchange only do not work.
+- An imported file can be up to 1.4 MB. Text signals and lists cannot be used.
+- Imported modules run in a closed area without a network, only when you press Run.
+- **A simulation does not prove that a machine or an engine is safe.** Test the real one step by step.
+
+
+<!-- reference/1558.md -->
+# Arduino Opta PLC (AFX00001 to AFX00003)
+
+> In the parts library of Engineering Studio 1.1.0-rc4, checked on 2026-12-27. This page explains the part; it is not a rating of a real device.
+
+## What it is
+Arduino Opta, a small industrial PLC for 12 to 24 V. It runs a PLC program (ladder or Structured Text) again and again: read the inputs, work through the program, switch the relays. 8 inputs for 0 to 24 V on/off signals or 0 to 10 V, 4 relays of 10 A. Pins: VIN, GND = supply; I1 to I8 = inputs; O1A, O1B to O4A, O4B = the contacts of relay 1 to 4.
+
+## Where to find it
+Component Library, at the right of the Circuit and Schematic views. Press Ctrl + K and type the name.
+
+## Pins
+
+| Pin | Kind | Unit | What it is for |
+| --- | --- | --- | --- |
+| VIN | terminal | — | Supply +, 12 to 24 V DC. To the + of a 24 V supply |
+| GND | terminal | — | Supply -. To the - of the supply. The inputs are measured against it |
+| I1 | terminal | — | Input 1: %IX0.0 (on or off) and %IW0 (0 to 10 V, in mV). To a switch or sensor that gives up to 24 V, or to a 0 to 10 V signal |
+| I2 | terminal | — | Input 2: %IX0.1 (on or off) and %IW1 (0 to 10 V, in mV). To a switch or sensor that gives up to 24 V, or to a 0 to 10 V signal |
+| I3 | terminal | — | Input 3: %IX0.2 (on or off) and %IW2 (0 to 10 V, in mV). To a switch or sensor that gives up to 24 V, or to a 0 to 10 V signal |
+| I4 | terminal | — | Input 4: %IX0.3 (on or off) and %IW3 (0 to 10 V, in mV). To a switch or sensor that gives up to 24 V, or to a 0 to 10 V signal |
+| I5 | terminal | — | Input 5: %IX0.4 (on or off) and %IW4 (0 to 10 V, in mV). To a switch or sensor that gives up to 24 V, or to a 0 to 10 V signal |
+| I6 | terminal | — | Input 6: %IX0.5 (on or off) and %IW5 (0 to 10 V, in mV). To a switch or sensor that gives up to 24 V, or to a 0 to 10 V signal |
+| I7 | terminal | — | Input 7: %IX0.6 (on or off) and %IW6 (0 to 10 V, in mV). To a switch or sensor that gives up to 24 V, or to a 0 to 10 V signal |
+| I8 | terminal | — | Input 8: %IX0.7 (on or off) and %IW7 (0 to 10 V, in mV). To a switch or sensor that gives up to 24 V, or to a 0 to 10 V signal |
+| O1A | terminal | — | Relay 1, first side: %QX0.0. To the supply of the load. The contact has no voltage of its own |
+| O1B | terminal | — | Relay 1, second side. To the load, 10 A at most |
+| O2A | terminal | — | Relay 2, first side: %QX0.1. To the supply of the load. The contact has no voltage of its own |
+| O2B | terminal | — | Relay 2, second side. To the load, 10 A at most |
+| O3A | terminal | — | Relay 3, first side: %QX0.2. To the supply of the load. The contact has no voltage of its own |
+| O3B | terminal | — | Relay 3, second side. To the load, 10 A at most |
+| O4A | terminal | — | Relay 4, first side: %QX0.3. To the supply of the load. The contact has no voltage of its own |
+| O4B | terminal | — | Relay 4, second side. To the load, 10 A at most |
+
+## Settings
+
+The values a new part starts with. They are not ratings of a real device.
+
+| Setting | Start value | Unit |
+| --- | --- | --- |
+| scan_ms | 10 | — |
+| close_ms | 6 | — |
+| open_ms | 4 | — |
+| on_v | 6.6 | — |
+| off_v | 4.46 | — |
+| start_v | 10.2 | — |
+| idle_w | 0.6 | — |
+| relay_w | 0.4 | — |
+| rin | 8900 | — |
+| rcontact | 0.05 | — |
+
+## What the model is built from
+
+| Value | | From |
+| --- | --- | --- |
+| Supply | 12 to 24 V DC, works from 10.2 to 27.6 V | datasheet |
+| Power | 0.6 W with all relays off, 2.2 W with all on, at 24 V | datasheet. 0.4 W for each relay follows from the two values. |
+| Inputs | 8, on above 6.6 V, off below 4.46 V, 8.9 kΩ | datasheet |
+| Analog | 0 to 10 V | datasheet. The program gets millivolts. The real Opta counts 0 to 65535. |
+| Relays | 4 contacts of 10 A, 250 V AC or 30 V DC, close in 6 ms, open in 4 ms | datasheet |
+| Closed contact | 0.05 Ω | assumed. The datasheet does not give it. |
+| Scan time | 10 ms | assumed. Your choice, as in the real PLC. |
+
+Source: [Arduino Opta datasheet, AFX00001-AFX00002-AFX00003](https://docs.arduino.cc/resources/datasheets/AFX00001-AFX00002-AFX00003-datasheet.pdf).
+
+Limits of the model: The contacts do not bounce, arc or wear out, and the ±5 % error of the analog inputs is not included. The network ports are not included. The program itself takes no time; on the real PLC it takes a part of the scan.
+
+## Tested examples with this part
+No ready example uses it. Try it in a small circuit first and compare the result with a calculation or a datasheet. All circuits that were run are in the [tested examples](../tested-examples.html).
+
+## Limits
+The model is approximate. A real board needs its own measurements.
 
 
 <!-- tested-examples.md -->

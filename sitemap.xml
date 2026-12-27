@@ -1605,6 +1605,10 @@
   <url><loc>https://studio.tumpudi.in/docs/tutorials/index.html</loc></url>
   <url><loc>https://studio.tumpudi.in/docs/gui/cooling.html</loc></url>
   <url><loc>https://studio.tumpudi.in/docs/user-guide.html</loc></url>
+<url><loc>https://studio.tumpudi.in/docs/plc-scada.html</loc></url>
+<url><loc>https://studio.tumpudi.in/docs/plc.html</loc></url>
+<url><loc>https://studio.tumpudi.in/docs/fmu.html</loc></url>
+<url><loc>https://studio.tumpudi.in/docs/third-party-licences.html</loc></url>
   <url><loc>https://studio.tumpudi.in/docs/reference/1212.html</loc></url>
   <url><loc>https://studio.tumpudi.in/docs/reference/1213.html</loc></url>
   <url><loc>https://studio.tumpudi.in/docs/reference/1214.html</loc></url>
@@ -1951,6 +1955,7 @@
   <url><loc>https://studio.tumpudi.in/docs/reference/1555.html</loc></url>
   <url><loc>https://studio.tumpudi.in/docs/reference/1556.html</loc></url>
   <url><loc>https://studio.tumpudi.in/docs/reference/1557.html</loc></url>
+  <url><loc>https://studio.tumpudi.in/docs/reference/1558.html</loc></url>
   <url><loc>https://studio.tumpudi.in/docs/examples/cooling_fan.html</loc></url>
   <url><loc>https://studio.tumpudi.in/docs/examples/beginner_blink.html</loc></url>
   <url><loc>https://studio.tumpudi.in/docs/examples/beginner_hello.html</loc></url>

@@ -47945,5 +47945,98 @@
       "beginner_traffic"
     ],
     "runtime_status": "used_in_tested_examples"
+  },
+  {
+    "id": "spice:studio_arduino_opta",
+    "title": "Arduino Opta PLC (AFX00001 to AFX00003)",
+    "kind": "spice_part",
+    "category": "Boards and controllers",
+    "description": "Arduino Opta, a small industrial PLC for 12 to 24 V. It runs a PLC program (ladder or Structured Text) again and again: read the inputs, work through the program, switch the relays. 8 inputs for 0 to 24 V on/off signals or 0 to 10 V, 4 relays of 10 A. Pins: VIN, GND = supply; I1 to I8 = inputs; O1A, O1B to O4A, O4B = the contacts of relay 1 to 4.",
+    "html": "reference/1558.html",
+    "markdown": "reference/1558.md",
+    "checked": "2026-12-27",
+    "pins": {
+      "VIN": "terminal",
+      "GND": "terminal",
+      "I1": "terminal",
+      "I2": "terminal",
+      "I3": "terminal",
+      "I4": "terminal",
+      "I5": "terminal",
+      "I6": "terminal",
+      "I7": "terminal",
+      "I8": "terminal",
+      "O1A": "terminal",
+      "O1B": "terminal",
+      "O2A": "terminal",
+      "O2B": "terminal",
+      "O3A": "terminal",
+      "O3B": "terminal",
+      "O4A": "terminal",
+      "O4B": "terminal"
+    },
+    "parameters": {
+      "scan_ms": 10,
+      "close_ms": 6,
+      "open_ms": 4,
+      "on_v": 6.6,
+      "off_v": 4.46,
+      "start_v": 10.2,
+      "idle_w": 0.6,
+      "relay_w": 0.4,
+      "rin": 8900,
+      "rcontact": 0.05
+    },
+    "built_from": [
+      {
+        "name": "Supply",
+        "value": "12 to 24 V DC, works from 10.2 to 27.6 V",
+        "kind": "datasheet",
+        "note": ""
+      },
+      {
+        "name": "Power",
+        "value": "0.6 W with all relays off, 2.2 W with all on, at 24 V",
+        "kind": "datasheet",
+        "note": "0.4 W for each relay follows from the two values."
+      },
+      {
+        "name": "Inputs",
+        "value": "8, on above 6.6 V, off below 4.46 V, 8.9 kΩ",
+        "kind": "datasheet",
+        "note": ""
+      },
+      {
+        "name": "Analog",
+        "value": "0 to 10 V",
+        "kind": "datasheet",
+        "note": "The program gets millivolts. The real Opta counts 0 to 65535."
+      },
+      {
+        "name": "Relays",
+        "value": "4 contacts of 10 A, 250 V AC or 30 V DC, close in 6 ms, open in 4 ms",
+        "kind": "datasheet",
+        "note": ""
+      },
+      {
+        "name": "Closed contact",
+        "value": "0.05 Ω",
+        "kind": "assumed",
+        "note": "The datasheet does not give it."
+      },
+      {
+        "name": "Scan time",
+        "value": "10 ms",
+        "kind": "assumed",
+        "note": "Your choice, as in the real PLC."
+      }
+    ],
+    "built_source": "Arduino Opta datasheet, AFX00001-AFX00002-AFX00003",
+    "built_url": "https://docs.arduino.cc/resources/datasheets/AFX00001-AFX00002-AFX00003-datasheet.pdf",
+    "built_limits": "The contacts do not bounce, arc or wear out, and the ±5 % error of the analog inputs is not included. The network ports are not included. The program itself takes no time; on the real PLC it takes a part of the scan.",
+    "registry_status": "in_current_library",
+    "access": "Component Library, at the right of the Circuit and Schematic views. Press Ctrl + K and type the name.",
+    "tested_in": [],
+    "runtime_status": "not_individually_tested"
   }
 ]

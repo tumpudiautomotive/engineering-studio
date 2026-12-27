@@ -187,13 +187,25 @@ On a server with accounts, the owner may have switched programs off. The Studio 
 
 **Test with a real board** (Tools menu): your own board runs its control program while the Studio plays the circuit around it, step by step over USB. Download the test firmware from that window and flash it first. Connect only the board: no motors or power stages.
 
+## PLC / SCADA projects
+
+**File > New PLC / SCADA Project** starts a project for a control panel instead of a circuit board. You place real panel parts, wire them, write the PLC program as a ladder or as text, make the operator screen, and run everything together with the plant. Five examples are ready. More: [PLC / SCADA projects](https://studio.tumpudi.in/docs/plc-scada.html).
+
+## PLC and machines
+
+**Tools > PLC and machines** opens a page of its own. There you write a PLC program as a ladder drawing or as text (Structured Text) and operate a simulated machine with it: motor starters, a conveyor, a tank, a pump with a drive, and Modbus. Each machine comes with a ready program and an operator screen.
+
+**A PLC in your circuit.** Place the **Arduino Opta PLC** from the library, wire real parts to its inputs and relays, and choose **Write code…**. Its program runs together with the circuit when you press Run.
+
+The simulation tests the logic of a program. It does not prove that a machine is safe: emergency stops and guards need certified safety parts. More: [PLC and machines](https://studio.tumpudi.in/docs/plc.html).
+
 ## Live inputs
 
 Place a **live slider** (Component Library, Signals & test inputs) and press Run. A box with a slider appears over the drawing; move it while the run goes. Short runs are slowed to at least 10 seconds so you have time.
 
 ## Your own parts and blocks
 
-**Design > Make a part…** has five ways in. When a search in the Component Library finds nothing, **New component? Upload Datasheet** there opens the first one directly:
+**Design > Make a part…** has six ways in. When a search in the Component Library finds nothing, **New component? Upload Datasheet** there opens the first one directly:
 
 | Way | For |
 |---|---|
@@ -202,6 +214,7 @@ Place a **live slider** (Component Library, Signals & test inputs) and press Run
 | From the datasheet ratings | A MOSFET or transistor not in the library: its voltage, current, on resistance and gate charge. It stays in your Component Library, in this browser |
 | From a SPICE model | A maker's model file (.lib, .mod, .cir, .txt). Check the pin order |
 | From datasheet values | A diode, an NTC thermistor or a simple op-amp |
+| From an FMU | A module from another simulation program, such as an engine or a pump. Each signal becomes a pin, 1 V for 1 unit |
 
 **Curves from the datasheet.** After the table, the Studio looks for these graphs and shows each one it could read, with its page:
 
@@ -220,6 +233,14 @@ The coloured lines are the datasheet, the dashed line is what the simulation wil
 **Your own code** blocks (Python, C or C++) open a code window with a double-click or **Write code…**: name the inputs and outputs, write the `step`, and press **Check**. Samples: gain, PI controller, low-pass filter, look-up table, signal over time. A part made from code opens the same window; its pins stay fixed.
 
 Block diagrams (gains, sums, transfer functions, state space, PID and more than 500 other blocks) are drawn in the Schematic like any part. Files from the earlier System studio open with File > Open.
+
+## Other simulation programs (FMU)
+
+The program of a board, a PLC or your own C code can run inside another simulation program. Select the part and press **Export as FMU…** in Properties. Name the signals, press **Make the FMU**, then **Download file**. The file holds the program, not the circuit around it.
+
+The other way round, **Design > Make a part… > From an FMU** puts a module from another program into your circuit.
+
+More: [Working with other simulation programs](https://studio.tumpudi.in/docs/fmu.html).
 
 ## Analysis and calculators
 

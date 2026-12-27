@@ -9317,6 +9317,13 @@
     "runtime_status": "used_in_tested_examples"
   },
   {
+    "id": "spice:studio_arduino_opta",
+    "html": "reference/1558.html",
+    "markdown": "reference/1558.md",
+    "registry_status": "in_current_library",
+    "runtime_status": "not_individually_tested"
+  },
+  {
     "id": "example:cooling_fan",
     "html": "examples/cooling_fan.html",
     "markdown": "examples/cooling_fan.md",

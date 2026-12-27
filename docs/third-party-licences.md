@@ -36,3 +36,20 @@ Upload Datasheet reads the graphs of a PDF with these open packages, used unchan
 | [Arduino core for ESP32](https://github.com/espressif/arduino-esp32) 4.0.0, with ESP-IDF | LGPL-2.1; ESP-IDF mainly Apache-2.0 |
 | [Espressif GCC](https://github.com/espressif/crosstool-NG) 15.2.0 | GPL-3.0 with the GCC runtime exception |
 | [esptool](https://github.com/espressif/esptool) 5.3.1 | GPL-2.0 or later |
+
+## Modules for other simulation programs (FMU)
+
+An exported FMU follows the open FMI 2.0 standard of the Modelica Association. The file contains parts of these packages, unchanged. Their licence notes are inside each file.
+
+| Package | Licence |
+|---|---|
+| [GCC](https://gcc.gnu.org/) runtime libraries 14.2 | GPL-3.0 with the GCC runtime exception |
+| [MinGW-w64](https://www.mingw-w64.org/) 12.0 with winpthreads, for Windows | Zope Public License 2.1, MIT and others |
+
+## PLC programs
+
+PLC programs are compiled with this package, unchanged:
+
+| Package | Licence |
+|---|---|
+| [STruC++](https://github.com/Autonomy-Logic/STruCpp) 1.0.1-rc4 by Autonomy Logic, part of the OpenPLC project | GPL-3.0 with a runtime exception for the programs it makes |

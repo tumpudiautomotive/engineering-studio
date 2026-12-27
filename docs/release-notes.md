@@ -1,5 +1,40 @@
 # Release notes
 
+## Working with other simulation programs (FMU)
+
+- **Export.** The program of a board, a PLC or your own C or C++ code becomes an FMU, a file that other simulation programs can run on Windows and Linux. Select the part and press **Export as FMU…**.
+- **Made for control programs.** Sensors get their own unit and scale, and each output gives the exact time it switched on and off, also inside a step.
+- **Import.** **Design > Make a part… > From an FMU** puts a module from another program into your circuit.
+- **For AI assistants.** The tool `fmu` does both, and you see each step on your screen.
+- **Limits.** An exported module holds the program, not the circuit around it. Python programs and wireless programs cannot be exported yet.
+
+The guide: [Working with other simulation programs](fmu.html).
+
+## Sketches on one line
+
+A sketch was refused when a variable and `void setup()` stood on the same line. It now runs.
+
+## PLC / SCADA projects
+
+- **A new kind of project.** **File > New PLC / SCADA Project** is for control panels. You place real panel parts, wire them, write the program and make the operator screen. Electronics projects work as before.
+- **One project, three views.** **Plant** looks like the real panel, **Wiring** is the drawing for the electrician with the ladder beside it, and **SCADA** is the operator screen, also on the whole screen.
+- **Tidy wires.** The wires in the plant run in straight lines, side by side around the devices, and follow when you move one.
+- **Checks for the wiring.** Missing earth wires, loads without a breaker, short circuits, an overloaded supply and many more.
+- **Faults to try.** Cut a wire, weld a contact or block a motor while it runs.
+- **Connections.** A view-only page for your phone, Modbus TCP and MQTT. All are off until you switch them on.
+- **Lists and prints.** Wiring sheets, wire, terminal and parts lists as PDF or CSV.
+- **For AI assistants.** An assistant can build, check and test a whole panel while you watch.
+
+The guide: [PLC / SCADA projects](plc-scada.html).
+
+## PLC and machines
+
+- **PLC programs.** **Tools > PLC and machines** opens a page where you write a PLC program as a ladder or as Structured Text, and operate a simulated machine with it. There are eight machines, from a motor starter to a pump with a drive over Modbus. Their contactors, breakers and relays behave like real parts from their datasheets.
+- **Operator screen.** Every machine has a screen with lamps, buttons, values, a trend and alarms. You can change it or make your own.
+- **A PLC in your circuit.** The library has the **Arduino Opta PLC**, built from its datasheet. Its program runs together with your circuit.
+- **For AI assistants.** An assistant can read a machine, write a program, test it step by step and correct it. You see every test on your screen.
+- **Limits.** Programs are not loaded into real PLCs, and project files of other makers are not opened. A simulation does not prove that a machine is safe.
+
 ## 27 December 2026
 
 These changes follow an outside test of the Studio by an AI assistant.
